@@ -84,3 +84,5 @@ interpolation uncertainty. These candidates have not been downloaded.
 The [downscaling comparison](docs/downscaled-products.md) distinguishes
 WorldClim historical weather from its normals and evaluates ClimateEU,
 TerraClimate and daily alternatives for each ecological question.
+
+See the [project references](docs/references.md) for the doctoral thesis.
