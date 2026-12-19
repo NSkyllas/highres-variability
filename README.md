@@ -73,3 +73,10 @@ done
 ```
 
 See [calculation choices](docs/decisions.md) and the [research log](docs/log.md).
+
+## Other climate products
+
+The [dataset shortlist and uncertainty protocol](docs/comparison-datasets.md)
+compares national grids, European station products, radar and reanalyses.
+It distinguishes sensitivity to product choice from finite-record and
+interpolation uncertainty. These candidates have not been downloaded.

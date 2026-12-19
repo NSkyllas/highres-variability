@@ -26,6 +26,7 @@ Use air temperature at approximately 2 m. Keep uncorrected `prec` out of the ser
 - [x] **5. Validate against KNMI.** [Station results](results.md) include temporal and spatial agreement, coastal groupings and an hourly timing check.
 - [ ] **5a. Investigate forcing bias.** Compare [ERA5 and CHELSA](era5.md) on matched records and test alternative observation windows.
 - [ ] **5b. Check robustness.** Evaluate uncertainty across years and compare locations matched for mean climate.
+- [ ] **5c. Compare products.** Follow the [dataset shortlist and uncertainty protocol](comparison-datasets.md). This is a proposed study.
 - [ ] **6. Add ecological indicators.** Prioritize extensions using validation results and a review of existing climate products. Document each new definition and test it before release.
 - [ ] **7. Evaluate European coverage.** Benchmark a second region with contrasting terrain and climate. Reassess transfer costs, storage and validation coverage before a continental run.
 - [ ] **8. Prepare a release.** Publish reproducible methods, variable definitions, quality flags, validation results and versioned outputs after checking source licences and attribution requirements.
