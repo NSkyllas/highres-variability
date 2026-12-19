@@ -48,6 +48,8 @@ def units(k):
     if k.endswith("_cv"):
         return "%"
     var = k.split("_")[0]
+    if var == "gdd5":
+        return "°C day"
     unit = EXTRA[var] if var in EXTRA else CORE[var][1]
     return unit + ("/decade" if k.endswith("_trend") else "")
 

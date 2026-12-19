@@ -29,3 +29,16 @@ De Bilt, Eelde, Vlissingen and Maastricht. Require all 24 readings in
 each window and at least 350 paired days per station-year. Hourly point
 samples can miss a minimum between readings. This sensitivity check
 cannot reconstruct continuously measured extrema.
+
+## Seasonal and threshold sensitivity
+
+Use March–May, June–August and September–November for spring, summer
+and autumn. Winter combines the preceding December with January and
+February, giving 29 complete winters ending in 1991–2019. April through
+September is a fixed warm-season proxy. Growing degree days accumulate
+daily mean temperature above 5 °C across the calendar year, without an
+upper cap. Neither convention represents a universal biological season.
+
+Compare annual maximum consecutive dry days at thresholds of 0.5, 1
+and 2 mm/day. File suffixes 5, 10 and 20 denote tenths of a millimetre.
+Recompute the middle threshold and check exact equality with the core layers.
