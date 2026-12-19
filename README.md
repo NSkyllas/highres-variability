@@ -48,3 +48,9 @@ Source credit goes to [Karger (2025), CHELSA-daily](https://doi.org/10.16904/env
 the [CHELSA model authors](https://doi.org/10.1038/sdata.2017.122),
 [KNMI](https://www.daggegevens.knmi.nl/klimatologie/daggegevens) and
 [Natural Earth](https://www.naturalearthdata.com/).
+
+## ERA5 comparison
+
+The [forcing comparison](docs/era5.md) traces temperature and precipitation
+differences from ERA5 through CHELSA to KNMI, including the forecast fields,
+day boundaries and limits of attributing bias to downscaling.

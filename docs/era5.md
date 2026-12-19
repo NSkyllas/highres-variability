@@ -1,0 +1,66 @@
+# Where does the bias enter?
+
+Compare the same station and dates at three stages. Let K denote a KNMI
+observation, E an ERA5 estimate and C a CHELSA estimate. For a quantity
+such as annual frost-day count, compute each quantity separately before
+taking differences.
+
+**C − K = (E − K) + (C − E)**
+
+The first term measures the mismatch already present at the ERA5 scale.
+The second describes the change from ERA5 to CHELSA. Report the change
+in absolute error as well. A correction can offset a pre-existing bias
+or overshoot it. This identity applies to signed differences. RMSE,
+correlation and variance require separate comparisons.
+
+## Provenance
+
+The [CHELSA v2 repository](https://code.wsl.ch/karger/chelsa_v2/-/tree/adde9c60b6767e159c86d92bff28d98a04672db4)
+contains multiple input paths. We follow the NCAR field selection in
+[get_ERA5.py](https://code.wsl.ch/karger/chelsa_v2/-/blob/adde9c60b6767e159c86d92bff28d98a04672db4/functions/get_ERA5.py)
+and the forecast aggregation in
+[era5_helpers.py](https://code.wsl.ch/karger/chelsa_v2/-/blob/adde9c60b6767e159c86d92bff28d98a04672db4/functions/era5_helpers.py).
+CHELSA raster metadata identifies ERA5 as forcing. We have no run manifest
+that identifies the input path, archive revision or code commit used for
+every published raster. Treat this as a reconstruction of a documented
+path. Exact attribution to the downscaling algorithm would require holding
+the forcing files, interpolation and all subsequent corrections fixed.
+
+Use [ECMWF ERA5 via NCAR GDEX d633000](https://doi.org/10.5065/BH6N-5N20)
+on its 0.25° latitude–longitude grid, covering 50.5–53.75° N and 3–7.5° E.
+The archive stores analysis and forecast fields separately.
+
+| CHELSA | NCAR variable | ECMWF table and parameter | Daily operation |
+| --- | --- | --- | --- |
+| tas | VAR_2T | 128.167 | Mean of 24 hourly analyses, 00–23 UTC |
+| tasmin | MN2T | 128.202 | Minimum over 24 hourly forecast minima |
+| tasmax | MX2T | 128.201 | Maximum over 24 hourly forecast maxima |
+| pr | MTPR | 235.055 | Integrate hourly precipitation rates over 24 hours |
+
+For each forecast day use the 06 and 18 UTC initializations on the stated
+date and steps 1–12 of each. This covers 06 UTC through 06 UTC the next day.
+Subtract 273.15 from kelvin. Multiply each rate in kg m⁻² s⁻¹ by 3,600 s
+and sum to obtain mm water equivalent. The CHELSA helper also divides by
+1,000, which yields metres. Keep mm here to match KNMI and decoded CHELSA.
+
+## Retrieval and checks
+
+Run `python -m src.highres_variability.era5` from the repository root with
+the environment described in the [README](../README.md). Use
+`--years 2017 2018 2019` for the development subset. The downloader reads
+small OPeNDAP windows sequentially and caches the request URL and hourly
+values outside Git. Rerunning skips completed files. Each year needs 12
+analysis files and 72 half-month forecast files. Validate every UTC date,
+lead hour, spatial axis and payload length before saving.
+
+## Interpretation
+
+Measure sensitivity to matching a station to its nearest ERA5 grid point
+versus bilinear interpolation. Coastal grid points may mix sea and land.
+The CHELSA grid cell, ERA5 footprint and station instrument represent
+different spatial scales. KNMI daily extremes also use a different
+observation window. See the [observation-window check](decisions.md#observation-windows).
+For precipitation, the CHELSA product includes GPCC bias correction. The
+ERA5-to-CHELSA change therefore includes more than spatial downscaling.
+Station information may enter upstream products, so agreement does not
+establish independent predictive skill.
