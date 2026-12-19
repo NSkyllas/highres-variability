@@ -17,3 +17,6 @@ a recoverable cross-reference warning. The original bytes were retained.
 The archived copy contains 35,903,934 bytes. Its SHA-256 digest is
 `5d2551d79c6bc0406bf5e7b29ad3edfdffe28574aa9d46f2e7654291830dc5b9`.
 The university adds a dated cover, so subsequent downloads may differ.
+
+[Chapter notes and their implications for the Dutch pilot](thesis-notes.md)
+cover chapters 1, 4, 5 and 6.

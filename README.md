@@ -86,3 +86,7 @@ WorldClim historical weather from its normals and evaluates ClimateEU,
 TerraClimate and daily alternatives for each ecological question.
 
 See the [project references](docs/references.md) for the doctoral thesis.
+
+[How this work relates to the thesis](docs/thesis-notes.md) explains why
+we should test whether downscaling improves estimates of exposure during
+a sensitive life stage.
