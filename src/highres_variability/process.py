@@ -13,7 +13,7 @@ from .download import ROOT, VARIABLES, COL, ROW, HEIGHT, WIDTH, url
 from .metrics import annual
 
 TRANSFORM = from_origin(-180.00013888885002, 83.99986041515001,
-                        .0083333333, .0083333333) * rasterio.Affine.translation(COL, ROW)
+                        .0083333333, .0083333333) @ rasterio.Affine.translation(COL, ROW)
 SHAPE = (HEIGHT, WIDTH)
 
 

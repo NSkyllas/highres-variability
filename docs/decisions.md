@@ -18,3 +18,14 @@ metric or 7,300 paired days per daily metric. For the pilot require three
 complete years or 1,095 days. These filters can select different stations.
 Report medians across stations. Bias and quantile differences are CHELSA
 minus KNMI, and SD ratios are CHELSA divided by KNMI.
+
+## Observation windows
+
+[KNMI daily summaries](https://www.knmi.nl/kennis-en-datacentrum/achtergrond/daggegevens-van-het-weer)
+use 00–24 UTC and temperature at 1.5 m. [CHELSA](https://www.chelsa-climate.org/datasets/chelsa_daily)
+describes 06–06 UTC extrema at approximately 2 m. Compare minima of hourly
+KNMI readings at 01–24 UTC and 07–06 UTC the next day for De Kooy,
+De Bilt, Eelde, Vlissingen and Maastricht. Require all 24 readings in
+each window and at least 350 paired days per station-year. Hourly point
+samples can miss a minimum between readings. This sensitivity check
+cannot reconstruct continuously measured extrema.
