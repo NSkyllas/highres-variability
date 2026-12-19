@@ -20,6 +20,7 @@ equal weight and do not estimate an area-weighted national average.
 | Mean annual hottest day | 31.66 °C | 26.93–33.07 |
 | SD of annual frost-day counts | 18.44 days | 14.55–20.24 |
 | Mean annual precipitation | 857 mm | 777–922 |
+| SD of annual precipitation | 125 mm | 101–140 |
 | CV of annual precipitation | 14.50% | 12.54–15.42 |
 | Mean longest annual dry spell | 18.47 days | 17.77–19.83 |
 | SD of longest annual dry spell | 5.78 days | 4.67–7.76 |

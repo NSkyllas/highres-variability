@@ -54,3 +54,10 @@ in the project skill. Document the analysis structure as it develops.
 ## Gotchas
 
 The Claude skills directory is a symlink. Edit the original files.
+
+## Scientific approach
+
+Read `docs/research-practice.md` before designing analyses or interpreting results.
+Use the author's thesis methods as the starting point. Keep physical units,
+timing, interannual variability and uncertainty explicit. Introduce new
+statistics gradually when they answer a specific unresolved question.

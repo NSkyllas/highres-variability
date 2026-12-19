@@ -90,3 +90,6 @@ See the [project references](docs/references.md) for the doctoral thesis.
 [How this work relates to the thesis](docs/thesis-notes.md) explains why
 we should test whether downscaling improves estimates of exposure during
 a sensitive life stage.
+
+[Research practice](docs/research-practice.md) sets out the preferred
+variables, summaries and criteria for introducing new methods.
