@@ -6,7 +6,7 @@ Two sites can receive the same annual rainfall, yet one may experience a predict
 
 This project will derive per-pixel measures of temperature and precipitation variability, extremes and persistence from [CHELSA daily v2.1](https://www.chelsa-climate.org/datasets/chelsa_daily). The first study area is the European Netherlands, on CHELSA’s native 30 arc-second grid (roughly 1 km).
 
-**Status — planning.** The repository contains the [research and implementation roadmap](docs/roadmap.md). There is no runnable pipeline or published dataset yet. The next step is a one-month download and processing benchmark.
+**Status — development.** The [three-year atlas](results/2017-2019/atlas.png) exercises the pipeline. The [roadmap](docs/roadmap.md) describes the 30-year analysis and validation.
 
 ## The first eight maps
 
@@ -26,3 +26,25 @@ A frost day has a minimum air temperature below 0 °C. A dry day receives less t
 The grid spacing describes where estimates are available. How well they capture local frost, heavy rain and persistent dry spells is an empirical question. We will compare individual metrics with [KNMI station observations](https://www.knmi.nl/kennis-en-datacentrum/achtergrond/data-ophalen-vanuit-een-script) before recommending them for ecological use.
 
 Planned outputs include GeoTIFF layers for GIS, a multidimensional dataset for analysis, and documentation of coverage, calculations and validation results. See the [roadmap](docs/roadmap.md) for the data sources, methods and milestones.
+
+## Reproduce the development run
+
+Use Python 3.12 from the repository root. Set `HIGHRES_DATA` to an external
+cache directory or use the default `~/data/highres`. The source step retrieves
+KNMI station observations for 1990–2019 and Natural Earth boundaries.
+
+```bash
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pytest -q
+python -m src.highres_variability.sources
+python -m src.highres_variability.download 2017-01-01 2019-12-31
+python -m src.highres_variability.process 2017 2018 2019
+python -m src.highres_variability.maps --start 2017
+```
+
+Source credit goes to [Karger (2025), CHELSA-daily](https://doi.org/10.16904/envidat.687),
+the [CHELSA model authors](https://doi.org/10.1038/sdata.2017.122),
+[KNMI](https://www.daggegevens.knmi.nl/klimatologie/daggegevens) and
+[Natural Earth](https://www.naturalearthdata.com/).

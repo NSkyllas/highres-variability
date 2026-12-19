@@ -3,3 +3,5 @@
 __pycache__/
 .pytest_cache/
 .venv/
+/results/2017-2019/*.tif
+/results/2017-2019/summary.csv

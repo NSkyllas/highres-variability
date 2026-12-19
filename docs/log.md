@@ -10,3 +10,11 @@ All 193,536 raw cells for 1 January mean temperature matched a Rasterio
 window from the full global TIFF. The native grid includes sea cells.
 The KNMI service rejected a single all-station 30-year query. A one-year
 request succeeded.
+
+## 19 December 2026 · Development subset
+
+The remaining 2017–2019 requests transferred 574,865,473 bytes in 142.72 s.
+The complete pilot contains 4,380 variable-days and 66,509 land cells.
+All exported grids passed a read-back comparison. The development atlas
+shows abrupt boundaries in dry-spell duration. Check sensitivity to the
+1 mm cutoff and compare station spell lengths before interpreting these edges.
