@@ -5,7 +5,7 @@ description: What this project is and how it's built — its commands (install, 
 
 # highres-variability
 
-This repository currently contains agent instructions and skills only.
+The research plan is in `docs/roadmap.md`. The README describes the first eight planned maps.
 
 ## How work goes here
 
