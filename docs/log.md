@@ -18,3 +18,11 @@ The complete pilot contains 4,380 variable-days and 66,509 land cells.
 All exported grids passed a read-back comparison. The development atlas
 shows abrupt boundaries in dry-spell duration. Check sensitivity to the
 1 mm cutoff and compare station spell lengths before interpreting these edges.
+
+## 19 December 2026 · Station pilot
+
+The 2017–2019 comparison yielded 30 land stations for temperature and
+29 for precipitation. Median station biases were +0.15 °C in daily mean
+temperature, +1.44 °C in daily minimum temperature and −17.3 frost days
+per year. These are development diagnostics. Check the full baseline and
+daily observation windows before interpreting the frost discrepancy.
