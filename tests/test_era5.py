@@ -34,3 +34,11 @@ def test_contrasts():
     result = differences(np.array([1., 2.]), np.array([3., 4.]), np.array([2., 1.]))
     assert result["era_bias"] + result["increment"] == result["chelsa_bias"] == 0
     assert result["delta_mae"] == -1
+
+
+def test_forecast_window():
+    from src.highres_variability.timing import daily_window
+    x = np.arange(24*4).reshape(4, 24, 1, 1)+273.15
+    np.testing.assert_allclose(daily_window(x, "tasmin", 0).ravel(), [18, 42])
+    np.testing.assert_allclose(daily_window(x, "tasmin", 6).ravel(), [24, 48])
+    np.testing.assert_allclose(daily_window(x, "tasmax", 0).ravel(), [41, 65])

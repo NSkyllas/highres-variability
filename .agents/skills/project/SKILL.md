@@ -5,7 +5,7 @@ description: What this project is and how it's built — its commands (install, 
 
 # highres-variability
 
-The research plan is in `docs/roadmap.md`. The README describes the first eight planned maps.
+The research plan is in `docs/roadmap.md`. See `docs/results.md` for the Dutch baseline and `docs/era5.md` for the forcing comparison.
 
 ## How work goes here
 
@@ -36,11 +36,11 @@ Run from the repository root.
 
 ## Run
 
-No application or analysis entry point has been added.
+Run the Python 3.12 modules from the repository root as documented in the README. Use `python -m pytest -q` for the offline tests.
 
 ## Upkeep
 
-There are no project dependencies or releases yet.
+Python dependency versions are pinned in `requirements.txt`.
 
 ## Security
 

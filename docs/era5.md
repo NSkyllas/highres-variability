@@ -85,3 +85,18 @@ requirement. Its numbers cannot be substituted into this comparison.
 A negative change in MAE indicates lower absolute error after processing.
 The sample size, period, station composition and matching method must
 accompany any reported contrast.
+
+## Timing sensitivity
+
+An initial January 2017 comparison suggested closer agreement between
+CHELSA and midnight-based ERA5 aggregates than with the documented 06 UTC
+window. Treat that month as exploratory. The timing check
+(`python -m src.highres_variability.timing`) compares all start hours from
+21 UTC on the preceding day through 09 UTC on the indicated date, for
+each complete forecast field and year. Negative offsets denote the previous
+evening. Omit 1 January and 31 December for every candidate window to avoid
+wrapping data across a year boundary. Compare each candidate separately
+against CHELSA and KNMI, using both spatial matching methods. Average
+absolute deviations first over days, then stations, then years. A window
+that minimizes disagreement provides evidence about temporal alignment
+without establishing which production workflow generated the rasters.

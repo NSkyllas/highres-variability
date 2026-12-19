@@ -19,11 +19,13 @@ Use air temperature at approximately 2 m. Keep uncorrected `prec` out of the ser
 
 ## Milestones
 
-- [ ] **1. Benchmark one month.** Read January 2017 for all four variables. Sampled global TIFFs support HTTP range requests and use 512 × 512 tiles. Test windowed reads against a full-file crop for a sample day. Record bytes transferred, elapsed time, peak memory and disk usage. Estimate the 30-year cost before scaling up.
-- [ ] **2. Build the 2017–2019 pilot.** Inventory expected dates, persist source identifiers and make interrupted downloads resumable. Check grid alignment, masks, scale factors, offsets and units before conversion. Confirm that reruns reproduce the same subset. Test leap days separately.
-- [ ] **3. Implement and test the eight metrics.** Verify results on hand-calculated series, including a constant climate, a linear trend, missing observations, threshold ties and dry spells crossing year or chunk boundaries. Inspect pilot maps for coastal artifacts and tile seams.
-- [ ] **4. Process 1990–2019.** Check all 10,957 dates per variable. Save annual layers, coverage counts and baseline summaries. Compare sites with similar means and quantify how sensitive spatial contrasts are to detrending and missing years.
-- [ ] **5. Validate against KNMI.** Report performance by metric and station. Identify which layers warrant ecological interpretation and which need revision.
+- [x] **1. Benchmark one month.** [January benchmark](log.md) and full-raster crop comparison. Peak memory was not logged during the original run.
+- [x] **2. Build the 2017–2019 pilot.** [Development atlas](../results/2017-2019/atlas.png) and resumable extraction.
+- [x] **3. Implement and test the eight metrics.** Synthetic tests cover thresholds, missing days, year boundaries, trends and leap years.
+- [x] **4. Process 1990–2019.** All 43,828 variable-days and 66,509 land cells contributed to the [published summaries](../results/1990-2019/summary.csv).
+- [x] **5. Validate against KNMI.** [Station results](results.md) include temporal and spatial agreement, coastal groupings and an hourly timing check.
+- [ ] **5a. Investigate forcing bias.** Compare [ERA5 and CHELSA](era5.md) on matched records and test alternative observation windows.
+- [ ] **5b. Check robustness.** Evaluate uncertainty across years and compare locations matched for mean climate.
 - [ ] **6. Add ecological indicators.** Prioritize extensions using validation results and a review of existing climate products. Document each new definition and test it before release.
 - [ ] **7. Evaluate European coverage.** Benchmark a second region with contrasting terrain and climate. Reassess transfer costs, storage and validation coverage before a continental run.
 - [ ] **8. Prepare a release.** Publish reproducible methods, variable definitions, quality flags, validation results and versioned outputs after checking source licences and attribution requirements.
