@@ -1,0 +1,14 @@
+metric,spatial_spearman
+cold,0.77903
+dry,0.65726
+frost,0.86089
+hot,0.90000
+pr,0.87488
+rain,0.88621
+rx1,0.64433
+rx5,0.71281
+summer,0.96976
+tas,0.86452
+tasmax,0.95040
+tasmin,0.87742
+temp,0.86976

@@ -7,25 +7,23 @@ from .download import ROOT
 
 KNMI = "https://www.daggegevens.knmi.nl/klimatologie/daggegevens"
 BOUNDARY = ("https://raw.githubusercontent.com/nvkelso/natural-earth-vector/"
-            "master/geojson/ne_10m_admin_0_countries.geojson")
+            "ca96624a56bd078437bca8184e78163e5039ad19/geojson/ne_10m_admin_0_countries.geojson")
 
 
 def acquire():
     folder = ROOT / "knmi"
     folder.mkdir(parents=True, exist_ok=True)
-    boundary = ROOT / "countries.json"
-    if not boundary.exists():
-        response = requests.get(BOUNDARY, timeout=90)
-        response.raise_for_status()
-        assert response.json()["features"]
-        boundary.write_bytes(response.content)
-    lakes = ROOT / "lakes.json"
-    if not lakes.exists():
-        response = requests.get(BOUNDARY.replace("admin_0_countries", "lakes"), timeout=90)
-        response.raise_for_status()
-        if not response.json()["features"]:
-            raise ValueError("No lakes")
-        lakes.write_bytes(response.content)
+    for name, layer in (("countries", "admin_0_countries"), ("lakes", "lakes"),
+                        ("coastline", "coastline")):
+        dest = ROOT / f"{name}.json"
+        if not dest.exists():
+            response = requests.get(BOUNDARY.replace("admin_0_countries", layer), timeout=90)
+            response.raise_for_status()
+            if not response.json()["features"]:
+                raise ValueError(f"No {layer}")
+            tmp = dest.with_suffix(".tmp")
+            tmp.write_bytes(response.content)
+            tmp.replace(dest)
     for year in range(1990, 2020):
         dest = folder / f"{year}.txt"
         if dest.exists():

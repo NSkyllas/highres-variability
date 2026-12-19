@@ -4,13 +4,17 @@
 
 Two sites can receive the same annual rainfall, yet one may experience a predictable summer dry spell while the other alternates between wet summers and prolonged drought. For an ecologist studying seedling survival, the duration and timing of those dry spells may matter more than the annual total.
 
-This project will derive per-pixel measures of temperature and precipitation variability, extremes and persistence from [CHELSA daily v2.1](https://www.chelsa-climate.org/datasets/chelsa_daily). The first study area is the European Netherlands, on CHELSA’s native 30 arc-second grid (roughly 1 km).
+This project derives per-pixel measures of temperature and precipitation variability, extremes and persistence from [CHELSA daily v2.1](https://www.chelsa-climate.org/datasets/chelsa_daily). The first study area is the European Netherlands, on CHELSA’s native 30 arc-second grid (roughly 1 km).
 
-**Status — development.** The [three-year atlas](results/2017-2019/atlas.png) exercises the pipeline. The [roadmap](docs/roadmap.md) describes the 30-year analysis and validation.
+**The 1990–2019 Netherlands baseline is available.** Read the
+[results and caveats](docs/results.md), download the [GeoTIFFs and station
+diagnostics](results/1990-2019), or see the [research roadmap](docs/roadmap.md).
+
+![Netherlands climate atlas](results/1990-2019/atlas.png)
 
 ## The first eight maps
 
-For each land pixel, we will calculate one value per year and then summarize the annual series over 1990–2019. The three-year development subset (2017–2019) is for testing only.
+For each land pixel, we calculate one value per year and then summarize the annual series over 1990–2019. The three-year development subset (2017–2019) is for testing only.
 
 | Question | Temperature | Precipitation |
 | --- | --- | --- |
@@ -23,9 +27,9 @@ A frost day has a minimum air temperature below 0 °C. A dry day receives less t
 
 ## How to interpret the maps
 
-The grid spacing describes where estimates are available. How well they capture local frost, heavy rain and persistent dry spells is an empirical question. We will compare individual metrics with [KNMI station observations](https://www.knmi.nl/kennis-en-datacentrum/achtergrond/data-ophalen-vanuit-een-script) before recommending them for ecological use.
+The grid spacing describes where estimates are available. How well they capture local frost, heavy rain and persistent dry spells is an empirical question. We compared individual metrics with [KNMI station observations](https://www.knmi.nl/kennis-en-datacentrum/achtergrond/data-ophalen-vanuit-een-script) before recommending them for ecological use.
 
-Planned outputs include GeoTIFF layers for GIS, a multidimensional dataset for analysis, and documentation of coverage, calculations and validation results. See the [roadmap](docs/roadmap.md) for the data sources, methods and milestones.
+The repository includes GeoTIFF layers and station summaries. The daily cache stays outside Git. See the [roadmap](docs/roadmap.md) for the data sources, methods and milestones.
 
 ## Reproduce the development run
 
@@ -54,3 +58,18 @@ the [CHELSA model authors](https://doi.org/10.1038/sdata.2017.122),
 The [forcing comparison](docs/era5.md) traces temperature and precipitation
 differences from ERA5 through CHELSA to KNMI, including the forecast fields,
 day boundaries and limits of attributing bias to downscaling.
+
+## Reproduce the baseline
+
+After environment setup and the source step above, use Bash to run the full period.
+The downloader skips cached files. Output paths are relative to the repository root.
+
+```bash
+python -m src.highres_variability.download 1990-01-01 2019-12-31
+python -m src.highres_variability.process {1990..2019}
+for module in maps validate windows figures sensitivity coast; do
+    python -m "src.highres_variability.$module" || break
+done
+```
+
+See [calculation choices](docs/decisions.md) and the [research log](docs/log.md).
