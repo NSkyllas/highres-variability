@@ -19,6 +19,13 @@ def acquire():
         response.raise_for_status()
         assert response.json()["features"]
         boundary.write_bytes(response.content)
+    lakes = ROOT / "lakes.json"
+    if not lakes.exists():
+        response = requests.get(BOUNDARY.replace("admin_0_countries", "lakes"), timeout=90)
+        response.raise_for_status()
+        if not response.json()["features"]:
+            raise ValueError("No lakes")
+        lakes.write_bytes(response.content)
     for year in range(1990, 2020):
         dest = folder / f"{year}.txt"
         if dest.exists():
