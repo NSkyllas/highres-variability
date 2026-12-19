@@ -2,6 +2,8 @@
 
 *Catalogue and methods review, 20 December 2026. No candidate data files were downloaded for this review. Availability refers to published coverage. Confirm file completeness, versions and reuse terms before acquisition.*
 
+For WorldClim historical weather, ClimateEU and other downscaled products, see the [downscaling comparison](downscaled-products.md).
+
 Start with **KNMI national grids, EMO-1 and E-OBS** alongside CHELSA. Add **KNMI gauge-adjusted radar** for heavy rain and **CERRA** for a regional modelling comparison. The first three cover the Dutch 1990–2019 baseline and differ in how they create fields between observing stations. The radar provides a finer view of storm footprints over a shorter period.
 
 The main question is whether choosing a climate product changes which sites appear most exposed. For example, would the same locations fall in the top tenth for frost variability or persistent drought? The answer can differ by metric even when agreement in mean climate is strong.
@@ -29,7 +31,7 @@ The main question is whether choosing a climate product changes which sites appe
 [TerraClimate](https://www.climatologylab.org/TerraClimate.html) are useful
 for other questions. Monthly means and totals cannot recover the order of
 wet and dry days or the annual count of nights below freezing. Keep them
-outside this daily comparison.
+outside the daily spell analysis. Include their time-varying series in the monthly and annual analysis.
 
 ## Comparison protocol
 

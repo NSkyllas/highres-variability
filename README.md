@@ -80,3 +80,7 @@ The [dataset shortlist and uncertainty protocol](docs/comparison-datasets.md)
 compares national grids, European station products, radar and reanalyses.
 It distinguishes sensitivity to product choice from finite-record and
 interpolation uncertainty. These candidates have not been downloaded.
+
+The [downscaling comparison](docs/downscaled-products.md) distinguishes
+WorldClim historical weather from its normals and evaluates ClimateEU,
+TerraClimate and daily alternatives for each ecological question.
