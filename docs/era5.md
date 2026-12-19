@@ -100,3 +100,11 @@ against CHELSA and KNMI, using both spatial matching methods. Average
 absolute deviations first over days, then stations, then years. A window
 that minimizes disagreement provides evidence about temporal alignment
 without establishing which production workflow generated the rasters.
+
+For the paired annual summaries, compute both 06 UTC and midnight versions
+of each forecast variable. Midnight uses the last six hourly steps from
+the preceding day and the first eighteen of the current day. Retrieve the
+previous December boundary even for the first year. Omit the midnight
+comparison if that boundary is missing. Mean temperature is already
+defined from 00–23 UTC analyses. The timing scan excludes the two end
+dates and remains a separate diagnostic.

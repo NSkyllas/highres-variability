@@ -7,6 +7,7 @@ import shapely
 from shapely.affinity import scale
 
 from .download import ROOT
+from .process import stations, land
 
 
 def coast_distance(stations):
@@ -20,7 +21,8 @@ def coast_distance(stations):
 
 def compare(folder):
     table = pd.read_csv(folder/"stations.csv")
-    sites = table.drop_duplicates("station").copy()
+    sites = stations(2019)
+    sites["land"] = land()[sites.r, sites.c]
     sites["km"] = coast_distance(sites)
     sites[["station", "name", "land", "km"]].to_csv(folder/"coast_distance.csv",
                                                     index=False, float_format="%.3f")

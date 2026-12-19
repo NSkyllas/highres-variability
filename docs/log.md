@@ -51,3 +51,16 @@ uses one active request with backoff. A January 2017 smoke test covered all
 four fields. The gridded forecast precipitation totals showed larger daily
 timing discrepancies than expected. Check alternative UTC windows before
 attributing any apparent precipitation improvement to downscaling.
+
+## 20 December 2026 · First matched ERA5 year
+
+For 2017, 30 land stations have complete temperature records and 29 have
+complete precipitation. The first comparison revealed that two short-record
+stations were being dropped when attaching coastal distances. Recomputed
+distances for all 51 station coordinates and made missing matches an error.
+This did not affect the 30-year validation, which has a 20-year minimum.
+
+For 2017 alone, midnight-based bilinear ERA5 and CHELSA both averaged 14.27
+fewer frost days than KNMI. With the 06 UTC definition ERA5 averaged 11.97
+fewer. Mean signed differences can mask offsetting site differences. Extend
+across years and compare both sampling methods before interpreting.

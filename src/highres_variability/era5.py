@@ -107,6 +107,11 @@ if __name__ == "__main__":
     errors = size = 0
     pending = jobs(args.years)
     pending.sort(key=lambda j: 0 if j[0] >= 2017 else (1 if j[3] == "MN2T" else 2))
+    # The preceding 18 UTC initialization supplies the first six midnight hours.
+    edges = [(year-1, 12, 16, field) for year in args.years
+             if year-1 not in args.years or year == 2017
+             for field in ("MN2T", "MX2T", "MTPR")]
+    pending = list(dict.fromkeys(edges + pending))
     with ThreadPoolExecutor(1) as pool:
         for i, n in enumerate(pool.map(fetch, pending), 1):
             errors += int(n < 0)

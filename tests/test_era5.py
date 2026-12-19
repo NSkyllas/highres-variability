@@ -42,3 +42,15 @@ def test_forecast_window():
     np.testing.assert_allclose(daily_window(x, "tasmin", 0).ravel(), [18, 42])
     np.testing.assert_allclose(daily_window(x, "tasmin", 6).ravel(), [24, 48])
     np.testing.assert_allclose(daily_window(x, "tasmax", 0).ravel(), [41, 65])
+
+
+def test_midnight_uses_previous_december(tmp_path, monkeypatch):
+    from src.highres_variability import attribution
+    previous = tmp_path / "dec.npz"
+    current = tmp_path / "jan.npz"
+    np.savez(previous, hourly=np.full((1, 24, 1, 1), 270.15))
+    np.savez(current, hourly=np.full((2, 24, 1, 1), 275.15))
+    monkeypatch.setattr(attribution, "files", lambda *_: [previous])
+    results = dict(attribution.windows(2017, "tasmin", [current]))
+    np.testing.assert_allclose(results[0].ravel(), [-3, 2])
+    np.testing.assert_allclose(results[6].ravel(), [2, 2])

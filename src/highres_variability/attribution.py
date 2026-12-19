@@ -44,6 +44,25 @@ def differences(obs, era, chelsa):
                 era_rmse=np.sqrt(np.mean(e**2)), chelsa_rmse=np.sqrt(np.mean(c**2)))
 
 
+def windows(year, v, paths):
+    chunks = []
+    for path in paths:
+        with np.load(path) as f:
+            chunks.append(f["hourly"])
+    x = np.concatenate(chunks)
+    if v == "tas":
+        yield 0, aggregate(x, v)
+        return
+    yield 6, aggregate(x, v)
+    previous = files(year-1, CODES[v])[-1]
+    if previous.exists():
+        with np.load(previous) as f:
+            first = f["hourly"][-1, -6:]
+        flat = x.reshape(-1, *x.shape[2:])
+        midnight = np.concatenate([first, flat[:-6]]).reshape(x.shape)
+        yield 0, aggregate(midnight, v)
+
+
 def records(year, mask):
     sites = stations(year)
     inside = mask[sites.r, sites.c]
@@ -51,22 +70,18 @@ def records(year, mask):
         paths = files(year, CODES[v])
         if not all(p.is_file() for p in paths):
             continue
-        chunks = []
-        for path in paths:
-            with np.load(path) as f:
-                chunks.append(aggregate(f["hourly"], v))
-        daily = np.concatenate(chunks)
-        if daily.shape[0] != len(obs):
-            raise ValueError(f"Incomplete ERA5 series for {year}, {v}")
-        for method in ("nearest", "linear"):
-            era = sample(daily, sites, method)
-            valid = inside & np.isfinite(obs+chelsa+era).all(axis=0)
-            series = [annual(x, v) for x in (obs, era, chelsa)]
-            for i in np.flatnonzero(valid):
-                base = dict(station=sites.station.iloc[i], year=year, method=method)
-                yield dict(**base, metric=v, **differences(obs[:, i], era[:, i], chelsa[:, i]))
-                for k in series[0]:
-                    yield dict(**base, metric=k, **differences(*(a[k][i:i+1] for a in series)))
+        for start, daily in windows(year, v, paths):
+            if daily.shape[0] != len(obs):
+                raise ValueError(f"Incomplete ERA5 series for {year}, {v}")
+            for method in ("nearest", "linear"):
+                era = sample(daily, sites, method)
+                valid = inside & np.isfinite(obs+chelsa+era).all(axis=0)
+                series = [annual(x, v) for x in (obs, era, chelsa)]
+                for i in np.flatnonzero(valid):
+                    base = dict(start_utc=start, station=sites.station.iloc[i], year=year, method=method)
+                    yield dict(**base, metric=v, **differences(obs[:, i], era[:, i], chelsa[:, i]))
+                    for k in series[0]:
+                        yield dict(**base, metric=k, **differences(*(a[k][i:i+1] for a in series)))
 
 
 def report(years, folder):
@@ -78,14 +93,16 @@ def report(years, folder):
     folder.mkdir(exist_ok=True, parents=True)
     table.to_csv(folder/"matched.csv", index=False, float_format="%.6f")
     coast = pd.read_csv("results/1990-2019/coast_distance.csv")
-    table = table.merge(coast[["station", "km"]], on="station", validate="many_to_one")
+    table = table.merge(coast[["station", "km"]], how="left", on="station", validate="many_to_one")
+    if table.km.isna().any():
+        raise ValueError("Missing station distance. Rerun the coast module.")
     table["region"] = np.where(table.km <= 20, "coastal", "inland")
     result = []
-    for (method, k), group in table.groupby(["method", "metric"]):
+    for (start, method, k), group in table.groupby(["start_utc", "method", "metric"]):
         for region, g in [("all", group), *group.groupby("region")]:
             values = g.groupby("station")[["era_bias", "increment", "chelsa_bias", "era_mae",
                                            "chelsa_mae", "delta_mae"]].mean()
-            result.append(dict(method=method, metric=k, region=region, stations=len(values),
+            result.append(dict(start_utc=start, method=method, metric=k, region=region, stations=len(values),
                                station_years=len(g), years=" ".join(map(str, sorted(g.year.unique()))),
                                improved=int((values.delta_mae < 0).sum()), **values.mean()))
     out = pd.DataFrame(result)

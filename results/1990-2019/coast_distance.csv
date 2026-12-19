@@ -1,11 +1,18 @@
 station,name,land,km
+209,IJmond,False,3.817
 210,VALKENBURG VK,True,4.593
+215,Voorschoten,True,6.868
+225,IJmuiden,False,1.284
 235,De Kooy Airport,True,1.956
 240,Schiphol Airport,True,18.938
 242,Vlieland Vliehors,True,0.868
+248,Wijdenes,True,35.086
 249,Berkhout,True,23.912
 251,Hoorn Terschelling,True,0.315
+257,Wijk aan Zee,True,0.421
+258,Houtribdijk,False,40.497
 260,De Bilt,True,53.014
+265,Soesterberg,True,57.285
 267,Stavoren,True,18.510
 269,Lelystad Airport,True,62.923
 270,Leeuwarden Airport,True,11.649
@@ -16,13 +23,23 @@ station,name,land,km
 279,Hoogeveen,True,67.146
 280,Groningen Airport Eelde,True,33.223
 283,Hupsel,True,135.634
+285,Huibertgat,False,3.540
 286,Nieuw Beerta,True,5.854
 290,Twenthe Airport,True,109.830
+308,Cadzand,True,0.023
 310,Vlissingen,False,0.547
+311,Hoofdplaat,True,0.000
+312,Oosterschelde,False,6.648
+313,Vlakte van De Raan,False,14.587
+315,Hansweert,False,0.648
+316,Schaar,False,2.634
 319,Westdorpe,True,13.169
 323,Wilhelminadorp,True,2.385
+324,Stavenisse,False,0.042
 330,Hoek van Holland,True,0.525
+331,Tholen,False,3.886
 340,Woensdrecht Airport,True,3.735
+343,Rotterdam Geulhaven,True,17.041
 344,Rotterdam Airport,True,19.245
 348,Cabauw,True,45.271
 350,Gilze-Rijen Airport,True,45.079
@@ -32,3 +49,4 @@ station,name,land,km
 377,Ell,True,98.759
 380,Maastricht Airport,True,107.250
 391,Arcen,True,129.855
+392,Horst,True,120.136
