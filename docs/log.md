@@ -26,3 +26,11 @@ The 2017–2019 comparison yielded 30 land stations for temperature and
 temperature, +1.44 °C in daily minimum temperature and −17.3 frost days
 per year. These are development diagnostics. Check the full baseline and
 daily observation windows before interpreting the frost discrepancy.
+
+## 19 December 2026 · Diagnostics
+
+Completed 30 annual KNMI daily files and 30 five-station hourly files.
+The KNMI hourly service applies the requested start and end hours to every
+day. Requesting through hour 24 and trimming the final day locally retains
+both 24-hour windows. Exercised station bias maps, annual time series and
+the predictor correlation figure with the development data.
