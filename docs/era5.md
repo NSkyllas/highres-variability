@@ -64,3 +64,24 @@ For precipitation, the CHELSA product includes GPCC bias correction. The
 ERA5-to-CHELSA change therefore includes more than spatial downscaling.
 Station information may enter upstream products, so agreement does not
 establish independent predictive skill.
+
+## Matched analysis
+
+After the baseline and coast scripts, run
+`python -m src.highres_variability.attribution`. This reads only complete
+ERA5 years for each field. The output lists the exact years by metric.
+Within each year and variable, require complete coverage by all three
+products at a land station. Daily rows summarize errors over that year.
+For annual indices such as frost counts, calculate one index per product
+before differencing. Match each station to the containing CHELSA cell.
+Calculate daily ERA5 gridded fields first, then sample the nearest point
+and bilinear interpolation separately. Bilinear interpolation of minima
+is not equivalent to taking a minimum after interpolation.
+
+Average signed differences and MAE within each station, then average the
+station results with equal weights so that the signed differences add up.
+The main two-product validation uses medians and a longer minimum coverage
+requirement. Its numbers cannot be substituted into this comparison.
+A negative change in MAE indicates lower absolute error after processing.
+The sample size, period, station composition and matching method must
+accompany any reported contrast.

@@ -34,3 +34,20 @@ The KNMI hourly service applies the requested start and end hours to every
 day. Requesting through hour 24 and trimming the final day locally retains
 both 24-hour windows. Exercised station bias maps, annual time series and
 the predictor correlation figure with the development data.
+
+## 20 December 2026 · Baseline
+
+All 43,828 CHELSA variable-days were retrieved. Successful response bodies
+totalled 5,873,999,442 bytes across the benchmark, pilot and remaining years.
+The compressed cache occupied approximately 1.3 GiB. Processing yielded
+30 annual arrays, 51 derived GeoTIFFs, the atlas and station diagnostics.
+The 1 mm dry-spell calculations matched on both passes for all years.
+Read the [results](results.md) before interpreting temperature minima.
+
+## 20 December 2026 · ERA5 retrieval
+
+The GDEX server signalled a connection limit during testing. The downloader
+uses one active request with backoff. A January 2017 smoke test covered all
+four fields. The gridded forecast precipitation totals showed larger daily
+timing discrepancies than expected. Check alternative UTC windows before
+attributing any apparent precipitation improvement to downscaling.
