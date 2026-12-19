@@ -67,7 +67,7 @@ The downloader skips cached files. Output paths are relative to the repository r
 ```bash
 python -m src.highres_variability.download 1990-01-01 2019-12-31
 python -m src.highres_variability.process {1990..2019}
-for module in maps validate windows figures sensitivity coast; do
+for module in maps validate windows figures sensitivity coast robustness; do
     python -m "src.highres_variability.$module" || break
 done
 ```

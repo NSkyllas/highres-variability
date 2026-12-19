@@ -99,3 +99,30 @@ The station series are unsuitable for attributing trends without further
 homogeneity checks. The [methods](decisions.md) describe exclusions and
 definitions. These results apply to the Dutch pilot and cannot establish
 the skill of 1 km spatial contrasts across Europe.
+
+## Similar means, different exposure
+
+Among the 10,252 cells receiving 850 to under 860 mm per year, the central
+90% of dry-spell SD values spanned **4.68–7.86 days**. Among 7,282 cells
+with annual mean temperatures from 10.5 to under 10.6 °C, the equivalent
+range for frost-day SD was **14.46–18.85 days**. These descriptive contrasts
+address the original ecological question. [All bins](../results/1990-2019/matched_means.csv)
+use fixed 10 mm or 0.1 °C boundaries and contain at least 500 cells.
+Matching one mean does not control for location, land cover or other climate variables.
+
+### How sensitive are these estimates to the years sampled?
+
+For every hundredth land cell in raster order (666 cells), resample the
+30 annual records 2,000 times using the same circular blocks of years
+across locations. For three-year blocks, the median width of the central
+95% of resampled values was **4.44 days for dry-spell SD** and **9.04 days
+for frost-day SD**. These widths describe the sensitivity of individual
+estimates to the years sampled. They do not measure error in CHELSA or
+the uncertainty of differences between sites. Shared weather makes paired
+contrasts essential before assigning confidence to a local ranking.
+
+The [sensitivity table](../results/1990-2019/year_sensitivity.csv) also
+reports one- and five-year blocks. Resampling the raw annual series treats
+years as exchangeable in blocks and joins the end of the record to the
+beginning. Long-term trends limit that assumption. Use these ranges as
+sensitivity diagnostics rather than calibrated prediction intervals.
