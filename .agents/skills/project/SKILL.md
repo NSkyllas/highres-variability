@@ -1,0 +1,56 @@
+---
+name: project
+description: What this project is and how it's built — its commands (install, checks, run, updates, audit), its security questions, how it's released, and its gotchas. Read it with the guidelines skill before any work in this repo; the other skills point here for the project's own details.
+---
+
+# highres-variability
+
+This repository currently contains agent instructions and skills only.
+
+## How work goes here
+
+Use the solo workflow in this section where it differs from the guidelines.
+
+- Track follow-ups in `docs/roadmap.md` and record decisions affecting results
+  in `docs/decisions.md`. Create these files when needed. Skip issues and PRs.
+- Small requested changes go directly to `main`. For larger analysis changes,
+  use `git worktree add .worktrees/<branch> -b <branch> main` and merge
+  after the maintainer has reviewed the results.
+- Run the checks before committing. Ask before rewriting history, overwriting
+  work, committing data, or changing agreed results.
+- The remote is `git@github.com:NSkyllas/highres-variability.git`.
+
+## Setup
+
+The checks use Git, a POSIX shell, jq and Mike Farah’s yq. Notebook validation uses Python 3.
+
+## Checks
+
+Run from the repository root.
+
+- `sh .agents/skills/project/check.sh` checks the 50 MiB file limit, notebook
+  JSON and format version, and excludes raw .nc, .grib and .grb files.
+- `sh .agents/skills/guidelines/check-settings.sh` validates the settings.
+- `sh .agents/skills/housekeeping/check-skill-refs.sh --references` checks links
+  between skill documents.
+
+## Run
+
+No application or analysis entry point has been added.
+
+## Upkeep
+
+There are no project dependencies or releases yet.
+
+## Security
+
+Keep credentials, raw data and unpublished exports out of Git.
+
+## Architecture
+
+Shared skills live under `.agents/skills/`. Edit project-specific instructions
+in the project skill. Document the analysis structure as it develops.
+
+## Gotchas
+
+The Claude skills directory is a symlink. Edit the original files.
