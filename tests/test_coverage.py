@@ -37,3 +37,23 @@ def test_pair_requires_common_years():
     assert pair_counts(s, ok, xyz)["pairs10"] == 0
     ok[:, 1] = True
     assert pair_counts(s, ok, xyz)["same_cell"] == 1
+
+
+def test_station_year_columns_round_trip():
+    from src.highres_variability.coverage_sites import entry
+
+    row = entry("CHE", "auto", "TEST", 8, 47, 900, np.arange(30) < 20)
+    assert row["years"] == 20
+    assert row["1990"] == 1 and row["2019"] == 0
+
+
+def test_nearest_horizontal_station_can_have_wrong_elevation():
+    from src.highres_variability.terrain_support import supported
+
+    sites = pd.DataFrame(dict(lon=[8, 8.1], lat=[47, 47], height=[450, 1800]))
+    for year in range(1990, 2020):
+        sites[str(year)] = [1, int(year > 1990)]
+    points = np.array([[0, 0, 8, 47]])
+    mismatch = supported(points, np.array([1850]), sites, radius=25)
+    assert mismatch[0, 0] == 1400
+    assert mismatch[1, 0] == 50

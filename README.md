@@ -1,5 +1,7 @@
 # highres-variability
 
+[**Session 6 illustrated report (PDF)**](reports/session-6.pdf) · [Dutch, Swiss and Austrian station coverage](docs/session-6.md)
+
 [**Session 5 illustrated report (PDF)**](reports/session-5.pdf) · [Daily variability, persistence and ecological timing](docs/session-5.md)
 
 [**Session 4 interim report (PDF)**](reports/session-4-interim.pdf) · [Seasonal exposure, spatial scale and KNMI archive status](docs/session-4.md)

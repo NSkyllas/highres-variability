@@ -1,5 +1,7 @@
 # Session 6 preparation · Observation networks first
 
+[Session 6 results](session-6.md) supersede the Swiss metadata screen with a daily completeness audit.
+
 **No region has been selected.** Additional regions must demonstrate observational support at least comparable to the Netherlands for the variables and scales under study. This is a prerequisite for inclusion. A fine national grid or a large total station count cannot establish it.
 
 ## Dutch benchmarks

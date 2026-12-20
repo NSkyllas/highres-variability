@@ -33,7 +33,7 @@ def entry(country, network, station, lon, lat, height, valid, segments=1):
         height=height,
         years=int(valid.sum()),
         segments=segments,
-        **dict(zip(YEARS, valid.astype(int), strict=True)),
+        **dict(zip(map(str, YEARS), valid.astype(int), strict=True)),
     )
 
 

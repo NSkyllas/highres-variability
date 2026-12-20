@@ -64,3 +64,7 @@ Use retrospective thermal cues and calendar shifts as weather diagnostics. Keep 
 ## Memory on the research laptop
 
 The December 2026 system-wide out-of-memory event killed a separate Python workload after the KNMI service had stopped. For future high-memory work on this 7 GiB machine, check available RAM and active jobs first, run heavy stages serially, use bounded batches and apply a per-job memory limit. Preserve checkpoints when deferring work. Avoid increasing limits automatically after memory failures.
+
+## Session 6 · Geographic eligibility
+
+[Station coverage](session-6.md) supports a closer review of the Swiss foothills. Retain the Netherlands as the benchmark. Do not infer high-elevation coverage from national station density.

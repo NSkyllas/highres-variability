@@ -118,3 +118,7 @@ Completed the [daily grid comparison](session-3-extension.md), checked 120 daily
 ## 2026-12-20 · Session 5
 
 Completed [Dutch daily sequence tests](session-5.md), checked frost-window and hybrid precipitation calculations and documented network prerequisites. No additional study region was selected. Session 4 continues independently.
+
+## 2026-12-20 · Session 6
+
+Completed the [daily network audit](session-6.md) and four-page report with 495 Swiss station files, Austrian combined records and Dutch stations and gauges. Verified 375 same-cell manual Dutch pairs. All 53 tests passed. Session 4 continued independently.
