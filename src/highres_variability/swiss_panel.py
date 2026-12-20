@@ -17,7 +17,7 @@ def stencil(s):
         111.2 * np.cos(np.deg2rad(s.lat.values[:, None]))
     )
     lat = s.lat.values[:, None] + offsets[:, 1] / 111.2
-    c, r = (~GRID) * (lon, lat)
+    c, r = (~GRID) @ (lon, lat)
     return r.astype(int), c.astype(int)
 
 
@@ -26,7 +26,7 @@ def reduce(x):
 
 
 def era(x, r, c):
-    lon, lat = GRID * (c + 0.5, r + 0.5)
+    lon, lat = GRID @ (c + 0.5, r + 0.5)
     interp = RegularGridInterpolator(
         (45.25 + np.arange(12) / 4, 5.5 + np.arange(23) / 4), x.transpose(1, 2, 0)
     )

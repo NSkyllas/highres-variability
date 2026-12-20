@@ -37,8 +37,8 @@ def terrain(s):
     x, y = np.meshgrid(*[np.arange(-125, 126) * 0.2] * 2)
     d = np.hypot(x, y)
     z = sample(s.lon + x / k, s.lat + y / 111.2)
-    a, b = (~GRID) * (s.lon, s.lat)
-    lon, lat = GRID * (int(a) + 0.5, int(b) + 0.5)
+    a, b = (~GRID) @ (s.lon, s.lat)
+    lon, lat = GRID @ (int(a) + 0.5, int(b) + 0.5)
     east, west, north, south = sample(
         s.lon + np.array([0.1, -0.1, 0, 0]) / k, s.lat + np.array([0, 0, 0.1, -0.1]) / 111.2
     )

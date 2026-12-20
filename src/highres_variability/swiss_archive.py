@@ -13,7 +13,7 @@ from .process import TRANSFORM
 CACHE = ROOT / "session7"
 DATES = pd.date_range("1990-01-01", "2019-12-31")
 ROW, COL, H, W = 4300, 22272, 308, 768
-GRID = TRANSFORM * Affine.translation(COL - download.COL, ROW - download.ROW)
+GRID = TRANSFORM @ Affine.translation(COL - download.COL, ROW - download.ROW)
 
 
 def sites():
@@ -49,7 +49,7 @@ def get(job):
 
 def build():
     s = sites()
-    c, r = (~GRID) * (s.lon.values, s.lat.values)
+    c, r = (~GRID) @ (s.lon.values, s.lat.values)
     assert min(c) >= 0 and min(r) >= 0 and max(c) < W and max(r) < H
     with concurrent.futures.ThreadPoolExecutor(10) as pool:
         for period in DATES.to_period("M").unique():
