@@ -1,6 +1,7 @@
 """Resumable Swiss daily CHELSA windows with the Session 1 encoding checks."""
 
 import concurrent.futures
+from affine import Affine
 import time
 import numpy as np
 import pandas as pd
@@ -12,7 +13,7 @@ from .process import TRANSFORM
 CACHE = ROOT / "session7"
 DATES = pd.date_range("1990-01-01", "2019-12-31")
 ROW, COL, H, W = 4300, 22272, 308, 768
-GRID = TRANSFORM * __import__("affine").Affine.translation(COL - download.COL, ROW - download.ROW)
+GRID = TRANSFORM * Affine.translation(COL - download.COL, ROW - download.ROW)
 
 
 def sites():
