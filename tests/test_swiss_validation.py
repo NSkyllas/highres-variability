@@ -1,12 +1,13 @@
 import numpy as np
-from src.highres_variability.swiss_panel import era, reduce, stencil
-from src.highres_variability.swiss_archive import GRID
-from src.highres_variability.swiss_scores import station_stats
 import pandas as pd
+
+from src.highres_variability.swiss_archive import GRID
+from src.highres_variability.swiss_panel import era, reduce, stencil
+from src.highres_variability.swiss_scores import station_stats
 
 
 def test_stencil_and_bilinear_linear_surface():
-    site = pd.DataFrame(dict(lon=[7.35, 8.01], lat=[46.93, 47.02]))
+    site = pd.DataFrame({"lon": [7.35, 8.01], "lat": [46.93, 47.02]})
     r, c = stencil(site)
     assert r.shape == (2, 28)
     lat, lon = np.meshgrid(45.25 + np.arange(12) / 4, 5.5 + np.arange(23) / 4, indexing="ij")

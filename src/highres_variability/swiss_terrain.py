@@ -1,10 +1,15 @@
 """Station-centred terrain and spatial groups without using product scores."""
 
 from pathlib import Path
-import numpy as np, pandas as pd, rasterio, requests
+
+import numpy as np
+import pandas as pd
+import rasterio
+import requests
 from rasterio.warp import transform
-from .swiss_archive import ROOT, sites, GRID
+
 from .scale import blocks
+from .swiss_archive import GRID, ROOT, sites
 
 OUT = Path("results/session-7")
 
@@ -43,10 +48,10 @@ def terrain(s):
         s.lon + np.array([0.1, -0.1, 0, 0]) / k, s.lat + np.array([0, 0, 0.1, -0.1]) / 111.2
     )
     dx, dy = (east - west) / 200, (north - south) / 200
-    row = dict(
-        slope=np.rad2deg(np.arctan(np.hypot(dx, dy))),
-        aspect=np.rad2deg(np.arctan2(-dx, -dy)) % 360 if dx or dy else np.nan,
-    )
+    row = {
+        "slope": np.rad2deg(np.arctan(np.hypot(dx, dy))),
+        "aspect": np.rad2deg(np.arctan2(-dx, -dy)) % 360 if dx or dy else np.nan,
+    }
     for r in (1, 5, 10, 25):
         v = z[d <= r]
         row.update({f"sd{r}": v.std(), f"range{r}": np.ptp(v), f"tpi{r}": z[125, 125] - v.mean()})

@@ -1,11 +1,16 @@
 """Recalculate Swiss station coverage while holding out each level-6 catchment."""
 
 from zipfile import ZipFile
-import numpy as np, pandas as pd, shapely, shapefile
-from .swiss_archive import ROOT, CACHE, sites
+
+import numpy as np
+import pandas as pd
+import shapefile
+import shapely
+
+from .swiss_archive import CACHE, ROOT, sites
+from .swiss_reference import get
 from .swiss_terrain import OUT
 from .terrain_support import supported
-from .swiss_reference import get
 
 
 def build():
@@ -40,16 +45,16 @@ def build():
         ("high", h >= 1000),
     ]:
         rows.append(
-            dict(
-                band=band,
-                catchments=len(np.unique(points[mask])),
-                points=mask.sum(),
-                base=base[:, mask].mean(),
-                held=held[:, mask].mean(),
-            )
+            {
+                "band": band,
+                "catchments": len(np.unique(points[mask])),
+                "points": mask.sum(),
+                "base": base[:, mask].mean(),
+                "held": held[:, mask].mean(),
+            }
         )
     pd.DataFrame(rows).to_csv(OUT / "coverage.csv", index=False, float_format="%.5f")
-    pd.DataFrame(dict(station=s.station, basin=stations)).to_csv(OUT / "basins.csv", index=False)
+    pd.DataFrame({"station": s.station, "basin": stations}).to_csv(OUT / "basins.csv", index=False)
 
 
 if __name__ == "__main__":

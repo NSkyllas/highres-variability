@@ -1,13 +1,15 @@
 """Matched station validation across elevation bands and countries."""
 
-import numpy as np, pandas as pd
-from .swiss_archive import CACHE, ROOT, DATES, VARIABLES
-from .swiss_terrain import OUT
+import numpy as np
+import pandas as pd
+
 from .exposure import reduce_daily
-from .sequences import anomalies, season, timing, opportunity, PERIODS
-from .scale import interval
-from .metrics import variability
 from .memory import wait_for_ram
+from .metrics import variability
+from .scale import interval
+from .sequences import PERIODS, anomalies, opportunity, season, timing
+from .swiss_archive import CACHE, DATES, ROOT, VARIABLES
+from .swiss_terrain import OUT
 
 YEARS = np.arange(1990, 2020)
 CORE = [
@@ -57,7 +59,7 @@ def panel(s, grid=False):
 
 
 def measures(x):
-    t, lo, hi, p = x
+    t, lo, _hi, p = x
     # Match the anomaly climatology over the three primary series.
     a = anomalies(t[:, :, :3], DATES, 31)
     prev = {}
@@ -116,16 +118,16 @@ def station_stats(a, years):
     cor = np.divide(
         centered[:, 0] @ centered[:, 1:], den, out=np.full_like(den, np.nan), where=den > 0
     )
-    return dict(
-        observed=avg[0],
-        sd_obs=sd[0],
-        resid_obs=res[0],
-        bias=diff.mean(0),
-        mae=abs(diff).mean(0),
-        sd_error=sd[1:] - sd[0],
-        resid_error=res[1:] - res[0],
-        r=cor,
-    )
+    return {
+        "observed": avg[0],
+        "sd_obs": sd[0],
+        "resid_obs": res[0],
+        "bias": diff.mean(0),
+        "mae": abs(diff).mean(0),
+        "sd_error": sd[1:] - sd[0],
+        "resid_error": res[1:] - res[0],
+        "r": cor,
+    }
 
 
 def score(s, fields):
@@ -176,18 +178,18 @@ def score(s, fields):
                             )
                         )
                 for j, name in enumerate(("CHELSA", "ERA5")):
-                    rec = dict(
-                        band=band,
-                        metric=metric,
-                        test=test,
-                        source=name,
-                        sites=keep.sum(),
-                        blocks=g.block[keep].nunique(),
-                        pairs=ok[:, keep].sum(),
-                        gain=ci[0],
-                        low=ci[3],
-                        high=ci[4],
-                    )
+                    rec = {
+                        "band": band,
+                        "metric": metric,
+                        "test": test,
+                        "source": name,
+                        "sites": keep.sum(),
+                        "blocks": g.block[keep].nunique(),
+                        "pairs": ok[:, keep].sum(),
+                        "gain": ci[0],
+                        "low": ci[3],
+                        "high": ci[4],
+                    }
                     for k in values[0]:
                         vals = np.array([np.broadcast_to(z[k], (2,))[j] for z in values])
                         rec[k] = np.nanmean(vals) if np.isfinite(vals).any() else np.nan
@@ -209,7 +211,7 @@ def score(s, fields):
         pd.DataFrame(data).to_csv(OUT / f"{name}.csv", index=False, float_format="%.6f")
 
 
-def build(grid=False):
+def build(grid=True):
     s = pd.read_csv(OUT / "sites.csv", dtype={"station": str})
     panel(s, grid)
     x = [np.load(CACHE / f"combined-{v}.npy", mmap_mode="r") for v in VARIABLES]

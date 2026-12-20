@@ -1,0 +1,9 @@
+band,metric,comparison,sites,years,sd_error_first,sd_error_second,first,second,gain
+NL,frost,CHELSA vs snapshot,29,814,1.70513,1.42226,12.80379,14.95889,2.15510
+NL,cold,CHELSA vs snapshot,29,814,0.93368,0.59422,3.10598,2.20027,-0.90571
+NL,frost,forecast vs snapshot,29,814,1.74123,1.42226,12.64743,14.95889,2.31146
+NL,cold,forecast vs snapshot,29,814,0.60068,0.59422,2.57214,2.20027,-0.37188
+NL,hot,CHELSA vs snapshot,29,815,0.17887,0.19083,2.40455,1.91039,-0.49415
+NL,summer,CHELSA vs snapshot,29,815,2.07391,1.91483,8.91630,6.77855,-2.13775
+NL,hot,forecast vs snapshot,29,815,0.18476,0.19083,2.45458,1.91039,-0.54418
+NL,summer,forecast vs snapshot,29,815,2.15006,1.91483,9.16621,6.77855,-2.38766

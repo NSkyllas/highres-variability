@@ -2,8 +2,9 @@
 
 import numpy as np
 import pandas as pd
+
 from .contrast_scores import year_weights
-from .swiss_scores import CORE, OUT, CACHE
+from .swiss_scores import CACHE, CORE, OUT
 
 
 def spread(x, groups):
@@ -32,18 +33,18 @@ def spread(x, groups):
     w = w * (count[1:, :, 0] >= 2)
     draws = (gain[1:] * w).sum(1) / w.sum(1)
     low, high = np.quantile(draws, [0.025, 0.975])
-    return dict(
-        sites=keep.sum(),
-        blocks=b,
-        observed=sd[0, :, 0].mean(),
-        chelsa=sd[0, :, 1].mean(),
-        era=sd[0, :, 2].mean(),
-        chelsa_error=err[0, :, 0].mean(),
-        era_error=err[0, :, 1].mean(),
-        gain=gain[0].mean(),
-        low=low,
-        high=high,
-    )
+    return {
+        "sites": keep.sum(),
+        "blocks": b,
+        "observed": sd[0, :, 0].mean(),
+        "chelsa": sd[0, :, 1].mean(),
+        "era": sd[0, :, 2].mean(),
+        "chelsa_error": err[0, :, 0].mean(),
+        "era_error": err[0, :, 1].mean(),
+        "gain": gain[0].mean(),
+        "low": low,
+        "high": high,
+    }
 
 
 def build():

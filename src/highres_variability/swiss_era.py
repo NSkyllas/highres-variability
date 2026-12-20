@@ -1,10 +1,14 @@
 """Swiss ERA5 hourly snapshots and precipitation, bounded annual reductions."""
 
-from .arco import BASE, SIZE, hour, CACHE
-from .swiss_archive import CACHE as OUT
-import numpy as np
-import requests, numcodecs, time
+import time
 from pathlib import Path
+
+import numcodecs
+import numpy as np
+import requests
+
+from .arco import BASE, CACHE, SIZE, hour
+from .swiss_archive import CACHE as OUT
 
 
 def read(field, j, a, b):
@@ -59,7 +63,7 @@ def build():
                             l - j * SIZE : h - j * SIZE
                         ]
 
-            def days(offset):
+            def days(offset, x=x, hi=hi, lo=lo):
                 return x[offset : offset + hi - lo, 1:13, 2:25].reshape(-1, 24, 12, 23)
 
             if field == "tp":

@@ -1,10 +1,13 @@
 """Resumable Swiss daily CHELSA windows with the Session 1 encoding checks."""
 
 import concurrent.futures
-from affine import Affine
 import time
+
 import numpy as np
 import pandas as pd
+import requests
+from affine import Affine
+
 from . import download
 from .download import ROOT, VARIABLES, url
 from .memory import wait_for_ram
@@ -40,7 +43,7 @@ def get(job):
                 np.save(stream, a)
             tmp.replace(path)
             return True
-        except Exception as exc:
+        except (requests.RequestException, OSError, ValueError, RuntimeError) as exc:
             if attempt == 4:
                 print(v, d.date(), type(exc).__name__, flush=True)
                 return False

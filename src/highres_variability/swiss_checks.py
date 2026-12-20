@@ -1,11 +1,13 @@
 """Station diagnostics and paired sensitivity analyses."""
 
-import numpy as np, pandas as pd
+import numpy as np
+import pandas as pd
 from scipy.stats import spearmanr
-from .swiss_scores import read, YEARS, CORE, station_stats
-from .swiss_archive import CACHE, ROOT, DATES, VARIABLES, sites
-from .swiss_terrain import OUT
+
 from .metrics import annual
+from .swiss_archive import CACHE, DATES, ROOT, VARIABLES, sites
+from .swiss_scores import YEARS, read, station_stats
+from .swiss_terrain import OUT
 
 
 def summarize(x, groups, metric, kind, records):
@@ -15,6 +17,8 @@ def summarize(x, groups, metric, kind, records):
         keep = valid.sum(0) >= 20
         if not keep.any():
             continue
+        sd = np.stack([a[valid[:, j], j].std(axis=0, ddof=1) for j in np.flatnonzero(keep)])
+        sd_error = abs(sd[:, 1:] - sd[:, :1]).mean(axis=0)
         mae = np.stack(
             [
                 station_stats(a[valid[:, j], j], YEARS[valid[:, j]])["mae"]
@@ -22,16 +26,18 @@ def summarize(x, groups, metric, kind, records):
             ]
         )
         records.append(
-            dict(
-                band=band,
-                metric=metric,
-                comparison=kind,
-                sites=keep.sum(),
-                years=valid[:, keep].sum(),
-                first=mae[:, 0].mean(),
-                second=mae[:, 1].mean(),
-                gain=(mae[:, 1] - mae[:, 0]).mean(),
-            )
+            {
+                "band": band,
+                "metric": metric,
+                "comparison": kind,
+                "sites": keep.sum(),
+                "years": valid[:, keep].sum(),
+                "sd_error_first": sd_error[0],
+                "sd_error_second": sd_error[1],
+                "first": mae[:, 0].mean(),
+                "second": mae[:, 1].mean(),
+                "gain": (mae[:, 1] - mae[:, 0]).mean(),
+            }
         )
 
 
@@ -113,13 +119,13 @@ def checks(grid=True):
                     ]:
                         err = np.where(mask, abs(a - x[:, :, 0]), np.nan)[:, g.index]
                         daily.append(
-                            dict(
-                                band=b,
-                                source=label,
-                                subset=part,
-                                days=np.isfinite(err).sum(),
-                                mae=np.nanmean(np.nanmean(err, 0)),
-                            )
+                            {
+                                "band": b,
+                                "source": label,
+                                "subset": part,
+                                "days": np.isfinite(err).sum(),
+                                "mae": np.nanmean(np.nanmean(err, 0)),
+                            }
                         )
             pd.DataFrame(daily).to_csv(OUT / "rain_clock.csv", index=False, float_format="%.5f")
     pd.DataFrame(records).to_csv(OUT / "sensitivity.csv", index=False, float_format="%.5f")
@@ -138,12 +144,12 @@ def checks(grid=True):
                 continue
             co = spearmanr(z, g.gain, nan_policy="omit").statistic
             rows.append(
-                dict(
-                    metric=metric,
-                    predictor=k if k != "aspect" else "northness",
-                    sites=z.count(),
-                    rho=co,
-                )
+                {
+                    "metric": metric,
+                    "predictor": k if k != "aspect" else "northness",
+                    "sites": z.count(),
+                    "rho": co,
+                }
             )
     pd.DataFrame(rows).to_csv(OUT / "terrain.csv", index=False, float_format="%.5f")
     st.groupby(["metric", "fold"]).gain.agg(["size", "mean"]).to_csv(

@@ -1,11 +1,13 @@
 """Small daily panels, station observations and alternative spatial supports."""
 
-import numpy as np, pandas as pd
 import netCDF4 as nc
+import numpy as np
+import pandas as pd
 from rasterio.warp import transform
 from scipy.interpolate import RegularGridInterpolator
-from .swiss_archive import CACHE, GRID, DATES, VARIABLES, ROOT, sites
+
 from .memory import wait_for_ram
+from .swiss_archive import CACHE, DATES, GRID, ROOT, VARIABLES, sites
 
 
 def stencil(s):

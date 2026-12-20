@@ -1,0 +1,19 @@
+band,source,subset,days,mae
+high,CHELSA,all,393142,2.94585
+high,CHELSA,cold,124554,2.59205
+high,ERA midnight,all,393142,3.09634
+high,ERA midnight,cold,124554,2.73081
+high,ERA 06,all,393142,2.74810
+high,ERA 06,cold,124554,2.32022
+low,CHELSA,all,338808,2.37453
+low,CHELSA,cold,27732,0.74758
+low,ERA midnight,all,338808,2.74845
+low,ERA midnight,cold,27732,0.88164
+low,ERA 06,all,338808,2.33934
+low,ERA 06,cold,27732,0.77822
+middle,CHELSA,all,207922,2.53554
+middle,CHELSA,cold,27275,1.11141
+middle,ERA midnight,all,207922,2.92233
+middle,ERA midnight,cold,27275,1.29119
+middle,ERA 06,all,207922,2.48685
+middle,ERA 06,cold,27275,1.05921

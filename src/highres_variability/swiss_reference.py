@@ -1,12 +1,16 @@
 """MeteoSwiss grid and homogeneous temperature archives."""
 
-import requests, json, time
-from .swiss_archive import CACHE, sites
+import json
+import time
 from concurrent.futures import ThreadPoolExecutor
+
+import requests
+
+from .swiss_archive import CACHE, sites
 
 STAC = "https://data.geo.admin.ch/api/stac/v1/collections/ch.meteoschweiz.ogd-surface-derived-grid/items/archive-ch"
 BASE = "https://data.geo.admin.ch/ch.meteoschweiz.ogd-nbcn/"
-FIELDS = dict(tabsd="tas", tmind="tasmin", tmaxd="tasmax", rhiresd="pr")
+FIELDS = {"tabsd": "tas", "tmind": "tasmin", "tmaxd": "tasmax", "rhiresd": "pr"}
 
 
 def get(job):
@@ -57,6 +61,9 @@ def build():
             jobs.append((url, CACHE / f"{v}-{y}.nc"))
     with ThreadPoolExecutor(3) as pool:
         list(pool.map(get, jobs))
+    missing = [path.name for _, path in jobs if not path.exists()]
+    if missing:
+        raise RuntimeError(f"Missing reference files: {missing}")
 
 
 if __name__ == "__main__":
