@@ -143,3 +143,28 @@ The [development inventory](../results/era5/coverage.csv) contains 26,280
 hours per field. The [extended minimum inventory](../results/era5/minimum/coverage.csv)
 contains 175,296 hours. These checks verify the local cache against the
 requested NCAR files. They cannot establish which files CHELSA used.
+
+## Why NCAR and when to use Copernicus
+
+NCAR hosts ECMWF's ERA5 data. The public CHELSA code above identifies an
+NCAR processing route, and the archive allows small spatial requests
+without an account. Rate limits on the OPeNDAP endpoint can make retrieval
+slow. The [Copernicus Climate Data Store](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels?tab=download)
+offers the same four parameters through its hourly single-level collection.
+The [CDS API](https://cds.climate.copernicus.eu/how-to-api) requires an
+account, a personal token and acceptance of the dataset terms.
+
+| NCAR | CDS request variable |
+| --- | --- |
+| VAR_2T | `2m_temperature` |
+| MN2T | `minimum_2m_temperature_since_previous_post_processing` |
+| MX2T | `maximum_2m_temperature_since_previous_post_processing` |
+| MTPR | `mean_total_precipitation_rate` |
+
+Before combining sources, compare overlapping hourly fields on the same
+grid and UTC validity times. NCAR forecast steps 1–12 follow 06 and 18 UTC
+initializations. Match a forecast step to its end time in CDS, including
+the following calendar day as needed. Check units, grid orientation,
+missing hours and numerical differences before daily aggregation. Record
+the source for each file. Switching archives is a delivery check and does
+not add an independent climate product to the uncertainty analysis.
