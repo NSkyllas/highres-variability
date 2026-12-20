@@ -14,14 +14,14 @@ diagnostics](results/1990-2019), or see the [research roadmap](docs/roadmap.md).
 
 ## The first eight maps
 
-For each land pixel, we calculate one value per year and then summarize the annual series over 1990–2019. The three-year development subset (2017–2019) is for testing only.
+For each land pixel, we calculate one value per year and then summarize the annual series over 1990–2019. The 2017–2019 subset supports pipeline testing and a preliminary ERA5 comparison.
 
 | Question | Temperature | Precipitation |
 | --- | --- | --- |
 | What is typical? | Mean of annual mean air temperatures (°C) | Mean annual precipitation (mm) |
 | How much do years differ? | Standard deviation of annual means (°C) | Coefficient of variation of annual totals (%) |
 | How severe is a typical year’s extreme? | Mean of annual highest daily maxima (°C) | Mean of annual longest dry spells (days) |
-| How predictable is exposure? | Standard deviation of annual frost-day counts (days) | Standard deviation of annual longest dry spells (days) |
+| How much do annual exposures vary? | Standard deviation of annual frost-day counts (days) | Standard deviation of annual longest dry spells (days) |
 
 A frost day has a minimum air temperature below 0 °C. A dry day receives less than 1 mm of precipitation.
 
@@ -29,7 +29,7 @@ A frost day has a minimum air temperature below 0 °C. A dry day receives less t
 
 The grid spacing describes where estimates are available. How well they capture local frost, heavy rain and persistent dry spells is an empirical question. We compared individual metrics with [KNMI station observations](https://www.knmi.nl/kennis-en-datacentrum/achtergrond/data-ophalen-vanuit-een-script) before recommending them for ecological use.
 
-The repository includes GeoTIFF layers and station summaries. The daily cache stays outside Git. See the [roadmap](docs/roadmap.md) for the data sources, methods and milestones.
+The [variable guide](docs/variables.md) lists all 51 GeoTIFFs, their units and time windows. The daily cache stays outside Git. See the [roadmap](docs/roadmap.md) for the data sources, methods and milestones.
 
 ## Reproduce the development run
 
@@ -46,6 +46,7 @@ python -m src.highres_variability.sources
 python -m src.highres_variability.download 2017-01-01 2019-12-31
 python -m src.highres_variability.process 2017 2018 2019
 python -m src.highres_variability.maps --start 2017
+python -m src.highres_variability.validate --start 2017
 ```
 
 Source credit goes to [Karger (2025), CHELSA-daily](https://doi.org/10.16904/envidat.687),
@@ -67,7 +68,7 @@ The downloader skips cached files. Output paths are relative to the repository r
 ```bash
 python -m src.highres_variability.download 1990-01-01 2019-12-31
 python -m src.highres_variability.process {1990..2019}
-for module in maps validate windows figures sensitivity coast robustness frost; do
+for module in maps validate windows figures sensitivity coast robustness frost audit; do
     python -m "src.highres_variability.$module" || break
 done
 ```
