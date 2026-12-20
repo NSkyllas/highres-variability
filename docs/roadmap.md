@@ -66,3 +66,14 @@ Build a Python package under `src/highres_variability/` with separate acquisitio
 Evaluate Rasterio/GDAL for windowed reads, Xarray and Dask for chunked processing, Zarr for intermediate storage, and GeoPandas for boundaries. Check Xclim definitions against the planned indices and use NumPy or SciPy for custom calculations. Test with pytest.
 
 Keep climate arrays outside Git. Export individual GeoTIFFs and a multidimensional dataset with units, reference period, grid, input versions, coverage, thresholds and processing provenance.
+
+## Session 2
+
+First find a faster way to retrieve ERA5. The NCAR OPeNDAP endpoint
+repeatedly returned HTTP 429. Keep bulk retrieval paused until a route
+has been evaluated. Benchmark [Copernicus hourly fields](era5.md#why-ncar-and-when-to-use-copernicus)
+against a cached interval spanning a day boundary. Compare transfer time,
+grid coordinates, validity times and numerical values. Preserve source
+metadata. After confirming equivalence, fill 2007–2016 for minima and
+1990–2016 for the other fields, audit coverage, and rerun the comparisons
+in a separate folder so the Session 1 evidence remains reproducible.

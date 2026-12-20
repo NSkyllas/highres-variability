@@ -1,5 +1,6 @@
 # highres-variability
 
+[**Session 1 illustrated report (PDF)**](reports/session-1.pdf) · [Session 2 priorities](docs/roadmap.md#session-2)
 **How much does climate vary from year to year at sites with similar long-term averages?**
 
 Two sites can receive the same annual rainfall, yet one may experience a predictable summer dry spell while the other alternates between wet summers and prolonged drought. For an ecologist studying seedling survival, the duration and timing of those dry spells may matter more than the annual total.

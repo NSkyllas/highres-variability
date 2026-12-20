@@ -78,3 +78,12 @@ All four CHELSA fields cover 1990–2019. ERA5 forecast minima cover
 1990–2006 and 2017–2019 for the [extended comparison](era5-results.md#annual-frost-counts-across-20-years).
 The ten intervening years are excluded. The common ERA5 comparison across
 temperature and precipitation covers 2017–2019. No values were imputed.
+
+## Session 1 close · 20 December 2026
+
+ERA5 retrieval stopped at 668 of 2,523 files, including the preceding
+December boundary files. January 2007 is cached but contributes no complete
+year or spring. The [illustrated report](../reports/session-1.pdf) uses the
+verified periods above. Rebuild it with
+`python -m src.highres_variability.session_one` using the committed figures.
+[Faster ERA5 access](roadmap.md#session-2) is the next priority.
