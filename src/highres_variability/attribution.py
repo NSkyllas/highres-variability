@@ -57,10 +57,12 @@ def windows(year, v, paths):
     previous = files(year-1, CODES[v])[-1]
     if previous.exists():
         with np.load(previous) as f:
-            first = f["hourly"][-1, -6:]
+            previous_day = f["hourly"][-1]
         flat = x.reshape(-1, *x.shape[2:])
-        midnight = np.concatenate([first, flat[:-6]]).reshape(x.shape)
-        yield 0, aggregate(midnight, v)
+        for start in (0, -1):
+            n = 6-start
+            shifted = np.concatenate([previous_day[-n:], flat[:-n]]).reshape(x.shape)
+            yield start, aggregate(shifted, v)
 
 
 def records(year, mask):

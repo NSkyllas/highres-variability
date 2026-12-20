@@ -108,3 +108,8 @@ previous December boundary even for the first year. Omit the midnight
 comparison if that boundary is missing. Mean temperature is already
 defined from 00–23 UTC analyses. The timing scan excludes the two end
 dates and remains a separate diagnostic.
+
+The [2017–2019 results](era5-results.md) motivated a third annual comparison
+using forecast intervals ending at 00–23 UTC. This uses seven hours from
+the preceding day. The offset is exploratory. The 00 and 06 UTC definitions
+remain available alongside it.

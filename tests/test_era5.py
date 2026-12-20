@@ -54,3 +54,14 @@ def test_midnight_uses_previous_december(tmp_path, monkeypatch):
     results = dict(attribution.windows(2017, "tasmin", [current]))
     np.testing.assert_allclose(results[0].ravel(), [-3, 2])
     np.testing.assert_allclose(results[6].ravel(), [2, 2])
+
+
+def test_endpoint_hours(tmp_path, monkeypatch):
+    from src.highres_variability import attribution
+    previous = tmp_path / "dec.npz"
+    current = tmp_path / "jan.npz"
+    np.savez(previous, hourly=np.arange(24).reshape(1, 24, 1, 1)+273.15)
+    np.savez(current, hourly=np.arange(24, 48).reshape(1, 24, 1, 1)+273.15)
+    monkeypatch.setattr(attribution, "files", lambda *_: [previous])
+    results = dict(attribution.windows(2017, "tasmin", [current]))
+    np.testing.assert_allclose([results[h].item() for h in [-1, 0, 6]], [17., 18., 24.])

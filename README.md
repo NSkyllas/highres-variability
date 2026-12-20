@@ -93,3 +93,5 @@ a sensitive life stage.
 
 [Research practice](docs/research-practice.md) sets out the preferred
 variables, summaries and criteria for introducing new methods.
+
+[ERA5 pilot results](docs/era5-results.md) compare daily windows and the origin of the frost-day bias.
