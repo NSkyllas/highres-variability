@@ -1,5 +1,7 @@
 # highres-variability
 
+[**Session 3 extension (PDF)**](reports/session-3-extension.pdf) · [Daily ERA5 on the CHELSA grid and KNMI gridded observations](docs/session-3-extension.md)
+
 [**Session 3 illustrated report (PDF)**](reports/session-3.pdf) · [Spatial validation and station network](docs/session-3.md)
 
 [**Session 2 illustrated report (PDF)**](reports/session-2.pdf) · [Matched station results and methods](docs/session-2.md)
@@ -12,7 +14,7 @@
 
 **How reliably can we estimate the conditions, exposures and opportunities that matter to organisms?**
 
-The [research roadmap](docs/roadmap.md) connects three views of the same daily record. [Weather, exposure and event climatology](docs/distribution-framework.md) describe what happens on individual days, how much exposure accumulates each year and when suitable conditions persist. Sessions 1 and 2 are complete. Session 3 will test whether nearby stations support reliable estimates of local climate differences.
+The [research roadmap](docs/roadmap.md) connects three views of the same daily record. [Weather, exposure and event climatology](docs/distribution-framework.md) describe what happens on individual days, how much exposure accumulates each year and when suitable conditions persist. Sessions 1–3 are complete, including tests of local differences against nearby stations and daily ERA5 interpolated to CHELSA cell centres.
 
 Two sites can receive the same annual rainfall, yet one may experience a predictable summer dry spell while the other alternates between wet summers and prolonged drought. For an ecologist studying seedling survival, the duration and timing of those dry spells may matter more than the annual total.
 

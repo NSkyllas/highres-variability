@@ -106,3 +106,7 @@ ERA5 cells. Temperature pairs covered different cells only. The
 All ten tables reproduced byte-for-byte from cached data. The
 [12-site selection](../results/session-3/pilot.csv) precedes distribution
 modelling. Check station histories before interpreting local trends.
+
+## 2026-12-20 · Session 3 extension
+
+Completed the [daily grid comparison](session-3-extension.md), checked 120 daily arrays and raster alignment, and inspected a KNMI Tg1 sample. All 35 tests passed.
