@@ -65,3 +65,22 @@ def test_endpoint_hours(tmp_path, monkeypatch):
     monkeypatch.setattr(attribution, "files", lambda *_: [previous])
     results = dict(attribution.windows(2017, "tasmin", [current]))
     np.testing.assert_allclose([results[h].item() for h in [-1, 0, 6]], [17., 18., 24.])
+
+
+def test_forecast_dap_grid_and_calendar():
+    from src.highres_variability.era5 import decode
+    import pytest
+
+    def pack(x, dtype=">i4"):
+        a = np.asarray(x, dtype=dtype)
+        return np.array([a.size, a.size], dtype=">i4").tobytes()+a.tobytes()
+
+    x = np.full((1, 24, 14, 19), 273.)
+    data = (b"Float32 MN2T[forecast_initial_time = 2]\nData:\n" + pack(x, ">f4")
+            + pack([1, 2]) + pack(range(1, 13)) + pack(LAT, ">f8")
+            + pack(LON, ">f8") + pack([2000022906, 2000022918]))
+    np.testing.assert_array_equal(decode(data, "MN2T", date(2000, 2, 29), 1), x)
+    with pytest.raises(AssertionError):
+        decode(data, "MN2T", date(2000, 2, 28), 1)
+    with pytest.raises(ValueError):
+        decode(data[:-1], "MN2T", date(2000, 2, 29), 1)

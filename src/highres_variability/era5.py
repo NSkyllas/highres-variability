@@ -106,6 +106,7 @@ def jobs(years):
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--years", type=int, nargs="+", default=[2017, 2018, 2019, *range(1990, 2017)])
+    p.add_argument("--minimum-only", action="store_true", help="Retrieve MN2T forecast files only")
     args = p.parse_args()
     start = time.monotonic()
     errors = size = 0
@@ -116,6 +117,8 @@ if __name__ == "__main__":
              if year-1 not in args.years or year == 2017
              for field in ("MN2T", "MX2T", "MTPR")]
     pending = list(dict.fromkeys(edges + pending))
+    if args.minimum_only:
+        pending = [job for job in pending if job[3] == "MN2T"]
     for i, job in enumerate(pending, 1):
         n = fetch(job)
         if n != 0:

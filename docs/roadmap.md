@@ -24,7 +24,7 @@ Use air temperature at approximately 2 m. Keep uncorrected `prec` out of the ser
 - [x] **3. Implement and test the eight metrics.** Synthetic tests cover thresholds, missing days, year boundaries, trends and leap years.
 - [x] **4. Process 1990–2019.** All 43,828 variable-days and 66,509 land cells contributed to the [published summaries](../results/1990-2019/summary.csv).
 - [x] **5. Validate against KNMI.** [Station results](results.md) include temporal and spatial agreement, coastal groupings and an hourly timing check.
-- [ ] **5a. Investigate forcing bias.** Compare [ERA5 and CHELSA](era5.md) on matched records and test alternative observation windows.
+- [x] **5a. Investigate forcing bias.** [Matched ERA5 and CHELSA observations](era5-results.md) cover 20 years for minimum temperature and three years for other fields. Exact production provenance remains open.
 - [x] **5b. Check robustness.** [Matched means and year-block sensitivity](results.md#similar-means-different-exposure).
 - [ ] **5c. Compare products.** Follow the [dataset shortlist and uncertainty protocol](comparison-datasets.md). This is a proposed study.
 - [ ] **6. Add ecological indicators.** Prioritize extensions using validation results and a review of existing climate products. Document each new definition and test it before release.

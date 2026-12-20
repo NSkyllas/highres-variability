@@ -14,7 +14,7 @@ The smallest mean absolute difference from CHELSA occurred for the hourly interv
 | 00 UTC | 0.132 °C | 0.074 °C | 0.430 mm/day |
 | 06 UTC | 0.914 °C | 0.158 °C | 1.044 mm/day |
 
-These are mean absolute ERA5–CHELSA differences at station coordinates using bilinear ERA5 sampling. The [scan](../results/era5/timing.csv) uses the same interior days for every offset. It measures agreement with CHELSA. It does not show which interval best represents observed weather. The −1 result was selected on these years. Check it on held-out years and seek production metadata before changing any date labels.
+These are mean absolute ERA5–CHELSA differences at station coordinates using bilinear ERA5 sampling. The [scan](../results/era5/timing.csv) uses the same interior days for every offset. It measures agreement with CHELSA. It does not show which interval best represents observed weather. The −1 result was selected on these years. The held-out check below tests this alignment. Production metadata are still needed before changing any date labels.
 
 ## Differences from KNMI
 
@@ -101,7 +101,7 @@ The January–June temperature record is complete for 1990–2006 and 2017–201
 These are **20 nonconsecutive years**. Twelve stations had valid frost dates
 in all three sources in all 20 years for both spatial methods and every
 day boundary. This comparison uses the original minimum of 20 paired dates.
-A gap in autumn data does not affect a January–June date.
+
 
 ![Frost counts and dates at 12 sites](../results/era5/minimum/frost.png)
 
@@ -135,4 +135,40 @@ about conditions in the missing decade.
 ```bash
 python -m src.highres_variability.frost_sources --years {1990..2006} {2017..2019}
 python -m src.highres_variability.frost_figure
+```
+
+## Annual frost counts across 20 years
+
+Across 35 stations and 586 complete station-years, ERA5 and CHELSA both
+missed about 13 frost days per year relative to KNMI. These are averages
+of station means, with equal weight per station. The [annual records](../results/era5/minimum/matched.csv)
+cover 1990–2006 and 2017–2019. Unlike the balanced spring panel above,
+stations can contribute fewer than 20 complete years.
+
+| Start of ERA5 day | ERA5 − KNMI (days/year) | CHELSA − ERA5 (days/year) | CHELSA − KNMI (days/year) | ERA5–CHELSA daily minimum MAE (°C) |
+| --- | ---: | ---: | ---: | ---: |
+| Previous day at 23 UTC | −13.15 | +0.34 | −12.81 | 0.061 |
+| Midnight UTC | −12.63 | −0.18 | −12.81 | 0.133 |
+| 06 UTC | −11.06 | −1.75 | −12.81 | 0.897 |
+
+The previous-day 23 UTC start gave the closest match to CHELSA in
+[every year](../results/era5/minimum/timing_by_year.csv) for both spatial
+methods. The table uses bilinear sampling. The [timing scan](../results/era5/minimum/timing.csv)
+uses interior days and the [annual comparison](../results/era5/minimum/comparison.csv)
+uses complete calendar years.
+
+The conclusion depends on the question. A large frost deficit is already
+visible in ERA5 under every window. Whether CHELSA reduces the error
+depends on the window. At midnight, annual count MAE fell at 10 of 35
+stations, compared with 25 at the previous-day 23 UTC start. These data
+cannot isolate the effect of the downscaling algorithm. The exact production
+inputs and station-to-grid differences remain sources of uncertainty.
+
+To reproduce the extended comparison in Bash, use the baseline station
+and CHELSA data and run these commands from the repository root.
+
+```bash
+python -m src.highres_variability.era5 --minimum-only --years {1990..2006} {2017..2019}
+python -m src.highres_variability.attribution --minimum-only --years {1990..2006} {2017..2019} --output results/era5/minimum
+python -m src.highres_variability.timing --minimum-only --years {1990..2006} {2017..2019} --output results/era5/minimum
 ```

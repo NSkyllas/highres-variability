@@ -71,3 +71,10 @@ Following the thesis discussion of phenology, compared the number of frost
 days with the date of the final frost using the same January–June windows.
 Date agreement was substantially weaker. The station table keeps missing
 frost events distinct from missing observations.
+
+## 20 December 2026 · Final coverage
+
+All four CHELSA fields cover 1990–2019. ERA5 forecast minima cover
+1990–2006 and 2017–2019 for the [extended comparison](era5-results.md#annual-frost-counts-across-20-years).
+The ten intervening years are excluded. The common ERA5 comparison across
+temperature and precipitation covers 2017–2019. No values were imputed.

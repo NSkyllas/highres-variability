@@ -12,6 +12,18 @@ diagnostics](results/1990-2019), or see the [research roadmap](docs/roadmap.md).
 
 ![Netherlands climate atlas](results/1990-2019/atlas.png)
 
+## Can we use these maps to estimate the last frost?
+
+Across 30 Dutch stations, CHELSA tracked year-to-year variation in
+January–June frost counts much better than the date of the last frost
+(median station correlations of 0.95 and 0.23). A cold spring can stand
+out clearly even if the product misses a single late frost that matters
+for young plants. See the [station analysis](docs/results.md#does-getting-the-count-right-imply-getting-the-date-right).
+
+The [20-year comparison with ERA5](docs/era5-results.md#annual-frost-counts-across-20-years)
+shows that both products underestimated annual frost counts by about
+13 days relative to KNMI using a midnight UTC boundary for ERA5.
+
 ## The first eight maps
 
 For each land pixel, we calculate one value per year and then summarize the annual series over 1990–2019. The 2017–2019 subset supports pipeline testing and a preliminary ERA5 comparison.
