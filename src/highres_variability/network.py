@@ -13,7 +13,7 @@ from .gauges import DATES, locations, observed, quarters
 from .process import TRANSFORM, land, stations
 
 OUT = Path("results/session-3")
-YEARS = np.arange(1990, 2020)
+YEARS = range(1990, 2020)
 
 
 def distance(a, b):

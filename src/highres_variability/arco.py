@@ -54,9 +54,9 @@ def download():
                             tmp.replace(path)
 
 
-def series(field):
+def series(field, extra_hours=1):
     """Include the following midnight for the last precipitation interval."""
-    start, stop = hour(1990), hour(2020)+1
+    start, stop = hour(1990), hour(2020)+extra_hours
     out = np.empty((stop-start, 14, 19), dtype="f4")
     for j in range(start//SIZE, (stop-1)//SIZE+1):
         block = np.empty((SIZE, 16, 20), dtype="f4")
