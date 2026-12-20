@@ -4,7 +4,7 @@
 
 The [distribution framework](distribution-framework.md) defines three complementary views of the same daily record. The [research practice](research-practice.md) and [thesis notes](thesis-notes.md) explain how we choose ecological questions, variables and statistics.
 
-**Current position · Sessions 1–3 complete.** See the [daily grid comparison and KNMI catalogue](session-3-extension.md). [Session 4](session-4.md) has completed the station and exploratory grid analyses. The full official KNMI comparison is pending. A mountainous transect is the next geographic candidate. The sessions below specify research deliverables. Later analyses depend on what the earlier tests establish.
+**Current position · Sessions 1–3 complete.** See the [daily grid comparison and KNMI catalogue](session-3-extension.md). [Session 4](session-4.md) has completed the station and exploratory grid analyses. The full official KNMI comparison is pending. [Session 5](session-5.md) completes the Dutch station tests of daily sequences. Session 6 requires [comparable observational coverage](network-screen.md) before selecting any new region. The sessions below specify research deliverables. Later analyses depend on what the earlier tests establish.
 
 ## Phase A · Establish reliability
 

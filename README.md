@@ -1,5 +1,7 @@
 # highres-variability
 
+[**Session 5 illustrated report (PDF)**](reports/session-5.pdf) · [Daily variability, persistence and ecological timing](docs/session-5.md)
+
 [**Session 4 interim report (PDF)**](reports/session-4-interim.pdf) · [Seasonal exposure, spatial scale and KNMI archive status](docs/session-4.md)
 
 [**Session 3 extension (PDF)**](reports/session-3-extension.pdf) · [Daily ERA5 on the CHELSA grid and KNMI gridded observations](docs/session-3-extension.md)

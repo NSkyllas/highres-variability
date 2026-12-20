@@ -1,0 +1,6 @@
+network,sites,median_neighbour,p90_neighbour,pairs10,pairs25
+NL_auto,29,32.8117,39.0050,0,4
+NL_gauges,293,7.8011,10.9433,210,1701
+AT_combined,173,12.8993,21.3798,27,275
+AT_single_segment,30,32.4558,50.7447,0,6
+CH_inventory_only,89,13.1900,20.9206,12,113

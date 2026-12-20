@@ -42,3 +42,28 @@ def test_target_year_excluded():
     x[dates.year == 2000] = 4
     a = anomalies(x, dates, 31)
     np.testing.assert_allclose(a[dates.year == 2000], 3)
+
+
+def test_published_cue_and_window_counts():
+    from src.highres_variability.sequences import OUT
+
+    y = pd.read_csv(OUT / "years.csv").query("metric=='gdd250'")
+    s = pd.read_csv(OUT / "spring_years.csv").query("days==14 and shift==0")
+    moving = s.query("rule=='own_cue'").merge(y, on=["year", "station"], validate="one_to_one")
+    assert len(moving) > 0
+    for name in ("knmi", "chelsa", "era"):
+        available = moving[name].notna()
+        np.testing.assert_array_equal(
+            moving.loc[available, name + "_start"], moving.loc[available, name]
+        )
+    fixed = s.query("rule=='fixed'")
+    scores = (
+        pd.read_csv(OUT / "spring_scores.csv")
+        .query("days==14 and shift==0 and rule=='fixed' and case=='all'")
+        .set_index("source")
+    )
+    for model in ("era", "chelsa"):
+        assert len(fixed) == scores.loc[model, "years"]
+        assert ((fixed.knmi_min < 0) & (fixed[model + "_min"] >= 0)).sum() == scores.loc[
+            model, "false_safe"
+        ]

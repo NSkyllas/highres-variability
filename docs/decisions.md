@@ -56,3 +56,7 @@ not infer a minimum reliable distance from six pairs within 5 km.
 ## Session 4 · Separate observed and interpolated evidence
 
 Use direct station comparisons as primary evidence. Keep exploratory IDW and official KNMI outputs separate. Hold station-years fixed in spatial scale curves. See [methods](session-4.md).
+
+## Session 5 · Timing and observation support
+
+Use retrospective thermal cues and calendar shifts as weather diagnostics. Keep fixed and moving starts separate. Require [Dutch-equivalent station support](network-screen.md) before selecting any additional region, including a separate gauge assessment for precipitation.

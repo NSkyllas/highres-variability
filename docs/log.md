@@ -114,3 +114,7 @@ Completed the [daily grid comparison](session-3-extension.md), checked 120 daily
 ## 2026-12-20 · Session 4 interim results
 
 [Station, scale and seasonal analysis](session-4.md) completed. The official four-product sample covers 20 dates. Full baseline retrieval continues via the registered KNMI service.
+
+## 2026-12-20 · Session 5
+
+Completed [Dutch daily sequence tests](session-5.md), checked frost-window and hybrid precipitation calculations and documented network prerequisites. No additional study region was selected. Session 4 continues independently.
