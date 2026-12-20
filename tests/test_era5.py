@@ -84,3 +84,21 @@ def test_forecast_dap_grid_and_calendar():
         decode(data, "MN2T", date(2000, 2, 28), 1)
     with pytest.raises(ValueError):
         decode(data[:-1], "MN2T", date(2000, 2, 29), 1)
+
+
+def test_cache_requires_boundary_and_correct_source(tmp_path):
+    import pytest
+    from src.highres_variability.era5_audit import inventory, verify
+
+    with pytest.raises(FileNotFoundError, match="1989-12-16_MN2T"):
+        inventory([1990], True, tmp_path)
+    job = (1989, 12, 16, "MN2T")
+    start, days, url = request_info(*job)
+    path = tmp_path / f"era5/1989/{start}_MN2T.npz"
+    path.parent.mkdir(parents=True)
+    values = np.full((days, 24, len(LAT), len(LON)), 273, dtype=np.float32)
+    np.savez(path, hourly=values, source=url)
+    assert verify(job, tmp_path) == (16, 273, 273)
+    np.savez(path, hourly=values, source="wrong")
+    with pytest.raises(ValueError, match="Unexpected source"):
+        verify(job, tmp_path)

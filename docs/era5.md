@@ -125,3 +125,21 @@ for correlations of dates and counts. Count years with observed but
 unrepresented frost separately. The table contains one row per station,
 window and method with at least 20 paired dates. Differences in sample
 composition can influence comparisons between methods.
+
+## Verify coverage before interpreting a period
+
+Run the cache audit before analysis. It fails on a missing file, unexpected
+source URL, wrong shape or data type, or nonfinite value. It also checks
+the preceding December forecast needed to construct 1 January. That extra
+file is excluded from annual hour counts. Ranges are in kelvin for
+temperature and kg m⁻² s⁻¹ for precipitation rate.
+
+```bash
+python -m src.highres_variability.era5_audit --years {2017..2019} --output results/era5
+python -m src.highres_variability.era5_audit --minimum-only --years {1990..2006} {2017..2019} --output results/era5/minimum
+```
+
+The [development inventory](../results/era5/coverage.csv) contains 26,280
+hours per field. The [extended minimum inventory](../results/era5/minimum/coverage.csv)
+contains 175,296 hours. These checks verify the local cache against the
+requested NCAR files. They cannot establish which files CHELSA used.
