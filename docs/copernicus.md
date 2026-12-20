@@ -70,3 +70,45 @@ At 256 seconds per month that would take 23 hours sequentially. This is
 a scenario based on a single request. Queue time varies and subsequent
 requests can wait while an earlier job runs. The benchmark does not
 replace any [NCAR files](era5.md).
+
+## Faster access for two variables
+
+The [Copernicus cloud archive](https://cds.climate.copernicus.eu/datasets/reanalysis-era5-single-levels-timeseries?tab=analysis_ready_data)
+allows [direct, authenticated reads](https://confluence.ecmwf.int/spaces/CKB/pages/639215345/Analysis%2BReady%2BCloud%2BOptimised%2BARCO%2BData).
+On 20 December the second standard hourly request waited over 29 minutes
+and the derived daily request over 25 minutes before processing could
+start. The first monthly timing is too optimistic for scheduling.
+
+We read the geo-chunked surface store sequentially using the CDS token.
+The two variables together took **105 seconds** for about 295 MB, including
+decompression checks and local writes. Transfer times were 70.4 seconds
+for 2 m air temperature and 34.6 seconds for total precipitation. The
+160 chunks are stored separately under `~/data/highres/cds/arco`.
+
+To reproduce the selection, use the geo-chunked surface store
+`https://arco.datastores.ecmwf.int/cadl-arco-geo-002/arco/reanalysis_era5_single_levels/sfc/geoChunked.zarr`.
+Read `t2m` and `tp` over 50.5–53.75° N and 3–7.5° E from January 1990
+through January 2017 inclusive. For this store revision, chunks have
+67,584 hours × 4 latitudes × 4 longitudes. Zero-based chunk indices
+are 6–9, 140–143 and 183–187, respectively. Check coordinates first.
+The latitude axis runs south to north and longitudes start at −180°.
+Reverse the selected latitude axis before comparing to NCAR. The time
+axis was continuous and all 237,432 hours per field were finite on the
+14 × 19 grid. January 2017 provides an overlap with the original cache.
+
+- All 744 January hourly temperature grids matched the NCAR values exactly.
+- Compare hourly total precipitation in metres multiplied by 1,000 to
+  the NCAR mean rate multiplied by 3,600 at the same interval end.
+  Over 737 hourly grids the maximum absolute difference was 0.00191 mm.
+  For 30 complete 06–06 UTC days, the mean absolute difference was
+  0.000825 mm and the maximum was 0.00582 mm. Two of 7,980 cell-days
+  changed dry-day classification at 1 mm. Keep this alternative separate
+  for sensitivity analysis.
+- The cloud store lacks MN2T and MX2T. Use the original forecast variables
+  for extrema. Hourly snapshots can miss the coldest or warmest moment.
+
+The first January GRIB minimum illustrates why interval metadata matter.
+The forecast began at 18 UTC on 31 December 2006. Steps 5–6 end at midnight
+on 1 January. ecCodes 2.50.2 reported a generic step type of `max` for
+both extrema in this GRIB1 sample. Identify the minimum with parameter
+202 and check the values against NCAR before aggregation.
