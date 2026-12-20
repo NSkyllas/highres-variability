@@ -43,7 +43,7 @@ def check(path, date):
 
 def fetch():
     key = os.getenv("KNMI_API_KEY")
-    delay = 3.8 if key else 1.6
+    delay = 3.64 if key else 1.6
     if not key:
         doc = requests.get(DOC, timeout=30)
         doc.raise_for_status()
@@ -59,12 +59,13 @@ def fetch():
             url = f"{BASE}/{k}/versions/{PRODUCTS[k]}/files/{fn}/url"
             while True:
                 try:
+                    started = time.monotonic()
                     r = s.get(url, headers={"Authorization": key}, timeout=30)
                     if r.status_code == 429:
                         retry += 1
                         print(k, d.date(), "quota", retry, flush=True)
                         if retry >= 8:
-                            return
+                            raise RuntimeError("Quota unavailable after repeated retries")
                         time.sleep(
                             max(int(r.headers.get("Retry-After", "0")), min(300, 15 * 2**retry))
                         )
@@ -80,7 +81,7 @@ def fetch():
                     tmp.replace(dest)
                     print(k, d.date(), "verified", flush=True)
                     retry = 0
-                    time.sleep(delay)
+                    time.sleep(max(0, delay - (time.monotonic() - started)))
                     break
                 except requests.RequestException:
                     retry += 1

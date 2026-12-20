@@ -23,3 +23,39 @@ def test_knmi_filename():
     assert filename("Rd1", pd.Timestamp("1999-12-31")).endswith(
         "19991231T080000_20000101T080000_0005.nc"
     )
+
+
+def test_idw_missing_and_coverage():
+    from src.highres_variability.station_surface import interpolate, operator
+
+    w = operator(np.array([[0, 0], [500, 0]]), np.array([[-1, 0], [1, 0]]))
+    x = interpolate(w, np.array([[1.0, 3.0], [np.nan, 2.0]]))
+    np.testing.assert_array_equal(x[:, 0], [2.0, 2.0])
+    assert np.isnan(x[:, 1]).all()
+
+
+def test_paired_grid_scores():
+    from src.highres_variability.added_value import compare
+
+    t = np.arange(1990, 2020)
+    y = np.column_stack([np.arange(30.0), np.arange(30.0)])
+    a = y.copy()
+    b = y + 1
+    a[:11, 1] = np.nan
+    s = compare(y, a, b, t)
+    assert s["av_mae"][0] == 1
+    assert np.isnan(s["av_mean"][1])
+    assert s["years"][1] == 19
+    assert s["obs_resid"][0] < 1e-6
+    np.testing.assert_allclose(s["era_r"][0], 1)
+
+
+def test_area_and_temporal_blocks():
+    from src.highres_variability.scale import aggregate, interval
+    from scipy.sparse import csr_matrix
+
+    w = csr_matrix([[1, 2], [0, 0]])
+    a = aggregate(w, np.array([[1.0, 4.0], [1.0, np.nan]]))
+    np.testing.assert_allclose(a[:, 0], [3.0, 1.0])
+    assert np.isnan(a[:, 1]).all()
+    np.testing.assert_allclose(interval(np.ones((30, 3)), np.arange(3)), 1)
