@@ -62,6 +62,8 @@ do
 done
 ```
 
+The [Swiss forecast benchmark](../results/session-7/forecast.csv) completed in about 28 minutes for 2007. Across 364 days at 500–999 m, forecast interval Tmin and Tmax averaged 1.28 and 0.57 °C lower than extrema of hourly analyses. Daily station MAE increased from 3.40 to 4.13 °C for Tmin and from 3.89 to 4.45 °C for Tmax. The direction held in all three elevation bands. These pooled station-day comparisons change both the underlying series and the sampling method. Do not apply a constant correction across years.
+
 The optional Swiss forecast check uses cdsapi 0.7.7 and eccodes 2.50.1. Run the swiss_forecast module after the main workflow to retrieve calendar 2007 and check 364 complete midnight-to-midnight days. The final day needs the following midnight. This benchmark alone cannot replace the three-decade series.
 
 ## Next sessions

@@ -1,0 +1,7 @@
+year,band,variable,days,forecast_minus_snapshot,snapshot_mae,forecast_mae
+2007,high,tasmin,364,-1.47048,3.76391,4.30002
+2007,low,tasmin,364,-1.17086,2.30225,2.96094
+2007,middle,tasmin,364,-1.27978,3.40018,4.12574
+2007,high,tasmax,364,-0.70979,4.54624,4.64296
+2007,low,tasmax,364,-0.56853,2.81947,3.56989
+2007,middle,tasmax,364,-0.57049,3.88964,4.45418
