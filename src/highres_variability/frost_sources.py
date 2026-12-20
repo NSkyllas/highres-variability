@@ -1,0 +1,64 @@
+"""Compare frost timing and counts on the same station-years across three sources."""
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+from .attribution import files, sample, windows
+from .frost import last_frost
+from .process import land, stations
+from .validate import paired
+
+
+def station_years(year, mask):
+    paths = files(year, "MN2T")
+    if not all(p.is_file() for p in paths):
+        return
+    dates = pd.date_range(f"{year}-01-01", f"{year}-12-31")
+    sites = stations(year)
+    obs, chelsa = next((a, b) for v, a, b in paired(year) if v == "tasmin")
+    for start, grid in windows(year, "tasmin", paths):
+        for method in ("nearest", "linear"):
+            era = sample(grid, sites, method)
+            sources = {"knmi": obs, "era": era, "chelsa": chelsa}
+            valid = mask[sites.r, sites.c]
+            values = {}
+            for k, x in sources.items():
+                values[k], ok = last_frost(x, dates)
+                valid &= ok
+                values[k+"_count"] = (x[dates.month <= 6] < 0).sum(axis=0)
+            for i in np.flatnonzero(valid):
+                yield dict(station=sites.station.iloc[i], year=year, method=method,
+                           start_utc=start, **{k: val[i] for k, val in values.items()})
+
+
+def summary(table, minimum=20):
+    records = []
+    for (start, method, site), group in table.groupby(["start_utc", "method", "station"]):
+        g = group.dropna(subset=["knmi", "era", "chelsa"])
+        if len(g) < minimum:
+            continue
+        row = dict(start_utc=start, method=method, station=site,
+                   complete=len(group), paired_dates=len(g), knmi_sd=g.knmi.std())
+        for source in ("era", "chelsa"):
+            diff = g[source] - g.knmi
+            row.update({source+"_bias": diff.mean(), source+"_sd": g[source].std(),
+                        source+"_rmse": np.sqrt((diff**2).mean()),
+                        source+"_date_r": g[source].corr(g.knmi),
+                        source+"_count_r": g[source+"_count"].corr(g.knmi_count),
+                        source+"_missed": (group[source].isna() & group.knmi.notna()).sum()})
+        records.append(row)
+    return pd.DataFrame(records)
+
+
+if __name__ == "__main__":
+    folder = Path("results/era5/minimum")
+    folder.mkdir(exist_ok=True, parents=True)
+    mask = land()
+    table = pd.DataFrame(r for y in range(1990, 2020) for r in station_years(y, mask))
+    table.to_csv(folder/"frost_years.csv", index=False)
+    results = summary(table)
+    if results.empty:
+        raise SystemExit("Fewer than 20 matched years")
+    results.to_csv(folder/"frost_stations.csv", index=False, float_format="%.5f")
+    print(results.groupby(["method", "start_utc"]).median().T.round(3))

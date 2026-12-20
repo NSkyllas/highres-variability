@@ -113,3 +113,15 @@ The [2017–2019 results](era5-results.md) motivated a third annual comparison
 using forecast intervals ending at 00–23 UTC. This uses seven hours from
 the preceding day. The offset is exploratory. The 00 and 06 UTC definitions
 remain available alongside it.
+
+## Last frost in the first half of the year
+
+Run `python -m src.highres_variability.frost_sources` after at least 20
+complete years of forecast minima have been cached. Use the same
+January–June definition as the [KNMI comparison](results.md#does-getting-the-count-right-imply-getting-the-date-right).
+Calculate dates as days from 1 March. For each ERA5 time window and
+spatial matching method, retain years with a frost in all three series
+for correlations of dates and counts. Count years with observed but
+unrepresented frost separately. The table contains one row per station,
+window and method with at least 20 paired dates. Differences in sample
+composition can influence comparisons between methods.

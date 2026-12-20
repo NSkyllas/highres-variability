@@ -18,3 +18,15 @@ def test_last_frost():
         assert np.isnan(days[1]) and not complete[1]
         assert days[2] == (-2 if year == 2000 else -1)
         assert np.isnan(days[3]) and complete[3]
+
+
+def test_common_years():
+    from src.highres_variability.frost_sources import summary
+    x = pd.DataFrame({"start_utc": 0, "station": 260, "method": "linear",
+                      "knmi": [2, 4, 6, 8], "era": [1, 3, 5, np.nan], "chelsa": [2, 4, 6, 20],
+                      "knmi_count": [1, 3, 2, 1], "era_count": [3, 2, 1, 0],
+                      "chelsa_count": [1, 3, 2, 2]})
+    row = summary(x, minimum=3).iloc[0]
+    assert row.era_missed == 1 and row.paired_dates == 3
+    assert row.chelsa_bias == 0 and row.era_bias == -1
+    assert summary(x, minimum=4).empty

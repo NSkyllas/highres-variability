@@ -1,7 +1,6 @@
 """Small Dutch OPeNDAP windows from NCAR GDEX d633000, the CHELSA NCAR path."""
 import argparse
 import calendar
-from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 import time
 
@@ -91,7 +90,12 @@ def fetch(job):
             if attempt == 4:
                 print(job, str(exc)[:240], flush=True)
                 return -1
-            time.sleep(15*(attempt+1))
+            delay = 15*(attempt+1)
+            if isinstance(exc, requests.HTTPError) and exc.response.status_code == 429:
+                retry = exc.response.headers.get("Retry-After", "")
+                delay = max(60*(attempt+1), int(retry) if retry.isdigit() else 0)
+                print(job, "rate limited, waiting", delay, "seconds", flush=True)
+            time.sleep(delay)
 
 
 def jobs(years):
@@ -112,14 +116,15 @@ if __name__ == "__main__":
              if year-1 not in args.years or year == 2017
              for field in ("MN2T", "MX2T", "MTPR")]
     pending = list(dict.fromkeys(edges + pending))
-    with ThreadPoolExecutor(1) as pool:
-        for i, n in enumerate(pool.map(fetch, pending), 1):
-            errors += int(n < 0)
-            size += max(n, 0)
-            if i % 7 == 0:
-                print(i, "errors", errors, "bytes", size, "seconds",
-                      round(time.monotonic()-start), flush=True)
-            if errors >= 8:
-                pool.shutdown(wait=False, cancel_futures=True)
-                break
+    for i, job in enumerate(pending, 1):
+        n = fetch(job)
+        if n != 0:
+            time.sleep(1)
+        errors += int(n < 0)
+        size += max(n, 0)
+        if i % 7 == 0:
+            print(i, "errors", errors, "bytes", size, "seconds",
+                  round(time.monotonic()-start), flush=True)
+        if errors >= 8:
+            break
     raise SystemExit(int(errors > 0))
