@@ -87,3 +87,12 @@ year or spring. The [illustrated report](../reports/session-1.pdf) uses the
 verified periods above. Rebuild it with
 `python -m src.highres_variability.session_one` using the committed figures.
 [Faster ERA5 access](roadmap.md#session-2) is the next priority.
+
+## 20 December 2026 · Session 2 close
+
+Published the [four-page report](../reports/session-2.pdf) and [full station comparison](session-2.md).
+Earth Data Hub supplied all forecast extrema and Copernicus supplied hourly
+temperature and precipitation totals throughout the baseline. The project’s
+NCAR user service was disabled after verification. Its cache remains available.
+The original CHELSA layers are retained with a warning about the flagged
+temperature dates. No flagged day has been silently corrected.

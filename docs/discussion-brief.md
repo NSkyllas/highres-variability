@@ -1,5 +1,7 @@
 # High-resolution climate variability for ecology
 
+This brief predates the completed 30-year comparison. **Temperature quality warning.** The [Session 2 audit](session-2.md) identified suspect CHELSA grids in 2007 and minimum–maximum inversions in 1991 and 2002. The original maps remain unchanged. Check the flagged dates before using cold extremes.
+
 *Research discussion brief · Nomikos Skyllas · 20 December 2026 · Netherlands pilot*
 
 ## The question I want to discuss

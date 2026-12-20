@@ -1,8 +1,13 @@
 # highres-variability
 
+[**Session 2 illustrated report (PDF)**](reports/session-2.pdf) · [Matched station results and methods](docs/session-2.md)
+
+**Temperature quality warning.** The [Session 2 audit](docs/session-2.md) identified suspect CHELSA grids in 2007 and minimum–maximum inversions in 1991 and 2002. The original maps remain unchanged. Check the flagged dates before using cold extremes.
+
 [Session 2 · ERA5 temperature extremes and validation, 1990–2019](docs/earthhub.md)
 
-[**Session 1 illustrated report (PDF)**](reports/session-1.pdf) · [Session 2 priorities](docs/roadmap.md#session-2)
+[**Session 1 illustrated report (PDF)**](reports/session-1.pdf) · [Roadmap](docs/roadmap.md)
+
 **How much does climate vary from year to year at sites with similar long-term averages?**
 
 Two sites can receive the same annual rainfall, yet one may experience a predictable summer dry spell while the other alternates between wet summers and prolonged drought. For an ecologist studying seedling survival, the duration and timing of those dry spells may matter more than the annual total.

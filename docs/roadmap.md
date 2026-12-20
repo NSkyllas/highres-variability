@@ -81,3 +81,14 @@ in a separate folder so the Session 1 evidence remains reproducible.
 ## Session 2 outcome
 
 [Earth Data Hub](earthhub.md) supplied the complete temperature extremes. Keep the NCAR cache for precision checks. Investigate the 2007 day boundary and compare precipitation sources before combining any rainfall series.
+
+## Session 2 complete · next study
+
+The [matched station analysis and temperature audit](session-2.md) and
+[illustrated report](../reports/session-2.pdf) close the Netherlands ERA5
+comparison. The 2007 processing cause is unresolved. Preserve the source
+grids and test sensitivity to suspect dates in follow-up work.
+
+Session 3 should assess which Dutch station pairs share an ERA5 cell and
+have sufficient common years to test observed local contrasts. Determine
+whether the network can support a spatial claim before expanding coverage.

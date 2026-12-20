@@ -1,5 +1,7 @@
 # Netherlands climate exposure, 1990–2019
 
+**Temperature quality warning.** The [Session 2 audit](session-2.md) identified suspect CHELSA grids in 2007 and minimum–maximum inversions in 1991 and 2002. The original maps remain unchanged. Check the flagged dates before using cold extremes.
+
 **Annual mean temperature closely followed station observations, but CHELSA
 counted about 12 fewer frost days per year at the median station.** Annual
 precipitation was generally higher while the heaviest day was less intense.
