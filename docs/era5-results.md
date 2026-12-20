@@ -94,3 +94,45 @@ over time. Both the stations and years differ.
 python -m src.highres_variability.frost_sources --complete-panel 1990 2003
 python -m src.highres_variability.frost_figure
 ```
+
+## Twenty matched springs
+
+The January–June temperature record is complete for 1990–2006 and 2017–2019.
+These are **20 nonconsecutive years**. Twelve stations had valid frost dates
+in all three sources in all 20 years for both spatial methods and every
+day boundary. This comparison uses the original minimum of 20 paired dates.
+A gap in autumn data does not affect a January–June date.
+
+![Frost counts and dates at 12 sites](../results/era5/minimum/frost.png)
+
+With bilinear interpolation and the midnight boundary, ERA5 and CHELSA
+identified **the same final frost date in 229 of 240 station-years**.
+They matched KNMI exactly in 68 and 70 station-years, respectively.
+The [annual dates](../results/era5/minimum/frost_years.csv) are expressed as
+days relative to 1 March. Exact-date agreement is sensitive to the definition
+of a day. The comparison below also measures the magnitude of the error.
+
+| Median across the 12 stations | ERA5 | CHELSA |
+| --- | ---: | ---: |
+| Correlation of January–June frost counts with KNMI | 0.96 | 0.96 |
+| Correlation of final frost dates with KNMI | 0.23 | 0.23 |
+| Final frost date bias | −13.8 days | −13.7 days |
+| Final frost date RMSE | 21.5 days | 21.4 days |
+| Interannual SD of final frost date | 11.8 days | 11.8 days |
+
+The median KNMI SD was 13.5 days. The two gridded products can reproduce
+a similar amount of variation while placing early and late frosts in
+different years from the station record. At De Bilt the correlation with
+KNMI increased from 0.68 to 0.82 after downscaling. At Schiphol it stayed
+at 0.14. A single national score obscures this contrast.
+
+Changing the ERA5 day or using the nearest grid point left the median
+correlation for the date between 0.22 and 0.25. See the [station breakdown](../results/era5/minimum/frost_stations.csv).
+The difference between the 14- and 20-year panels cannot be interpreted as
+a trend. They have different stations and years. No inference is made
+about conditions in the missing decade.
+
+```bash
+python -m src.highres_variability.frost_sources --years {1990..2006} {2017..2019}
+python -m src.highres_variability.frost_figure
+```

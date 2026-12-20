@@ -12,13 +12,16 @@ from .validate import paired
 
 
 def station_years(year, mask):
-    paths = files(year, "MN2T")
+    paths = files(year, "MN2T")[:12]  # Only January through June can determine this date.
     if not all(p.is_file() for p in paths):
         return
-    dates = pd.date_range(f"{year}-01-01", f"{year}-12-31")
+    dates = pd.date_range(f"{year}-01-01", f"{year}-06-30")
     sites = stations(year)
     obs, chelsa = next((a, b) for v, a, b in paired(year) if v == "tasmin")
+    obs, chelsa = obs[:len(dates)], chelsa[:len(dates)]
     for start, grid in windows(year, "tasmin", paths):
+        if len(grid) != len(dates):
+            raise ValueError(f"Incomplete January–June coverage in {year}")
         for method in ("nearest", "linear"):
             era = sample(grid, sites, method)
             sources = {"knmi": obs, "era": era, "chelsa": chelsa}
@@ -55,8 +58,9 @@ def summary(table, minimum=20):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--complete-panel", type=int, nargs=2, metavar=("START", "END"))
+    parser.add_argument("--years", type=int, nargs="+")
     args = parser.parse_args()
-    years = range(1990, 2020)
+    years = sorted(set(args.years or range(1990, 2020)))
     minimum = 20
     folder = Path("results/era5/minimum")
     if args.complete_panel:
