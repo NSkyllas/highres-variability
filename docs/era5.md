@@ -168,3 +168,5 @@ the following calendar day as needed. Check units, grid orientation,
 missing hours and numerical differences before daily aggregation. Record
 the source for each file. Switching archives is a delivery check and does
 not add an independent climate product to the uncertainty analysis.
+
+See the [Session 2 Copernicus benchmark](copernicus.md) for the complete hourly request and measured timings.
