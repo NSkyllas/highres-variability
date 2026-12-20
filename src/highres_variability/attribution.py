@@ -65,10 +65,12 @@ def windows(year, v, paths):
             yield start, aggregate(shifted, v)
 
 
-def records(year, mask):
+def records(year, mask, minimum_only=False):
     sites = stations(year)
     inside = mask[sites.r, sites.c]
     for v, obs, chelsa in paired(year):
+        if minimum_only and v != "tasmin":
+            continue
         paths = files(year, CODES[v])
         if not all(p.is_file() for p in paths):
             continue
@@ -86,9 +88,9 @@ def records(year, mask):
                         yield dict(**base, metric=k, **differences(*(a[k][i:i+1] for a in series)))
 
 
-def report(years, folder):
+def report(years, folder, minimum_only=False):
     mask = land()
-    table = pd.DataFrame(r for y in years for r in records(y, mask))
+    table = pd.DataFrame(r for y in years for r in records(y, mask, minimum_only))
     if table.empty:
         raise ValueError("No complete ERA5 station-years")
     np.testing.assert_allclose(table.era_bias+table.increment, table.chelsa_bias, atol=1e-10)
@@ -116,5 +118,6 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--years", type=int, nargs="+", default=range(1990, 2020))
     p.add_argument("--output", type=Path, default=Path("results/era5"))
+    p.add_argument("--minimum-only", action="store_true")
     args = p.parse_args()
-    report(args.years, args.output)
+    report(args.years, args.output, args.minimum_only)

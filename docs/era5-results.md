@@ -42,3 +42,26 @@ To reproduce the three-year comparison after the baseline and ERA5 retrieval, ru
 python -m src.highres_variability.attribution --years 2017 2018 2019
 python -m src.highres_variability.timing --years 2017 2018 2019
 ```
+
+## Does the timing result persist in earlier years?
+
+We selected the −1 offset using 2017–2019 and then tested it in 1990–1995.
+It gave the smallest ERA5–CHELSA minimum temperature difference in **each
+of the six earlier years** for both nearest and bilinear sampling.
+[Year-by-year diagnostics](../results/era5/holdout/timing_by_year.csv)
+show mean absolute differences averaged across years of 0.065 °C at −1,
+0.139 °C at midnight and 0.911 °C at 06 UTC with bilinear interpolation.
+This supports a consistent time alignment across periods. It does not
+identify the production code or imply that a station’s day should be shifted.
+
+At −1, the [earlier comparison](../results/era5/holdout/comparison.csv)
+includes 146 complete station-years across 29 stations. ERA5 averaged
+12.26 fewer frost days per year than KNMI and CHELSA averaged 11.89 fewer.
+At midnight the ERA5 shortfall was 11.68 days. The sign of the small
+difference between products changes with the window. The much larger
+shortfall relative to station observations persists.
+
+To reproduce these tables, run both commands above with
+`--minimum-only --years {1990..1995} --output results/era5/holdout`
+in place of the development years. The large station-year file can be
+regenerated locally.

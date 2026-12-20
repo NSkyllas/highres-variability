@@ -31,11 +31,11 @@ def load_year(year, v):
     return np.concatenate(data)
 
 
-def scan(year, mask):
+def scan(year, mask, minimum_only=False):
     sites = stations(year)
     inside = mask[sites.r, sites.c]
     for v, obs, c in paired(year):
-        if v == "tas":
+        if v == "tas" or (minimum_only and v != "tasmin"):
             continue
         x = load_year(year, v)
         if x is None:
@@ -53,9 +53,9 @@ def scan(year, mask):
                                median_mae=np.median(mae), mean_mae=mae.mean())
 
 
-def report(years, folder):
+def report(years, folder, minimum_only=False):
     mask = land()
-    rows = pd.DataFrame(r for y in years for r in scan(y, mask))
+    rows = pd.DataFrame(r for y in years for r in scan(y, mask, minimum_only))
     folder.mkdir(exist_ok=True, parents=True)
     rows.to_csv(folder/"timing_by_year.csv", index=False, float_format="%.6f")
     averages = rows.groupby(["variable", "method", "target", "start_utc"]).agg(
@@ -68,5 +68,6 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--years", type=int, nargs="+", default=range(1990, 2020))
     p.add_argument("--output", type=Path, default=Path("results/era5"))
+    p.add_argument("--minimum-only", action="store_true")
     args = p.parse_args()
-    report(args.years, args.output)
+    report(args.years, args.output, args.minimum_only)
