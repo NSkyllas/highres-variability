@@ -58,6 +58,7 @@ def summary(table, minimum=20):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--complete-panel", type=int, nargs=2, metavar=("START", "END"))
+    parser.add_argument("--output", type=Path)
     parser.add_argument("--years", type=int, nargs="+")
     args = parser.parse_args()
     years = sorted(set(args.years or range(1990, 2020)))
@@ -70,6 +71,7 @@ if __name__ == "__main__":
         years = range(start, end+1)
         minimum = len(years)
         folder = Path(f"results/era5/panel-{start}-{end}")
+    folder = args.output or folder
     folder.mkdir(exist_ok=True, parents=True)
     mask = land()
     table = pd.DataFrame(r for y in years for r in station_years(y, mask))

@@ -77,3 +77,7 @@ grid coordinates, validity times and numerical values. Preserve source
 metadata. After confirming equivalence, fill 2007–2016 for minima and
 1990–2016 for the other fields, audit coverage, and rerun the comparisons
 in a separate folder so the Session 1 evidence remains reproducible.
+
+## Session 2 outcome
+
+[Earth Data Hub](earthhub.md) supplied the complete temperature extremes. Keep the NCAR cache for precision checks. Investigate the 2007 day boundary and compare precipitation sources before combining any rainfall series.

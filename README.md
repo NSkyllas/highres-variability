@@ -1,5 +1,7 @@
 # highres-variability
 
+[Session 2 · ERA5 temperature extremes and validation, 1990–2019](docs/earthhub.md)
+
 [**Session 1 illustrated report (PDF)**](reports/session-1.pdf) · [Session 2 priorities](docs/roadmap.md#session-2)
 **How much does climate vary from year to year at sites with similar long-term averages?**
 

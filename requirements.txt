@@ -27,3 +27,4 @@ shapely==2.2.0
 tifffile==2026.12.12
 tzdata==2026.6
 urllib3==2.8.1
+numcodecs==0.17.1

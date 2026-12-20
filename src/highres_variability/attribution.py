@@ -1,5 +1,6 @@
 """Triple-matched ERA5, CHELSA and KNMI comparisons on complete station-years."""
 import argparse
+import os
 from pathlib import Path
 
 import numpy as np
@@ -23,11 +24,12 @@ def aggregate(hourly, v):
 
 
 def files(year, field):
+    folder = Path(os.environ.get("HIGHRES_ERA5_WINDOWS", ROOT/"era5"))
     paths = []
     for job in jobs([year]):
         if job[3] == field:
             start, _, _ = request_info(*job)
-            paths.append(ROOT/f"era5/{year}/{start}_{field}.npz")
+            paths.append(folder/f"{year}/{start}_{field}.npz")
     return paths
 
 

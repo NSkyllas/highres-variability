@@ -1,5 +1,7 @@
 # Resuming the ERA5 extremes download
 
+The [Earth Data Hub comparison](earthhub.md) now covers all 30 years. The NCAR service is disabled and retained as a fallback.
+
 The user service `highres-era5-extremes.service` retrieves only the NCAR
 MN2T and MX2T fields. The separate GeeseWind service is unrelated.
 A completed cache has 721 files per field, including the second half
