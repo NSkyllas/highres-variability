@@ -127,3 +127,13 @@ reports one- and five-year blocks. Resampling the raw annual series treats
 years as exchangeable in blocks and joins the end of the record to the
 beginning. Long-term trends limit that assumption. Use these ranges as
 sensitivity diagnostics rather than calibrated prediction intervals.
+
+## Does getting the count right imply getting the date right?
+
+**Across the same 30 stations and matched years, the median temporal correlation was 0.95 for January–June frost counts and 0.23 for the date of the final frost in that period.** The median station bias in date was −16.4 days and the median RMSE was 24.3 days. A single missed cold night can move the estimated final date by weeks while barely changing a count.
+
+At De Bilt the final frost was 8.8 days early on average. At De Kooy it was 46.0 days early in years with a frost in both records. At Maastricht it was 2.4 days late. These contrasts concern air temperature at the station and in its grid cell. They cannot establish damage to plants or a safe date for breeding.
+
+The [station table](../results/1990-2019/last_frost.csv) uses the last daily minimum strictly below 0 °C from January through June. Dates are offsets from 1 March of the same year, keeping spring calendar dates comparable across leap years. Require complete January–June observations in at least 20 years. Among 863 qualifying station-years at 31 stations, 11 had an observed frost and none in CHELSA. Keep them in the missed-year count. Restrict date and paired count correlations to years with frost in both sources and stations with at least 20 such years. The reported median correlations describe interannual agreement within a station.
+
+This is a historical weather diagnostic. The last frost date is known only in hindsight. Evaluating a cue available to an organism in real time requires a different experiment.

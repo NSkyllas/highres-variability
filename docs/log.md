@@ -64,3 +64,10 @@ For 2017 alone, midnight-based bilinear ERA5 and CHELSA both averaged 14.27
 fewer frost days than KNMI. With the 06 UTC definition ERA5 averaged 11.97
 fewer. Mean signed differences can mask offsetting site differences. Extend
 across years and compare both sampling methods before interpreting.
+
+## 20 December 2026 · Counts and dates
+
+Following the thesis discussion of phenology, compared the number of frost
+days with the date of the final frost using the same January–June windows.
+Date agreement was substantially weaker. The station table keeps missing
+frost events distinct from missing observations.
