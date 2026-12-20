@@ -170,3 +170,5 @@ the source for each file. Switching archives is a delivery check and does
 not add an independent climate product to the uncertainty analysis.
 
 See the [Session 2 Copernicus benchmark](copernicus.md) for the complete hourly request and measured timings.
+
+The [user service](era5-service.md) resumes NCAR minimum and maximum temperature retrieval across logouts and reboots.

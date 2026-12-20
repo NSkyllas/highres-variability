@@ -1,0 +1,16 @@
+[Unit]
+Description=Highres variability ERA5 forecast minima and maxima
+
+[Service]
+Type=exec
+WorkingDirectory=%h/.local/share/highres-era5
+Environment=HIGHRES_DATA=%h/data/highres
+ExecStart=%h/data/highres/.venv/bin/python -u -m src.highres_variability.extremes
+Restart=on-failure
+RestartSec=120
+UMask=0077
+NoNewPrivileges=yes
+Nice=10
+
+[Install]
+WantedBy=default.target
