@@ -65,3 +65,32 @@ To reproduce these tables, run both commands above with
 `--minimum-only --years {1990..1995} --output results/era5/holdout`
 in place of the development years. The large station-year file can be
 regenerated locally.
+
+## Does the timing problem already appear in ERA5?
+
+The first 14 consecutive complete years available during the overnight run
+were 1990–2003. We used that interval for a separate, balanced comparison.
+Fourteen stations had a recorded frost in every January–June period in
+all three sources across both sampling methods and all three day windows.
+
+![Frost occurrence and dates in the balanced station panel](../results/era5/panel-1990-2003/frost.png)
+
+With bilinear ERA5 sampling and a midnight boundary, both products had
+a median within-station correlation of 0.97 with KNMI for the January–June
+frost count. For the last frost date, the median dropped to 0.48 for ERA5
+and 0.50 for CHELSA. Median signed errors were −10.8 and −10.5 days,
+respectively. The two products often missed the date in the same direction.
+The measurement problem is therefore already visible at the ERA5 scale.
+
+The [station table](../results/era5/panel-1990-2003/frost_stations.csv)
+is deliberately restricted. Requiring all 14 dates excludes stations
+where frost was absent in one record and favours locations with regular
+frost. This is a sensitivity check on identical years, separate from the
+20-year minimum for the main station analysis. Avoid interpreting the
+difference between these correlations and the 30-year estimate as change
+over time. Both the stations and years differ.
+
+```bash
+python -m src.highres_variability.frost_sources --complete-panel 1990 2003
+python -m src.highres_variability.frost_figure
+```

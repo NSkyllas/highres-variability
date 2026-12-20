@@ -1,4 +1,5 @@
 """Compare frost timing and counts on the same station-years across three sources."""
+import argparse
 from pathlib import Path
 
 import numpy as np
@@ -52,13 +53,25 @@ def summary(table, minimum=20):
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--complete-panel", type=int, nargs=2, metavar=("START", "END"))
+    args = parser.parse_args()
+    years = range(1990, 2020)
+    minimum = 20
     folder = Path("results/era5/minimum")
+    if args.complete_panel:
+        start, end = args.complete_panel
+        if not 1990 <= start < end <= 2019:
+            parser.error("Choose at least two consecutive years in the baseline")
+        years = range(start, end+1)
+        minimum = len(years)
+        folder = Path(f"results/era5/panel-{start}-{end}")
     folder.mkdir(exist_ok=True, parents=True)
     mask = land()
-    table = pd.DataFrame(r for y in range(1990, 2020) for r in station_years(y, mask))
+    table = pd.DataFrame(r for y in years for r in station_years(y, mask))
     table.to_csv(folder/"frost_years.csv", index=False)
-    results = summary(table)
+    results = summary(table, minimum)
     if results.empty:
-        raise SystemExit("Fewer than 20 matched years")
+        raise SystemExit(f"No station with {minimum} matched years")
     results.to_csv(folder/"frost_stations.csv", index=False, float_format="%.5f")
     print(results.groupby(["method", "start_utc"]).median().T.round(3))
