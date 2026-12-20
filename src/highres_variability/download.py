@@ -42,7 +42,7 @@ def read_range(source, start, end, etag=None):
         return data, response.headers["ETag"]
 
 
-def extract(source):
+def extract(source, row=ROW, col=COL, height=HEIGHT, width=WIDTH):
     head, etag = read_range(source, 0, 65535)
     with tifffile.TiffFile(io.BytesIO(head)) as tif:
         p = tif.pages[0]
@@ -55,7 +55,7 @@ def extract(source):
                                 rtol=0, atol=1e-7)
                 and np.allclose(geo["ModelPixelScale"][:2], 1/120, rtol=1e-8)):
             raise ValueError("Unexpected grid or encoding")
-        first = (ROW // 512) * 85 + COL // 512
+        first = (row // 512) * 85 + col // 512
         start = p.dataoffsets[first]
         end = p.dataoffsets[first+1] + p.databytecounts[first+1]
         if not 0 < end - start < 2_000_000:
@@ -65,8 +65,8 @@ def extract(source):
         for i in (first, first+1):
             offset = p.dataoffsets[i] - start
             tiles.append(p.decode(block[offset:offset+p.databytecounts[i]], i)[0].squeeze())
-        r, c = ROW % 512, COL % 512
-        a = np.hstack(tiles)[r:r+HEIGHT, c:c+WIDTH]
+        r, c = row % 512, col % 512
+        a = np.hstack(tiles)[r:r+height, c:c+width]
         return a, etag, len(head) + len(block)
 
 
