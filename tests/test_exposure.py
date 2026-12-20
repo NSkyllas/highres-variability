@@ -59,3 +59,11 @@ def test_area_and_temporal_blocks():
     np.testing.assert_allclose(a[:, 0], [3.0, 1.0])
     assert np.isnan(a[:, 1]).all()
     np.testing.assert_allclose(interval(np.ones((30, 3)), np.arange(3)), 1)
+
+
+def test_schedule_complete_and_unique():
+    from src.highres_variability.knmi_grids import schedule
+
+    rows = list(schedule())
+    assert len(set(rows)) == len(rows) == 43828
+    assert len({d for _, d in rows[:80]}) == 20

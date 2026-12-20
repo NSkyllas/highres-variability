@@ -1,0 +1,21 @@
+[Unit]
+Description=Download and verify the Dutch 1990–2019 KNMI grids and generate Session 4 results
+ConditionPathExists=!%h/data/highres/session4/official.complete
+StartLimitIntervalSec=3600
+StartLimitBurst=5
+
+[Service]
+Type=exec
+WorkingDirectory=%h/GIT/highres-variability/.worktrees/pilot
+LoadCredentialEncrypted=knmi:%h/data/highres/knmi-grid/knmi.cred
+Environment=OPENBLAS_NUM_THREADS=1
+Environment=MPLBACKEND=Agg
+UMask=0077
+ExecStart=%h/data/highres/.venv/bin/python -m src.highres_variability.finish_four
+StandardOutput=append:%h/data/highres/s4-registered.log
+StandardError=inherit
+Restart=on-failure
+RestartSec=5min
+
+[Install]
+WantedBy=default.target

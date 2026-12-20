@@ -110,3 +110,7 @@ modelling. Check station histories before interpreting local trends.
 ## 2026-12-20 · Session 3 extension
 
 Completed the [daily grid comparison](session-3-extension.md), checked 120 daily arrays and raster alignment, and inspected a KNMI Tg1 sample. All 35 tests passed.
+
+## 2026-12-20 · Session 4 interim results
+
+[Station, scale and seasonal analysis](session-4.md) completed. The official four-product sample covers 20 dates. Full baseline retrieval continues via the registered KNMI service.

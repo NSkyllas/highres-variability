@@ -52,3 +52,7 @@ The primary manual gauge analysis assigns 08 UTC totals to the start
 date and matches the ERA5 window. Keep published CHELSA labels. Show
 both a zero contrast and bilinear ERA5 for same-cell comparisons. Do
 not infer a minimum reliable distance from six pairs within 5 km.
+
+## Session 4 · Separate observed and interpolated evidence
+
+Use direct station comparisons as primary evidence. Keep exploratory IDW and official KNMI outputs separate. Hold station-years fixed in spatial scale curves. See [methods](session-4.md).

@@ -104,7 +104,7 @@ def run(reference, variables):
                         reference=reference, quantity=key, km=k, omit2007=omit, cells=good.sum()
                     )
                     for label, x in result.items():
-                        row[label] = np.nanmedian(x)
+                        row[label] = np.nanmedian(x) if np.isfinite(x).any() else np.nan
                     row["pct_better"] = 100 * np.mean(result["av_mae"][good] > 0)
                     for name in ("obs", "chelsa", "era"):
                         row[name + "_spatial_sd"] = np.nanstd(result[name + "_mean"], ddof=1)

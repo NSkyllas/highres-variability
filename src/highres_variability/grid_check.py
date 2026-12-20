@@ -66,6 +66,7 @@ def geography(mask, p, stations):
 
 
 def pilot():
+    OUT.mkdir(parents=True, exist_ok=True)
     mask, p = geometry()
     d = pd.Timestamp("2015-07-01")
     path = ARCHIVE / "Tg1.nc"
