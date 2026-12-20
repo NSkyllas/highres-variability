@@ -96,3 +96,13 @@ temperature and precipitation totals throughout the baseline. The project’s
 NCAR user service was disabled after verification. Its cache remains available.
 The original CHELSA layers are retained with a warning about the flagged
 temperature dates. No flagged day has been silently corrected.
+
+## 20 December 2026 · Session 3 close
+
+The [network inventory](session-3.md) established support before scoring.
+Manual KNMI precipitation observations provided 375 pairs within 81
+ERA5 cells. Temperature pairs covered different cells only. The
+[report](../reports/session-3.pdf) shows results by measure and distance.
+All ten tables reproduced byte-for-byte from cached data. The
+[12-site selection](../results/session-3/pilot.csv) precedes distribution
+modelling. Check station histories before interpreting local trends.

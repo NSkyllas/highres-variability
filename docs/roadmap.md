@@ -4,7 +4,7 @@
 
 The [distribution framework](distribution-framework.md) defines three complementary views of the same daily record. The [research practice](research-practice.md) and [thesis notes](thesis-notes.md) explain how we choose ecological questions, variables and statistics.
 
-**Current position · Sessions 1 and 2 complete.** Next, assess whether the Dutch station network supports a test of local spatial contrasts. The sessions below specify research deliverables. Later analyses depend on what the earlier tests establish.
+**Current position · Sessions 1–3 complete.** Next, test seasonal weather distributions at the selected Dutch sites. The sessions below specify research deliverables. Later analyses depend on what the earlier tests establish.
 
 ## Phase A · Establish reliability
 
@@ -18,7 +18,7 @@ The [initial ERA5 comparison](era5-results.md) expanded to all four fields for 1
 
 Preserve the original maps, flags and sensitivity results together. The cause of the 2007 anomalies and exact CHELSA production history remain unresolved. Differences from ERA5 include corrections, sampling and timing as well as downscaling.
 
-### 3. Spatial validation and effective resolution · Next
+### 3. Spatial validation and effective resolution · Complete
 
 **Can CHELSA recover observed differences between nearby sites that share an ERA5 cell?**
 
@@ -28,13 +28,15 @@ Preserve the original maps, flags and sensitivity results together. The cause of
 4. Start with mean temperature, frost counts, last frost, annual precipitation and dry spells. Test contrast magnitude, sign, year-to-year agreement and the effect of flagged dates. Resample common years together and account for reused stations and cells.
 5. Report which spatial separations and metrics the observations support. Carry that evidence into the three distribution studies. A small pixel size alone cannot establish local accuracy.
 
+The [spatial validation](session-3.md) and [illustrated report](../reports/session-3.pdf) cover 375 rain-gauge pairs in 81 shared ERA5 cells. Annual precipitation contrasts improved over bilinear ERA5, while dry-spell contrasts were less accurate than a zero-difference estimate. No eligible temperature pair shared a cell. Use the [12-site panel](../results/session-3/pilot.csv) for the next study.
+
 **Possible paper 1.** Does downscaling improve estimates of climate variability, extremes and event timing?
 
 ## Phase B · Develop three climate distributions
 
 Use a common [station pilot and validation design](distribution-framework.md#first-experiment) before national production. The annual and event work already has a baseline. Each session extends it with a distinct statistical question.
 
-### 4. Weather climatology · Planned
+### 4. Weather climatology · Next
 
 Estimate [seasonal daily distributions](distribution-framework.md#type-i-weather-climatology) of temperature and precipitation. Compare 15-, 31- and 61-day windows, separate precipitation occurrence from intensity, and evaluate daily anomalies, dependence and held-out threshold probabilities. Deliver seasonal curves with sample counts, uncertainty and station diagnostics.
 

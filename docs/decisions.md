@@ -42,3 +42,13 @@ upper cap. Neither convention represents a universal biological season.
 Compare annual maximum consecutive dry days at thresholds of 0.5, 1
 and 2 mm/day. File suffixes 5, 10 and 20 denote tenths of a millimetre.
 Recompute the middle threshold and check exact equality with the core layers.
+
+## Spatial comparison, 20 December 2026
+
+Use the [paired comparison protocol](session-3.md) with at least 20
+shared years, equal weights across occupied ERA5 cells for manual gauge
+pairs, and equal weights per pair for the separate automatic network.
+The primary manual gauge analysis assigns 08 UTC totals to the start
+date and matches the ERA5 window. Keep published CHELSA labels. Show
+both a zero contrast and bilinear ERA5 for same-cell comparisons. Do
+not infer a minimum reliable distance from six pairs within 5 km.

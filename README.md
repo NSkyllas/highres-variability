@@ -1,5 +1,7 @@
 # highres-variability
 
+[**Session 3 illustrated report (PDF)**](reports/session-3.pdf) · [Spatial validation and station network](docs/session-3.md)
+
 [**Session 2 illustrated report (PDF)**](reports/session-2.pdf) · [Matched station results and methods](docs/session-2.md)
 
 **Temperature quality warning.** The [Session 2 audit](docs/session-2.md) identified suspect CHELSA grids in 2007 and minimum–maximum inversions in 1991 and 2002. The original maps remain unchanged. Check the flagged dates before using cold extremes.
