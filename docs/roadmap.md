@@ -1,8 +1,84 @@
-# Research and implementation roadmap
+# Research roadmap
 
-The [first eight maps](../README.md#the-first-eight-maps) will test whether Dutch sites with similar mean climates differ in year-to-year exposure to frost and dry spells. A second question is how well CHELSA reproduces the differences observed at weather stations.
+**How reliably can high-resolution climate data represent the conditions, exposures and opportunities that constrain ecological processes?**
 
-## Study design
+The [distribution framework](distribution-framework.md) defines three complementary views of the same daily record. The [research practice](research-practice.md) and [thesis notes](thesis-notes.md) explain how we choose ecological questions, variables and statistics.
+
+**Current position · Sessions 1 and 2 complete.** Next, assess whether the Dutch station network supports a test of local spatial contrasts. The sessions below specify research deliverables. Later analyses depend on what the earlier tests establish.
+
+## Phase A · Establish reliability
+
+### 1. Netherlands baseline · Complete
+
+The [January benchmark](log.md), [development atlas](../results/2017-2019/atlas.png) and synthetic tests led to a 1990–2019 baseline of 43,828 daily variable grids across 66,509 Dutch land cells. Peak memory was not logged in the initial benchmark. The [51 maps](variables.md) describe annual and seasonal exposure. [Matched means, resampling and last frost](results.md) introduce questions about variability and event timing. See the [Session 1 report](../reports/session-1.pdf).
+
+### 2. ERA5 attribution and quality control · Complete
+
+The [initial ERA5 comparison](era5-results.md) expanded to all four fields for 1990–2019 using [Copernicus](copernicus.md) and [Earth Data Hub](earthhub.md). The [matched analysis and audit](session-2.md) compare nine annual quantities against KNMI and examine precision, day boundaries and suspect temperature grids. See the [Session 2 report](../reports/session-2.pdf).
+
+Preserve the original maps, flags and sensitivity results together. The cause of the 2007 anomalies and exact CHELSA production history remain unresolved. Differences from ERA5 include corrections, sampling and timing as well as downscaling.
+
+### 3. Spatial validation and effective resolution · Next
+
+**Can CHELSA recover observed differences between nearby sites that share an ERA5 cell?**
+
+1. Inventory land stations, histories, coordinates and common complete years by metric. Define ERA5 cell membership explicitly and report pair distances, coastal setting, unique stations and independent coarse cells.
+2. Publish a feasibility table and map before estimating skill. If too few independent pairs qualify, identify a denser network or second region and state which spatial claims the Dutch network cannot support.
+3. For each eligible pair and common year, compare the observed difference with each product’s difference. A shared nearest ERA5 point implies a zero contrast. Bilinear sampling can introduce a gradient, so show both baselines.
+4. Start with mean temperature, frost counts, last frost, annual precipitation and dry spells. Test contrast magnitude, sign, year-to-year agreement and the effect of flagged dates. Resample common years together and account for reused stations and cells.
+5. Report which spatial separations and metrics the observations support. Carry that evidence into the three distribution studies. A small pixel size alone cannot establish local accuracy.
+
+**Possible paper 1.** Does downscaling improve estimates of climate variability, extremes and event timing?
+
+## Phase B · Develop three climate distributions
+
+Use a common [station pilot and validation design](distribution-framework.md#first-experiment) before national production. The annual and event work already has a baseline. Each session extends it with a distinct statistical question.
+
+### 4. Weather climatology · Planned
+
+Estimate [seasonal daily distributions](distribution-framework.md#type-i-weather-climatology) of temperature and precipitation. Compare 15-, 31- and 61-day windows, separate precipitation occurrence from intensity, and evaluate daily anomalies, dependence and held-out threshold probabilities. Deliver seasonal curves with sample counts, uncertainty and station diagnostics.
+
+### 5. Exposure climatology · Planned
+
+Preserve [annual and seasonal values](distribution-framework.md#type-ii-exposure-climatology) in a multidimensional dataset. Publish empirical distributions, physical-unit summaries, raw and detrended variability, paired uncertainty and comparisons of locations with similar means. Reconcile results with the original maps and explain exclusions.
+
+### 6. Event climatology · Planned
+
+Build an [event catalogue](distribution-framework.md#type-iii-event-climatology) for frost and precipitation. Test occurrence, timing, duration, intensity, frequency, waiting time, persistence and sequence. Deliver both event records and seasonal summaries. Assess distributional and chronological agreement separately.
+
+**Possible paper 2.** A validated distribution-based climate product for ecology, subject to the uncertainty and transferability checks below.
+
+## Phase C · Test uncertainty and transferability
+
+### 7. Product sensitivity · Planned
+
+Follow the [dataset shortlist](comparison-datasets.md) and [downscaling review](downscaled-products.md). Compare KNMI grids, EMO-1, E-OBS and CERRA where daily coverage permits. Use gauge-adjusted radar for rainfall over its shorter overlap. Restrict WorldClim historical monthly weather and TerraClimate to quantities recoverable at monthly resolution.
+
+Test whether product choice changes site rankings, exposure classifications or ecological conclusions. Compare common spatial support and native grids. Report sampling, observational, product, methodological and spatial uncertainty separately. Shared inputs limit independence.
+
+### 8. Geographical expansion · Planned
+
+Choose a second region with contrasting terrain, station support and a defensible ecological question. Consider northern Europe or the Arctic to connect with the thesis. Repeat the spatial and distribution checks, measure transfer costs, memory and storage, and document where methods fail before considering wider European coverage.
+
+## Phase D · Apply the framework to an ecological process
+
+### 9. Joint exposure and opportunity windows · Planned
+
+Co-design one application with an ecologist. Compare [climatic opportunity windows](distribution-framework.md#climatic-opportunity-windows) with total suitable days and season length. Test fixed and moving seasons, timing flexibility, interruptions and the probability of completing a required interval. Validate the biological transition independently. Keep evidence of exposure distinct from demographic consequences.
+
+**Possible paper 3.** How climate variability and interruptions alter ecological opportunities. All publication ideas require a literature review and a sufficiently informative validation design.
+
+## Release and longer-term work
+
+For each release include definitions, annual values or event records where permitted, quality flags, coverage, provenance, uncertainty, station diagnostics, versioned code and reproducible exports. Check licences and attribution before distributing derived data. Keep raw climate arrays outside Git. Retain GeoTIFFs for mapped summaries and evaluate NetCDF or Zarr for multidimensional series.
+
+- **Climate change projections.** Compare historical, detrended, evolving and projected distributions. Report shifts in physical units and relative to historical local SD.
+- **Weather generator.** Test synthetic sequences against all three observed distributions, cross-variable dependence and persistence on held-out records.
+- **Ecological climate explorer.** After validation, let users select sites, periods and thresholds, inspect reliability and download results with uncertainty and flags.
+
+## Dutch pilot reference
+
+### Study design
 
 Start with the European Netherlands to preserve a 30-year sample while keeping downloads and local processing manageable. Extract a bounding box on the native grid, then mask to Dutch land and document the coastline and island treatment.
 
@@ -15,23 +91,9 @@ Use the [CHELSA daily v2.1 catalogue](https://www.chelsa-climate.org/datasets/ch
 | `tasmax` | Maximum near-surface air temperature | °C |
 | `pr` | GPCC bias-corrected precipitation, including snow water equivalent | mm/day |
 
-Use air temperature at approximately 2 m. Keep uncorrected `prec` out of the series. The initial archive inventory found daily filenames for all four variables in 1990–2019 and no files under the 2020 `pr` prefix. Recheck availability and raster contents before analysis.
+Use air temperature at approximately 2 m. Keep uncorrected `prec` out of the series. The initial archive inventory found daily filenames for all four variables in 1990–2019 and no files under the 2020 `pr` prefix. Recheck coverage before extending the baseline.
 
-## Milestones
-
-- [x] **1. Benchmark one month.** [January benchmark](log.md) and full-raster crop comparison. Peak memory was not logged during the original run.
-- [x] **2. Build the 2017–2019 pilot.** [Development atlas](../results/2017-2019/atlas.png) and resumable extraction.
-- [x] **3. Implement and test the eight metrics.** Synthetic tests cover thresholds, missing days, year boundaries, trends and leap years.
-- [x] **4. Process 1990–2019.** All 43,828 variable-days and 66,509 land cells contributed to the [published summaries](../results/1990-2019/summary.csv).
-- [x] **5. Validate against KNMI.** [Station results](results.md) include temporal and spatial agreement, coastal groupings and an hourly timing check.
-- [x] **5a. Investigate forcing bias.** [Matched ERA5 and CHELSA observations](era5-results.md) cover 20 years for minimum temperature and three years for other fields. Exact production provenance remains open.
-- [x] **5b. Check robustness.** [Matched means and year-block sensitivity](results.md#similar-means-different-exposure).
-- [ ] **5c. Compare products.** Follow the [dataset shortlist and uncertainty protocol](comparison-datasets.md). This is a proposed study.
-- [ ] **6. Add ecological indicators.** Prioritize extensions using validation results and a review of existing climate products. Document each new definition and test it before release.
-- [ ] **7. Evaluate European coverage.** Benchmark a second region with contrasting terrain and climate. Reassess transfer costs, storage and validation coverage before a continental run.
-- [ ] **8. Prepare a release.** Publish reproducible methods, variable definitions, quality flags, validation results and versioned outputs after checking source licences and attribution requirements.
-
-## Calculation rules
+### Calculation rules
 
 Calculate each annual statistic at each pixel before summarizing across years. Use the sample standard deviation across valid years. Express the precipitation coefficient of variation as 100 times the standard deviation divided by the mean annual total. Flag a zero denominator as undefined. Avoid a Celsius temperature coefficient of variation because its value depends on the temperature scale’s arbitrary zero.
 
@@ -41,13 +103,13 @@ Start with complete years for each metric and retain the valid-year count. Befor
 
 Report raw variability alongside a detrended sensitivity analysis. Fit a linear trend against calendar year at each pixel and calculate residual standard deviation with two fitted parameters. Keep the trend estimate so users can distinguish long-term change from year-to-year fluctuations.
 
-## Validation design
+### Validation design
 
-Match [KNMI daily observations](https://www.knmi.nl/kennis-en-datacentrum/achtergrond/data-ophalen-vanuit-een-script) to their containing grid cells over common valid dates. Check station moves, observation windows, trace precipitation and quality flags. CHELSA temperature extrema use a 06:00 UTC day boundary. Document any mismatch that cannot be reconciled.
+Match [KNMI daily observations](https://www.knmi.nl/kennis-en-datacentrum/achtergrond/data-ophalen-vanuit-een-script) to their containing grid cells over common valid dates. Check station moves, observation windows, trace precipitation and quality flags. Test the documented 06 UTC boundary against alternatives using the [observed alignment and quality flags](session-2.md). Document any mismatch that cannot be reconciled.
 
 Compare daily distributions and tails, annual means and totals, interannual spread, frost frequency, heavy rainfall and dry-spell duration. Report bias and absolute errors in physical units, agreement in annual anomalies and uncertainty across years. Examine coastal and inland stations separately. Discuss point-to-grid differences and possible overlap between station observations and source data.
 
-## Candidate extensions
+### Candidate extensions
 
 | Family | Measures to evaluate |
 | --- | --- |
@@ -58,37 +120,3 @@ Compare daily distributions and tails, annual means and totals, interannual spre
 | Ecological timing and compound events | Growing degree days, growing season length, first and last frost, frost-free period, false springs and simultaneous heat and drought |
 
 Use established ETCCDI definitions where applicable. Specify percentile reference periods, calendar windows, leap-day treatment and spell boundaries before implementation. For daily temperature anomalies, subtract a smoothed day-of-year climatology to separate weather fluctuations from the seasonal cycle.
-
-## Proposed implementation
-
-Build a Python package under `src/highres_variability/` with separate acquisition, preprocessing, metrics, validation and export modules. Keep region and period choices in configuration files. Use notebooks for exploration and figures, with reusable computations in the package.
-
-Evaluate Rasterio/GDAL for windowed reads, Xarray and Dask for chunked processing, Zarr for intermediate storage, and GeoPandas for boundaries. Check Xclim definitions against the planned indices and use NumPy or SciPy for custom calculations. Test with pytest.
-
-Keep climate arrays outside Git. Export individual GeoTIFFs and a multidimensional dataset with units, reference period, grid, input versions, coverage, thresholds and processing provenance.
-
-## Session 2
-
-First find a faster way to retrieve ERA5. The NCAR OPeNDAP endpoint
-repeatedly returned HTTP 429. Keep bulk retrieval paused until a route
-has been evaluated. Benchmark [Copernicus hourly fields](era5.md#why-ncar-and-when-to-use-copernicus)
-against a cached interval spanning a day boundary. Compare transfer time,
-grid coordinates, validity times and numerical values. Preserve source
-metadata. After confirming equivalence, fill 2007–2016 for minima and
-1990–2016 for the other fields, audit coverage, and rerun the comparisons
-in a separate folder so the Session 1 evidence remains reproducible.
-
-## Session 2 outcome
-
-[Earth Data Hub](earthhub.md) supplied the complete temperature extremes. Keep the NCAR cache for precision checks. Investigate the 2007 day boundary and compare precipitation sources before combining any rainfall series.
-
-## Session 2 complete · next study
-
-The [matched station analysis and temperature audit](session-2.md) and
-[illustrated report](../reports/session-2.pdf) close the Netherlands ERA5
-comparison. The 2007 processing cause is unresolved. Preserve the source
-grids and test sensitivity to suspect dates in follow-up work.
-
-Session 3 should assess which Dutch station pairs share an ERA5 cell and
-have sufficient common years to test observed local contrasts. Determine
-whether the network can support a spatial claim before expanding coverage.

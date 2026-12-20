@@ -84,9 +84,9 @@ Changing the dry threshold from 0.5 to 1 to 2 mm changed the median typical annu
 
 For 666 sampled cells we resampled annual records 2,000 times with common circular year blocks across sites. With three-year blocks, the median width of the central 95% resampled range was 4.44 days for dry-spell SD and 9.04 days for frost-day SD. These ranges show sensitivity to the sampled years. To determine whether two locations can be distinguished, estimate their paired difference in each resample. Pointwise ranges cannot answer that question. Trends and the circular treatment of years also limit interpretation.
 
-## Current status and next research decisions
+## Session 1 context and next research decisions
 
-The 30-year CHELSA baseline, station validation and maps are complete. Session 2 has secured hourly air temperature and an alternative total-precipitation series for the missing years through Copernicus cloud access. The alternative precipitation field changed the 1 mm classification in 2 of 7,980 January 2017 cell-days compared with integrated forecast rates. Keep the sources distinct. Additional forecast minima and maxima are downloading. The extended analysis remains pending. The 20-year results above are the published comparison.
+The [completed Session 2 analysis](session-2.md) now compares all four fields over 1990–2019. The 20-year results above remain the original comparison. The [nine-session roadmap](roadmap.md) and [distribution framework](distribution-framework.md) describe the next studies.
 
 The next validation should ask whether downscaling improves local contrasts within the same coarse ERA5 cell. Compare nearby station pairs with common years, report the observed difference and the difference estimated by each product, and quantify uncertainty using paired years. Check how many genuinely informative pairs the Dutch network supports before drawing conclusions about fine spatial detail. If support is weak, consider a denser network or a second region with contrasting terrain.
 
