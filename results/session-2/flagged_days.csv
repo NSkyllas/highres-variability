@@ -1,0 +1,9 @@
+date,variable,stations,knmi_median,chelsa_median,median_bias,max_below_min,mean_outside,gdal_matches,source
+2007-03-09,tasmin,35,3.6000,-25.0500,-28.1500,0,66509,True,https://zhc-c.s3.cloud.switch.ch/chelsadailytasmin/chelsa/global/daily/tasmin/2007/CHELSA_tasmin_09_03_2007_V.2.1.tif
+2007-01-06,tasmax,35,10.5000,-13.8500,-24.3500,66509,66509,True,https://zhc-c.s3.cloud.switch.ch/chelsadailytasmax/chelsa/global/daily/tasmax/2007/CHELSA_tasmax_06_01_2007_V.2.1.tif
+2007-01-10,tasmax,35,13.1000,-7.4500,-20.4500,66509,66509,True,https://zhc-c.s3.cloud.switch.ch/chelsadailytasmax/chelsa/global/daily/tasmax/2007/CHELSA_tasmax_10_01_2007_V.2.1.tif
+2007-02-20,tasmax,35,10.8000,-19.3500,-29.9500,66509,66509,True,https://zhc-c.s3.cloud.switch.ch/chelsadailytasmax/chelsa/global/daily/tasmax/2007/CHELSA_tasmax_20_02_2007_V.2.1.tif
+2007-03-03,tasmax,35,8.5000,-24.9500,-33.4500,66509,66509,True,https://zhc-c.s3.cloud.switch.ch/chelsadailytasmax/chelsa/global/daily/tasmax/2007/CHELSA_tasmax_03_03_2007_V.2.1.tif
+2007-03-09,tasmax,35,9.1000,-18.0500,-27.1500,0,66509,True,https://zhc-c.s3.cloud.switch.ch/chelsadailytasmax/chelsa/global/daily/tasmax/2007/CHELSA_tasmax_09_03_2007_V.2.1.tif
+2007-03-10,tasmax,35,11.5000,-13.2500,-24.8500,66509,66509,True,https://zhc-c.s3.cloud.switch.ch/chelsadailytasmax/chelsa/global/daily/tasmax/2007/CHELSA_tasmax_10_03_2007_V.2.1.tif
+2007-03-18,tasmax,35,9.9000,-8.4500,-18.4500,66509,66509,True,https://zhc-c.s3.cloud.switch.ch/chelsadailytasmax/chelsa/global/daily/tasmax/2007/CHELSA_tasmax_18_03_2007_V.2.1.tif

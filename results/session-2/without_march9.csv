@@ -1,0 +1,2 @@
+metric,stations,station_years,knmi_sd,knmi_mean,era5_sd,era5_bias,era5_rmse,era5_pearson,era5_sd_ratio,era5_mae,chelsa_sd,chelsa_bias,chelsa_rmse,chelsa_pearson,chelsa_sd_ratio,chelsa_mae
+cold,31,858,3.65038338,-9.95862069,3.04940519,2.17470490,2.91510806,0.88323655,0.86708326,2.30193560,3.08687352,2.17414509,2.91508331,0.88195305,0.87266776,2.26333903
