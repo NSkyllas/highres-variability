@@ -1,5 +1,7 @@
 """Resumable KNMI Open Data downloads. Never log temporary URLs or credentials."""
 
+import json
+from functools import lru_cache
 import os
 import re
 import time
@@ -8,6 +10,7 @@ import numpy as np
 import pandas as pd
 import requests
 from .download import ROOT
+from .memory import wait_for_ram
 
 ARCHIVE = ROOT / "knmi-grid"
 PRODUCTS = {"Tg1": 5, "Tn1": 2, "Tx1": 2, "Rd1": 5}
@@ -15,10 +18,63 @@ BASE = "https://api.dataplatform.knmi.nl/open-data/v1/datasets"
 DOC = "https://developer.dataplatform.knmi.nl/open-data-api"
 
 
-def filename(product, date):
+def preferred(product, date):
     stamp = "080000" if product == "Rd1" else "000000"
     end = date + pd.Timedelta(days=1)
     return f"INTER_OPER_R___{product.upper()}_____L3__{date:%Y%m%d}T{stamp}_{end:%Y%m%d}T{stamp}_{PRODUCTS[product]:04d}.nc"
+
+
+def revisions(names):
+    result = {}
+    for name in names:
+        if re.fullmatch(
+            r"INTER_OPER_R___[A-Z0-9]+_____L3__\d{8}T\d{6}_\d{8}T\d{6}_\d{4}\.nc", name
+        ):
+            result.setdefault(name[:-7], set()).add(name)
+    return result
+
+
+@lru_cache(maxsize=4)
+def listing(product):
+    path = ARCHIVE / f"{product}-listing.json"
+    return revisions(json.loads(path.read_text())) if path.exists() else {}
+
+
+def filename(product, date):
+    standard = preferred(product, date)
+    choices = listing(product).get(standard[:-7], set())
+    if not choices or standard in choices or (ARCHIVE / product / standard).exists():
+        return standard
+    return max(choices)
+
+
+def refresh(session, key, product, delay):
+    url = f"{BASE}/{product}/versions/{PRODUCTS[product]}/files"
+    cursor = preferred(product, pd.Timestamp("1990-01-01")).rsplit("T", 2)[0]
+    end = preferred(product, pd.Timestamp("2020-01-01"))
+    names = []
+    while cursor < end:
+        response = session.get(
+            url,
+            headers={"Authorization": key},
+            params={"maxKeys": 1000, "startAfterFilename": cursor},
+            timeout=60,
+        )
+        response.raise_for_status()
+        page = response.json()
+        batch = [item["filename"] for item in page["files"]]
+        names.extend(batch)
+        time.sleep(delay)
+        if not page["isTruncated"]:
+            break
+        if not batch or batch[-1] <= cursor:
+            raise ValueError("KNMI pagination stalled")
+        cursor = batch[-1]
+    path = ARCHIVE / f"{product}-listing.json"
+    tmp = path.with_suffix(".part")
+    tmp.write_text(json.dumps(names))
+    tmp.replace(path)
+    listing.cache_clear()
 
 
 def schedule():
@@ -51,10 +107,14 @@ def fetch():
     with requests.Session() as s:
         retry = 0
         for k, d in schedule():
+            if not (ARCHIVE / f"{k}-listing.json").exists():
+                ARCHIVE.mkdir(exist_ok=True, parents=True)
+                refresh(s, key, k, delay)
             fn = filename(k, d)
             dest = ARCHIVE / k / fn
             if dest.exists():
                 continue
+            wait_for_ram(1024)
             dest.parent.mkdir(exist_ok=True, parents=True)
             url = f"{BASE}/{k}/versions/{PRODUCTS[k]}/files/{fn}/url"
             while True:
@@ -70,6 +130,14 @@ def fetch():
                             max(int(r.headers.get("Retry-After", "0")), min(300, 15 * 2**retry))
                         )
                         continue
+                    if r.status_code == 404:
+                        refresh(s, key, k, delay)
+                        new = filename(k, d)
+                        if new != fn:
+                            fn = new
+                            dest = ARCHIVE / k / fn
+                            url = f"{BASE}/{k}/versions/{PRODUCTS[k]}/files/{fn}/url"
+                            continue
                     if r.status_code in (401, 403, 404):
                         raise RuntimeError(f"{fn} HTTP {r.status_code}")
                     r.raise_for_status()

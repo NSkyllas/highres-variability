@@ -67,3 +67,34 @@ def test_schedule_complete_and_unique():
     rows = list(schedule())
     assert len(set(rows)) == len(rows) == 43828
     assert len({d for _, d in rows[:80]}) == 20
+
+
+def test_revision_selection(monkeypatch, tmp_path):
+    from src.highres_variability import knmi_grids as k
+
+    d = pd.Timestamp("2018-01-15")
+    expected = k.preferred("Tg1", d)
+    revision = expected.replace("_0005.nc", "_0006.nc")
+    choices = k.revisions([revision, k.preferred("Tn1", d), "../" + expected])
+    monkeypatch.setattr(k, "ARCHIVE", tmp_path)
+    monkeypatch.setattr(k, "listing", lambda product: choices)
+    assert k.filename("Tg1", d) == revision
+    assert k.filename("Tg1", d + pd.Timedelta(days=1)) != revision
+    choices[expected[:-7]].add(expected)
+    assert k.filename("Tg1", d) == expected
+
+
+def test_memory_wait(monkeypatch, tmp_path):
+    from src.highres_variability import memory
+
+    path = tmp_path / "meminfo"
+    path.write_text("MemAvailable: 524288 kB\n")
+    waits = []
+
+    def recover(seconds):
+        waits.append(seconds)
+        path.write_text("MemAvailable: 1048576 kB\n")
+
+    monkeypatch.setattr(memory.time, "sleep", recover)
+    memory.wait_for_ram(1024, path)
+    assert waits == [30]

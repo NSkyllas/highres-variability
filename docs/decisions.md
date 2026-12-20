@@ -60,3 +60,7 @@ Use direct station comparisons as primary evidence. Keep exploratory IDW and off
 ## Session 5 · Timing and observation support
 
 Use retrospective thermal cues and calendar shifts as weather diagnostics. Keep fixed and moving starts separate. Require [Dutch-equivalent station support](network-screen.md) before selecting any additional region, including a separate gauge assessment for precipitation.
+
+## Memory on the research laptop
+
+The December 2026 system-wide out-of-memory event killed a separate Python workload after the KNMI service had stopped. For future high-memory work on this 7 GiB machine, check available RAM and active jobs first, run heavy stages serially, use bounded batches and apply a per-job memory limit. Preserve checkpoints when deferring work. Avoid increasing limits automatically after memory failures.

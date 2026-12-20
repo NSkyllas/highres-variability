@@ -6,6 +6,12 @@ StartLimitBurst=5
 
 [Service]
 Type=exec
+MemoryAccounting=yes
+MemoryHigh=1G
+MemoryMax=1536M
+MemorySwapMax=128M
+OOMPolicy=stop
+Nice=10
 WorkingDirectory=%h/GIT/highres-variability/.worktrees/pilot
 LoadCredentialEncrypted=knmi:%h/data/highres/knmi-grid/knmi.cred
 Environment=OPENBLAS_NUM_THREADS=1

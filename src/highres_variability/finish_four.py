@@ -1,6 +1,7 @@
 """Generate official outputs only after the entire archive is available."""
 
 import os
+from .memory import wait_for_ram
 from pathlib import Path
 from .knmi_grids import fetch, ARCHIVE, schedule, filename
 from .exposure import DATA, VARIABLES, OUT
@@ -16,6 +17,7 @@ def main():
     del os.environ["KNMI_API_KEY"]
     if not all((ARCHIVE / k / filename(k, d)).exists() for k, d in schedule()):
         raise RuntimeError("Missing daily files")
+    wait_for_ram(2048)
     pilot()
     official()
     run("knmi", VARIABLES)

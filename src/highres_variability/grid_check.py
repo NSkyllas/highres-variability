@@ -1,5 +1,6 @@
 """KNMI surface checks. Never promote a partial daily sample to an annual statistic."""
 
+from .memory import wait_for_ram
 import numpy as np
 import pandas as pd
 import rasterio
@@ -129,6 +130,7 @@ def official():
             if not all(f.exists() for f in files):
                 prev = None
                 continue
+            wait_for_ram(2048)
             x = np.empty((len(dates), mask.sum()), "f4")
             for i, (d, f) in enumerate(zip(dates, files, strict=True)):
                 check(f, d)

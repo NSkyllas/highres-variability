@@ -54,3 +54,9 @@ The [download module](../src/highres_variability/knmi_grids.py) accepts KNMI_API
 ## Extension to mountainous regions
 
 Use a foothill-to-Alpine transect as the next design candidate. Select regions by station coverage before inspecting product skill. Require matched records spanning valley floors, slopes and ridges, including pairs in the same ERA5 cell. Compare sites at similar elevations across contrasting relief, then sites within a watershed at different elevations. Record station elevation and grid elevation separately. Hold out entire watersheds, test winter inversions and seasonal snow influences, and retain the Netherlands as a low-relief comparison. Prioritise frost timing, GDD5 and wettest five-day precipitation before adding metrics. No mountain-region results are claimed here.
+
+## Archive recovery and memory limits
+
+On 20 December 2026 the Tg1 request for 15 January 2018 returned HTTP 404. The dataset version and filename revision can differ. The KNMI catalogue contained revision 0006 for that interval. The downloader now caches paginated file listings, prefers the original revision when available and otherwise selects the highest listed revision for the exact product and start/end timestamps. It refreshes the listing on a 404 and preserves the actual filename. A missing interval still blocks completion. All 43,828 intervals matched the catalogue. This check establishes availability only. NetCDF validation follows each download.
+
+The user service starts throttling at 1 GiB, caps memory at 1.5 GiB and limits swap to 128 MiB. Before each new transfer it waits for 1 GiB of available host RAM. Before gridding a year or comparing a metric it waits for 2 GiB. It checks again every 30 seconds. Monitor with `systemctl --user show highres-knmi-archive -p MemoryCurrent -p MemoryPeak -p NRestarts`. These limits apply to this service only.

@@ -1,6 +1,7 @@
 """Paired grid comparisons. Separate official KNMI and exploratory IDW outputs."""
 
 import sys
+from .memory import wait_for_ram
 import numpy as np
 import pandas as pd
 from scipy.stats import spearmanr
@@ -77,6 +78,7 @@ def run(reference, variables):
         with np.load(DATA / f"{reference}-{v}-2019.npz") as f:
             keys = f.files
         for key in keys:
+            wait_for_ram(2048)
             o, c, e = [stack(s, v, key) for s in (reference, "chelsa", "era")]
             years = np.array(list(YEARS))[-len(o) :]
             assert len(years) == (29 if key.startswith("djf") else 30)
