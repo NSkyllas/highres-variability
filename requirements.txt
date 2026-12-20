@@ -28,3 +28,4 @@ tifffile==2026.12.12
 tzdata==2026.6
 urllib3==2.8.1
 numcodecs==0.17.1
+netCDF4==1.7.6
