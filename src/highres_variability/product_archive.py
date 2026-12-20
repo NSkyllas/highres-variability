@@ -1,12 +1,12 @@
 """Cache annual extractions of the E-OBS ensemble mean for both station networks."""
 
+import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-import time
-import numpy as np
+
 import pandas as pd
 import requests
-import netCDF4 as nc
+
 from .download import ROOT
 from .memory import wait_for_ram
 

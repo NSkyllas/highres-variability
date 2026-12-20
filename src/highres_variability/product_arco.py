@@ -1,13 +1,16 @@
 """Read only Copernicus chunks intersecting the preselected stations."""
 
-from pathlib import Path
 import time
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+import numcodecs
 import numpy as np
 import pandas as pd
-import requests, numcodecs
-from .product_archive import SITES, CACHE, DATES
+import requests
+
 from .memory import wait_for_ram
+from .product_archive import CACHE, DATES, SITES
 
 ROOT = "https://arco.datastores.ecmwf.int/cadl-arco-geo-"
 STORES = {

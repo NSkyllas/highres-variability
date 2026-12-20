@@ -58,10 +58,10 @@ def panel(s, grid=False):
             np.save(CACHE / f"combined-{v}.npy", x)
 
 
-def measures(x):
+def measures(x, sources=3):
     t, lo, _hi, p = x
     # Match the anomaly climatology over the three primary series.
-    a = anomalies(t[:, :, :3], DATES, 31)
+    a = anomalies(t[:, :, :sources], DATES, 31)
     prev = {}
     rows = []
     for year in YEARS:
@@ -80,7 +80,7 @@ def measures(x):
                 if year == 1990:
                     continue
                 mask = ((DATES.year == year - 1) & (DATES.month == 12)) | (ix & (DATES.month <= 2))
-            fields = season(a[mask], *[z[mask, :, :3] for z in x])
+            fields = season(a[mask], *[z[mask, :, :sources] for z in x])
             if name in ("mam", "apr_sep"):
                 fields.update(opportunity(lo[mask], t[mask], p[mask]))
             out.update({name + "_" + k: q for k, q in fields.items()})

@@ -17,11 +17,11 @@ def spread(x, groups):
     x = np.where(ok[:, :, None], x, 0.0)
     # Center before second moments to protect small variance around large means.
     x = np.where(ok[:, :, None], x - x.sum(0) / ok.sum(0)[:, None], 0)
-    weights = np.vstack([np.ones(30), year_weights(n=1000)])
+    weights = np.vstack([np.ones(len(x)), year_weights(n=1000, years=len(x))])
     count = weights @ ok
     shape = (len(weights), len(groups[keep]), 3)
-    total = (weights @ x.reshape(30, -1)).reshape(shape)
-    squares = (weights @ (x * x).reshape(30, -1)).reshape(shape)
+    total = (weights @ x.reshape(len(x), -1)).reshape(shape)
+    squares = (weights @ (x * x).reshape(len(x), -1)).reshape(shape)
     count = count[:, :, None]
     variance = (squares - total**2 / np.maximum(count, 1)) / np.maximum(count - 1, 1)
     sd = np.sqrt(np.maximum(0, variance))

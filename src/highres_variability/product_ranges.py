@@ -1,10 +1,13 @@
 """Read selected NetCDF4 chunks with bounded HTTPS range requests."""
 
-import io, time
-import requests
+import io
+import time
+
 import h5py
 import numpy as np
-from .product_archive import CACHE, SITES, DATES
+import requests
+
+from .product_archive import CACHE, DATES, SITES
 
 CHIRPS = "https://data.chc.ucsb.edu/products/CHIRPS/v2.0/global_daily/netcdf/p05/chirps-v2.0.{}.days_p05.nc"
 W5 = "https://files.isimip.org/ISIMIP3a/InputData/climate/atmosphere/obsclim/global/daily/historical/CHELSA-W5E5/chelsa-w5e5_obsclim_{}_30arcsec_global_daily_{}.nc"
@@ -73,6 +76,7 @@ class Remote(io.RawIOBase):
 
 def extract(job):
     import pandas as pd
+
     from .memory import wait_for_ram
 
     k, period = job

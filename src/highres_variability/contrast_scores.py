@@ -6,10 +6,12 @@ import pandas as pd
 from .network import OUT, YEARS
 
 
-def year_weights(seed=301, n=2000):
-    starts = np.random.default_rng(seed).integers(0, 30, (n, 10))
-    draws = ((starts[:, :, None] + np.arange(3)) % 30).reshape(n, 30)
-    return np.stack([(draws == j).sum(axis=1) for j in range(30)], axis=1)
+def year_weights(seed=301, n=2000, years=30):
+    if years % 3:
+        raise ValueError("Complete three-year blocks required")
+    starts = np.random.default_rng(seed).integers(0, years, (n, years // 3))
+    draws = ((starts[:, :, None] + np.arange(3)) % years).reshape(n, years)
+    return np.stack([(draws == j).sum(axis=1) for j in range(years)], axis=1)
 
 
 def weights(index, gauge):

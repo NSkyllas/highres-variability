@@ -36,7 +36,7 @@ def request_info(year, month, day, field):
     return start, days, url
 
 
-def decode(content, field, start, days):
+def decode(content, field, start, days, LAT=LAT, LON=LON):
     """Read DAP2 XDR arrays, checking dimensions, UTC dates and spatial axes."""
     header, data = content.split(b"Data:\n", 1)
     if f"Float32 {field}[".encode() not in header:

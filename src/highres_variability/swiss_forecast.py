@@ -29,14 +29,10 @@ def fetch(year):
     tmp.replace(dest)
 
 
-def compare(year=2007):
+def hourly(year):
     import eccodes as ec
     import numpy as np
     import pandas as pd
-
-    from .swiss_archive import DATES, sites
-    from .swiss_panel import era, stencil
-    from .swiss_terrain import OUT
 
     times = pd.date_range(f"{year}-01-01", f"{year}-12-31 23:00", freq="h")
     lookup = {int(t.strftime("%Y%m%d%H")): i for i, t in enumerate(times)}
@@ -62,6 +58,20 @@ def compare(year=2007):
                 data[code][i] = ec.codes_get_values(msg).reshape(12, 23)[::-1] - 273.15
             finally:
                 ec.codes_release(msg)
+    if not all(np.isfinite(a).all() for a in data.values()):
+        raise ValueError(f"Incomplete forecast {year}")
+    return data
+
+
+def compare(year=2007):
+    import numpy as np
+    import pandas as pd
+
+    from .swiss_archive import DATES, sites
+    from .swiss_panel import era, stencil
+    from .swiss_terrain import OUT
+
+    data = hourly(year)
     r, c = stencil(sites())
     s = pd.read_csv(OUT / "sites.csv").query("country=='CHE'")
     rows = []
