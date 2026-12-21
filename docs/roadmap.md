@@ -2,7 +2,7 @@
 
 **How much do climate averages leave out, and how reliably do existing climate products capture the variability, extremes and sequences that matter to ecology?**
 
-**Next · Session 12, exposure distributions.** [Session 11](session-11.md) is complete. Sessions 1–10 established the baseline and validation methods. Session 4 has an outstanding grid comparison. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
+**Next · Session 13, event distributions.** [Session 12](session-12.md) is complete. Sessions 1–10 established the baseline and validation methods. Session 4 has an outstanding grid comparison. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
 
 We calculate, analyse and validate existing climate products. We do not develop or improve downscaling methods. Keep the work species-independent and distinguish climate exposure from biological outcomes. Use the [distribution framework](distribution-framework.md), [research practice](research-practice.md) and [thesis notes](thesis-notes.md) to guide definitions. Start with the Netherlands and Switzerland over 1990–2019.
 
@@ -33,11 +33,15 @@ Estimate daily temperature and precipitation distributions by calendar day. Comp
 
 ### 12. Type II · Exposure distributions
 
-**Next.** Reuse the Session 10 atlas. Preserve one value per year or season, pixel and product in an accessible multidimensional dataset. Add empirical distributions, medians, tails, ranges and exceedance counts to existing means, SD, precipitation CV, trends and detrended SD. Reconcile results with existing maps and validate on common years.
+**Complete.** [Results and methods](session-12.md) · [Illustrated report](../reports/session-12.pdf) · [Map catalogue](../results/session-12/catalogue.csv) · [Common-year validation](../results/session-12/validation.csv)
+
+Native CHELSA grids cover both countries. Other products are represented at station locations. All existing summary bands passed reconciliation.
+
+Reuse the Session 10 atlas. Preserve one value per year or season, pixel and product in an accessible multidimensional dataset. Add empirical distributions, medians, tails, ranges and exceedance counts to existing means, SD, precipitation CV, trends and detrended SD. Reconcile results with existing maps and validate on common years.
 
 ### 13. Type III · Event distributions
 
-**Planned.** Catalogue individual frost, heat, precipitation and dry-spell events. Retain onset, end, duration, severity, waiting time, interruptions, cross-year events and incomplete follow-up. Distinguish no event from missing records. Validate both the distributions and agreement on actual dates. Report seasonal summaries alongside individual event records.
+**Next.** Catalogue individual frost, heat, precipitation and dry-spell events. Retain onset, end, duration, severity, waiting time, interruptions, cross-year events and incomplete follow-up. Distinguish no event from missing records. Validate both the distributions and agreement on actual dates. Report seasonal summaries alongside individual event records.
 
 ### 14. Type IV · Joint distributions and climatic opportunities
 

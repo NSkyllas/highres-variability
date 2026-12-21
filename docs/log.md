@@ -136,3 +136,11 @@ Reviewed the [official plan](roadmap.md) against the [Type I results](session-11
 The work calculates and validates existing products. Only four Swiss and five Dutch sites qualified for the separate reserved-site test. Broader observational contrasts remain for Session 15. The official KNMI grid comparison from Session 4 stays open because continuous coverage reached only 1 April 2001 at the archive check. Recheck coverage during Session 12 closeout. No dependency on that archive prevents the next step.
 
 Next is Session 12, Type II exposure distributions. Retain the original dates and quality flags when converting daily records into annual and seasonal series. Confirm agreement with Session 10 before interpreting distribution tails.
+
+## 2026-12-21 · Session 12 closeout and alignment review
+
+Reviewed the [official plan](roadmap.md) against the [Type II results](session-12.md) and [report](../reports/session-12.pdf). Preserved all 207 indicators for 135,917 native CHELSA cells and six series at 115 station locations. Read back the three NetCDF files, reconciled 1,212 baseline bands per country and verified coverage of 1,899 additional bands per country. The [manifest](../results/session-12/manifest.csv) identifies 79 data files. The local ZIP passed integrity checks and all 80 tests passed.
+
+The project still analyses existing products and keeps exposure separate from biological effects. The common-year comparisons distinguish errors in magnitude from agreement on severe years. Product comparisons are limited to station locations. Session 15 retains the paired spatial validation. Continuous coverage across all four KNMI grids reached 18 May 2001 at the check. The download remains active. Recheck during Session 13 and finish the outstanding Session 4 comparison when coverage permits.
+
+Session 13 remains the next objective. The relatively weak agreement on years with exceptional daily precipitation makes checking individual event dates, duration and severity particularly relevant.

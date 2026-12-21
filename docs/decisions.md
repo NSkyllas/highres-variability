@@ -76,3 +76,7 @@ Limit the project to analysis, calculation and validation. No new or improved do
 ## Session 11 · Calendar support and validation
 
 Retain 31 days as the reference window and compare 15 and 61 days. Keep temporal holdout scores separate from same-day agreement and the fold 0 station check. Use the same variable-specific dates for matched distributions, with wet-day conditioning specific to each source. Preserve raw estimates and counts, flag inadequate support and show year-block uncertainty separately from historical weather percentiles. See [Session 11](session-11.md).
+
+## 2026-12-21 · Type II exposure distributions
+
+Retain Session 10 values and observation windows unchanged. Store annual or seasonal series on the native CHELSA grid and for each comparison product at existing station locations. Compare all six series on common years by indicator, preserving incomplete records separately. Summarise empirical distributions and year rankings separately. Use fractional ties at decile boundaries and show denominator sensitivity. Fixed exceedance levels in the catalogue describe climate exposure without implying biological thresholds. The station-pair exploration uses broader mean tolerances than the mapped pairs and supports no direct claim of spatial validation. See [Session 12](session-12.md).
