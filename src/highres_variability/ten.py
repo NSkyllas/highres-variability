@@ -5,9 +5,8 @@ from functools import lru_cache
 import subprocess
 from pathlib import Path
 import numpy as np
-import pandas as pd
-from .ten_cache import CACHE, OUT, YEARS, grid, wait_for_ram
-from .download import VARIABLES
+from .ten_cache import CACHE as CACHE, OUT as OUT, YEARS, grid as grid, wait_for_ram as wait_for_ram
+from .download import VARIABLES as VARIABLES
 from .product_archive import DATES
 
 WINDOWS = ["annual", "djf", "mam", "jja", "son", "apr_sep"] + [f"m{i:02}" for i in range(1, 13)]

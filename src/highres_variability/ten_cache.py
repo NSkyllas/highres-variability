@@ -1,5 +1,6 @@
 """Pack daily native-grid land pixels into resumable year files."""
 
+from pathlib import Path
 import json
 import sys
 import numpy as np
