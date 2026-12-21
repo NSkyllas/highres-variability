@@ -2,6 +2,8 @@
 
 [**Official 18-session plan and current status**](docs/roadmap.md)
 
+[**Session 11 weather distributions (PDF)**](reports/session-11.pdf) · [Results and data guide](docs/session-11.md) · [Catalogue](results/session-11/catalogue.csv)
+
 [**Session 10 ecological climate atlas (PDF)**](reports/session-10.pdf) · [Results and GIS guide](docs/session-10.md) · [Layer catalogue](results/session-10/catalogue.csv)
 
 [**Session 9 illustrated report (PDF)**](reports/session-9.pdf) · [What does daily downscaling add?](docs/session-9.md)

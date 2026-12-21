@@ -72,3 +72,7 @@ The December 2026 system-wide out-of-memory event killed a separate Python workl
 ## Session 10 · Preserve existing climate products
 
 Limit the project to analysis, calculation and validation. No new or improved downscaling method is an objective. Preserve the source data and report flagged dates and sensitivity separately. Hold the full atlas outside Git. Treat the core set as a starting point for regional screening. The comparison of empirical summaries with climate means is descriptive.
+
+## Session 11 · Calendar support and validation
+
+Retain 31 days as the reference window and compare 15 and 61 days. Keep temporal holdout scores separate from same-day agreement and the fold 0 station check. Use the same variable-specific dates for matched distributions, with wet-day conditioning specific to each source. Preserve raw estimates and counts, flag inadequate support and show year-block uncertainty separately from historical weather percentiles. See [Session 11](session-11.md).

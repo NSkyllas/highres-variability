@@ -2,7 +2,7 @@
 
 **How much do climate averages leave out, and how reliably do existing climate products capture the variability, extremes and sequences that matter to ecology?**
 
-**Next · Session 11, weather distributions.** Sessions 1–10 established the baseline and validation methods. Session 4 has an outstanding grid comparison. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
+**Next · Session 12, exposure distributions.** [Session 11](session-11.md) is complete. Sessions 1–10 established the baseline and validation methods. Session 4 has an outstanding grid comparison. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
 
 We calculate, analyse and validate existing climate products. We do not develop or improve downscaling methods. Keep the work species-independent and distinguish climate exposure from biological outcomes. Use the [distribution framework](distribution-framework.md), [research practice](research-practice.md) and [thesis notes](thesis-notes.md) to guide definitions. Start with the Netherlands and Switzerland over 1990–2019.
 
@@ -27,11 +27,13 @@ Keep dates, locations, product identifiers, sampling units, coverage and quality
 
 ### 11. Type I · Weather distributions
 
-**Next.** Estimate daily temperature and precipitation distributions by calendar day. Compare centred 15-, 31- and 61-day windows. Separate precipitation occurrence from wet-day intensity. Deliver seasonal curves, empirical quantiles, threshold probabilities, sample and year counts, uncertainty and held-out station checks. Document calendar boundaries, leap days and flagged dates.
+**Complete.** [Results and methods](session-11.md) · [Illustrated report](../reports/session-11.pdf) · [Catalogue](../results/session-11/catalogue.csv) · [Held-out checks](../results/session-11/heldout.csv)
+
+Estimate daily temperature and precipitation distributions by calendar day. Compare centred 15-, 31- and 61-day windows. Separate precipitation occurrence from wet-day intensity. Deliver seasonal curves, empirical quantiles, threshold probabilities, sample and year counts, uncertainty and held-out station checks. Document calendar boundaries, leap days and flagged dates.
 
 ### 12. Type II · Exposure distributions
 
-**Planned.** Reuse the Session 10 atlas. Preserve one value per year or season, pixel and product in an accessible multidimensional dataset. Add empirical distributions, medians, tails, ranges and exceedance counts to existing means, SD, precipitation CV, trends and detrended SD. Reconcile results with existing maps and validate on common years.
+**Next.** Reuse the Session 10 atlas. Preserve one value per year or season, pixel and product in an accessible multidimensional dataset. Add empirical distributions, medians, tails, ranges and exceedance counts to existing means, SD, precipitation CV, trends and detrended SD. Reconcile results with existing maps and validate on common years.
 
 ### 13. Type III · Event distributions
 

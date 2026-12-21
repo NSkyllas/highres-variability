@@ -128,3 +128,11 @@ Completed the [daily network audit](session-6.md) and four-page report with 495 
 The [official 18-session plan](roadmap.md) supersedes the earlier session numbering for future work. The [Session 10 atlas](session-10.md) provides mapped exposure summaries and station checks. It does not complete the four distribution studies. The work fits the scope of calculating, analysing and validating existing products.
 
 Session 11 starts with daily weather distributions and should check the status of the outstanding Session 4 KNMI grid comparison. Sessions 12–14 retain the annual-series, event-catalogue and joint-window work. Session 15 tests mapped contrasts against observations before geographical expansion.
+
+## 2026-12-21 · Session 11 closeout and alignment review
+
+Reviewed the [official plan](roadmap.md) against the [Type I results](session-11.md). The four local NetCDF files preserve 365-day curves at three widths with support counts and separate wet-day intensity. Eight GeoTIFFs cover four example dates. The [manifest](../results/session-11/manifest.csv), paired year intervals, held-out tests, flag audit, station contrasts and [illustrated report](../reports/session-11.pdf) cover the planned outputs. All 76 tests passed. Every station export matched its calculation cache and the ZIP passed verification.
+
+The work calculates and validates existing products. Only four Swiss and five Dutch sites qualified for the separate reserved-site test. Broader observational contrasts remain for Session 15. The official KNMI grid comparison from Session 4 stays open because continuous coverage reached only 1 April 2001 at the archive check. Recheck coverage during Session 12 closeout. No dependency on that archive prevents the next step.
+
+Next is Session 12, Type II exposure distributions. Retain the original dates and quality flags when converting daily records into annual and seasonal series. Confirm agreement with Session 10 before interpreting distribution tails.
