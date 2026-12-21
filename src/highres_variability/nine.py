@@ -130,6 +130,10 @@ def score(fields):
                 if not keep[j]:
                     continue
                 q = stats(x[ok[:, j], j], YEARS[ok[:, j]])
+                if metric == "annual_rain":
+                    q["cv_obs"] = 100 * q["sd_obs"] / q["observed"]
+                    q["cv"] = 100 * q["sd"] / q["mean"]
+                    q["cv_error"] = abs(q["cv"] - q["cv_obs"])
                 for k, p in enumerate(names[1:]):
                     r.append(
                         dict(

@@ -122,3 +122,7 @@ Compare daily distributions and tails, annual means and totals, interannual spre
 | Ecological timing and compound events | Growing degree days, growing season length, first and last frost, frost-free period, false springs and simultaneous heat and drought |
 
 Use established ETCCDI definitions where applicable. Specify percentile reference periods, calendar windows, leap-day treatment and spell boundaries before implementation. For daily temperature anomalies, subtract a smoothed day-of-year climatology to separate weather fluctuations from the seasonal cycle.
+
+## After Session 9
+
+[The fixed climatology benchmark](session-9.md) captures much of the observed annual temperature improvement in Switzerland. Retain it as the minimum comparator. Test precipitation occurrence and intensity separately on held-out station blocks and years. Evaluate dry spells, wet-day amounts, extremes and synchrony jointly before selecting a correction. Keep independent station coverage a prerequisite for expanding regions.
