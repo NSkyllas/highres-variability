@@ -282,7 +282,9 @@ def build(label="pilot"):
         note(
             f,
             0.156,
-            "The denominator changes with the product. Read event counts alongside these percentages, particularly above 1,000 m where few windows are called frost-free. This measures climate exposure. No biological response has been fitted.",
+            "The denominator changes with the product. Read event counts alongside these percentages, particularly above 1,000 m where few windows are called frost-free. This measures climate exposure. No biological response has been fitted."
+            if label == "pilot"
+            else "At 500–999 m, using ERA5 forecast extrema instead of hourly readings reduces missed frost windows from 67 to 41 but increases false alarms from 140 to 169. The denominator varies by product. Air frost measures exposure, not biological damage.",
         )
         finish(pdf, f)
         extensions(pdf, label)
