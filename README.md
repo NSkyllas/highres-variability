@@ -1,6 +1,6 @@
 # highres-variability
 
-[**Official 18-session plan and current status**](docs/roadmap.md)
+[**Official 18-session plan and current status**](docs/roadmap.md) · [Analysis architecture](docs/architecture.md)
 
 [**Session 12 exposure distributions (PDF)**](reports/session-12.pdf) · [Results and data guide](docs/session-12.md) · [Map catalogue](results/session-12/catalogue.csv)
 

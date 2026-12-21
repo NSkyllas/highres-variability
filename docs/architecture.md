@@ -1,0 +1,24 @@
+# Architecture
+
+Session 13, 21 December 2026, extending d59918d.
+
+## Analysis flow
+
+The project runs Python modules from the repository root. Downloaders and extraction scripts cache daily data locally. Analysis modules derive native CHELSA grids and station comparisons. Reports use derived tables and local arrays. The [roadmap](roadmap.md) links session-specific methods.
+
+| Responsibility | Code |
+|---|---|
+| Data root and daily downloads | `src/highres_variability/download.py` |
+| Matched station inputs and product order | `src/highres_variability/product_scores.py` |
+| Packed annual arrays and land mask | `src/highres_variability/ten_cache.py` |
+| Annual climate indicators | `src/highres_variability/ten_metrics.cpp` |
+| Yearly series and QA | `src/highres_variability/twelve_export.py` |
+| Event detection and window aggregation | `src/highres_variability/thirteen.cpp` |
+| Python interface and event definitions | `src/highres_variability/thirteen.py` |
+| Indexed events and NetCDF export | `src/highres_variability/thirteen_archive.py` |
+
+## Data and processes
+
+The native scanner reads batches of land cells in mask order. Station rows alternate products within each station. Python passes contiguous daily arrays to a locally compiled C++ library. HDF5 stores a separate event table per family. Two adjacent offsets delimit one series. The same series index addresses the NetCDF window summaries. The archives use one writer per country or station panel. Temporary files are renamed after closing. Keep each heavy process under a memory limit.
+
+The local data directory holds downloaded files, compiler output and large analysis archives. Credentials stay outside the repository. Only aggregate results, source, tests, documentation and reports belong in Git.
