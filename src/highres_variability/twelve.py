@@ -6,7 +6,7 @@ import pandas as pd
 from .ten import (
     CACHE as OLD,
     YEARS,
-    FIELDS,
+    FIELDS as FIELDS,
     BOUNDS,
     VARIABLES,
     DATES,
