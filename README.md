@@ -1,5 +1,7 @@
 # highres-variability
 
+[**Session 8 extension (PDF)**](reports/session-8-extension.pdf) · [What does downscaling add?](docs/session-8-extension.md)
+
 [**Session 8 illustrated report (PDF)**](reports/session-8.pdf) · [Climate product sensitivity and uncertainty](docs/session-8.md)
 
 [**Session 7 illustrated report (PDF)**](reports/session-7.pdf) · [Swiss terrain, variability and ecological exposure](docs/session-7.md)
