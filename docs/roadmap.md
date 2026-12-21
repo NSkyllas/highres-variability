@@ -125,4 +125,8 @@ Use established ETCCDI definitions where applicable. Specify percentile referenc
 
 ## After Session 9
 
-[The fixed climatology benchmark](session-9.md) captures much of the observed annual temperature improvement in Switzerland. Retain it as the minimum comparator. Test precipitation occurrence and intensity separately on held-out station blocks and years. Evaluate dry spells, wet-day amounts, extremes and synchrony jointly before selecting a correction. Keep independent station coverage a prerequisite for expanding regions.
+[The fixed climatology benchmark](session-9.md) captures much of the observed annual temperature improvement in Switzerland. Retain it as the minimum comparator. Test precipitation occurrence and intensity separately on held-out station blocks and years. Evaluate dry spells, wet-day amounts, extremes and synchrony jointly when comparing existing products. Keep independent station coverage a prerequisite for expanding regions.
+
+## Session 10 scope and progress
+
+[The native-grid atlas](session-10.md) covers the Netherlands and Switzerland for 1990–2019, with matched-location analysis, station validation and a regional screening set. The project analyses, calculates and validates existing climate data. The earlier proposal to develop or improve downscaling is retired. Future work can test reproducibility, independent observational coverage and how conclusions change across products, time windows and regions. Public release still requires review of data rights, attribution, documentation and quality flags.

@@ -1,5 +1,7 @@
 # highres-variability
 
+[**Session 10 ecological climate atlas (PDF)**](reports/session-10.pdf) · [Results and GIS guide](docs/session-10.md) · [Layer catalogue](results/session-10/catalogue.csv)
+
 [**Session 9 illustrated report (PDF)**](reports/session-9.pdf) · [What does daily downscaling add?](docs/session-9.md)
 
 [**Session 8 extension (PDF)**](reports/session-8-extension.pdf) · [What does downscaling add?](docs/session-8-extension.md)

@@ -68,3 +68,7 @@ The December 2026 system-wide out-of-memory event killed a separate Python workl
 ## Session 6 · Geographic eligibility
 
 [Station coverage](session-6.md) supports a closer review of the Swiss foothills. Retain the Netherlands as the benchmark. Do not infer high-elevation coverage from national station density.
+
+## Session 10 · Preserve existing climate products
+
+Limit the project to analysis, calculation and validation. No new or improved downscaling method is an objective. Preserve the source data and report flagged dates and sensitivity separately. Hold the full atlas outside Git. Treat the core set as a starting point for regional screening. The comparison of empirical summaries with climate means is descriptive.

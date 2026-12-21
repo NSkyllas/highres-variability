@@ -1,0 +1,9 @@
+band,name,definition,unit
+1,annual_temp_mean,Mean daily mean 2 m air temperature,degC
+2,annual_rain_mean,Total precipitation including snow water equivalent,mm
+3,annual_rain_sd,Total precipitation including snow water equivalent,mm
+4,annual_rain_cv,Total precipitation including snow water equivalent,%
+5,annual_anomaly_sd_mean,Sample SD of daily mean temperature anomalies,degC
+6,annual_gdd250_mean,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1,days
+7,annual_gdd250_sd,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1,days
+8,annual_gdd250_years,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1,years

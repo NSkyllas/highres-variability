@@ -42,7 +42,8 @@ def kernel():
 
 def calculate(a, aggregate=True):
     a = np.ascontiguousarray(a, dtype="f4")
-    assert a.shape[1:] == (4, 10957) and len(FIELDS) == 207
+    if a.shape[1:] != (4, 10957) or len(FIELDS) != 207:
+        raise ValueError("Expected 4 complete daily series on the 1990–2019 calendar")
     out = np.full((len(a), len(FIELDS), 6 if aggregate else 30), np.nan, "f4")
     width = kernel()(
         len(a), a.ctypes.data, BOUNDS.ctypes.data, DOY.ctypes.data, out.ctypes.data, aggregate
