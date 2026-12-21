@@ -2,7 +2,8 @@
 
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-import time, zipfile
+import time
+import zipfile
 import requests
 from .download import ROOT
 from .memory import wait_for_ram

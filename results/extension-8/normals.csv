@@ -1,0 +1,25 @@
+metric,band,product,start,sites,median,median_absolute
+pr,NL,ClimateEU,1971,27,35.906677,35.906677
+pr,NL,WorldClim 150s,1970,27,23.880700,23.880700
+pr,NL,WorldClim 30s,1970,26,25.066050,25.066050
+pr,high,ClimateEU,1971,36,42.511719,198.609924
+pr,high,WorldClim 150s,1970,36,-80.332300,172.382200
+pr,high,WorldClim 30s,1970,36,-106.614500,195.872550
+pr,low,ClimateEU,1971,31,26.893433,91.016724
+pr,low,WorldClim 150s,1970,31,-0.896700,58.709700
+pr,low,WorldClim 30s,1970,31,-7.896700,54.709700
+pr,middle,ClimateEU,1971,19,57.236694,125.023315
+pr,middle,WorldClim 150s,1970,19,2.706400,62.516000
+pr,middle,WorldClim 30s,1970,19,-38.054900,71.609600
+tas,NL,ClimateEU,1971,27,-0.074661,0.101047
+tas,NL,WorldClim 150s,1970,27,-0.001600,0.090700
+tas,NL,WorldClim 30s,1970,26,0.006600,0.065818
+tas,high,ClimateEU,1971,36,0.534604,2.299162
+tas,high,WorldClim 150s,1970,36,0.035950,0.924450
+tas,high,WorldClim 30s,1970,36,0.806233,1.699200
+tas,low,ClimateEU,1971,31,0.419936,0.421865
+tas,low,WorldClim 150s,1970,31,0.334000,0.407900
+tas,low,WorldClim 30s,1970,31,0.471967,0.471967
+tas,middle,ClimateEU,1971,19,0.794744,1.119972
+tas,middle,WorldClim 150s,1970,19,0.781000,0.781000
+tas,middle,WorldClim 30s,1970,19,1.328567,1.328567
