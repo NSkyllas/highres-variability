@@ -95,3 +95,41 @@ extern "C" void aggregate(int n, int days, int windows, const float *x,
     }
   }
 }
+
+#include <vector>
+// One vote per fully observed event. The gap before the first event is unknown.
+extern "C" void pool(int n,const Event *events,const int64_t *offset,float *out) {
+  vector<float> duration, gap, peak, severity;
+  auto quantile=[](vector<float>&v,double p) -> float {
+    if (v.empty()) return NAN;
+    double j=p*(v.size()-1);
+    return v[int(j)]+(j-int(j))*(v[int(ceil(j))]-v[int(j)]);
+  };
+  for(int i=0;i<n;++i,out+=20) {
+    duration.clear(); gap.clear(); peak.clear(); severity.clear();
+    int d3=0,d4=0,d5=0,d7=0,d10=0,d14=0;
+    double sum=0,sq=0;
+    for(auto e=events+offset[i];e<events+offset[i+1];++e) {
+      if(e->flags & 3) continue;
+      int d=e->end-e->start+1;
+      duration.push_back(d);
+      peak.push_back(e->peak);
+      severity.push_back(e->severity);
+      if(e->gap>=0)gap.push_back(e->gap);
+      sum+=d; sq+=double(d)*d;
+      d3+=d>=3; d4+=d>=4; d5+=d>=5; d7+=d>=7; d10+=d>=10; d14+=d>=14;
+    }
+    for(auto v:{&duration,&gap,&peak,&severity})sort(v->begin(),v->end());
+    int m=duration.size();
+    out[0]=m;out[1]=m?sum/m:NAN;
+    out[2]=m>1?sqrt(max(0.,(sq-sum*sum/m)/(m-1))):NAN;
+    out[3]=quantile(duration,.5);out[4]=quantile(duration,.9);
+    out[5]=quantile(gap,.5);out[6]=quantile(gap,.9);
+    out[7]=quantile(peak,.1);out[8]=quantile(peak,.9);
+    out[9]=quantile(severity,.9);
+    out[10]=d3;out[11]=d5;out[12]=d7;out[13]=d14;
+    out[14]=m?100.*d14/m:NAN;out[15]=d7?100.*d14/d7:NAN;
+    out[16]=d3?100.*d4/d3:NAN;out[17]=d5?100.*d10/d5:NAN;
+    out[18]=gap.size();out[19]=quantile(duration,.1);
+  }
+}

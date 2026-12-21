@@ -32,3 +32,25 @@ def test_local_heat_and_extrema():
     assert not len(scan(v, "heatwave", alt=6)[0])
     e, _ = scan([0, -1, -5, 0], "frost", np.array([[0, 4, 8, 0]]))
     assert tuple(e[["peak", "mean", "severity", "flags"]][0]) == (-5, -3, 6, 12)
+
+
+def test_overlap_tolerance_fragmentation_and_merging():
+    from src.highres_variability.thirteen_scores import scores, match
+
+    a = scan([1, 0, 0, 0, 0, 0, 1, 1, 0, 1, 1], "dry")[0]
+    b = scan([1, 0, 1, 0, 0, 1, 1, 1, 1, 0, 1], "dry")[0]
+    v, _ = scores(a, b)
+    assert (v["hits"], v["fragmented"], v["false_alarms"]) == (1, 1, 2)
+    assert len(match(a, b, 1)[0]) == 2
+    assert scores(b, a)[0]["merged"] == 1
+
+
+def test_pooled_persistence_and_censoring():
+    from src.highres_variability.thirteen_maps import pool, POOL
+
+    a = np.r_[np.zeros(20), 1, np.zeros(7), 1, np.zeros(14), 1, np.zeros(3)]
+    p = dict(zip(POOL, pool(*scan(a, "dry"))[0]))
+    assert p["n"] == 2 and p["n7"] == 2 and p["pct14_given7"] == 50
+    assert p["p50_days"] == 10.5
+    p = dict(zip(POOL, pool(*scan([0, 0, 0], "dry"))[0]))
+    assert p["n"] == 0 and np.isnan(p["pct14_given7"])
