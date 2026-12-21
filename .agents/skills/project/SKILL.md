@@ -20,6 +20,10 @@ Use the solo workflow in this section where it differs from the guidelines.
   work, committing data, or changing agreed results.
 - The remote is `git@github.com:NSkyllas/highres-variability.git`.
 
+## Session alignment
+
+Read the official 18-session plan in `docs/roadmap.md` before starting a research session. At the end of every session, reopen it and follow “Required review after every session”. Check actual deliverables, log the review in `docs/log.md`, update roadmap status and open items, and report alignment and the next numbered objective to the user. Keep analysis, calculation and validation of existing climate products as the scope. Do not develop or improve downscaling methods.
+
 ## Setup
 
 The checks use Git, a POSIX shell, jq and Mike Farah’s yq. Notebook validation uses Python 3.

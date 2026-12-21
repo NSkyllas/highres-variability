@@ -1,82 +1,74 @@
-# Research roadmap
+# Official research roadmap · 18 sessions
 
-**How reliably can high-resolution climate data represent the conditions, exposures and opportunities that constrain ecological processes?**
+**How much do climate averages leave out, and how reliably do existing climate products capture the variability, extremes and sequences that matter to ecology?**
 
-The [distribution framework](distribution-framework.md) defines three complementary views of the same daily record. The [research practice](research-practice.md) and [thesis notes](thesis-notes.md) explain how we choose ecological questions, variables and statistics.
+**Next · Session 11, weather distributions.** Sessions 1–10 established the baseline and validation methods. Session 4 has an outstanding grid comparison. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
 
-**Current position · Sessions 1–3 complete.** See the [daily grid comparison and KNMI catalogue](session-3-extension.md). [Session 4](session-4.md) has completed the station and exploratory grid analyses. The full official KNMI comparison is pending. [Session 5](session-5.md) completes the Dutch station tests of daily sequences. [Session 6](session-6.md) screens Alpine networks. Review the Swiss foothills before accepting a new region. The sessions below specify research deliverables. Later analyses depend on what the earlier tests establish.
+We calculate, analyse and validate existing climate products. We do not develop or improve downscaling methods. Keep the work species-independent and distinguish climate exposure from biological outcomes. Use the [distribution framework](distribution-framework.md), [research practice](research-practice.md) and [thesis notes](thesis-notes.md) to guide definitions. Start with the Netherlands and Switzerland over 1990–2019.
 
-## Phase A · Establish reliability
+## Sessions 1–10 · Evidence to date
 
-### 1. Netherlands baseline · Complete
+| Session | Work and evidence | Status |
+|---|---|---|
+| 1 | [Dutch CHELSA baseline](results.md) and the original eight maps | Complete |
+| 2 | [ERA5 comparison and quality audit](session-2.md) | Complete |
+| 3 | [Spatial validation](session-3.md) and [interpolated ERA5 comparison](session-3-extension.md) | Complete |
+| 4 | [Ecological exposure and spatial support](session-4.md) | Station tests complete. The report remains interim pending verification of the full official KNMI grid comparison. |
+| 5 | [Dutch weather sequences, timing and opportunity windows](session-5.md) | Complete as a pilot |
+| 6 | [Observational network audit](session-6.md) | Complete |
+| 7 | [Swiss terrain and transferability](session-7.md) | Complete |
+| 8 | [Multi-product sensitivity](session-8.md) and [alternative products](session-8-extension.md) | Complete within documented coverage |
+| 9 | [Variability components and spatial synchrony](session-9.md) | Complete |
+| 10 | [Native-grid climate atlas, matched locations and validation](session-10.md) | Complete as a first version |
 
-The [January benchmark](log.md), [development atlas](../results/2017-2019/atlas.png) and synthetic tests led to a 1990–2019 baseline of 43,828 daily variable grids across 66,509 Dutch land cells. Peak memory was not logged in the initial benchmark. The [51 maps](variables.md) describe annual and seasonal exposure. [Matched means, resampling and last frost](results.md) introduce questions about variability and event timing. See the [Session 1 report](../reports/session-1.pdf).
+## Sessions 11–14 · Distribution framework
 
-### 2. ERA5 attribution and quality control · Complete
+Keep dates, locations, product identifiers, sampling units, coverage and quality flags linked across all four analyses. Compare matched observations and product estimates. Report uncertainty in estimated distributions separately from the spread of weather itself.
 
-The [initial ERA5 comparison](era5-results.md) expanded to all four fields for 1990–2019 using [Copernicus](copernicus.md) and [Earth Data Hub](earthhub.md). The [matched analysis and audit](session-2.md) compare nine annual quantities against KNMI and examine precision, day boundaries and suspect temperature grids. See the [Session 2 report](../reports/session-2.pdf).
+### 11. Type I · Weather distributions
 
-Preserve the original maps, flags and sensitivity results together. The cause of the 2007 anomalies and exact CHELSA production history remain unresolved. Differences from ERA5 include corrections, sampling and timing as well as downscaling.
+**Next.** Estimate daily temperature and precipitation distributions by calendar day. Compare centred 15-, 31- and 61-day windows. Separate precipitation occurrence from wet-day intensity. Deliver seasonal curves, empirical quantiles, threshold probabilities, sample and year counts, uncertainty and held-out station checks. Document calendar boundaries, leap days and flagged dates.
 
-### 3. Spatial validation and effective resolution · Complete
+### 12. Type II · Exposure distributions
 
-**Can CHELSA recover observed differences between nearby sites that share an ERA5 cell?**
+**Planned.** Reuse the Session 10 atlas. Preserve one value per year or season, pixel and product in an accessible multidimensional dataset. Add empirical distributions, medians, tails, ranges and exceedance counts to existing means, SD, precipitation CV, trends and detrended SD. Reconcile results with existing maps and validate on common years.
 
-1. Inventory land stations, histories, coordinates and common complete years by metric. Define ERA5 cell membership explicitly and report pair distances, coastal setting, unique stations and independent coarse cells.
-2. Publish a feasibility table and map before estimating skill. If too few independent pairs qualify, identify a denser network or second region and state which spatial claims the Dutch network cannot support.
-3. For each eligible pair and common year, compare the observed difference with each product’s difference. A shared nearest ERA5 point implies a zero contrast. Bilinear sampling can introduce a gradient, so show both baselines.
-4. Start with mean temperature, frost counts, last frost, annual precipitation and dry spells. Test contrast magnitude, sign, year-to-year agreement and the effect of flagged dates. Resample common years together and account for reused stations and cells.
-5. Report which spatial separations and metrics the observations support. Carry that evidence into the three distribution studies. A small pixel size alone cannot establish local accuracy.
+### 13. Type III · Event distributions
 
-The [spatial validation](session-3.md) and [illustrated report](../reports/session-3.pdf) cover 375 rain-gauge pairs in 81 shared ERA5 cells. Annual precipitation contrasts improved over bilinear ERA5, while dry-spell contrasts were less accurate than a zero-difference estimate. No eligible temperature pair shared a cell. Use the [12-site panel](../results/session-3/pilot.csv) for the next study.
+**Planned.** Catalogue individual frost, heat, precipitation and dry-spell events. Retain onset, end, duration, severity, waiting time, interruptions, cross-year events and incomplete follow-up. Distinguish no event from missing records. Validate both the distributions and agreement on actual dates. Report seasonal summaries alongside individual event records.
 
-**Possible paper 1.** Does downscaling improve estimates of climate variability, extremes and event timing?
+### 14. Type IV · Joint distributions and climatic opportunities
 
-## Phase B · Develop three climate distributions
+**Planned.** Preserve paired dates across variables and the sequence of days. Evaluate compound exposures, frost after warming, rain after drought and uninterrupted 7-, 14- and 21-day windows. Compare fixed and moving windows, total suitable days, interruptions and qualifying runs. Document threshold sensitivity and distinguish overlapping starts from distinct spells.
 
-Use a common [station pilot and validation design](distribution-framework.md#first-experiment) before national production. The annual and event work already has a baseline. Each session extends it with a distinct statistical question.
+## Sessions 15–18 · Validation, transfer and publication
 
-### 4. Weather climatology · Next
+### 15. Observational validation of information beyond averages
 
-Estimate [seasonal daily distributions](distribution-framework.md#type-i-weather-climatology) of temperature and precipitation. Compare 15-, 31- and 61-day windows, separate precipitation occurrence from intensity, and evaluate daily anomalies, dependence and held-out threshold probabilities. Deliver seasonal curves with sample counts, uncertainty and station diagnostics.
+**Planned.** Match stations using observed temperature and precipitation means over common years. Quantify observed differences in variability, extremes and persistence. Test whether products recover their magnitude, sign and timing. Report uncertainty, sensitivity to matching criteria and limits imposed by station density.
 
-### 5. Exposure climatology · Planned
+### 16. Geographical expansion
 
-Preserve [annual and seasonal values](distribution-framework.md#type-ii-exposure-climatology) in a multidimensional dataset. Publish empirical distributions, physical-unit summaries, raw and detrended variability, paired uncertainty and comparisons of locations with similar means. Reconcile results with the original maps and explain exclusions.
+**Planned.** Screen additional climatic and terrain gradients. Require observational networks comparable to the Netherlands in coverage, record quality and continuity before selecting regions. Document eligibility and repeat the same analyses in qualifying regions. Record gaps if no candidate qualifies.
 
-### 6. Event climatology · Planned
+### 17. Multi-product uncertainty and synthesis
 
-Build an [event catalogue](distribution-framework.md#type-iii-event-climatology) for frost and precipitation. Test occurrence, timing, duration, intensity, frequency, waiting time, persistence and sequence. Deliver both event records and seasonal summaries. Assess distributional and chronological agreement separately.
+**Planned.** Compare all supported distribution types across products, regions, terrain and time windows. Separate sampling uncertainty, observational limitations, product disagreement and shared forcing. Deliver metric-specific recommendations with explicit limits on interpretation.
 
-**Possible paper 2.** A validated distribution-based climate product for ecology, subject to the uncertainty and transferability checks below.
+### 18. Final dataset and manuscript preparation
 
-## Phase C · Test uncertainty and transferability
+**Planned.** Assemble versioned GeoTIFFs, multidimensional series, event catalogues, definitions, quality flags, uncertainty, provenance and reproducibility checks. Prepare the manuscript around additional information, reliability and transferability. Review licences and attribution before public release.
 
-### 7. Product sensitivity · Planned
+## Required review after every session
 
-Follow the [dataset shortlist](comparison-datasets.md) and [downscaling review](downscaled-products.md). Compare KNMI grids, EMO-1, E-OBS and CERRA where daily coverage permits. Use gauge-adjusted radar for rainfall over its shorter overlap. Restrict WorldClim historical monthly weather and TerraClimate to quantities recoverable at monthly resolution.
+Before marking a session complete, reopen this roadmap and compare its promised outputs with the files, tests and evidence delivered. Record the following in the [session log](log.md) and update this roadmap in the same closeout commit.
 
-Test whether product choice changes site rankings, exposure classifications or ecological conclusions. Compare common spatial support and native grids. Report sampling, observational, product, methodological and spatial uncertainty separately. Shared inputs limit independence.
+- What was completed, with links to evidence and any limitations.
+- What remains open, why, and which session will address it. Keep incomplete work visible.
+- Whether the work still serves the research question and respects the project scope.
+- Which numbered session comes next and whether its planned objective still fits the evidence.
 
-### 8. Geographical expansion · Planned
-
-Choose a second region with contrasting terrain, station support and a defensible ecological question. Consider northern Europe or the Arctic to connect with the thesis. Repeat the spatial and distribution checks, measure transfer costs, memory and storage, and document where methods fail before considering wider European coverage.
-
-## Phase D · Apply the framework to an ecological process
-
-### 9. Joint exposure and opportunity windows · Planned
-
-Co-design one application with an ecologist. Compare [climatic opportunity windows](distribution-framework.md#climatic-opportunity-windows) with total suitable days and season length. Test fixed and moving seasons, timing flexibility, interruptions and the probability of completing a required interval. Validate the biological transition independently. Keep evidence of exposure distinct from demographic consequences.
-
-**Possible paper 3.** How climate variability and interruptions alter ecological opportunities. All publication ideas require a literature review and a sufficiently informative validation design.
-
-## Release and longer-term work
-
-For each release include definitions, annual values or event records where permitted, quality flags, coverage, provenance, uncertainty, station diagnostics, versioned code and reproducible exports. Check licences and attribution before distributing derived data. Keep raw climate arrays outside Git. Retain GeoTIFFs for mapped summaries and evaluate NetCDF or Zarr for multidimensional series.
-
-- **Climate change projections.** Compare historical, detrended, evolving and projected distributions. Report shifts in physical units and relative to historical local SD.
-- **Weather generator.** Test synthetic sequences against all three observed distributions, cross-variable dependence and persistence on held-out records.
-- **Ecological climate explorer.** After validation, let users select sites, periods and thresholds, inspect reliability and download results with uncertainty and flags.
+Summarise the review to the user. Preserve the approved numbering and scope unless the user approves a change. Record decisions affecting interpretation in the [decision log](decisions.md).
 
 ## Dutch pilot reference
 
@@ -122,11 +114,3 @@ Compare daily distributions and tails, annual means and totals, interannual spre
 | Ecological timing and compound events | Growing degree days, growing season length, first and last frost, frost-free period, false springs and simultaneous heat and drought |
 
 Use established ETCCDI definitions where applicable. Specify percentile reference periods, calendar windows, leap-day treatment and spell boundaries before implementation. For daily temperature anomalies, subtract a smoothed day-of-year climatology to separate weather fluctuations from the seasonal cycle.
-
-## After Session 9
-
-[The fixed climatology benchmark](session-9.md) captures much of the observed annual temperature improvement in Switzerland. Retain it as the minimum comparator. Test precipitation occurrence and intensity separately on held-out station blocks and years. Evaluate dry spells, wet-day amounts, extremes and synchrony jointly when comparing existing products. Keep independent station coverage a prerequisite for expanding regions.
-
-## Session 10 scope and progress
-
-[The native-grid atlas](session-10.md) covers the Netherlands and Switzerland for 1990–2019, with matched-location analysis, station validation and a regional screening set. The project analyses, calculates and validates existing climate data. The earlier proposal to develop or improve downscaling is retired. Future work can test reproducibility, independent observational coverage and how conclusions change across products, time windows and regions. Public release still requires review of data rights, attribution, documentation and quality flags.

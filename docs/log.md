@@ -86,7 +86,7 @@ December boundary files. January 2007 is cached but contributes no complete
 year or spring. The [illustrated report](../reports/session-1.pdf) uses the
 verified periods above. Rebuild it with
 `python -m src.highres_variability.session_one` using the committed figures.
-[Faster ERA5 access](roadmap.md#session-2) is the next priority.
+[Faster ERA5 access](session-2.md) is the next priority.
 
 ## 20 December 2026 · Session 2 close
 
@@ -122,3 +122,9 @@ Completed [Dutch daily sequence tests](session-5.md), checked frost-window and h
 ## 2026-12-20 · Session 6
 
 Completed the [daily network audit](session-6.md) and four-page report with 495 Swiss station files, Austrian combined records and Dutch stations and gauges. Verified 375 same-cell manual Dutch pairs. All 53 tests passed. Session 4 continued independently.
+
+## 2026-12-21 · Alignment review after Session 10
+
+The [official 18-session plan](roadmap.md) supersedes the earlier session numbering for future work. The [Session 10 atlas](session-10.md) provides mapped exposure summaries and station checks. It does not complete the four distribution studies. The work fits the scope of calculating, analysing and validating existing products.
+
+Session 11 starts with daily weather distributions and should check the status of the outstanding Session 4 KNMI grid comparison. Sessions 12–14 retain the annual-series, event-catalogue and joint-window work. Session 15 tests mapped contrasts against observations before geographical expansion.

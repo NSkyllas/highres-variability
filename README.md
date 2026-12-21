@@ -1,5 +1,7 @@
 # highres-variability
 
+[**Official 18-session plan and current status**](docs/roadmap.md)
+
 [**Session 10 ecological climate atlas (PDF)**](reports/session-10.pdf) · [Results and GIS guide](docs/session-10.md) · [Layer catalogue](results/session-10/catalogue.csv)
 
 [**Session 9 illustrated report (PDF)**](reports/session-9.pdf) · [What does daily downscaling add?](docs/session-9.md)
@@ -30,7 +32,7 @@
 
 **How reliably can we estimate the conditions, exposures and opportunities that matter to organisms?**
 
-The [research roadmap](docs/roadmap.md) connects three views of the same daily record. [Weather, exposure and event climatology](docs/distribution-framework.md) describe what happens on individual days, how much exposure accumulates each year and when suitable conditions persist. Sessions 1–3 are complete, including tests of local differences against nearby stations and daily ERA5 interpolated to CHELSA cell centres.
+The [official 18-session roadmap](docs/roadmap.md) tracks progress and the required review after each session. The [distribution framework](docs/distribution-framework.md) covers daily weather, annual and seasonal exposure, individual events, and joint conditions and opportunity windows.
 
 Two sites can receive the same annual rainfall, yet one may experience a predictable summer dry spell while the other alternates between wet summers and prolonged drought. For an ecologist studying seedling survival, the duration and timing of those dry spells may matter more than the annual total.
 
