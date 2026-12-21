@@ -1,0 +1,1213 @@
+window,band,metric,stat,unit,definition,name
+annual,1,temp,mean,degC,Mean daily mean 2 m air temperature,annual_temp_mean
+annual,2,temp,sd,degC,Mean daily mean 2 m air temperature,annual_temp_sd
+annual,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,annual_temp_residual_sd
+annual,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,annual_temp_trend
+annual,5,temp,iqr,degC,Mean daily mean 2 m air temperature,annual_temp_iqr
+annual,6,temp,years,years,Mean daily mean 2 m air temperature,annual_temp_years
+annual,7,tmin,mean,degC,Mean daily minimum temperature,annual_tmin_mean
+annual,8,tmin,sd,degC,Mean daily minimum temperature,annual_tmin_sd
+annual,9,tmin,residual_sd,degC,Mean daily minimum temperature,annual_tmin_residual_sd
+annual,10,tmin,trend,degC per decade,Mean daily minimum temperature,annual_tmin_trend
+annual,11,tmin,iqr,degC,Mean daily minimum temperature,annual_tmin_iqr
+annual,12,tmin,years,years,Mean daily minimum temperature,annual_tmin_years
+annual,13,tmax,mean,degC,Mean daily maximum temperature,annual_tmax_mean
+annual,14,tmax,sd,degC,Mean daily maximum temperature,annual_tmax_sd
+annual,15,tmax,residual_sd,degC,Mean daily maximum temperature,annual_tmax_residual_sd
+annual,16,tmax,trend,degC per decade,Mean daily maximum temperature,annual_tmax_trend
+annual,17,tmax,iqr,degC,Mean daily maximum temperature,annual_tmax_iqr
+annual,18,tmax,years,years,Mean daily maximum temperature,annual_tmax_years
+annual,19,rain,mean,mm,Total precipitation including snow water equivalent,annual_rain_mean
+annual,20,rain,sd,mm,Total precipitation including snow water equivalent,annual_rain_sd
+annual,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,annual_rain_residual_sd
+annual,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,annual_rain_trend
+annual,23,rain,iqr,mm,Total precipitation including snow water equivalent,annual_rain_iqr
+annual,24,rain,years,years,Total precipitation including snow water equivalent,annual_rain_years
+annual,25,rain,cv,%,Total precipitation including snow water equivalent,annual_rain_cv
+annual,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,annual_dtr_mean
+annual,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,annual_dtr_sd
+annual,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,annual_dtr_residual_sd
+annual,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,annual_dtr_trend
+annual,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,annual_dtr_iqr
+annual,31,dtr,years,years,Mean daily maximum minus minimum temperature,annual_dtr_years
+annual,32,gdd5,mean,degC day,Sum of positive daily mean temperature departures above 5 degC,annual_gdd5_mean
+annual,33,gdd5,sd,degC day,Sum of positive daily mean temperature departures above 5 degC,annual_gdd5_sd
+annual,34,gdd5,residual_sd,degC day,Sum of positive daily mean temperature departures above 5 degC,annual_gdd5_residual_sd
+annual,35,gdd5,trend,degC day per decade,Sum of positive daily mean temperature departures above 5 degC,annual_gdd5_trend
+annual,36,gdd5,iqr,degC day,Sum of positive daily mean temperature departures above 5 degC,annual_gdd5_iqr
+annual,37,gdd5,years,years,Sum of positive daily mean temperature departures above 5 degC,annual_gdd5_years
+annual,38,daily_change,mean,degC,Mean absolute difference between consecutive daily mean temperatures,annual_daily_change_mean
+annual,39,daily_change,sd,degC,Mean absolute difference between consecutive daily mean temperatures,annual_daily_change_sd
+annual,40,daily_change,residual_sd,degC,Mean absolute difference between consecutive daily mean temperatures,annual_daily_change_residual_sd
+annual,41,daily_change,trend,degC per decade,Mean absolute difference between consecutive daily mean temperatures,annual_daily_change_trend
+annual,42,daily_change,iqr,degC,Mean absolute difference between consecutive daily mean temperatures,annual_daily_change_iqr
+annual,43,daily_change,years,years,Mean absolute difference between consecutive daily mean temperatures,annual_daily_change_years
+annual,44,anomaly_sd,mean,degC,Sample SD of daily mean temperature anomalies,annual_anomaly_sd_mean
+annual,45,anomaly_sd,sd,degC,Sample SD of daily mean temperature anomalies,annual_anomaly_sd_sd
+annual,46,anomaly_sd,residual_sd,degC,Sample SD of daily mean temperature anomalies,annual_anomaly_sd_residual_sd
+annual,47,anomaly_sd,trend,degC per decade,Sample SD of daily mean temperature anomalies,annual_anomaly_sd_trend
+annual,48,anomaly_sd,iqr,degC,Sample SD of daily mean temperature anomalies,annual_anomaly_sd_iqr
+annual,49,anomaly_sd,years,years,Sample SD of daily mean temperature anomalies,annual_anomaly_sd_years
+annual,50,lag1,mean,1,Pearson correlation of consecutive daily temperature anomalies,annual_lag1_mean
+annual,51,lag1,sd,1,Pearson correlation of consecutive daily temperature anomalies,annual_lag1_sd
+annual,52,lag1,residual_sd,1,Pearson correlation of consecutive daily temperature anomalies,annual_lag1_residual_sd
+annual,53,lag1,trend,1 per decade,Pearson correlation of consecutive daily temperature anomalies,annual_lag1_trend
+annual,54,lag1,iqr,1,Pearson correlation of consecutive daily temperature anomalies,annual_lag1_iqr
+annual,55,lag1,years,years,Pearson correlation of consecutive daily temperature anomalies,annual_lag1_years
+annual,56,cold,mean,degC,Lowest daily minimum,annual_cold_mean
+annual,57,cold,sd,degC,Lowest daily minimum,annual_cold_sd
+annual,58,cold,residual_sd,degC,Lowest daily minimum,annual_cold_residual_sd
+annual,59,cold,trend,degC per decade,Lowest daily minimum,annual_cold_trend
+annual,60,cold,iqr,degC,Lowest daily minimum,annual_cold_iqr
+annual,61,cold,years,years,Lowest daily minimum,annual_cold_years
+annual,62,frost,mean,days,Count of daily minima below 0 degC,annual_frost_mean
+annual,63,frost,sd,days,Count of daily minima below 0 degC,annual_frost_sd
+annual,64,frost,residual_sd,days,Count of daily minima below 0 degC,annual_frost_residual_sd
+annual,65,frost,trend,days per decade,Count of daily minima below 0 degC,annual_frost_trend
+annual,66,frost,iqr,days,Count of daily minima below 0 degC,annual_frost_iqr
+annual,67,frost,years,years,Count of daily minima below 0 degC,annual_frost_years
+annual,68,frost_run,mean,days,Longest run of minima below 0 degC,annual_frost_run_mean
+annual,69,frost_run,sd,days,Longest run of minima below 0 degC,annual_frost_run_sd
+annual,70,frost_run,residual_sd,days,Longest run of minima below 0 degC,annual_frost_run_residual_sd
+annual,71,frost_run,trend,days per decade,Longest run of minima below 0 degC,annual_frost_run_trend
+annual,72,frost_run,iqr,days,Longest run of minima below 0 degC,annual_frost_run_iqr
+annual,73,frost_run,years,years,Longest run of minima below 0 degC,annual_frost_run_years
+annual,74,hot,mean,degC,Highest daily maximum,annual_hot_mean
+annual,75,hot,sd,degC,Highest daily maximum,annual_hot_sd
+annual,76,hot,residual_sd,degC,Highest daily maximum,annual_hot_residual_sd
+annual,77,hot,trend,degC per decade,Highest daily maximum,annual_hot_trend
+annual,78,hot,iqr,degC,Highest daily maximum,annual_hot_iqr
+annual,79,hot,years,years,Highest daily maximum,annual_hot_years
+annual,80,summer,mean,days,Count of maxima above 25 degC,annual_summer_mean
+annual,81,summer,sd,days,Count of maxima above 25 degC,annual_summer_sd
+annual,82,summer,residual_sd,days,Count of maxima above 25 degC,annual_summer_residual_sd
+annual,83,summer,trend,days per decade,Count of maxima above 25 degC,annual_summer_trend
+annual,84,summer,iqr,days,Count of maxima above 25 degC,annual_summer_iqr
+annual,85,summer,years,years,Count of maxima above 25 degC,annual_summer_years
+annual,86,warm_run,mean,days,Longest run of maxima at least 25 degC,annual_warm_run_mean
+annual,87,warm_run,sd,days,Longest run of maxima at least 25 degC,annual_warm_run_sd
+annual,88,warm_run,residual_sd,days,Longest run of maxima at least 25 degC,annual_warm_run_residual_sd
+annual,89,warm_run,trend,days per decade,Longest run of maxima at least 25 degC,annual_warm_run_trend
+annual,90,warm_run,iqr,days,Longest run of maxima at least 25 degC,annual_warm_run_iqr
+annual,91,warm_run,years,years,Longest run of maxima at least 25 degC,annual_warm_run_years
+annual,92,wet_pct,mean,%,Days receiving at least 1 mm as a percentage of all days,annual_wet_pct_mean
+annual,93,wet_pct,sd,%,Days receiving at least 1 mm as a percentage of all days,annual_wet_pct_sd
+annual,94,wet_pct,residual_sd,%,Days receiving at least 1 mm as a percentage of all days,annual_wet_pct_residual_sd
+annual,95,wet_pct,trend,% per decade,Days receiving at least 1 mm as a percentage of all days,annual_wet_pct_trend
+annual,96,wet_pct,iqr,%,Days receiving at least 1 mm as a percentage of all days,annual_wet_pct_iqr
+annual,97,wet_pct,years,years,Days receiving at least 1 mm as a percentage of all days,annual_wet_pct_years
+annual,98,intensity,mean,mm,Mean amount on days with at least 1 mm,annual_intensity_mean
+annual,99,intensity,sd,mm,Mean amount on days with at least 1 mm,annual_intensity_sd
+annual,100,intensity,residual_sd,mm,Mean amount on days with at least 1 mm,annual_intensity_residual_sd
+annual,101,intensity,trend,mm per decade,Mean amount on days with at least 1 mm,annual_intensity_trend
+annual,102,intensity,iqr,mm,Mean amount on days with at least 1 mm,annual_intensity_iqr
+annual,103,intensity,years,years,Mean amount on days with at least 1 mm,annual_intensity_years
+annual,104,rx1,mean,mm,Largest one-day precipitation,annual_rx1_mean
+annual,105,rx1,sd,mm,Largest one-day precipitation,annual_rx1_sd
+annual,106,rx1,residual_sd,mm,Largest one-day precipitation,annual_rx1_residual_sd
+annual,107,rx1,trend,mm per decade,Largest one-day precipitation,annual_rx1_trend
+annual,108,rx1,iqr,mm,Largest one-day precipitation,annual_rx1_iqr
+annual,109,rx1,years,years,Largest one-day precipitation,annual_rx1_years
+annual,110,rx5,mean,mm,Largest five-day total wholly inside window,annual_rx5_mean
+annual,111,rx5,sd,mm,Largest five-day total wholly inside window,annual_rx5_sd
+annual,112,rx5,residual_sd,mm,Largest five-day total wholly inside window,annual_rx5_residual_sd
+annual,113,rx5,trend,mm per decade,Largest five-day total wholly inside window,annual_rx5_trend
+annual,114,rx5,iqr,mm,Largest five-day total wholly inside window,annual_rx5_iqr
+annual,115,rx5,years,years,Largest five-day total wholly inside window,annual_rx5_years
+annual,116,dry,mean,days,Longest run below 1 mm per day,annual_dry_mean
+annual,117,dry,sd,days,Longest run below 1 mm per day,annual_dry_sd
+annual,118,dry,residual_sd,days,Longest run below 1 mm per day,annual_dry_residual_sd
+annual,119,dry,trend,days per decade,Longest run below 1 mm per day,annual_dry_trend
+annual,120,dry,iqr,days,Longest run below 1 mm per day,annual_dry_iqr
+annual,121,dry,years,years,Longest run below 1 mm per day,annual_dry_years
+annual,122,wet_run,mean,days,Longest run of days with at least 1 mm,annual_wet_run_mean
+annual,123,wet_run,sd,days,Longest run of days with at least 1 mm,annual_wet_run_sd
+annual,124,wet_run,residual_sd,days,Longest run of days with at least 1 mm,annual_wet_run_residual_sd
+annual,125,wet_run,trend,days per decade,Longest run of days with at least 1 mm,annual_wet_run_trend
+annual,126,wet_run,iqr,days,Longest run of days with at least 1 mm,annual_wet_run_iqr
+annual,127,wet_run,years,years,Longest run of days with at least 1 mm,annual_wet_run_years
+annual,128,dry14,mean,%,Percentage of years with at least 14 consecutive dry days,annual_dry14_mean
+annual,129,dry14,years,years,Percentage of years with at least 14 consecutive dry days,annual_dry14_years
+annual,130,any_frost,mean,%,Percentage of years with at least one subzero minimum,annual_any_frost_mean
+annual,131,any_frost,years,years,Percentage of years with at least one subzero minimum,annual_any_frost_years
+annual,132,gdd100,mean,days,First date reaching 100 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd100_mean
+annual,133,gdd100,sd,days,First date reaching 100 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd100_sd
+annual,134,gdd100,residual_sd,days,First date reaching 100 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd100_residual_sd
+annual,135,gdd100,trend,days per decade,First date reaching 100 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd100_trend
+annual,136,gdd100,iqr,days,First date reaching 100 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd100_iqr
+annual,137,gdd100,years,years,First date reaching 100 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd100_years
+annual,138,gdd250,mean,days,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd250_mean
+annual,139,gdd250,sd,days,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd250_sd
+annual,140,gdd250,residual_sd,days,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd250_residual_sd
+annual,141,gdd250,trend,days per decade,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd250_trend
+annual,142,gdd250,iqr,days,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd250_iqr
+annual,143,gdd250,years,years,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd250_years
+annual,144,gdd500,mean,days,First date reaching 500 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd500_mean
+annual,145,gdd500,sd,days,First date reaching 500 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd500_sd
+annual,146,gdd500,residual_sd,days,First date reaching 500 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd500_residual_sd
+annual,147,gdd500,trend,days per decade,First date reaching 500 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd500_trend
+annual,148,gdd500,iqr,days,First date reaching 500 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd500_iqr
+annual,149,gdd500,years,years,First date reaching 500 degree days above 5 degC since Jan 1 relative to March 1,annual_gdd500_years
+annual,150,onset,mean,days,Start of first six-day run above 5 degC in Jan-Jun relative to March 1,annual_onset_mean
+annual,151,onset,sd,days,Start of first six-day run above 5 degC in Jan-Jun relative to March 1,annual_onset_sd
+annual,152,onset,residual_sd,days,Start of first six-day run above 5 degC in Jan-Jun relative to March 1,annual_onset_residual_sd
+annual,153,onset,trend,days per decade,Start of first six-day run above 5 degC in Jan-Jun relative to March 1,annual_onset_trend
+annual,154,onset,iqr,days,Start of first six-day run above 5 degC in Jan-Jun relative to March 1,annual_onset_iqr
+annual,155,onset,years,years,Start of first six-day run above 5 degC in Jan-Jun relative to March 1,annual_onset_years
+annual,156,end,mean,days,Start of first six-day run below 5 degC in Jul-Dec relative to March 1,annual_end_mean
+annual,157,end,sd,days,Start of first six-day run below 5 degC in Jul-Dec relative to March 1,annual_end_sd
+annual,158,end,residual_sd,days,Start of first six-day run below 5 degC in Jul-Dec relative to March 1,annual_end_residual_sd
+annual,159,end,trend,days per decade,Start of first six-day run below 5 degC in Jul-Dec relative to March 1,annual_end_trend
+annual,160,end,iqr,days,Start of first six-day run below 5 degC in Jul-Dec relative to March 1,annual_end_iqr
+annual,161,end,years,years,Start of first six-day run below 5 degC in Jul-Dec relative to March 1,annual_end_years
+annual,162,length,mean,days,End minus onset,annual_length_mean
+annual,163,length,sd,days,End minus onset,annual_length_sd
+annual,164,length,residual_sd,days,End minus onset,annual_length_residual_sd
+annual,165,length,trend,days per decade,End minus onset,annual_length_trend
+annual,166,length,iqr,days,End minus onset,annual_length_iqr
+annual,167,length,years,years,End minus onset,annual_length_years
+annual,168,last,mean,days,Last Jan-Jun frost relative to March 1,annual_last_mean
+annual,169,last,sd,days,Last Jan-Jun frost relative to March 1,annual_last_sd
+annual,170,last,residual_sd,days,Last Jan-Jun frost relative to March 1,annual_last_residual_sd
+annual,171,last,trend,days per decade,Last Jan-Jun frost relative to March 1,annual_last_trend
+annual,172,last,iqr,days,Last Jan-Jun frost relative to March 1,annual_last_iqr
+annual,173,last,years,years,Last Jan-Jun frost relative to March 1,annual_last_years
+annual,174,first_frost,mean,days,First Jul-Dec frost relative to March 1,annual_first_frost_mean
+annual,175,first_frost,sd,days,First Jul-Dec frost relative to March 1,annual_first_frost_sd
+annual,176,first_frost,residual_sd,days,First Jul-Dec frost relative to March 1,annual_first_frost_residual_sd
+annual,177,first_frost,trend,days per decade,First Jul-Dec frost relative to March 1,annual_first_frost_trend
+annual,178,first_frost,iqr,days,First Jul-Dec frost relative to March 1,annual_first_frost_iqr
+annual,179,first_frost,years,years,First Jul-Dec frost relative to March 1,annual_first_frost_years
+annual,180,ffp,mean,days,Days strictly between last Jan-Jun and first Jul-Dec frost,annual_ffp_mean
+annual,181,ffp,sd,days,Days strictly between last Jan-Jun and first Jul-Dec frost,annual_ffp_sd
+annual,182,ffp,residual_sd,days,Days strictly between last Jan-Jun and first Jul-Dec frost,annual_ffp_residual_sd
+annual,183,ffp,trend,days per decade,Days strictly between last Jan-Jun and first Jul-Dec frost,annual_ffp_trend
+annual,184,ffp,iqr,days,Days strictly between last Jan-Jun and first Jul-Dec frost,annual_ffp_iqr
+annual,185,ffp,years,years,Days strictly between last Jan-Jun and first Jul-Dec frost,annual_ffp_years
+djf,1,temp,mean,degC,Mean daily mean 2 m air temperature,djf_temp_mean
+djf,2,temp,sd,degC,Mean daily mean 2 m air temperature,djf_temp_sd
+djf,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,djf_temp_residual_sd
+djf,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,djf_temp_trend
+djf,5,temp,iqr,degC,Mean daily mean 2 m air temperature,djf_temp_iqr
+djf,6,temp,years,years,Mean daily mean 2 m air temperature,djf_temp_years
+djf,7,tmin,mean,degC,Mean daily minimum temperature,djf_tmin_mean
+djf,8,tmin,sd,degC,Mean daily minimum temperature,djf_tmin_sd
+djf,9,tmin,residual_sd,degC,Mean daily minimum temperature,djf_tmin_residual_sd
+djf,10,tmin,trend,degC per decade,Mean daily minimum temperature,djf_tmin_trend
+djf,11,tmin,iqr,degC,Mean daily minimum temperature,djf_tmin_iqr
+djf,12,tmin,years,years,Mean daily minimum temperature,djf_tmin_years
+djf,13,tmax,mean,degC,Mean daily maximum temperature,djf_tmax_mean
+djf,14,tmax,sd,degC,Mean daily maximum temperature,djf_tmax_sd
+djf,15,tmax,residual_sd,degC,Mean daily maximum temperature,djf_tmax_residual_sd
+djf,16,tmax,trend,degC per decade,Mean daily maximum temperature,djf_tmax_trend
+djf,17,tmax,iqr,degC,Mean daily maximum temperature,djf_tmax_iqr
+djf,18,tmax,years,years,Mean daily maximum temperature,djf_tmax_years
+djf,19,rain,mean,mm,Total precipitation including snow water equivalent,djf_rain_mean
+djf,20,rain,sd,mm,Total precipitation including snow water equivalent,djf_rain_sd
+djf,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,djf_rain_residual_sd
+djf,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,djf_rain_trend
+djf,23,rain,iqr,mm,Total precipitation including snow water equivalent,djf_rain_iqr
+djf,24,rain,years,years,Total precipitation including snow water equivalent,djf_rain_years
+djf,25,rain,cv,%,Total precipitation including snow water equivalent,djf_rain_cv
+djf,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,djf_dtr_mean
+djf,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,djf_dtr_sd
+djf,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,djf_dtr_residual_sd
+djf,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,djf_dtr_trend
+djf,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,djf_dtr_iqr
+djf,31,dtr,years,years,Mean daily maximum minus minimum temperature,djf_dtr_years
+djf,32,gdd5,mean,degC day,Sum of positive daily mean temperature departures above 5 degC,djf_gdd5_mean
+djf,33,gdd5,sd,degC day,Sum of positive daily mean temperature departures above 5 degC,djf_gdd5_sd
+djf,34,gdd5,residual_sd,degC day,Sum of positive daily mean temperature departures above 5 degC,djf_gdd5_residual_sd
+djf,35,gdd5,trend,degC day per decade,Sum of positive daily mean temperature departures above 5 degC,djf_gdd5_trend
+djf,36,gdd5,iqr,degC day,Sum of positive daily mean temperature departures above 5 degC,djf_gdd5_iqr
+djf,37,gdd5,years,years,Sum of positive daily mean temperature departures above 5 degC,djf_gdd5_years
+djf,38,daily_change,mean,degC,Mean absolute difference between consecutive daily mean temperatures,djf_daily_change_mean
+djf,39,daily_change,sd,degC,Mean absolute difference between consecutive daily mean temperatures,djf_daily_change_sd
+djf,40,daily_change,residual_sd,degC,Mean absolute difference between consecutive daily mean temperatures,djf_daily_change_residual_sd
+djf,41,daily_change,trend,degC per decade,Mean absolute difference between consecutive daily mean temperatures,djf_daily_change_trend
+djf,42,daily_change,iqr,degC,Mean absolute difference between consecutive daily mean temperatures,djf_daily_change_iqr
+djf,43,daily_change,years,years,Mean absolute difference between consecutive daily mean temperatures,djf_daily_change_years
+djf,44,anomaly_sd,mean,degC,Sample SD of daily mean temperature anomalies,djf_anomaly_sd_mean
+djf,45,anomaly_sd,sd,degC,Sample SD of daily mean temperature anomalies,djf_anomaly_sd_sd
+djf,46,anomaly_sd,residual_sd,degC,Sample SD of daily mean temperature anomalies,djf_anomaly_sd_residual_sd
+djf,47,anomaly_sd,trend,degC per decade,Sample SD of daily mean temperature anomalies,djf_anomaly_sd_trend
+djf,48,anomaly_sd,iqr,degC,Sample SD of daily mean temperature anomalies,djf_anomaly_sd_iqr
+djf,49,anomaly_sd,years,years,Sample SD of daily mean temperature anomalies,djf_anomaly_sd_years
+djf,50,lag1,mean,1,Pearson correlation of consecutive daily temperature anomalies,djf_lag1_mean
+djf,51,lag1,sd,1,Pearson correlation of consecutive daily temperature anomalies,djf_lag1_sd
+djf,52,lag1,residual_sd,1,Pearson correlation of consecutive daily temperature anomalies,djf_lag1_residual_sd
+djf,53,lag1,trend,1 per decade,Pearson correlation of consecutive daily temperature anomalies,djf_lag1_trend
+djf,54,lag1,iqr,1,Pearson correlation of consecutive daily temperature anomalies,djf_lag1_iqr
+djf,55,lag1,years,years,Pearson correlation of consecutive daily temperature anomalies,djf_lag1_years
+djf,56,cold,mean,degC,Lowest daily minimum,djf_cold_mean
+djf,57,cold,sd,degC,Lowest daily minimum,djf_cold_sd
+djf,58,cold,residual_sd,degC,Lowest daily minimum,djf_cold_residual_sd
+djf,59,cold,trend,degC per decade,Lowest daily minimum,djf_cold_trend
+djf,60,cold,iqr,degC,Lowest daily minimum,djf_cold_iqr
+djf,61,cold,years,years,Lowest daily minimum,djf_cold_years
+djf,62,frost,mean,days,Count of daily minima below 0 degC,djf_frost_mean
+djf,63,frost,sd,days,Count of daily minima below 0 degC,djf_frost_sd
+djf,64,frost,residual_sd,days,Count of daily minima below 0 degC,djf_frost_residual_sd
+djf,65,frost,trend,days per decade,Count of daily minima below 0 degC,djf_frost_trend
+djf,66,frost,iqr,days,Count of daily minima below 0 degC,djf_frost_iqr
+djf,67,frost,years,years,Count of daily minima below 0 degC,djf_frost_years
+djf,68,frost_run,mean,days,Longest run of minima below 0 degC,djf_frost_run_mean
+djf,69,frost_run,sd,days,Longest run of minima below 0 degC,djf_frost_run_sd
+djf,70,frost_run,residual_sd,days,Longest run of minima below 0 degC,djf_frost_run_residual_sd
+djf,71,frost_run,trend,days per decade,Longest run of minima below 0 degC,djf_frost_run_trend
+djf,72,frost_run,iqr,days,Longest run of minima below 0 degC,djf_frost_run_iqr
+djf,73,frost_run,years,years,Longest run of minima below 0 degC,djf_frost_run_years
+djf,74,hot,mean,degC,Highest daily maximum,djf_hot_mean
+djf,75,hot,sd,degC,Highest daily maximum,djf_hot_sd
+djf,76,hot,residual_sd,degC,Highest daily maximum,djf_hot_residual_sd
+djf,77,hot,trend,degC per decade,Highest daily maximum,djf_hot_trend
+djf,78,hot,iqr,degC,Highest daily maximum,djf_hot_iqr
+djf,79,hot,years,years,Highest daily maximum,djf_hot_years
+djf,80,summer,mean,days,Count of maxima above 25 degC,djf_summer_mean
+djf,81,summer,sd,days,Count of maxima above 25 degC,djf_summer_sd
+djf,82,summer,residual_sd,days,Count of maxima above 25 degC,djf_summer_residual_sd
+djf,83,summer,trend,days per decade,Count of maxima above 25 degC,djf_summer_trend
+djf,84,summer,iqr,days,Count of maxima above 25 degC,djf_summer_iqr
+djf,85,summer,years,years,Count of maxima above 25 degC,djf_summer_years
+djf,86,warm_run,mean,days,Longest run of maxima at least 25 degC,djf_warm_run_mean
+djf,87,warm_run,sd,days,Longest run of maxima at least 25 degC,djf_warm_run_sd
+djf,88,warm_run,residual_sd,days,Longest run of maxima at least 25 degC,djf_warm_run_residual_sd
+djf,89,warm_run,trend,days per decade,Longest run of maxima at least 25 degC,djf_warm_run_trend
+djf,90,warm_run,iqr,days,Longest run of maxima at least 25 degC,djf_warm_run_iqr
+djf,91,warm_run,years,years,Longest run of maxima at least 25 degC,djf_warm_run_years
+djf,92,wet_pct,mean,%,Days receiving at least 1 mm as a percentage of all days,djf_wet_pct_mean
+djf,93,wet_pct,sd,%,Days receiving at least 1 mm as a percentage of all days,djf_wet_pct_sd
+djf,94,wet_pct,residual_sd,%,Days receiving at least 1 mm as a percentage of all days,djf_wet_pct_residual_sd
+djf,95,wet_pct,trend,% per decade,Days receiving at least 1 mm as a percentage of all days,djf_wet_pct_trend
+djf,96,wet_pct,iqr,%,Days receiving at least 1 mm as a percentage of all days,djf_wet_pct_iqr
+djf,97,wet_pct,years,years,Days receiving at least 1 mm as a percentage of all days,djf_wet_pct_years
+djf,98,intensity,mean,mm,Mean amount on days with at least 1 mm,djf_intensity_mean
+djf,99,intensity,sd,mm,Mean amount on days with at least 1 mm,djf_intensity_sd
+djf,100,intensity,residual_sd,mm,Mean amount on days with at least 1 mm,djf_intensity_residual_sd
+djf,101,intensity,trend,mm per decade,Mean amount on days with at least 1 mm,djf_intensity_trend
+djf,102,intensity,iqr,mm,Mean amount on days with at least 1 mm,djf_intensity_iqr
+djf,103,intensity,years,years,Mean amount on days with at least 1 mm,djf_intensity_years
+djf,104,rx1,mean,mm,Largest one-day precipitation,djf_rx1_mean
+djf,105,rx1,sd,mm,Largest one-day precipitation,djf_rx1_sd
+djf,106,rx1,residual_sd,mm,Largest one-day precipitation,djf_rx1_residual_sd
+djf,107,rx1,trend,mm per decade,Largest one-day precipitation,djf_rx1_trend
+djf,108,rx1,iqr,mm,Largest one-day precipitation,djf_rx1_iqr
+djf,109,rx1,years,years,Largest one-day precipitation,djf_rx1_years
+djf,110,rx5,mean,mm,Largest five-day total wholly inside window,djf_rx5_mean
+djf,111,rx5,sd,mm,Largest five-day total wholly inside window,djf_rx5_sd
+djf,112,rx5,residual_sd,mm,Largest five-day total wholly inside window,djf_rx5_residual_sd
+djf,113,rx5,trend,mm per decade,Largest five-day total wholly inside window,djf_rx5_trend
+djf,114,rx5,iqr,mm,Largest five-day total wholly inside window,djf_rx5_iqr
+djf,115,rx5,years,years,Largest five-day total wholly inside window,djf_rx5_years
+djf,116,dry,mean,days,Longest run below 1 mm per day,djf_dry_mean
+djf,117,dry,sd,days,Longest run below 1 mm per day,djf_dry_sd
+djf,118,dry,residual_sd,days,Longest run below 1 mm per day,djf_dry_residual_sd
+djf,119,dry,trend,days per decade,Longest run below 1 mm per day,djf_dry_trend
+djf,120,dry,iqr,days,Longest run below 1 mm per day,djf_dry_iqr
+djf,121,dry,years,years,Longest run below 1 mm per day,djf_dry_years
+djf,122,wet_run,mean,days,Longest run of days with at least 1 mm,djf_wet_run_mean
+djf,123,wet_run,sd,days,Longest run of days with at least 1 mm,djf_wet_run_sd
+djf,124,wet_run,residual_sd,days,Longest run of days with at least 1 mm,djf_wet_run_residual_sd
+djf,125,wet_run,trend,days per decade,Longest run of days with at least 1 mm,djf_wet_run_trend
+djf,126,wet_run,iqr,days,Longest run of days with at least 1 mm,djf_wet_run_iqr
+djf,127,wet_run,years,years,Longest run of days with at least 1 mm,djf_wet_run_years
+djf,128,dry14,mean,%,Percentage of years with at least 14 consecutive dry days,djf_dry14_mean
+djf,129,dry14,years,years,Percentage of years with at least 14 consecutive dry days,djf_dry14_years
+djf,130,any_frost,mean,%,Percentage of years with at least one subzero minimum,djf_any_frost_mean
+djf,131,any_frost,years,years,Percentage of years with at least one subzero minimum,djf_any_frost_years
+mam,1,temp,mean,degC,Mean daily mean 2 m air temperature,mam_temp_mean
+mam,2,temp,sd,degC,Mean daily mean 2 m air temperature,mam_temp_sd
+mam,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,mam_temp_residual_sd
+mam,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,mam_temp_trend
+mam,5,temp,iqr,degC,Mean daily mean 2 m air temperature,mam_temp_iqr
+mam,6,temp,years,years,Mean daily mean 2 m air temperature,mam_temp_years
+mam,7,tmin,mean,degC,Mean daily minimum temperature,mam_tmin_mean
+mam,8,tmin,sd,degC,Mean daily minimum temperature,mam_tmin_sd
+mam,9,tmin,residual_sd,degC,Mean daily minimum temperature,mam_tmin_residual_sd
+mam,10,tmin,trend,degC per decade,Mean daily minimum temperature,mam_tmin_trend
+mam,11,tmin,iqr,degC,Mean daily minimum temperature,mam_tmin_iqr
+mam,12,tmin,years,years,Mean daily minimum temperature,mam_tmin_years
+mam,13,tmax,mean,degC,Mean daily maximum temperature,mam_tmax_mean
+mam,14,tmax,sd,degC,Mean daily maximum temperature,mam_tmax_sd
+mam,15,tmax,residual_sd,degC,Mean daily maximum temperature,mam_tmax_residual_sd
+mam,16,tmax,trend,degC per decade,Mean daily maximum temperature,mam_tmax_trend
+mam,17,tmax,iqr,degC,Mean daily maximum temperature,mam_tmax_iqr
+mam,18,tmax,years,years,Mean daily maximum temperature,mam_tmax_years
+mam,19,rain,mean,mm,Total precipitation including snow water equivalent,mam_rain_mean
+mam,20,rain,sd,mm,Total precipitation including snow water equivalent,mam_rain_sd
+mam,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,mam_rain_residual_sd
+mam,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,mam_rain_trend
+mam,23,rain,iqr,mm,Total precipitation including snow water equivalent,mam_rain_iqr
+mam,24,rain,years,years,Total precipitation including snow water equivalent,mam_rain_years
+mam,25,rain,cv,%,Total precipitation including snow water equivalent,mam_rain_cv
+mam,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,mam_dtr_mean
+mam,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,mam_dtr_sd
+mam,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,mam_dtr_residual_sd
+mam,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,mam_dtr_trend
+mam,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,mam_dtr_iqr
+mam,31,dtr,years,years,Mean daily maximum minus minimum temperature,mam_dtr_years
+mam,32,gdd5,mean,degC day,Sum of positive daily mean temperature departures above 5 degC,mam_gdd5_mean
+mam,33,gdd5,sd,degC day,Sum of positive daily mean temperature departures above 5 degC,mam_gdd5_sd
+mam,34,gdd5,residual_sd,degC day,Sum of positive daily mean temperature departures above 5 degC,mam_gdd5_residual_sd
+mam,35,gdd5,trend,degC day per decade,Sum of positive daily mean temperature departures above 5 degC,mam_gdd5_trend
+mam,36,gdd5,iqr,degC day,Sum of positive daily mean temperature departures above 5 degC,mam_gdd5_iqr
+mam,37,gdd5,years,years,Sum of positive daily mean temperature departures above 5 degC,mam_gdd5_years
+mam,38,daily_change,mean,degC,Mean absolute difference between consecutive daily mean temperatures,mam_daily_change_mean
+mam,39,daily_change,sd,degC,Mean absolute difference between consecutive daily mean temperatures,mam_daily_change_sd
+mam,40,daily_change,residual_sd,degC,Mean absolute difference between consecutive daily mean temperatures,mam_daily_change_residual_sd
+mam,41,daily_change,trend,degC per decade,Mean absolute difference between consecutive daily mean temperatures,mam_daily_change_trend
+mam,42,daily_change,iqr,degC,Mean absolute difference between consecutive daily mean temperatures,mam_daily_change_iqr
+mam,43,daily_change,years,years,Mean absolute difference between consecutive daily mean temperatures,mam_daily_change_years
+mam,44,anomaly_sd,mean,degC,Sample SD of daily mean temperature anomalies,mam_anomaly_sd_mean
+mam,45,anomaly_sd,sd,degC,Sample SD of daily mean temperature anomalies,mam_anomaly_sd_sd
+mam,46,anomaly_sd,residual_sd,degC,Sample SD of daily mean temperature anomalies,mam_anomaly_sd_residual_sd
+mam,47,anomaly_sd,trend,degC per decade,Sample SD of daily mean temperature anomalies,mam_anomaly_sd_trend
+mam,48,anomaly_sd,iqr,degC,Sample SD of daily mean temperature anomalies,mam_anomaly_sd_iqr
+mam,49,anomaly_sd,years,years,Sample SD of daily mean temperature anomalies,mam_anomaly_sd_years
+mam,50,lag1,mean,1,Pearson correlation of consecutive daily temperature anomalies,mam_lag1_mean
+mam,51,lag1,sd,1,Pearson correlation of consecutive daily temperature anomalies,mam_lag1_sd
+mam,52,lag1,residual_sd,1,Pearson correlation of consecutive daily temperature anomalies,mam_lag1_residual_sd
+mam,53,lag1,trend,1 per decade,Pearson correlation of consecutive daily temperature anomalies,mam_lag1_trend
+mam,54,lag1,iqr,1,Pearson correlation of consecutive daily temperature anomalies,mam_lag1_iqr
+mam,55,lag1,years,years,Pearson correlation of consecutive daily temperature anomalies,mam_lag1_years
+mam,56,cold,mean,degC,Lowest daily minimum,mam_cold_mean
+mam,57,cold,sd,degC,Lowest daily minimum,mam_cold_sd
+mam,58,cold,residual_sd,degC,Lowest daily minimum,mam_cold_residual_sd
+mam,59,cold,trend,degC per decade,Lowest daily minimum,mam_cold_trend
+mam,60,cold,iqr,degC,Lowest daily minimum,mam_cold_iqr
+mam,61,cold,years,years,Lowest daily minimum,mam_cold_years
+mam,62,frost,mean,days,Count of daily minima below 0 degC,mam_frost_mean
+mam,63,frost,sd,days,Count of daily minima below 0 degC,mam_frost_sd
+mam,64,frost,residual_sd,days,Count of daily minima below 0 degC,mam_frost_residual_sd
+mam,65,frost,trend,days per decade,Count of daily minima below 0 degC,mam_frost_trend
+mam,66,frost,iqr,days,Count of daily minima below 0 degC,mam_frost_iqr
+mam,67,frost,years,years,Count of daily minima below 0 degC,mam_frost_years
+mam,68,frost_run,mean,days,Longest run of minima below 0 degC,mam_frost_run_mean
+mam,69,frost_run,sd,days,Longest run of minima below 0 degC,mam_frost_run_sd
+mam,70,frost_run,residual_sd,days,Longest run of minima below 0 degC,mam_frost_run_residual_sd
+mam,71,frost_run,trend,days per decade,Longest run of minima below 0 degC,mam_frost_run_trend
+mam,72,frost_run,iqr,days,Longest run of minima below 0 degC,mam_frost_run_iqr
+mam,73,frost_run,years,years,Longest run of minima below 0 degC,mam_frost_run_years
+mam,74,hot,mean,degC,Highest daily maximum,mam_hot_mean
+mam,75,hot,sd,degC,Highest daily maximum,mam_hot_sd
+mam,76,hot,residual_sd,degC,Highest daily maximum,mam_hot_residual_sd
+mam,77,hot,trend,degC per decade,Highest daily maximum,mam_hot_trend
+mam,78,hot,iqr,degC,Highest daily maximum,mam_hot_iqr
+mam,79,hot,years,years,Highest daily maximum,mam_hot_years
+mam,80,summer,mean,days,Count of maxima above 25 degC,mam_summer_mean
+mam,81,summer,sd,days,Count of maxima above 25 degC,mam_summer_sd
+mam,82,summer,residual_sd,days,Count of maxima above 25 degC,mam_summer_residual_sd
+mam,83,summer,trend,days per decade,Count of maxima above 25 degC,mam_summer_trend
+mam,84,summer,iqr,days,Count of maxima above 25 degC,mam_summer_iqr
+mam,85,summer,years,years,Count of maxima above 25 degC,mam_summer_years
+mam,86,warm_run,mean,days,Longest run of maxima at least 25 degC,mam_warm_run_mean
+mam,87,warm_run,sd,days,Longest run of maxima at least 25 degC,mam_warm_run_sd
+mam,88,warm_run,residual_sd,days,Longest run of maxima at least 25 degC,mam_warm_run_residual_sd
+mam,89,warm_run,trend,days per decade,Longest run of maxima at least 25 degC,mam_warm_run_trend
+mam,90,warm_run,iqr,days,Longest run of maxima at least 25 degC,mam_warm_run_iqr
+mam,91,warm_run,years,years,Longest run of maxima at least 25 degC,mam_warm_run_years
+mam,92,wet_pct,mean,%,Days receiving at least 1 mm as a percentage of all days,mam_wet_pct_mean
+mam,93,wet_pct,sd,%,Days receiving at least 1 mm as a percentage of all days,mam_wet_pct_sd
+mam,94,wet_pct,residual_sd,%,Days receiving at least 1 mm as a percentage of all days,mam_wet_pct_residual_sd
+mam,95,wet_pct,trend,% per decade,Days receiving at least 1 mm as a percentage of all days,mam_wet_pct_trend
+mam,96,wet_pct,iqr,%,Days receiving at least 1 mm as a percentage of all days,mam_wet_pct_iqr
+mam,97,wet_pct,years,years,Days receiving at least 1 mm as a percentage of all days,mam_wet_pct_years
+mam,98,intensity,mean,mm,Mean amount on days with at least 1 mm,mam_intensity_mean
+mam,99,intensity,sd,mm,Mean amount on days with at least 1 mm,mam_intensity_sd
+mam,100,intensity,residual_sd,mm,Mean amount on days with at least 1 mm,mam_intensity_residual_sd
+mam,101,intensity,trend,mm per decade,Mean amount on days with at least 1 mm,mam_intensity_trend
+mam,102,intensity,iqr,mm,Mean amount on days with at least 1 mm,mam_intensity_iqr
+mam,103,intensity,years,years,Mean amount on days with at least 1 mm,mam_intensity_years
+mam,104,rx1,mean,mm,Largest one-day precipitation,mam_rx1_mean
+mam,105,rx1,sd,mm,Largest one-day precipitation,mam_rx1_sd
+mam,106,rx1,residual_sd,mm,Largest one-day precipitation,mam_rx1_residual_sd
+mam,107,rx1,trend,mm per decade,Largest one-day precipitation,mam_rx1_trend
+mam,108,rx1,iqr,mm,Largest one-day precipitation,mam_rx1_iqr
+mam,109,rx1,years,years,Largest one-day precipitation,mam_rx1_years
+mam,110,rx5,mean,mm,Largest five-day total wholly inside window,mam_rx5_mean
+mam,111,rx5,sd,mm,Largest five-day total wholly inside window,mam_rx5_sd
+mam,112,rx5,residual_sd,mm,Largest five-day total wholly inside window,mam_rx5_residual_sd
+mam,113,rx5,trend,mm per decade,Largest five-day total wholly inside window,mam_rx5_trend
+mam,114,rx5,iqr,mm,Largest five-day total wholly inside window,mam_rx5_iqr
+mam,115,rx5,years,years,Largest five-day total wholly inside window,mam_rx5_years
+mam,116,dry,mean,days,Longest run below 1 mm per day,mam_dry_mean
+mam,117,dry,sd,days,Longest run below 1 mm per day,mam_dry_sd
+mam,118,dry,residual_sd,days,Longest run below 1 mm per day,mam_dry_residual_sd
+mam,119,dry,trend,days per decade,Longest run below 1 mm per day,mam_dry_trend
+mam,120,dry,iqr,days,Longest run below 1 mm per day,mam_dry_iqr
+mam,121,dry,years,years,Longest run below 1 mm per day,mam_dry_years
+mam,122,wet_run,mean,days,Longest run of days with at least 1 mm,mam_wet_run_mean
+mam,123,wet_run,sd,days,Longest run of days with at least 1 mm,mam_wet_run_sd
+mam,124,wet_run,residual_sd,days,Longest run of days with at least 1 mm,mam_wet_run_residual_sd
+mam,125,wet_run,trend,days per decade,Longest run of days with at least 1 mm,mam_wet_run_trend
+mam,126,wet_run,iqr,days,Longest run of days with at least 1 mm,mam_wet_run_iqr
+mam,127,wet_run,years,years,Longest run of days with at least 1 mm,mam_wet_run_years
+mam,128,dry14,mean,%,Percentage of years with at least 14 consecutive dry days,mam_dry14_mean
+mam,129,dry14,years,years,Percentage of years with at least 14 consecutive dry days,mam_dry14_years
+mam,130,any_frost,mean,%,Percentage of years with at least one subzero minimum,mam_any_frost_mean
+mam,131,any_frost,years,years,Percentage of years with at least one subzero minimum,mam_any_frost_years
+jja,1,temp,mean,degC,Mean daily mean 2 m air temperature,jja_temp_mean
+jja,2,temp,sd,degC,Mean daily mean 2 m air temperature,jja_temp_sd
+jja,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,jja_temp_residual_sd
+jja,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,jja_temp_trend
+jja,5,temp,iqr,degC,Mean daily mean 2 m air temperature,jja_temp_iqr
+jja,6,temp,years,years,Mean daily mean 2 m air temperature,jja_temp_years
+jja,7,tmin,mean,degC,Mean daily minimum temperature,jja_tmin_mean
+jja,8,tmin,sd,degC,Mean daily minimum temperature,jja_tmin_sd
+jja,9,tmin,residual_sd,degC,Mean daily minimum temperature,jja_tmin_residual_sd
+jja,10,tmin,trend,degC per decade,Mean daily minimum temperature,jja_tmin_trend
+jja,11,tmin,iqr,degC,Mean daily minimum temperature,jja_tmin_iqr
+jja,12,tmin,years,years,Mean daily minimum temperature,jja_tmin_years
+jja,13,tmax,mean,degC,Mean daily maximum temperature,jja_tmax_mean
+jja,14,tmax,sd,degC,Mean daily maximum temperature,jja_tmax_sd
+jja,15,tmax,residual_sd,degC,Mean daily maximum temperature,jja_tmax_residual_sd
+jja,16,tmax,trend,degC per decade,Mean daily maximum temperature,jja_tmax_trend
+jja,17,tmax,iqr,degC,Mean daily maximum temperature,jja_tmax_iqr
+jja,18,tmax,years,years,Mean daily maximum temperature,jja_tmax_years
+jja,19,rain,mean,mm,Total precipitation including snow water equivalent,jja_rain_mean
+jja,20,rain,sd,mm,Total precipitation including snow water equivalent,jja_rain_sd
+jja,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,jja_rain_residual_sd
+jja,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,jja_rain_trend
+jja,23,rain,iqr,mm,Total precipitation including snow water equivalent,jja_rain_iqr
+jja,24,rain,years,years,Total precipitation including snow water equivalent,jja_rain_years
+jja,25,rain,cv,%,Total precipitation including snow water equivalent,jja_rain_cv
+jja,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,jja_dtr_mean
+jja,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,jja_dtr_sd
+jja,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,jja_dtr_residual_sd
+jja,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,jja_dtr_trend
+jja,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,jja_dtr_iqr
+jja,31,dtr,years,years,Mean daily maximum minus minimum temperature,jja_dtr_years
+jja,32,gdd5,mean,degC day,Sum of positive daily mean temperature departures above 5 degC,jja_gdd5_mean
+jja,33,gdd5,sd,degC day,Sum of positive daily mean temperature departures above 5 degC,jja_gdd5_sd
+jja,34,gdd5,residual_sd,degC day,Sum of positive daily mean temperature departures above 5 degC,jja_gdd5_residual_sd
+jja,35,gdd5,trend,degC day per decade,Sum of positive daily mean temperature departures above 5 degC,jja_gdd5_trend
+jja,36,gdd5,iqr,degC day,Sum of positive daily mean temperature departures above 5 degC,jja_gdd5_iqr
+jja,37,gdd5,years,years,Sum of positive daily mean temperature departures above 5 degC,jja_gdd5_years
+jja,38,daily_change,mean,degC,Mean absolute difference between consecutive daily mean temperatures,jja_daily_change_mean
+jja,39,daily_change,sd,degC,Mean absolute difference between consecutive daily mean temperatures,jja_daily_change_sd
+jja,40,daily_change,residual_sd,degC,Mean absolute difference between consecutive daily mean temperatures,jja_daily_change_residual_sd
+jja,41,daily_change,trend,degC per decade,Mean absolute difference between consecutive daily mean temperatures,jja_daily_change_trend
+jja,42,daily_change,iqr,degC,Mean absolute difference between consecutive daily mean temperatures,jja_daily_change_iqr
+jja,43,daily_change,years,years,Mean absolute difference between consecutive daily mean temperatures,jja_daily_change_years
+jja,44,anomaly_sd,mean,degC,Sample SD of daily mean temperature anomalies,jja_anomaly_sd_mean
+jja,45,anomaly_sd,sd,degC,Sample SD of daily mean temperature anomalies,jja_anomaly_sd_sd
+jja,46,anomaly_sd,residual_sd,degC,Sample SD of daily mean temperature anomalies,jja_anomaly_sd_residual_sd
+jja,47,anomaly_sd,trend,degC per decade,Sample SD of daily mean temperature anomalies,jja_anomaly_sd_trend
+jja,48,anomaly_sd,iqr,degC,Sample SD of daily mean temperature anomalies,jja_anomaly_sd_iqr
+jja,49,anomaly_sd,years,years,Sample SD of daily mean temperature anomalies,jja_anomaly_sd_years
+jja,50,lag1,mean,1,Pearson correlation of consecutive daily temperature anomalies,jja_lag1_mean
+jja,51,lag1,sd,1,Pearson correlation of consecutive daily temperature anomalies,jja_lag1_sd
+jja,52,lag1,residual_sd,1,Pearson correlation of consecutive daily temperature anomalies,jja_lag1_residual_sd
+jja,53,lag1,trend,1 per decade,Pearson correlation of consecutive daily temperature anomalies,jja_lag1_trend
+jja,54,lag1,iqr,1,Pearson correlation of consecutive daily temperature anomalies,jja_lag1_iqr
+jja,55,lag1,years,years,Pearson correlation of consecutive daily temperature anomalies,jja_lag1_years
+jja,56,cold,mean,degC,Lowest daily minimum,jja_cold_mean
+jja,57,cold,sd,degC,Lowest daily minimum,jja_cold_sd
+jja,58,cold,residual_sd,degC,Lowest daily minimum,jja_cold_residual_sd
+jja,59,cold,trend,degC per decade,Lowest daily minimum,jja_cold_trend
+jja,60,cold,iqr,degC,Lowest daily minimum,jja_cold_iqr
+jja,61,cold,years,years,Lowest daily minimum,jja_cold_years
+jja,62,frost,mean,days,Count of daily minima below 0 degC,jja_frost_mean
+jja,63,frost,sd,days,Count of daily minima below 0 degC,jja_frost_sd
+jja,64,frost,residual_sd,days,Count of daily minima below 0 degC,jja_frost_residual_sd
+jja,65,frost,trend,days per decade,Count of daily minima below 0 degC,jja_frost_trend
+jja,66,frost,iqr,days,Count of daily minima below 0 degC,jja_frost_iqr
+jja,67,frost,years,years,Count of daily minima below 0 degC,jja_frost_years
+jja,68,frost_run,mean,days,Longest run of minima below 0 degC,jja_frost_run_mean
+jja,69,frost_run,sd,days,Longest run of minima below 0 degC,jja_frost_run_sd
+jja,70,frost_run,residual_sd,days,Longest run of minima below 0 degC,jja_frost_run_residual_sd
+jja,71,frost_run,trend,days per decade,Longest run of minima below 0 degC,jja_frost_run_trend
+jja,72,frost_run,iqr,days,Longest run of minima below 0 degC,jja_frost_run_iqr
+jja,73,frost_run,years,years,Longest run of minima below 0 degC,jja_frost_run_years
+jja,74,hot,mean,degC,Highest daily maximum,jja_hot_mean
+jja,75,hot,sd,degC,Highest daily maximum,jja_hot_sd
+jja,76,hot,residual_sd,degC,Highest daily maximum,jja_hot_residual_sd
+jja,77,hot,trend,degC per decade,Highest daily maximum,jja_hot_trend
+jja,78,hot,iqr,degC,Highest daily maximum,jja_hot_iqr
+jja,79,hot,years,years,Highest daily maximum,jja_hot_years
+jja,80,summer,mean,days,Count of maxima above 25 degC,jja_summer_mean
+jja,81,summer,sd,days,Count of maxima above 25 degC,jja_summer_sd
+jja,82,summer,residual_sd,days,Count of maxima above 25 degC,jja_summer_residual_sd
+jja,83,summer,trend,days per decade,Count of maxima above 25 degC,jja_summer_trend
+jja,84,summer,iqr,days,Count of maxima above 25 degC,jja_summer_iqr
+jja,85,summer,years,years,Count of maxima above 25 degC,jja_summer_years
+jja,86,warm_run,mean,days,Longest run of maxima at least 25 degC,jja_warm_run_mean
+jja,87,warm_run,sd,days,Longest run of maxima at least 25 degC,jja_warm_run_sd
+jja,88,warm_run,residual_sd,days,Longest run of maxima at least 25 degC,jja_warm_run_residual_sd
+jja,89,warm_run,trend,days per decade,Longest run of maxima at least 25 degC,jja_warm_run_trend
+jja,90,warm_run,iqr,days,Longest run of maxima at least 25 degC,jja_warm_run_iqr
+jja,91,warm_run,years,years,Longest run of maxima at least 25 degC,jja_warm_run_years
+jja,92,wet_pct,mean,%,Days receiving at least 1 mm as a percentage of all days,jja_wet_pct_mean
+jja,93,wet_pct,sd,%,Days receiving at least 1 mm as a percentage of all days,jja_wet_pct_sd
+jja,94,wet_pct,residual_sd,%,Days receiving at least 1 mm as a percentage of all days,jja_wet_pct_residual_sd
+jja,95,wet_pct,trend,% per decade,Days receiving at least 1 mm as a percentage of all days,jja_wet_pct_trend
+jja,96,wet_pct,iqr,%,Days receiving at least 1 mm as a percentage of all days,jja_wet_pct_iqr
+jja,97,wet_pct,years,years,Days receiving at least 1 mm as a percentage of all days,jja_wet_pct_years
+jja,98,intensity,mean,mm,Mean amount on days with at least 1 mm,jja_intensity_mean
+jja,99,intensity,sd,mm,Mean amount on days with at least 1 mm,jja_intensity_sd
+jja,100,intensity,residual_sd,mm,Mean amount on days with at least 1 mm,jja_intensity_residual_sd
+jja,101,intensity,trend,mm per decade,Mean amount on days with at least 1 mm,jja_intensity_trend
+jja,102,intensity,iqr,mm,Mean amount on days with at least 1 mm,jja_intensity_iqr
+jja,103,intensity,years,years,Mean amount on days with at least 1 mm,jja_intensity_years
+jja,104,rx1,mean,mm,Largest one-day precipitation,jja_rx1_mean
+jja,105,rx1,sd,mm,Largest one-day precipitation,jja_rx1_sd
+jja,106,rx1,residual_sd,mm,Largest one-day precipitation,jja_rx1_residual_sd
+jja,107,rx1,trend,mm per decade,Largest one-day precipitation,jja_rx1_trend
+jja,108,rx1,iqr,mm,Largest one-day precipitation,jja_rx1_iqr
+jja,109,rx1,years,years,Largest one-day precipitation,jja_rx1_years
+jja,110,rx5,mean,mm,Largest five-day total wholly inside window,jja_rx5_mean
+jja,111,rx5,sd,mm,Largest five-day total wholly inside window,jja_rx5_sd
+jja,112,rx5,residual_sd,mm,Largest five-day total wholly inside window,jja_rx5_residual_sd
+jja,113,rx5,trend,mm per decade,Largest five-day total wholly inside window,jja_rx5_trend
+jja,114,rx5,iqr,mm,Largest five-day total wholly inside window,jja_rx5_iqr
+jja,115,rx5,years,years,Largest five-day total wholly inside window,jja_rx5_years
+jja,116,dry,mean,days,Longest run below 1 mm per day,jja_dry_mean
+jja,117,dry,sd,days,Longest run below 1 mm per day,jja_dry_sd
+jja,118,dry,residual_sd,days,Longest run below 1 mm per day,jja_dry_residual_sd
+jja,119,dry,trend,days per decade,Longest run below 1 mm per day,jja_dry_trend
+jja,120,dry,iqr,days,Longest run below 1 mm per day,jja_dry_iqr
+jja,121,dry,years,years,Longest run below 1 mm per day,jja_dry_years
+jja,122,wet_run,mean,days,Longest run of days with at least 1 mm,jja_wet_run_mean
+jja,123,wet_run,sd,days,Longest run of days with at least 1 mm,jja_wet_run_sd
+jja,124,wet_run,residual_sd,days,Longest run of days with at least 1 mm,jja_wet_run_residual_sd
+jja,125,wet_run,trend,days per decade,Longest run of days with at least 1 mm,jja_wet_run_trend
+jja,126,wet_run,iqr,days,Longest run of days with at least 1 mm,jja_wet_run_iqr
+jja,127,wet_run,years,years,Longest run of days with at least 1 mm,jja_wet_run_years
+jja,128,dry14,mean,%,Percentage of years with at least 14 consecutive dry days,jja_dry14_mean
+jja,129,dry14,years,years,Percentage of years with at least 14 consecutive dry days,jja_dry14_years
+jja,130,any_frost,mean,%,Percentage of years with at least one subzero minimum,jja_any_frost_mean
+jja,131,any_frost,years,years,Percentage of years with at least one subzero minimum,jja_any_frost_years
+son,1,temp,mean,degC,Mean daily mean 2 m air temperature,son_temp_mean
+son,2,temp,sd,degC,Mean daily mean 2 m air temperature,son_temp_sd
+son,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,son_temp_residual_sd
+son,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,son_temp_trend
+son,5,temp,iqr,degC,Mean daily mean 2 m air temperature,son_temp_iqr
+son,6,temp,years,years,Mean daily mean 2 m air temperature,son_temp_years
+son,7,tmin,mean,degC,Mean daily minimum temperature,son_tmin_mean
+son,8,tmin,sd,degC,Mean daily minimum temperature,son_tmin_sd
+son,9,tmin,residual_sd,degC,Mean daily minimum temperature,son_tmin_residual_sd
+son,10,tmin,trend,degC per decade,Mean daily minimum temperature,son_tmin_trend
+son,11,tmin,iqr,degC,Mean daily minimum temperature,son_tmin_iqr
+son,12,tmin,years,years,Mean daily minimum temperature,son_tmin_years
+son,13,tmax,mean,degC,Mean daily maximum temperature,son_tmax_mean
+son,14,tmax,sd,degC,Mean daily maximum temperature,son_tmax_sd
+son,15,tmax,residual_sd,degC,Mean daily maximum temperature,son_tmax_residual_sd
+son,16,tmax,trend,degC per decade,Mean daily maximum temperature,son_tmax_trend
+son,17,tmax,iqr,degC,Mean daily maximum temperature,son_tmax_iqr
+son,18,tmax,years,years,Mean daily maximum temperature,son_tmax_years
+son,19,rain,mean,mm,Total precipitation including snow water equivalent,son_rain_mean
+son,20,rain,sd,mm,Total precipitation including snow water equivalent,son_rain_sd
+son,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,son_rain_residual_sd
+son,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,son_rain_trend
+son,23,rain,iqr,mm,Total precipitation including snow water equivalent,son_rain_iqr
+son,24,rain,years,years,Total precipitation including snow water equivalent,son_rain_years
+son,25,rain,cv,%,Total precipitation including snow water equivalent,son_rain_cv
+son,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,son_dtr_mean
+son,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,son_dtr_sd
+son,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,son_dtr_residual_sd
+son,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,son_dtr_trend
+son,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,son_dtr_iqr
+son,31,dtr,years,years,Mean daily maximum minus minimum temperature,son_dtr_years
+son,32,gdd5,mean,degC day,Sum of positive daily mean temperature departures above 5 degC,son_gdd5_mean
+son,33,gdd5,sd,degC day,Sum of positive daily mean temperature departures above 5 degC,son_gdd5_sd
+son,34,gdd5,residual_sd,degC day,Sum of positive daily mean temperature departures above 5 degC,son_gdd5_residual_sd
+son,35,gdd5,trend,degC day per decade,Sum of positive daily mean temperature departures above 5 degC,son_gdd5_trend
+son,36,gdd5,iqr,degC day,Sum of positive daily mean temperature departures above 5 degC,son_gdd5_iqr
+son,37,gdd5,years,years,Sum of positive daily mean temperature departures above 5 degC,son_gdd5_years
+son,38,daily_change,mean,degC,Mean absolute difference between consecutive daily mean temperatures,son_daily_change_mean
+son,39,daily_change,sd,degC,Mean absolute difference between consecutive daily mean temperatures,son_daily_change_sd
+son,40,daily_change,residual_sd,degC,Mean absolute difference between consecutive daily mean temperatures,son_daily_change_residual_sd
+son,41,daily_change,trend,degC per decade,Mean absolute difference between consecutive daily mean temperatures,son_daily_change_trend
+son,42,daily_change,iqr,degC,Mean absolute difference between consecutive daily mean temperatures,son_daily_change_iqr
+son,43,daily_change,years,years,Mean absolute difference between consecutive daily mean temperatures,son_daily_change_years
+son,44,anomaly_sd,mean,degC,Sample SD of daily mean temperature anomalies,son_anomaly_sd_mean
+son,45,anomaly_sd,sd,degC,Sample SD of daily mean temperature anomalies,son_anomaly_sd_sd
+son,46,anomaly_sd,residual_sd,degC,Sample SD of daily mean temperature anomalies,son_anomaly_sd_residual_sd
+son,47,anomaly_sd,trend,degC per decade,Sample SD of daily mean temperature anomalies,son_anomaly_sd_trend
+son,48,anomaly_sd,iqr,degC,Sample SD of daily mean temperature anomalies,son_anomaly_sd_iqr
+son,49,anomaly_sd,years,years,Sample SD of daily mean temperature anomalies,son_anomaly_sd_years
+son,50,lag1,mean,1,Pearson correlation of consecutive daily temperature anomalies,son_lag1_mean
+son,51,lag1,sd,1,Pearson correlation of consecutive daily temperature anomalies,son_lag1_sd
+son,52,lag1,residual_sd,1,Pearson correlation of consecutive daily temperature anomalies,son_lag1_residual_sd
+son,53,lag1,trend,1 per decade,Pearson correlation of consecutive daily temperature anomalies,son_lag1_trend
+son,54,lag1,iqr,1,Pearson correlation of consecutive daily temperature anomalies,son_lag1_iqr
+son,55,lag1,years,years,Pearson correlation of consecutive daily temperature anomalies,son_lag1_years
+son,56,cold,mean,degC,Lowest daily minimum,son_cold_mean
+son,57,cold,sd,degC,Lowest daily minimum,son_cold_sd
+son,58,cold,residual_sd,degC,Lowest daily minimum,son_cold_residual_sd
+son,59,cold,trend,degC per decade,Lowest daily minimum,son_cold_trend
+son,60,cold,iqr,degC,Lowest daily minimum,son_cold_iqr
+son,61,cold,years,years,Lowest daily minimum,son_cold_years
+son,62,frost,mean,days,Count of daily minima below 0 degC,son_frost_mean
+son,63,frost,sd,days,Count of daily minima below 0 degC,son_frost_sd
+son,64,frost,residual_sd,days,Count of daily minima below 0 degC,son_frost_residual_sd
+son,65,frost,trend,days per decade,Count of daily minima below 0 degC,son_frost_trend
+son,66,frost,iqr,days,Count of daily minima below 0 degC,son_frost_iqr
+son,67,frost,years,years,Count of daily minima below 0 degC,son_frost_years
+son,68,frost_run,mean,days,Longest run of minima below 0 degC,son_frost_run_mean
+son,69,frost_run,sd,days,Longest run of minima below 0 degC,son_frost_run_sd
+son,70,frost_run,residual_sd,days,Longest run of minima below 0 degC,son_frost_run_residual_sd
+son,71,frost_run,trend,days per decade,Longest run of minima below 0 degC,son_frost_run_trend
+son,72,frost_run,iqr,days,Longest run of minima below 0 degC,son_frost_run_iqr
+son,73,frost_run,years,years,Longest run of minima below 0 degC,son_frost_run_years
+son,74,hot,mean,degC,Highest daily maximum,son_hot_mean
+son,75,hot,sd,degC,Highest daily maximum,son_hot_sd
+son,76,hot,residual_sd,degC,Highest daily maximum,son_hot_residual_sd
+son,77,hot,trend,degC per decade,Highest daily maximum,son_hot_trend
+son,78,hot,iqr,degC,Highest daily maximum,son_hot_iqr
+son,79,hot,years,years,Highest daily maximum,son_hot_years
+son,80,summer,mean,days,Count of maxima above 25 degC,son_summer_mean
+son,81,summer,sd,days,Count of maxima above 25 degC,son_summer_sd
+son,82,summer,residual_sd,days,Count of maxima above 25 degC,son_summer_residual_sd
+son,83,summer,trend,days per decade,Count of maxima above 25 degC,son_summer_trend
+son,84,summer,iqr,days,Count of maxima above 25 degC,son_summer_iqr
+son,85,summer,years,years,Count of maxima above 25 degC,son_summer_years
+son,86,warm_run,mean,days,Longest run of maxima at least 25 degC,son_warm_run_mean
+son,87,warm_run,sd,days,Longest run of maxima at least 25 degC,son_warm_run_sd
+son,88,warm_run,residual_sd,days,Longest run of maxima at least 25 degC,son_warm_run_residual_sd
+son,89,warm_run,trend,days per decade,Longest run of maxima at least 25 degC,son_warm_run_trend
+son,90,warm_run,iqr,days,Longest run of maxima at least 25 degC,son_warm_run_iqr
+son,91,warm_run,years,years,Longest run of maxima at least 25 degC,son_warm_run_years
+son,92,wet_pct,mean,%,Days receiving at least 1 mm as a percentage of all days,son_wet_pct_mean
+son,93,wet_pct,sd,%,Days receiving at least 1 mm as a percentage of all days,son_wet_pct_sd
+son,94,wet_pct,residual_sd,%,Days receiving at least 1 mm as a percentage of all days,son_wet_pct_residual_sd
+son,95,wet_pct,trend,% per decade,Days receiving at least 1 mm as a percentage of all days,son_wet_pct_trend
+son,96,wet_pct,iqr,%,Days receiving at least 1 mm as a percentage of all days,son_wet_pct_iqr
+son,97,wet_pct,years,years,Days receiving at least 1 mm as a percentage of all days,son_wet_pct_years
+son,98,intensity,mean,mm,Mean amount on days with at least 1 mm,son_intensity_mean
+son,99,intensity,sd,mm,Mean amount on days with at least 1 mm,son_intensity_sd
+son,100,intensity,residual_sd,mm,Mean amount on days with at least 1 mm,son_intensity_residual_sd
+son,101,intensity,trend,mm per decade,Mean amount on days with at least 1 mm,son_intensity_trend
+son,102,intensity,iqr,mm,Mean amount on days with at least 1 mm,son_intensity_iqr
+son,103,intensity,years,years,Mean amount on days with at least 1 mm,son_intensity_years
+son,104,rx1,mean,mm,Largest one-day precipitation,son_rx1_mean
+son,105,rx1,sd,mm,Largest one-day precipitation,son_rx1_sd
+son,106,rx1,residual_sd,mm,Largest one-day precipitation,son_rx1_residual_sd
+son,107,rx1,trend,mm per decade,Largest one-day precipitation,son_rx1_trend
+son,108,rx1,iqr,mm,Largest one-day precipitation,son_rx1_iqr
+son,109,rx1,years,years,Largest one-day precipitation,son_rx1_years
+son,110,rx5,mean,mm,Largest five-day total wholly inside window,son_rx5_mean
+son,111,rx5,sd,mm,Largest five-day total wholly inside window,son_rx5_sd
+son,112,rx5,residual_sd,mm,Largest five-day total wholly inside window,son_rx5_residual_sd
+son,113,rx5,trend,mm per decade,Largest five-day total wholly inside window,son_rx5_trend
+son,114,rx5,iqr,mm,Largest five-day total wholly inside window,son_rx5_iqr
+son,115,rx5,years,years,Largest five-day total wholly inside window,son_rx5_years
+son,116,dry,mean,days,Longest run below 1 mm per day,son_dry_mean
+son,117,dry,sd,days,Longest run below 1 mm per day,son_dry_sd
+son,118,dry,residual_sd,days,Longest run below 1 mm per day,son_dry_residual_sd
+son,119,dry,trend,days per decade,Longest run below 1 mm per day,son_dry_trend
+son,120,dry,iqr,days,Longest run below 1 mm per day,son_dry_iqr
+son,121,dry,years,years,Longest run below 1 mm per day,son_dry_years
+son,122,wet_run,mean,days,Longest run of days with at least 1 mm,son_wet_run_mean
+son,123,wet_run,sd,days,Longest run of days with at least 1 mm,son_wet_run_sd
+son,124,wet_run,residual_sd,days,Longest run of days with at least 1 mm,son_wet_run_residual_sd
+son,125,wet_run,trend,days per decade,Longest run of days with at least 1 mm,son_wet_run_trend
+son,126,wet_run,iqr,days,Longest run of days with at least 1 mm,son_wet_run_iqr
+son,127,wet_run,years,years,Longest run of days with at least 1 mm,son_wet_run_years
+son,128,dry14,mean,%,Percentage of years with at least 14 consecutive dry days,son_dry14_mean
+son,129,dry14,years,years,Percentage of years with at least 14 consecutive dry days,son_dry14_years
+son,130,any_frost,mean,%,Percentage of years with at least one subzero minimum,son_any_frost_mean
+son,131,any_frost,years,years,Percentage of years with at least one subzero minimum,son_any_frost_years
+apr_sep,1,temp,mean,degC,Mean daily mean 2 m air temperature,apr_sep_temp_mean
+apr_sep,2,temp,sd,degC,Mean daily mean 2 m air temperature,apr_sep_temp_sd
+apr_sep,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,apr_sep_temp_residual_sd
+apr_sep,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,apr_sep_temp_trend
+apr_sep,5,temp,iqr,degC,Mean daily mean 2 m air temperature,apr_sep_temp_iqr
+apr_sep,6,temp,years,years,Mean daily mean 2 m air temperature,apr_sep_temp_years
+apr_sep,7,tmin,mean,degC,Mean daily minimum temperature,apr_sep_tmin_mean
+apr_sep,8,tmin,sd,degC,Mean daily minimum temperature,apr_sep_tmin_sd
+apr_sep,9,tmin,residual_sd,degC,Mean daily minimum temperature,apr_sep_tmin_residual_sd
+apr_sep,10,tmin,trend,degC per decade,Mean daily minimum temperature,apr_sep_tmin_trend
+apr_sep,11,tmin,iqr,degC,Mean daily minimum temperature,apr_sep_tmin_iqr
+apr_sep,12,tmin,years,years,Mean daily minimum temperature,apr_sep_tmin_years
+apr_sep,13,tmax,mean,degC,Mean daily maximum temperature,apr_sep_tmax_mean
+apr_sep,14,tmax,sd,degC,Mean daily maximum temperature,apr_sep_tmax_sd
+apr_sep,15,tmax,residual_sd,degC,Mean daily maximum temperature,apr_sep_tmax_residual_sd
+apr_sep,16,tmax,trend,degC per decade,Mean daily maximum temperature,apr_sep_tmax_trend
+apr_sep,17,tmax,iqr,degC,Mean daily maximum temperature,apr_sep_tmax_iqr
+apr_sep,18,tmax,years,years,Mean daily maximum temperature,apr_sep_tmax_years
+apr_sep,19,rain,mean,mm,Total precipitation including snow water equivalent,apr_sep_rain_mean
+apr_sep,20,rain,sd,mm,Total precipitation including snow water equivalent,apr_sep_rain_sd
+apr_sep,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,apr_sep_rain_residual_sd
+apr_sep,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,apr_sep_rain_trend
+apr_sep,23,rain,iqr,mm,Total precipitation including snow water equivalent,apr_sep_rain_iqr
+apr_sep,24,rain,years,years,Total precipitation including snow water equivalent,apr_sep_rain_years
+apr_sep,25,rain,cv,%,Total precipitation including snow water equivalent,apr_sep_rain_cv
+apr_sep,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,apr_sep_dtr_mean
+apr_sep,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,apr_sep_dtr_sd
+apr_sep,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,apr_sep_dtr_residual_sd
+apr_sep,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,apr_sep_dtr_trend
+apr_sep,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,apr_sep_dtr_iqr
+apr_sep,31,dtr,years,years,Mean daily maximum minus minimum temperature,apr_sep_dtr_years
+apr_sep,32,gdd5,mean,degC day,Sum of positive daily mean temperature departures above 5 degC,apr_sep_gdd5_mean
+apr_sep,33,gdd5,sd,degC day,Sum of positive daily mean temperature departures above 5 degC,apr_sep_gdd5_sd
+apr_sep,34,gdd5,residual_sd,degC day,Sum of positive daily mean temperature departures above 5 degC,apr_sep_gdd5_residual_sd
+apr_sep,35,gdd5,trend,degC day per decade,Sum of positive daily mean temperature departures above 5 degC,apr_sep_gdd5_trend
+apr_sep,36,gdd5,iqr,degC day,Sum of positive daily mean temperature departures above 5 degC,apr_sep_gdd5_iqr
+apr_sep,37,gdd5,years,years,Sum of positive daily mean temperature departures above 5 degC,apr_sep_gdd5_years
+apr_sep,38,daily_change,mean,degC,Mean absolute difference between consecutive daily mean temperatures,apr_sep_daily_change_mean
+apr_sep,39,daily_change,sd,degC,Mean absolute difference between consecutive daily mean temperatures,apr_sep_daily_change_sd
+apr_sep,40,daily_change,residual_sd,degC,Mean absolute difference between consecutive daily mean temperatures,apr_sep_daily_change_residual_sd
+apr_sep,41,daily_change,trend,degC per decade,Mean absolute difference between consecutive daily mean temperatures,apr_sep_daily_change_trend
+apr_sep,42,daily_change,iqr,degC,Mean absolute difference between consecutive daily mean temperatures,apr_sep_daily_change_iqr
+apr_sep,43,daily_change,years,years,Mean absolute difference between consecutive daily mean temperatures,apr_sep_daily_change_years
+apr_sep,44,anomaly_sd,mean,degC,Sample SD of daily mean temperature anomalies,apr_sep_anomaly_sd_mean
+apr_sep,45,anomaly_sd,sd,degC,Sample SD of daily mean temperature anomalies,apr_sep_anomaly_sd_sd
+apr_sep,46,anomaly_sd,residual_sd,degC,Sample SD of daily mean temperature anomalies,apr_sep_anomaly_sd_residual_sd
+apr_sep,47,anomaly_sd,trend,degC per decade,Sample SD of daily mean temperature anomalies,apr_sep_anomaly_sd_trend
+apr_sep,48,anomaly_sd,iqr,degC,Sample SD of daily mean temperature anomalies,apr_sep_anomaly_sd_iqr
+apr_sep,49,anomaly_sd,years,years,Sample SD of daily mean temperature anomalies,apr_sep_anomaly_sd_years
+apr_sep,50,lag1,mean,1,Pearson correlation of consecutive daily temperature anomalies,apr_sep_lag1_mean
+apr_sep,51,lag1,sd,1,Pearson correlation of consecutive daily temperature anomalies,apr_sep_lag1_sd
+apr_sep,52,lag1,residual_sd,1,Pearson correlation of consecutive daily temperature anomalies,apr_sep_lag1_residual_sd
+apr_sep,53,lag1,trend,1 per decade,Pearson correlation of consecutive daily temperature anomalies,apr_sep_lag1_trend
+apr_sep,54,lag1,iqr,1,Pearson correlation of consecutive daily temperature anomalies,apr_sep_lag1_iqr
+apr_sep,55,lag1,years,years,Pearson correlation of consecutive daily temperature anomalies,apr_sep_lag1_years
+apr_sep,56,cold,mean,degC,Lowest daily minimum,apr_sep_cold_mean
+apr_sep,57,cold,sd,degC,Lowest daily minimum,apr_sep_cold_sd
+apr_sep,58,cold,residual_sd,degC,Lowest daily minimum,apr_sep_cold_residual_sd
+apr_sep,59,cold,trend,degC per decade,Lowest daily minimum,apr_sep_cold_trend
+apr_sep,60,cold,iqr,degC,Lowest daily minimum,apr_sep_cold_iqr
+apr_sep,61,cold,years,years,Lowest daily minimum,apr_sep_cold_years
+apr_sep,62,frost,mean,days,Count of daily minima below 0 degC,apr_sep_frost_mean
+apr_sep,63,frost,sd,days,Count of daily minima below 0 degC,apr_sep_frost_sd
+apr_sep,64,frost,residual_sd,days,Count of daily minima below 0 degC,apr_sep_frost_residual_sd
+apr_sep,65,frost,trend,days per decade,Count of daily minima below 0 degC,apr_sep_frost_trend
+apr_sep,66,frost,iqr,days,Count of daily minima below 0 degC,apr_sep_frost_iqr
+apr_sep,67,frost,years,years,Count of daily minima below 0 degC,apr_sep_frost_years
+apr_sep,68,frost_run,mean,days,Longest run of minima below 0 degC,apr_sep_frost_run_mean
+apr_sep,69,frost_run,sd,days,Longest run of minima below 0 degC,apr_sep_frost_run_sd
+apr_sep,70,frost_run,residual_sd,days,Longest run of minima below 0 degC,apr_sep_frost_run_residual_sd
+apr_sep,71,frost_run,trend,days per decade,Longest run of minima below 0 degC,apr_sep_frost_run_trend
+apr_sep,72,frost_run,iqr,days,Longest run of minima below 0 degC,apr_sep_frost_run_iqr
+apr_sep,73,frost_run,years,years,Longest run of minima below 0 degC,apr_sep_frost_run_years
+apr_sep,74,hot,mean,degC,Highest daily maximum,apr_sep_hot_mean
+apr_sep,75,hot,sd,degC,Highest daily maximum,apr_sep_hot_sd
+apr_sep,76,hot,residual_sd,degC,Highest daily maximum,apr_sep_hot_residual_sd
+apr_sep,77,hot,trend,degC per decade,Highest daily maximum,apr_sep_hot_trend
+apr_sep,78,hot,iqr,degC,Highest daily maximum,apr_sep_hot_iqr
+apr_sep,79,hot,years,years,Highest daily maximum,apr_sep_hot_years
+apr_sep,80,summer,mean,days,Count of maxima above 25 degC,apr_sep_summer_mean
+apr_sep,81,summer,sd,days,Count of maxima above 25 degC,apr_sep_summer_sd
+apr_sep,82,summer,residual_sd,days,Count of maxima above 25 degC,apr_sep_summer_residual_sd
+apr_sep,83,summer,trend,days per decade,Count of maxima above 25 degC,apr_sep_summer_trend
+apr_sep,84,summer,iqr,days,Count of maxima above 25 degC,apr_sep_summer_iqr
+apr_sep,85,summer,years,years,Count of maxima above 25 degC,apr_sep_summer_years
+apr_sep,86,warm_run,mean,days,Longest run of maxima at least 25 degC,apr_sep_warm_run_mean
+apr_sep,87,warm_run,sd,days,Longest run of maxima at least 25 degC,apr_sep_warm_run_sd
+apr_sep,88,warm_run,residual_sd,days,Longest run of maxima at least 25 degC,apr_sep_warm_run_residual_sd
+apr_sep,89,warm_run,trend,days per decade,Longest run of maxima at least 25 degC,apr_sep_warm_run_trend
+apr_sep,90,warm_run,iqr,days,Longest run of maxima at least 25 degC,apr_sep_warm_run_iqr
+apr_sep,91,warm_run,years,years,Longest run of maxima at least 25 degC,apr_sep_warm_run_years
+apr_sep,92,wet_pct,mean,%,Days receiving at least 1 mm as a percentage of all days,apr_sep_wet_pct_mean
+apr_sep,93,wet_pct,sd,%,Days receiving at least 1 mm as a percentage of all days,apr_sep_wet_pct_sd
+apr_sep,94,wet_pct,residual_sd,%,Days receiving at least 1 mm as a percentage of all days,apr_sep_wet_pct_residual_sd
+apr_sep,95,wet_pct,trend,% per decade,Days receiving at least 1 mm as a percentage of all days,apr_sep_wet_pct_trend
+apr_sep,96,wet_pct,iqr,%,Days receiving at least 1 mm as a percentage of all days,apr_sep_wet_pct_iqr
+apr_sep,97,wet_pct,years,years,Days receiving at least 1 mm as a percentage of all days,apr_sep_wet_pct_years
+apr_sep,98,intensity,mean,mm,Mean amount on days with at least 1 mm,apr_sep_intensity_mean
+apr_sep,99,intensity,sd,mm,Mean amount on days with at least 1 mm,apr_sep_intensity_sd
+apr_sep,100,intensity,residual_sd,mm,Mean amount on days with at least 1 mm,apr_sep_intensity_residual_sd
+apr_sep,101,intensity,trend,mm per decade,Mean amount on days with at least 1 mm,apr_sep_intensity_trend
+apr_sep,102,intensity,iqr,mm,Mean amount on days with at least 1 mm,apr_sep_intensity_iqr
+apr_sep,103,intensity,years,years,Mean amount on days with at least 1 mm,apr_sep_intensity_years
+apr_sep,104,rx1,mean,mm,Largest one-day precipitation,apr_sep_rx1_mean
+apr_sep,105,rx1,sd,mm,Largest one-day precipitation,apr_sep_rx1_sd
+apr_sep,106,rx1,residual_sd,mm,Largest one-day precipitation,apr_sep_rx1_residual_sd
+apr_sep,107,rx1,trend,mm per decade,Largest one-day precipitation,apr_sep_rx1_trend
+apr_sep,108,rx1,iqr,mm,Largest one-day precipitation,apr_sep_rx1_iqr
+apr_sep,109,rx1,years,years,Largest one-day precipitation,apr_sep_rx1_years
+apr_sep,110,rx5,mean,mm,Largest five-day total wholly inside window,apr_sep_rx5_mean
+apr_sep,111,rx5,sd,mm,Largest five-day total wholly inside window,apr_sep_rx5_sd
+apr_sep,112,rx5,residual_sd,mm,Largest five-day total wholly inside window,apr_sep_rx5_residual_sd
+apr_sep,113,rx5,trend,mm per decade,Largest five-day total wholly inside window,apr_sep_rx5_trend
+apr_sep,114,rx5,iqr,mm,Largest five-day total wholly inside window,apr_sep_rx5_iqr
+apr_sep,115,rx5,years,years,Largest five-day total wholly inside window,apr_sep_rx5_years
+apr_sep,116,dry,mean,days,Longest run below 1 mm per day,apr_sep_dry_mean
+apr_sep,117,dry,sd,days,Longest run below 1 mm per day,apr_sep_dry_sd
+apr_sep,118,dry,residual_sd,days,Longest run below 1 mm per day,apr_sep_dry_residual_sd
+apr_sep,119,dry,trend,days per decade,Longest run below 1 mm per day,apr_sep_dry_trend
+apr_sep,120,dry,iqr,days,Longest run below 1 mm per day,apr_sep_dry_iqr
+apr_sep,121,dry,years,years,Longest run below 1 mm per day,apr_sep_dry_years
+apr_sep,122,wet_run,mean,days,Longest run of days with at least 1 mm,apr_sep_wet_run_mean
+apr_sep,123,wet_run,sd,days,Longest run of days with at least 1 mm,apr_sep_wet_run_sd
+apr_sep,124,wet_run,residual_sd,days,Longest run of days with at least 1 mm,apr_sep_wet_run_residual_sd
+apr_sep,125,wet_run,trend,days per decade,Longest run of days with at least 1 mm,apr_sep_wet_run_trend
+apr_sep,126,wet_run,iqr,days,Longest run of days with at least 1 mm,apr_sep_wet_run_iqr
+apr_sep,127,wet_run,years,years,Longest run of days with at least 1 mm,apr_sep_wet_run_years
+apr_sep,128,dry14,mean,%,Percentage of years with at least 14 consecutive dry days,apr_sep_dry14_mean
+apr_sep,129,dry14,years,years,Percentage of years with at least 14 consecutive dry days,apr_sep_dry14_years
+apr_sep,130,any_frost,mean,%,Percentage of years with at least one subzero minimum,apr_sep_any_frost_mean
+apr_sep,131,any_frost,years,years,Percentage of years with at least one subzero minimum,apr_sep_any_frost_years
+m01,1,temp,mean,degC,Mean daily mean 2 m air temperature,m01_temp_mean
+m01,2,temp,sd,degC,Mean daily mean 2 m air temperature,m01_temp_sd
+m01,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,m01_temp_residual_sd
+m01,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,m01_temp_trend
+m01,5,temp,iqr,degC,Mean daily mean 2 m air temperature,m01_temp_iqr
+m01,6,temp,years,years,Mean daily mean 2 m air temperature,m01_temp_years
+m01,7,tmin,mean,degC,Mean daily minimum temperature,m01_tmin_mean
+m01,8,tmin,sd,degC,Mean daily minimum temperature,m01_tmin_sd
+m01,9,tmin,residual_sd,degC,Mean daily minimum temperature,m01_tmin_residual_sd
+m01,10,tmin,trend,degC per decade,Mean daily minimum temperature,m01_tmin_trend
+m01,11,tmin,iqr,degC,Mean daily minimum temperature,m01_tmin_iqr
+m01,12,tmin,years,years,Mean daily minimum temperature,m01_tmin_years
+m01,13,tmax,mean,degC,Mean daily maximum temperature,m01_tmax_mean
+m01,14,tmax,sd,degC,Mean daily maximum temperature,m01_tmax_sd
+m01,15,tmax,residual_sd,degC,Mean daily maximum temperature,m01_tmax_residual_sd
+m01,16,tmax,trend,degC per decade,Mean daily maximum temperature,m01_tmax_trend
+m01,17,tmax,iqr,degC,Mean daily maximum temperature,m01_tmax_iqr
+m01,18,tmax,years,years,Mean daily maximum temperature,m01_tmax_years
+m01,19,rain,mean,mm,Total precipitation including snow water equivalent,m01_rain_mean
+m01,20,rain,sd,mm,Total precipitation including snow water equivalent,m01_rain_sd
+m01,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,m01_rain_residual_sd
+m01,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,m01_rain_trend
+m01,23,rain,iqr,mm,Total precipitation including snow water equivalent,m01_rain_iqr
+m01,24,rain,years,years,Total precipitation including snow water equivalent,m01_rain_years
+m01,25,rain,cv,%,Total precipitation including snow water equivalent,m01_rain_cv
+m01,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,m01_dtr_mean
+m01,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,m01_dtr_sd
+m01,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,m01_dtr_residual_sd
+m01,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,m01_dtr_trend
+m01,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,m01_dtr_iqr
+m01,31,dtr,years,years,Mean daily maximum minus minimum temperature,m01_dtr_years
+m02,1,temp,mean,degC,Mean daily mean 2 m air temperature,m02_temp_mean
+m02,2,temp,sd,degC,Mean daily mean 2 m air temperature,m02_temp_sd
+m02,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,m02_temp_residual_sd
+m02,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,m02_temp_trend
+m02,5,temp,iqr,degC,Mean daily mean 2 m air temperature,m02_temp_iqr
+m02,6,temp,years,years,Mean daily mean 2 m air temperature,m02_temp_years
+m02,7,tmin,mean,degC,Mean daily minimum temperature,m02_tmin_mean
+m02,8,tmin,sd,degC,Mean daily minimum temperature,m02_tmin_sd
+m02,9,tmin,residual_sd,degC,Mean daily minimum temperature,m02_tmin_residual_sd
+m02,10,tmin,trend,degC per decade,Mean daily minimum temperature,m02_tmin_trend
+m02,11,tmin,iqr,degC,Mean daily minimum temperature,m02_tmin_iqr
+m02,12,tmin,years,years,Mean daily minimum temperature,m02_tmin_years
+m02,13,tmax,mean,degC,Mean daily maximum temperature,m02_tmax_mean
+m02,14,tmax,sd,degC,Mean daily maximum temperature,m02_tmax_sd
+m02,15,tmax,residual_sd,degC,Mean daily maximum temperature,m02_tmax_residual_sd
+m02,16,tmax,trend,degC per decade,Mean daily maximum temperature,m02_tmax_trend
+m02,17,tmax,iqr,degC,Mean daily maximum temperature,m02_tmax_iqr
+m02,18,tmax,years,years,Mean daily maximum temperature,m02_tmax_years
+m02,19,rain,mean,mm,Total precipitation including snow water equivalent,m02_rain_mean
+m02,20,rain,sd,mm,Total precipitation including snow water equivalent,m02_rain_sd
+m02,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,m02_rain_residual_sd
+m02,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,m02_rain_trend
+m02,23,rain,iqr,mm,Total precipitation including snow water equivalent,m02_rain_iqr
+m02,24,rain,years,years,Total precipitation including snow water equivalent,m02_rain_years
+m02,25,rain,cv,%,Total precipitation including snow water equivalent,m02_rain_cv
+m02,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,m02_dtr_mean
+m02,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,m02_dtr_sd
+m02,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,m02_dtr_residual_sd
+m02,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,m02_dtr_trend
+m02,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,m02_dtr_iqr
+m02,31,dtr,years,years,Mean daily maximum minus minimum temperature,m02_dtr_years
+m03,1,temp,mean,degC,Mean daily mean 2 m air temperature,m03_temp_mean
+m03,2,temp,sd,degC,Mean daily mean 2 m air temperature,m03_temp_sd
+m03,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,m03_temp_residual_sd
+m03,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,m03_temp_trend
+m03,5,temp,iqr,degC,Mean daily mean 2 m air temperature,m03_temp_iqr
+m03,6,temp,years,years,Mean daily mean 2 m air temperature,m03_temp_years
+m03,7,tmin,mean,degC,Mean daily minimum temperature,m03_tmin_mean
+m03,8,tmin,sd,degC,Mean daily minimum temperature,m03_tmin_sd
+m03,9,tmin,residual_sd,degC,Mean daily minimum temperature,m03_tmin_residual_sd
+m03,10,tmin,trend,degC per decade,Mean daily minimum temperature,m03_tmin_trend
+m03,11,tmin,iqr,degC,Mean daily minimum temperature,m03_tmin_iqr
+m03,12,tmin,years,years,Mean daily minimum temperature,m03_tmin_years
+m03,13,tmax,mean,degC,Mean daily maximum temperature,m03_tmax_mean
+m03,14,tmax,sd,degC,Mean daily maximum temperature,m03_tmax_sd
+m03,15,tmax,residual_sd,degC,Mean daily maximum temperature,m03_tmax_residual_sd
+m03,16,tmax,trend,degC per decade,Mean daily maximum temperature,m03_tmax_trend
+m03,17,tmax,iqr,degC,Mean daily maximum temperature,m03_tmax_iqr
+m03,18,tmax,years,years,Mean daily maximum temperature,m03_tmax_years
+m03,19,rain,mean,mm,Total precipitation including snow water equivalent,m03_rain_mean
+m03,20,rain,sd,mm,Total precipitation including snow water equivalent,m03_rain_sd
+m03,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,m03_rain_residual_sd
+m03,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,m03_rain_trend
+m03,23,rain,iqr,mm,Total precipitation including snow water equivalent,m03_rain_iqr
+m03,24,rain,years,years,Total precipitation including snow water equivalent,m03_rain_years
+m03,25,rain,cv,%,Total precipitation including snow water equivalent,m03_rain_cv
+m03,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,m03_dtr_mean
+m03,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,m03_dtr_sd
+m03,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,m03_dtr_residual_sd
+m03,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,m03_dtr_trend
+m03,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,m03_dtr_iqr
+m03,31,dtr,years,years,Mean daily maximum minus minimum temperature,m03_dtr_years
+m04,1,temp,mean,degC,Mean daily mean 2 m air temperature,m04_temp_mean
+m04,2,temp,sd,degC,Mean daily mean 2 m air temperature,m04_temp_sd
+m04,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,m04_temp_residual_sd
+m04,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,m04_temp_trend
+m04,5,temp,iqr,degC,Mean daily mean 2 m air temperature,m04_temp_iqr
+m04,6,temp,years,years,Mean daily mean 2 m air temperature,m04_temp_years
+m04,7,tmin,mean,degC,Mean daily minimum temperature,m04_tmin_mean
+m04,8,tmin,sd,degC,Mean daily minimum temperature,m04_tmin_sd
+m04,9,tmin,residual_sd,degC,Mean daily minimum temperature,m04_tmin_residual_sd
+m04,10,tmin,trend,degC per decade,Mean daily minimum temperature,m04_tmin_trend
+m04,11,tmin,iqr,degC,Mean daily minimum temperature,m04_tmin_iqr
+m04,12,tmin,years,years,Mean daily minimum temperature,m04_tmin_years
+m04,13,tmax,mean,degC,Mean daily maximum temperature,m04_tmax_mean
+m04,14,tmax,sd,degC,Mean daily maximum temperature,m04_tmax_sd
+m04,15,tmax,residual_sd,degC,Mean daily maximum temperature,m04_tmax_residual_sd
+m04,16,tmax,trend,degC per decade,Mean daily maximum temperature,m04_tmax_trend
+m04,17,tmax,iqr,degC,Mean daily maximum temperature,m04_tmax_iqr
+m04,18,tmax,years,years,Mean daily maximum temperature,m04_tmax_years
+m04,19,rain,mean,mm,Total precipitation including snow water equivalent,m04_rain_mean
+m04,20,rain,sd,mm,Total precipitation including snow water equivalent,m04_rain_sd
+m04,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,m04_rain_residual_sd
+m04,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,m04_rain_trend
+m04,23,rain,iqr,mm,Total precipitation including snow water equivalent,m04_rain_iqr
+m04,24,rain,years,years,Total precipitation including snow water equivalent,m04_rain_years
+m04,25,rain,cv,%,Total precipitation including snow water equivalent,m04_rain_cv
+m04,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,m04_dtr_mean
+m04,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,m04_dtr_sd
+m04,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,m04_dtr_residual_sd
+m04,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,m04_dtr_trend
+m04,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,m04_dtr_iqr
+m04,31,dtr,years,years,Mean daily maximum minus minimum temperature,m04_dtr_years
+m05,1,temp,mean,degC,Mean daily mean 2 m air temperature,m05_temp_mean
+m05,2,temp,sd,degC,Mean daily mean 2 m air temperature,m05_temp_sd
+m05,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,m05_temp_residual_sd
+m05,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,m05_temp_trend
+m05,5,temp,iqr,degC,Mean daily mean 2 m air temperature,m05_temp_iqr
+m05,6,temp,years,years,Mean daily mean 2 m air temperature,m05_temp_years
+m05,7,tmin,mean,degC,Mean daily minimum temperature,m05_tmin_mean
+m05,8,tmin,sd,degC,Mean daily minimum temperature,m05_tmin_sd
+m05,9,tmin,residual_sd,degC,Mean daily minimum temperature,m05_tmin_residual_sd
+m05,10,tmin,trend,degC per decade,Mean daily minimum temperature,m05_tmin_trend
+m05,11,tmin,iqr,degC,Mean daily minimum temperature,m05_tmin_iqr
+m05,12,tmin,years,years,Mean daily minimum temperature,m05_tmin_years
+m05,13,tmax,mean,degC,Mean daily maximum temperature,m05_tmax_mean
+m05,14,tmax,sd,degC,Mean daily maximum temperature,m05_tmax_sd
+m05,15,tmax,residual_sd,degC,Mean daily maximum temperature,m05_tmax_residual_sd
+m05,16,tmax,trend,degC per decade,Mean daily maximum temperature,m05_tmax_trend
+m05,17,tmax,iqr,degC,Mean daily maximum temperature,m05_tmax_iqr
+m05,18,tmax,years,years,Mean daily maximum temperature,m05_tmax_years
+m05,19,rain,mean,mm,Total precipitation including snow water equivalent,m05_rain_mean
+m05,20,rain,sd,mm,Total precipitation including snow water equivalent,m05_rain_sd
+m05,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,m05_rain_residual_sd
+m05,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,m05_rain_trend
+m05,23,rain,iqr,mm,Total precipitation including snow water equivalent,m05_rain_iqr
+m05,24,rain,years,years,Total precipitation including snow water equivalent,m05_rain_years
+m05,25,rain,cv,%,Total precipitation including snow water equivalent,m05_rain_cv
+m05,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,m05_dtr_mean
+m05,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,m05_dtr_sd
+m05,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,m05_dtr_residual_sd
+m05,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,m05_dtr_trend
+m05,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,m05_dtr_iqr
+m05,31,dtr,years,years,Mean daily maximum minus minimum temperature,m05_dtr_years
+m06,1,temp,mean,degC,Mean daily mean 2 m air temperature,m06_temp_mean
+m06,2,temp,sd,degC,Mean daily mean 2 m air temperature,m06_temp_sd
+m06,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,m06_temp_residual_sd
+m06,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,m06_temp_trend
+m06,5,temp,iqr,degC,Mean daily mean 2 m air temperature,m06_temp_iqr
+m06,6,temp,years,years,Mean daily mean 2 m air temperature,m06_temp_years
+m06,7,tmin,mean,degC,Mean daily minimum temperature,m06_tmin_mean
+m06,8,tmin,sd,degC,Mean daily minimum temperature,m06_tmin_sd
+m06,9,tmin,residual_sd,degC,Mean daily minimum temperature,m06_tmin_residual_sd
+m06,10,tmin,trend,degC per decade,Mean daily minimum temperature,m06_tmin_trend
+m06,11,tmin,iqr,degC,Mean daily minimum temperature,m06_tmin_iqr
+m06,12,tmin,years,years,Mean daily minimum temperature,m06_tmin_years
+m06,13,tmax,mean,degC,Mean daily maximum temperature,m06_tmax_mean
+m06,14,tmax,sd,degC,Mean daily maximum temperature,m06_tmax_sd
+m06,15,tmax,residual_sd,degC,Mean daily maximum temperature,m06_tmax_residual_sd
+m06,16,tmax,trend,degC per decade,Mean daily maximum temperature,m06_tmax_trend
+m06,17,tmax,iqr,degC,Mean daily maximum temperature,m06_tmax_iqr
+m06,18,tmax,years,years,Mean daily maximum temperature,m06_tmax_years
+m06,19,rain,mean,mm,Total precipitation including snow water equivalent,m06_rain_mean
+m06,20,rain,sd,mm,Total precipitation including snow water equivalent,m06_rain_sd
+m06,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,m06_rain_residual_sd
+m06,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,m06_rain_trend
+m06,23,rain,iqr,mm,Total precipitation including snow water equivalent,m06_rain_iqr
+m06,24,rain,years,years,Total precipitation including snow water equivalent,m06_rain_years
+m06,25,rain,cv,%,Total precipitation including snow water equivalent,m06_rain_cv
+m06,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,m06_dtr_mean
+m06,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,m06_dtr_sd
+m06,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,m06_dtr_residual_sd
+m06,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,m06_dtr_trend
+m06,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,m06_dtr_iqr
+m06,31,dtr,years,years,Mean daily maximum minus minimum temperature,m06_dtr_years
+m07,1,temp,mean,degC,Mean daily mean 2 m air temperature,m07_temp_mean
+m07,2,temp,sd,degC,Mean daily mean 2 m air temperature,m07_temp_sd
+m07,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,m07_temp_residual_sd
+m07,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,m07_temp_trend
+m07,5,temp,iqr,degC,Mean daily mean 2 m air temperature,m07_temp_iqr
+m07,6,temp,years,years,Mean daily mean 2 m air temperature,m07_temp_years
+m07,7,tmin,mean,degC,Mean daily minimum temperature,m07_tmin_mean
+m07,8,tmin,sd,degC,Mean daily minimum temperature,m07_tmin_sd
+m07,9,tmin,residual_sd,degC,Mean daily minimum temperature,m07_tmin_residual_sd
+m07,10,tmin,trend,degC per decade,Mean daily minimum temperature,m07_tmin_trend
+m07,11,tmin,iqr,degC,Mean daily minimum temperature,m07_tmin_iqr
+m07,12,tmin,years,years,Mean daily minimum temperature,m07_tmin_years
+m07,13,tmax,mean,degC,Mean daily maximum temperature,m07_tmax_mean
+m07,14,tmax,sd,degC,Mean daily maximum temperature,m07_tmax_sd
+m07,15,tmax,residual_sd,degC,Mean daily maximum temperature,m07_tmax_residual_sd
+m07,16,tmax,trend,degC per decade,Mean daily maximum temperature,m07_tmax_trend
+m07,17,tmax,iqr,degC,Mean daily maximum temperature,m07_tmax_iqr
+m07,18,tmax,years,years,Mean daily maximum temperature,m07_tmax_years
+m07,19,rain,mean,mm,Total precipitation including snow water equivalent,m07_rain_mean
+m07,20,rain,sd,mm,Total precipitation including snow water equivalent,m07_rain_sd
+m07,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,m07_rain_residual_sd
+m07,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,m07_rain_trend
+m07,23,rain,iqr,mm,Total precipitation including snow water equivalent,m07_rain_iqr
+m07,24,rain,years,years,Total precipitation including snow water equivalent,m07_rain_years
+m07,25,rain,cv,%,Total precipitation including snow water equivalent,m07_rain_cv
+m07,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,m07_dtr_mean
+m07,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,m07_dtr_sd
+m07,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,m07_dtr_residual_sd
+m07,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,m07_dtr_trend
+m07,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,m07_dtr_iqr
+m07,31,dtr,years,years,Mean daily maximum minus minimum temperature,m07_dtr_years
+m08,1,temp,mean,degC,Mean daily mean 2 m air temperature,m08_temp_mean
+m08,2,temp,sd,degC,Mean daily mean 2 m air temperature,m08_temp_sd
+m08,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,m08_temp_residual_sd
+m08,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,m08_temp_trend
+m08,5,temp,iqr,degC,Mean daily mean 2 m air temperature,m08_temp_iqr
+m08,6,temp,years,years,Mean daily mean 2 m air temperature,m08_temp_years
+m08,7,tmin,mean,degC,Mean daily minimum temperature,m08_tmin_mean
+m08,8,tmin,sd,degC,Mean daily minimum temperature,m08_tmin_sd
+m08,9,tmin,residual_sd,degC,Mean daily minimum temperature,m08_tmin_residual_sd
+m08,10,tmin,trend,degC per decade,Mean daily minimum temperature,m08_tmin_trend
+m08,11,tmin,iqr,degC,Mean daily minimum temperature,m08_tmin_iqr
+m08,12,tmin,years,years,Mean daily minimum temperature,m08_tmin_years
+m08,13,tmax,mean,degC,Mean daily maximum temperature,m08_tmax_mean
+m08,14,tmax,sd,degC,Mean daily maximum temperature,m08_tmax_sd
+m08,15,tmax,residual_sd,degC,Mean daily maximum temperature,m08_tmax_residual_sd
+m08,16,tmax,trend,degC per decade,Mean daily maximum temperature,m08_tmax_trend
+m08,17,tmax,iqr,degC,Mean daily maximum temperature,m08_tmax_iqr
+m08,18,tmax,years,years,Mean daily maximum temperature,m08_tmax_years
+m08,19,rain,mean,mm,Total precipitation including snow water equivalent,m08_rain_mean
+m08,20,rain,sd,mm,Total precipitation including snow water equivalent,m08_rain_sd
+m08,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,m08_rain_residual_sd
+m08,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,m08_rain_trend
+m08,23,rain,iqr,mm,Total precipitation including snow water equivalent,m08_rain_iqr
+m08,24,rain,years,years,Total precipitation including snow water equivalent,m08_rain_years
+m08,25,rain,cv,%,Total precipitation including snow water equivalent,m08_rain_cv
+m08,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,m08_dtr_mean
+m08,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,m08_dtr_sd
+m08,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,m08_dtr_residual_sd
+m08,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,m08_dtr_trend
+m08,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,m08_dtr_iqr
+m08,31,dtr,years,years,Mean daily maximum minus minimum temperature,m08_dtr_years
+m09,1,temp,mean,degC,Mean daily mean 2 m air temperature,m09_temp_mean
+m09,2,temp,sd,degC,Mean daily mean 2 m air temperature,m09_temp_sd
+m09,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,m09_temp_residual_sd
+m09,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,m09_temp_trend
+m09,5,temp,iqr,degC,Mean daily mean 2 m air temperature,m09_temp_iqr
+m09,6,temp,years,years,Mean daily mean 2 m air temperature,m09_temp_years
+m09,7,tmin,mean,degC,Mean daily minimum temperature,m09_tmin_mean
+m09,8,tmin,sd,degC,Mean daily minimum temperature,m09_tmin_sd
+m09,9,tmin,residual_sd,degC,Mean daily minimum temperature,m09_tmin_residual_sd
+m09,10,tmin,trend,degC per decade,Mean daily minimum temperature,m09_tmin_trend
+m09,11,tmin,iqr,degC,Mean daily minimum temperature,m09_tmin_iqr
+m09,12,tmin,years,years,Mean daily minimum temperature,m09_tmin_years
+m09,13,tmax,mean,degC,Mean daily maximum temperature,m09_tmax_mean
+m09,14,tmax,sd,degC,Mean daily maximum temperature,m09_tmax_sd
+m09,15,tmax,residual_sd,degC,Mean daily maximum temperature,m09_tmax_residual_sd
+m09,16,tmax,trend,degC per decade,Mean daily maximum temperature,m09_tmax_trend
+m09,17,tmax,iqr,degC,Mean daily maximum temperature,m09_tmax_iqr
+m09,18,tmax,years,years,Mean daily maximum temperature,m09_tmax_years
+m09,19,rain,mean,mm,Total precipitation including snow water equivalent,m09_rain_mean
+m09,20,rain,sd,mm,Total precipitation including snow water equivalent,m09_rain_sd
+m09,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,m09_rain_residual_sd
+m09,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,m09_rain_trend
+m09,23,rain,iqr,mm,Total precipitation including snow water equivalent,m09_rain_iqr
+m09,24,rain,years,years,Total precipitation including snow water equivalent,m09_rain_years
+m09,25,rain,cv,%,Total precipitation including snow water equivalent,m09_rain_cv
+m09,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,m09_dtr_mean
+m09,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,m09_dtr_sd
+m09,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,m09_dtr_residual_sd
+m09,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,m09_dtr_trend
+m09,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,m09_dtr_iqr
+m09,31,dtr,years,years,Mean daily maximum minus minimum temperature,m09_dtr_years
+m10,1,temp,mean,degC,Mean daily mean 2 m air temperature,m10_temp_mean
+m10,2,temp,sd,degC,Mean daily mean 2 m air temperature,m10_temp_sd
+m10,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,m10_temp_residual_sd
+m10,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,m10_temp_trend
+m10,5,temp,iqr,degC,Mean daily mean 2 m air temperature,m10_temp_iqr
+m10,6,temp,years,years,Mean daily mean 2 m air temperature,m10_temp_years
+m10,7,tmin,mean,degC,Mean daily minimum temperature,m10_tmin_mean
+m10,8,tmin,sd,degC,Mean daily minimum temperature,m10_tmin_sd
+m10,9,tmin,residual_sd,degC,Mean daily minimum temperature,m10_tmin_residual_sd
+m10,10,tmin,trend,degC per decade,Mean daily minimum temperature,m10_tmin_trend
+m10,11,tmin,iqr,degC,Mean daily minimum temperature,m10_tmin_iqr
+m10,12,tmin,years,years,Mean daily minimum temperature,m10_tmin_years
+m10,13,tmax,mean,degC,Mean daily maximum temperature,m10_tmax_mean
+m10,14,tmax,sd,degC,Mean daily maximum temperature,m10_tmax_sd
+m10,15,tmax,residual_sd,degC,Mean daily maximum temperature,m10_tmax_residual_sd
+m10,16,tmax,trend,degC per decade,Mean daily maximum temperature,m10_tmax_trend
+m10,17,tmax,iqr,degC,Mean daily maximum temperature,m10_tmax_iqr
+m10,18,tmax,years,years,Mean daily maximum temperature,m10_tmax_years
+m10,19,rain,mean,mm,Total precipitation including snow water equivalent,m10_rain_mean
+m10,20,rain,sd,mm,Total precipitation including snow water equivalent,m10_rain_sd
+m10,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,m10_rain_residual_sd
+m10,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,m10_rain_trend
+m10,23,rain,iqr,mm,Total precipitation including snow water equivalent,m10_rain_iqr
+m10,24,rain,years,years,Total precipitation including snow water equivalent,m10_rain_years
+m10,25,rain,cv,%,Total precipitation including snow water equivalent,m10_rain_cv
+m10,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,m10_dtr_mean
+m10,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,m10_dtr_sd
+m10,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,m10_dtr_residual_sd
+m10,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,m10_dtr_trend
+m10,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,m10_dtr_iqr
+m10,31,dtr,years,years,Mean daily maximum minus minimum temperature,m10_dtr_years
+m11,1,temp,mean,degC,Mean daily mean 2 m air temperature,m11_temp_mean
+m11,2,temp,sd,degC,Mean daily mean 2 m air temperature,m11_temp_sd
+m11,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,m11_temp_residual_sd
+m11,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,m11_temp_trend
+m11,5,temp,iqr,degC,Mean daily mean 2 m air temperature,m11_temp_iqr
+m11,6,temp,years,years,Mean daily mean 2 m air temperature,m11_temp_years
+m11,7,tmin,mean,degC,Mean daily minimum temperature,m11_tmin_mean
+m11,8,tmin,sd,degC,Mean daily minimum temperature,m11_tmin_sd
+m11,9,tmin,residual_sd,degC,Mean daily minimum temperature,m11_tmin_residual_sd
+m11,10,tmin,trend,degC per decade,Mean daily minimum temperature,m11_tmin_trend
+m11,11,tmin,iqr,degC,Mean daily minimum temperature,m11_tmin_iqr
+m11,12,tmin,years,years,Mean daily minimum temperature,m11_tmin_years
+m11,13,tmax,mean,degC,Mean daily maximum temperature,m11_tmax_mean
+m11,14,tmax,sd,degC,Mean daily maximum temperature,m11_tmax_sd
+m11,15,tmax,residual_sd,degC,Mean daily maximum temperature,m11_tmax_residual_sd
+m11,16,tmax,trend,degC per decade,Mean daily maximum temperature,m11_tmax_trend
+m11,17,tmax,iqr,degC,Mean daily maximum temperature,m11_tmax_iqr
+m11,18,tmax,years,years,Mean daily maximum temperature,m11_tmax_years
+m11,19,rain,mean,mm,Total precipitation including snow water equivalent,m11_rain_mean
+m11,20,rain,sd,mm,Total precipitation including snow water equivalent,m11_rain_sd
+m11,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,m11_rain_residual_sd
+m11,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,m11_rain_trend
+m11,23,rain,iqr,mm,Total precipitation including snow water equivalent,m11_rain_iqr
+m11,24,rain,years,years,Total precipitation including snow water equivalent,m11_rain_years
+m11,25,rain,cv,%,Total precipitation including snow water equivalent,m11_rain_cv
+m11,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,m11_dtr_mean
+m11,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,m11_dtr_sd
+m11,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,m11_dtr_residual_sd
+m11,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,m11_dtr_trend
+m11,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,m11_dtr_iqr
+m11,31,dtr,years,years,Mean daily maximum minus minimum temperature,m11_dtr_years
+m12,1,temp,mean,degC,Mean daily mean 2 m air temperature,m12_temp_mean
+m12,2,temp,sd,degC,Mean daily mean 2 m air temperature,m12_temp_sd
+m12,3,temp,residual_sd,degC,Mean daily mean 2 m air temperature,m12_temp_residual_sd
+m12,4,temp,trend,degC per decade,Mean daily mean 2 m air temperature,m12_temp_trend
+m12,5,temp,iqr,degC,Mean daily mean 2 m air temperature,m12_temp_iqr
+m12,6,temp,years,years,Mean daily mean 2 m air temperature,m12_temp_years
+m12,7,tmin,mean,degC,Mean daily minimum temperature,m12_tmin_mean
+m12,8,tmin,sd,degC,Mean daily minimum temperature,m12_tmin_sd
+m12,9,tmin,residual_sd,degC,Mean daily minimum temperature,m12_tmin_residual_sd
+m12,10,tmin,trend,degC per decade,Mean daily minimum temperature,m12_tmin_trend
+m12,11,tmin,iqr,degC,Mean daily minimum temperature,m12_tmin_iqr
+m12,12,tmin,years,years,Mean daily minimum temperature,m12_tmin_years
+m12,13,tmax,mean,degC,Mean daily maximum temperature,m12_tmax_mean
+m12,14,tmax,sd,degC,Mean daily maximum temperature,m12_tmax_sd
+m12,15,tmax,residual_sd,degC,Mean daily maximum temperature,m12_tmax_residual_sd
+m12,16,tmax,trend,degC per decade,Mean daily maximum temperature,m12_tmax_trend
+m12,17,tmax,iqr,degC,Mean daily maximum temperature,m12_tmax_iqr
+m12,18,tmax,years,years,Mean daily maximum temperature,m12_tmax_years
+m12,19,rain,mean,mm,Total precipitation including snow water equivalent,m12_rain_mean
+m12,20,rain,sd,mm,Total precipitation including snow water equivalent,m12_rain_sd
+m12,21,rain,residual_sd,mm,Total precipitation including snow water equivalent,m12_rain_residual_sd
+m12,22,rain,trend,mm per decade,Total precipitation including snow water equivalent,m12_rain_trend
+m12,23,rain,iqr,mm,Total precipitation including snow water equivalent,m12_rain_iqr
+m12,24,rain,years,years,Total precipitation including snow water equivalent,m12_rain_years
+m12,25,rain,cv,%,Total precipitation including snow water equivalent,m12_rain_cv
+m12,26,dtr,mean,degC,Mean daily maximum minus minimum temperature,m12_dtr_mean
+m12,27,dtr,sd,degC,Mean daily maximum minus minimum temperature,m12_dtr_sd
+m12,28,dtr,residual_sd,degC,Mean daily maximum minus minimum temperature,m12_dtr_residual_sd
+m12,29,dtr,trend,degC per decade,Mean daily maximum minus minimum temperature,m12_dtr_trend
+m12,30,dtr,iqr,degC,Mean daily maximum minus minimum temperature,m12_dtr_iqr
+m12,31,dtr,years,years,Mean daily maximum minus minimum temperature,m12_dtr_years
