@@ -99,3 +99,11 @@ to 0.268 °C and the maximum-temperature difference from 0.628 to
 0.549 °C. Repeating the 2007 minimum scan with NCAR also favoured
 06 UTC (0.255 °C). The exception warrants investigation before assuming
 a single production convention. No years were relabelled.
+
+## Swiss extension · Session 8
+
+Use the same private netrc entry and run `python -m src.highres_variability.swiss_edh` after the Session 7 CDS benchmark. The Swiss slice of the same archive tile is 12 × 23 cells. The module checks coordinates, field layout and valid times, then reads 45-day chunks with four workers. It caches the Swiss subset separately from the Dutch subset. For each calendar day it aggregates the 24 forecast intervals ending at 01 through 24 UTC, then interpolates the daily minimum or maximum to the relevant CHELSA cell centre.
+
+The initial uncached 2007 transfer took 3.2 seconds for both variables. Comparing every 2007 hour and all 276 cells per field against CDS gave mean absolute differences of 0.0623–0.0624 °C. Both maxima were 0.12525 °C. A first 0.1 °C check rejected this difference. The revised check allows 0.126 °C for half the observed quarter-degree spacing plus packing precision, and requires absolute signed mean differences below 0.002 °C. These are engineering checks informed by this comparison, not independent validation criteria.
+
+Over 364 complete days (31 December needs the next midnight), Earth Data Hub gave 129 fewer subzero minima and 42 more maxima above 25 °C in 100,464 native cell-days. A small archive difference can change a threshold classification. See [hourly comparison](../results/session-8/edh-overlap.csv) and [threshold counts](../results/session-8/edh-thresholds.csv).

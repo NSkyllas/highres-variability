@@ -1,0 +1,3 @@
+field,cell_days,changed,net_change,hourly_bias,hourly_mae
+mn2t,100464,129,-129,9.730158e-05,0.062343076
+mx2t,100464,42,42,0.00014618321,0.06235631
