@@ -1,0 +1,23 @@
+region,network,band,land_km2,stations,supported_pct
+NLD,auto,all,35096,29,80.9608
+NLD,auto,below 500 m,35096,29,80.9608
+CHE,auto,all,40928,86,60.374
+CHE,auto,below 500 m,6356,31,98.0281
+CHE,auto,500-1000 m,12472,19,82.8726
+CHE,auto,from 1000 m,22100,36,36.8477
+FRM,auto,all,41480,34,50.1315
+FRM,auto,below 500 m,29840,32,66.5684
+FRM,auto,500-1000 m,6952,1,12.4914
+FRM,auto,from 1000 m,4688,1,1.32537
+FRM,minmax,all,41480,171,90.0238
+FRM,minmax,below 500 m,29840,135,99.0411
+FRM,minmax,500-1000 m,6952,24,82.1423
+FRM,minmax,from 1000 m,4688,12,44.3146
+DEC,auto,all,54892,48,77.4036
+DEC,auto,below 500 m,49064,38,77.4713
+DEC,auto,500-1000 m,5800,8,76.7241
+DEC,auto,from 1000 m,28,2,99.5238
+DEC,minmax,all,54892,48,77.4976
+DEC,minmax,below 500 m,49064,38,77.5257
+DEC,minmax,500-1000 m,5800,8,77.154
+DEC,minmax,from 1000 m,28,2,99.5238
