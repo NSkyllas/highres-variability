@@ -24,6 +24,8 @@ Use the solo workflow in this section where it differs from the guidelines.
 
 Read the official 18-session plan in `docs/roadmap.md` before starting a research session. At the end of every session, reopen it and follow “Required review after every session”. Check actual deliverables, log the review in `docs/log.md`, update roadmap status and open items, and report alignment and the next numbered objective to the user. Keep analysis, calculation and validation of existing climate products as the scope. Do not develop or improve downscaling methods.
 
+From Session 16 onward, explain results through the products' own methods. Read `docs/chelsa-method.md` before planning, state what the method predicts before scoring, and add a short “Why?” section to the session guide. Label each explanation confirmed, consistent but untested, contradicted, or not explained by the method. Cite the original papers and code.
+
 ## Setup
 
 The checks use Git, a POSIX shell, jq and Mike Farah’s yq. Notebook validation uses Python 3.

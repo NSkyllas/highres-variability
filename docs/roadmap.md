@@ -65,6 +65,10 @@ Few pairs share no station (12 Dutch, 23 Swiss) or lie within 50 km (22 and 27),
 
 Match stations using observed temperature and precipitation means over common years. Quantify observed differences in variability, extremes and persistence. Test whether products recover their magnitude, sign and timing. Report uncertainty, sensitivity to matching criteria and limits imposed by station density.
 
+### Synthesis A · Why CHELSA behaves as it does
+
+**In progress. A supplement between Sessions 15 and 16, outside the numbering.** Read Sessions 1–15 through the published CHELSA method and code. Write a method guide, test whether the code's fingerprints appear in our station data, and label each explanation as confirmed, consistent but untested, contradicted, or not explained by the method. Test valley cold air, variability from changing lapse rates, and the origin of dry-spell errors, with predictions written first. Original session results stay unchanged. This explains an existing product and develops no downscaling.
+
 ### 16. Geographical expansion
 
 **Next.** Screen additional climatic and terrain gradients. Require observational networks comparable to the Netherlands in coverage, record quality and continuity before selecting regions. Document eligibility and repeat the same analyses in qualifying regions. Record gaps if no candidate qualifies.
