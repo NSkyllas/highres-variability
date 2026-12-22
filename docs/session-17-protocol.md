@@ -102,3 +102,12 @@ P8 is partly known from Session 16.
 ## Sources for the methods
 
 ERA5-Land: [Muñoz-Sabater et al. 2021](https://essd.copernicus.org/articles/13/4349/2021/). AgERA5: [catalogue description](https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators). E-OBS: [data page](https://surfobs.climate.copernicus.eu/dataaccess/access_eobs.php) and [known issues](https://surfobs.climate.copernicus.eu/userguidance/known_issues_eobs.php). TerraClimate: [product page](https://www.climatologylab.org/terraclimate.html). WorldClim: [monthly weather page](https://www.worldclim.org/data/monthlywth.html). CHELSA: our [method guide](chelsa-method.md). The original E-OBS and TerraClimate papers could not be opened, so those rows rest on the providers' pages.
+
+## Changes after scoring
+
+**Two references for the Netherlands, 22 December 2026.** The official KNMI maps arrived after the labels were scored. At the 25 Dutch stations the KNMI rain map is about 53 mm a year wetter than the automatic stations, and wetter at every one of them. The maintainer asked to show both references. The rule below was written after seeing this for annual rain, and before scoring the other measures.
+
+- Repeat *amount*, *pattern* and *years* for the Netherlands with the KNMI map at the station's CHELSA cell in place of the station. Everything else stays the same: stations, years, products, alternatives, resampling and limits.
+- Show both labels. Where they differ, the label becomes **uncertain**. It does not take the better of the two.
+- The map is not the truth. It is interpolated from stations, which smooths extremes and adds rainy days. Its rain day runs from 08 to 08 UTC, against 00 to 24 for the automatic stations and products. CHELSA's monthly gauge correction may use some of the same gauges.
+- *Similar places* is not repeated, because it relies on real contrasts between neighbouring stations, which a map smooths.
