@@ -1,10 +1,10 @@
 # Session 17 · Independent reader
 
-One reader saw only the 12-page PDF of 22 December 2026, as `science-review` asks. The maintainer has not read it yet.
+One reader saw only the 12-page PDF of 22 December 2026, as `science-review` asks. The maintainer has decided that the reader's version is always the one they receive.
 
 | Point | Outcome |
 |---|---|
-| "Where" on page 1 is stronger than the evidence between places | A sentence now limits it. The agreed main message is unchanged, and the maintainer is asked about it |
+| "Where" on page 1 is stronger than the evidence between places | The title and main message now say which years and days, and which places in a region are warmer or wetter |
 | A simple guess often beats CHELSA, but only the small print said so | Now in the text of pages 1 and 4 |
 | ERA5's errors do not all stay | "Most of", and called the likely reason |
 | Measures, "clearly" and limits not explained | New page 3 |
@@ -17,5 +17,5 @@ One reader saw only the 12-page PDF of 22 December 2026, as `science-review` ask
 | Which cases did CHELSA add error to? | Named |
 | Planned or added? | Listed on page 3 |
 | Overlapping text | Fixed |
-| Hidden dots on pages 5 and 11 | Not changed. The values are in the tables |
-| Can counts be corrected? | Not answered. Correcting products is outside this project |
+| Hidden dots on pages 5 and 11 | Dots are now drawn beside each other |
+| Can counts be corrected? | Page 13 says that we did not test this |

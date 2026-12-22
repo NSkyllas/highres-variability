@@ -35,7 +35,7 @@ Checklist, answered with page numbers:
 7. Do numbers, names and definitions agree throughout?
 8. What would a careful reader still ask?
 
-Fix what it finds, or write down why not. Repeat with a new reader after a major rewrite. Save the findings and outcomes beside the feedback log.
+**The maintainer trusts this reader as the first layer of feedback and always receives the version with its points applied.** Do not ask them about each point, also when it changes wording agreed earlier. Check each point against the results first. If one is wrong, or needs a new analysis or a changed result, leave it out and tell the maintainer why. Repeat with a new reader after a major rewrite. Save the findings and outcomes beside the feedback log.
 
 ## Feedback log
 

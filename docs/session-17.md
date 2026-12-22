@@ -2,9 +2,9 @@
 
 [Thirteen-page report](../reports/session-17.pdf), draft · [Protocol](session-17-protocol.md) · [Protocol for the reanalyses](session-17-reanalysis-protocol.md) · [Parameters](parameters.md) · [Datasets](datasets.md) · [All tables](../results/session-17/)
 
-**CHELSA is good at showing where and when conditions were unusual, but not at counting extremes. It counts too many rainy days and too few hot days and long dry spells. Most of that error comes from ERA5, and other reanalyses share much of it. So check counts against local stations.**
+**CHELSA is good at showing which years and days were unusual, and which places in a region are warmer or wetter, but not at counting extremes. It counts too many rainy days and too few hot days and long dry spells. Most of that error comes from ERA5, and other reanalyses share much of it. So check counts against local stations.**
 
-Draft of 22 December 2026. The maintainer agreed with this message, and with the readings marked *agreed* below. The others are proposals until they have read the report. This page follows the report and adds what a reader needs to check it.
+Draft of 22 December 2026. The maintainer agreed with this message, worded after the independent reader's advice, and with the readings marked *agreed* below. The others are proposals until they have read the report. This page follows the report and adds what a reader needs to check it.
 
 Four regions, 1990–2019 without 2016: the Netherlands (25 stations), Switzerland (85), central-eastern Germany (48) and Mediterranean France (151). Seventeen measures, thirteen in France.
 

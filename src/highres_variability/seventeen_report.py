@@ -115,10 +115,10 @@ def answer(n):
     h = read("heat").query("product=='CHELSA' and rule=='own local'").detected
     f = page(
         n,
-        "CHELSA shows when and where, but miscounts extremes",
-        "CHELSA is good at showing where and when conditions were unusual, but not at counting extremes. It counts too many rainy days and too few hot days and "
+        "CHELSA ranks years and places, but miscounts extremes",
+        "CHELSA is good at showing which years and days were unusual, and which places in a region are warmer or wetter, but not at counting extremes. It counts too many rainy days and too few hot days and "
         "long dry spells. Most of that error comes from ERA5, the global weather reconstruction it is built on, and other reconstructions share much of it. So check counts against local stations.",
-        "For places, this means which are warmer or wetter across a region. Between places with similar averages, CHELSA is rarely convincing.",
+        "Between places with similar averages, CHELSA is rarely convincing.",
     )
     cells = [
         ["Which years had more warm, frost or rainy days?", "Yes", f"Agreement with stations {span(s.r['years'][['warm_days', 'frost_days', 'wet_days']], 1, 2, '')}, where 1 is perfect"],
@@ -153,7 +153,7 @@ def compared(n):
     for c, x, y, t in [("NLD", 1.3, 52.9, "Netherlands"), ("CHE", 10.7, 46.0, "Switzerland"), ("DEC", 9.6, 54.6, "Central-eastern Germany"), ("FRM", 1.2, 44.9, "Mediterranean\nFrance")]:
         g = s[s.country == c]
         ax.scatter(g.lon, g.lat, s=8, color=COLOUR[c], zorder=3)
-        ax.text(x, y, f"{t}\n{used[c]} stations", color=COLOUR[c] if c != "NLD" else "#6f838c", weight="bold", size=9)
+        ax.text(x, y, f"{t}\n{used[c]} stations", color=COLOUR[c] if c != "NLD" else "#6f838c", weight="bold", size=9, bbox=dict(fc="white", ec="none", pad=1), zorder=4)
     ax.set_xlim(1, 16)
     ax.set_ylim(41.8, 55)
     ax.set_aspect(1 / np.cos(np.deg2rad(48)))
@@ -241,7 +241,7 @@ def order(n):
     for i, (use, col, title) in enumerate([("pattern", "rank", "Which places have more?"), ("years", "r", "Which years had more?")]):
         ax = f.add_axes([0.25 + i * 0.36, 0.275, 0.32, 0.34])
         for c in ALL:
-            ax.scatter([s[col][use, m, c] for m in MAIN], range(len(MAIN)), color=COLOUR[c], s=42, label=PLACE[c], zorder=3)
+            ax.scatter([s[col][use, m, c] for m in MAIN], np.arange(len(MAIN)) + (ALL.index(c) - 1.5) * 0.17, color=COLOUR[c], s=30, label=PLACE[c], zorder=3)
         rows(ax, MAIN, i == 0)
         ax.set_xlim(0, 1.02)
         ax.grid(axis="y", color=pale)
@@ -412,12 +412,13 @@ def monthly(n):
         ax = f.add_axes([0.21 + i * 0.185, 0.285, 0.17, 0.28])
         q = d[d.region == c].set_index("measure").loc[names]
         y = np.arange(len(names))
-        ax.hlines(y, 100 * q[["chelsa_36", "chelsa_seasons"]].min(axis=1), 100 * q.daily_helped, color=pale, lw=2.5, zorder=0)
-        ax.scatter(100 * q.chelsa_36, y, s=32, facecolor="white", edgecolor=clay, label="36 monthly values (planned test)")
-        ax.scatter(100 * q.chelsa_seasons, y, s=32, color=clay, label="8 seasonal values (added test)")
-        ax.scatter(100 * q.daily_helped, y, s=32, color=teal, label="Daily data (added test)")
+        ax.scatter(100 * q.chelsa_36, y - 0.24, s=28, facecolor="white", edgecolor=clay, label="36 monthly values (planned test)")
+        ax.scatter(100 * q.chelsa_seasons, y, s=28, color=clay, label="8 seasonal values (added test)")
+        ax.scatter(100 * q.daily_helped, y + 0.24, s=28, color=teal, label="Daily data (added test)")
         ax.axvline(0, color="black", lw=0.8)
         rows(ax, names, i == 0)
+        ax.grid(axis="y", color=pale)
+        ax.set_axisbelow(True)
         ax.set_xlim(-35, 100)
         ax.set_title(PLACE[c], loc="left", weight="bold", size=10)
     f.text(0.575, 0.228, "Differences between years explained by CHELSA (%)", ha="center", size=9.5)
@@ -480,6 +481,7 @@ def limits(n):
         "To compare years at one place, use departures from CHELSA's own average, not its raw counts.",
         "For heat, use CHELSA's own local limit when you need timing. When the real temperature matters, check a nearby station first.",
         "Before using counts of rainy days, hot days or dry spells, compare them with nearby stations at a similar height and report the difference.",
+        "This project tests existing products and does not correct their counts. Whether a correction would work is untested here.",
         "Do not take agreement between CHELSA, ERA5, ERA5-Land and AgERA5 as confirmation. They share the same weather.",
         "Leave out 2016 when using CHELSA temperature in hilly land.",
     ]:
