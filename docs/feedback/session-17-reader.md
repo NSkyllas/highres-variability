@@ -35,3 +35,5 @@ All nine required points and most of the optional ones were applied after checki
 | Monthly and seasonal values, 47, 53, 56 and 64 cases, and "too small" not explained | Explained |
 | Later additions not labelled on their own pages | Labelled |
 | Trends, seasons and distance to a station | Named on page 13 as not covered |
+
+Page numbers above refer to the earlier landscape version. Page *n* there is section *n* in the A4 report.

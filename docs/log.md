@@ -222,3 +222,5 @@ Session 17 remains in progress and its scope fits. JRA-3Q is still downloading. 
 ## 2026-12-22 · Session 17 draft
 
 The three-way comparison of reanalyses was completed with 2019. The maintainer discussed the results on monthly data, heat, failed predictions and reanalyses, agreed with the main message and outline, and asked for the full draft. The [report](../reports/session-17.pdf) has 13 pages, with a [guide](session-17.md), a [parameter register](parameters.md) and a [dataset list](datasets.md). An independent reader checked the PDF, and [its points](feedback/session-17-reader.md) were handled. Other readings are marked as proposed. The session stays open until the maintainer has read the report. Eleven licences still need checking before anything derived from those datasets is shared.
+
+The maintainer found the report too much like slides. The same text is now an A4 report of 10 pages, and the guide is an A4 PDF too. No result or sentence changed; references to pages became references to sections.

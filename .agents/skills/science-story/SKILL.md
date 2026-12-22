@@ -38,6 +38,12 @@ The evidence and its certainty stay the same for everyone. Only the order, detai
 - Give a number something to compare with, such as "3 days, about half the usual difference between years".
 - Follow one real example, such as a station or an animal, from data to meaning. Say whether it is typical.
 
+## Page format
+
+- A report is an A4 portrait PDF that reads as a document: flowing text, real tables, captions under figures. It is not a set of slides.
+- The technical guide is an A4 PDF too, made from the same source as the online version.
+- Make slides only when the maintainer asks for a presentation.
+
 ## Figures and maps
 
 - One message per figure, stated in its title. A reader should understand it without the text.

@@ -2,7 +2,7 @@
 
 [**Official 18-session plan and current status**](docs/roadmap.md) · [Analysis architecture](docs/architecture.md)
 
-[**Session 17 what CHELSA can be trusted for (PDF, draft)**](reports/session-17.pdf) · [Guide](docs/session-17.md) · [Parameters](docs/parameters.md) · [Datasets](docs/datasets.md)
+[**Session 17 what CHELSA can be trusted for (PDF, draft)**](reports/session-17.pdf) · [Technical guide (PDF)](reports/session-17-guide.pdf) · [Guide with links](docs/session-17.md) · [Parameters](docs/parameters.md) · [Datasets](docs/datasets.md)
 
 [**Session 16 beyond two countries (PDF)**](reports/session-16.pdf) · [Results](docs/session-16.md) · [Tests](results/session-16/transfer-tests.csv)
 

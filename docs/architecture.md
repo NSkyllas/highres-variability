@@ -29,6 +29,7 @@ The project runs Python modules from the repository root. Downloaders and extrac
 | Product values read remotely at station points | `src/highres_variability/sixteen_archive.py` |
 | Method and transfer tests across four regions | `src/highres_variability/sixteen.py`, `sixteen_checks.py` |
 | Labels, uncertainty and error sources of Session 17 | `src/highres_variability/seventeen.py`, `seventeen_monthly.py`, `seventeen_seasonal.py`, `seventeen_owner.py`, `seventeen_reanalysis.py`, `seventeen_report.py` |
+| A4 PDFs of reports and guides, printed by Chrome or Chromium | `src/highres_variability/a4.py` |
 | Reanalyses against each other and the stations | `src/highres_variability/reanalysis_archive.py`, `seventeen_reanalysis.py` |
 | Dutch stations beside the KNMI maps, and archive checks | `src/highres_variability/seventeen_reference.py`, `session_four_check.py` |
 

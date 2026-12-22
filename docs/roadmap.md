@@ -85,7 +85,7 @@ Screen additional climatic and terrain gradients. Require observational networks
 
 ### 17. Multi-product uncertainty and synthesis
 
-**Draft ready for the maintainer's reading.** [Guide](session-17.md) · [Report](../reports/session-17.pdf). The session closes after their feedback.
+**Draft ready for the maintainer's reading.** [Report](../reports/session-17.pdf) · [Technical guide](../reports/session-17-guide.pdf), both A4. The session closes after their feedback.
 
 Compare all supported distribution types across products, regions, terrain and time windows. Separate sampling uncertainty, observational limitations, product disagreement and shared forcing. Deliver metric-specific recommendations with explicit limits on interpretation.
 

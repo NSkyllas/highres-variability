@@ -1,6 +1,6 @@
 # Session 17 · What can CHELSA be trusted for?
 
-[Thirteen-page report](../reports/session-17.pdf), draft · [Protocol](session-17-protocol.md) · [Protocol for the reanalyses](session-17-reanalysis-protocol.md) · [Parameters](parameters.md) · [Datasets](datasets.md) · [All tables](../results/session-17/)
+[Report](../reports/session-17.pdf), draft · [This guide as PDF](../reports/session-17-guide.pdf) · [Protocol](session-17-protocol.md) · [Protocol for the reanalyses](session-17-reanalysis-protocol.md) · [Parameters](parameters.md) · [Datasets](datasets.md) · [All tables](../results/session-17/)
 
 **CHELSA is good at showing which years and days were unusual, and which places in a region are warmer or wetter, but not at counting extremes. It counts too many rainy days and too few hot days and long dry spells. Most of that error comes from ERA5, and other reanalyses share much of it. So check counts against local stations.**
 
