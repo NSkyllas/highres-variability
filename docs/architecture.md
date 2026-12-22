@@ -20,6 +20,7 @@ The project runs Python modules from the repository root. Downloaders and extrac
 | Joint conditions, event order and windows | `src/highres_variability/fourteen.cpp`, `fourteen.py` |
 | Input swaps, shuffled years and chance detection | `src/highres_variability/fourteen_scores.py` |
 | Similar-average pairs, matching and pair statistics | `src/highres_variability/fifteen.py` |
+| Pairs across the two countries | `src/highres_variability/fifteen_cross.py` |
 | Repeatability, recovery and event detection by chance | `src/highres_variability/fifteen_scores.py` |
 
 ## Data and processes

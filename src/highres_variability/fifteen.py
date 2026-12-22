@@ -116,21 +116,24 @@ def differences(z, name, pairs, years=None):
     return d
 
 
-def match(z, country, height, xy, temp=0.5, rain=0.05, season=""):
-    """All within-country pairs with similar observed averages over at least 20 shared years."""
+def match(z, country, height, xy, temp=0.5, rain=0.05, season="", across=False):
+    """Pairs with similar observed averages over at least 20 shared years.
+
+    Both stations lie in one country, or in different countries when `across` is set.
+    """
     ok = support(z, "temp")
     t, r = z["temp" + season][:, 0], z["rain" + season][:, 0]
     rows = []
     for a in range(len(ok)):
         for b in range(a + 1, len(ok)):
             m = ok[a] & ok[b]
-            if country[a] != country[b] or m.sum() < 20:
+            if (country[a] != country[b]) != across or m.sum() < 20:
                 continue
             ta, tb, ra, rb = t[a, m].mean(), t[b, m].mean(), r[a, m].mean(), r[b, m].mean()
             dt, dr = ta - tb, (ra - rb) / ((ra + rb) / 2)
             if abs(dt) <= temp and abs(dr) <= rain:
                 km = distance(xy[a], xy[b])
-                rows.append((country[a], a, b, m.sum(), dt, 100 * dr, km, abs(height[a] - height[b])))
+                rows.append(("both" if across else country[a], a, b, m.sum(), dt, 100 * dr, km, abs(height[a] - height[b])))
     return pd.DataFrame(rows, columns="country a b years dtemp drain_pct km dheight".split())
 
 

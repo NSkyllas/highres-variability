@@ -1,6 +1,6 @@
 # Session 15 · What do averages hide, and can products find it?
 
-[Six-page report](../reports/session-15.pdf) · [Protocol, written before scoring](session-15-protocol.md) · [Product scores](../results/session-15/scores.csv) · [Observed differences](../results/session-15/real.csv) · [Map guidance](../results/session-15/map-guidance.csv)
+[Seven-page report](../reports/session-15.pdf) · [Protocol, written before scoring](session-15-protocol.md) · [Product scores](../results/session-15/scores.csv) · [Observed differences](../results/session-15/real.csv) · [Map guidance](../results/session-15/map-guidance.csv)
 
 **Places with nearly the same average temperature and rainfall do differ in lasting ways. We could show this for 6 of 12 measures in the Netherlands and 8 of 12 in Switzerland. CHELSA convincingly recovers two of those six Dutch differences, warm days and hot, dry days, and none of the eight Swiss ones.** Results describe climate exposure. No product was corrected.
 
@@ -108,6 +108,29 @@ This concerns places with nearly equal averages. Swiss maps can still show large
 
 **Nearby places are less certain.** Only 22 Dutch and 27 Swiss pairs lie within 50 km. There CHELSA still ranks Dutch warm days (0.89) and hot, dry days (0.84) well, but neither passes the adjusted test.
 
+## 8. Extension · Pairs across the two countries
+
+The main results use pairs within one country. This extension joins one Dutch and one Swiss station under the same rule. Its [rules](session-15-protocol.md#cross-country-extension--written-before-scoring) were fixed before counting pairs but after the main results were known.
+
+**Only [17 pairs](../results/session-15/cross-country-pairs.csv) qualify, with three Swiss stations (Basel, Chur and Payerne) and three pairs that share no station. By our protocol every measure is therefore *too little data*.** The looser tolerance (1 °C, 10%) gives 76 pairs, 12 Swiss stations and 9 separate pairs. Read the numbers as an illustration.
+
+| [Swiss minus Dutch](../results/session-15/cross-country-split.csv) | Stations, 17 pairs | CHELSA | Stations, 76 pairs | CHELSA |
+|---|---:|---:|---:|---:|
+| Warm days | +32 | +28 | +29 | +25 |
+| Frost days | +24 | +50 | +23 | +42 |
+| Hot, dry days | +9 | 0 | +9 | 0 |
+| Longest frost spell (days) | +7 | +11 | +6 | +9 |
+| Wettest day (mm) | +8 | +4 | +8 | +4 |
+| Years with a 14-day window (points) | −23 | −49 | −15 | −43 |
+
+- **Similar annual averages did not mean similar climates.** The Swiss sites have [winters](../results/session-15/cross-country-seasons.csv) 1.9 °C colder and summers 1.7 °C warmer, which cancel over the year. Matching on summer averages leaves no pair and matching on spring averages leaves three.
+- **The contrasts are much larger than within a country.** All 17 pairs have more warm days and more frost days on the Swiss side. The typical within-country pair differs by about 5 and 9.5.
+- **CHELSA recovers the warm-day contrast.** With 76 pairs it passes the full test, with an error of 6 days against 31 from averages. It also ranks individual pairs well once the mean country difference is removed (0.91).
+- **CHELSA misses the hot, dry contrast completely.** Stations show nine more such days in Switzerland and CHELSA none, although this map recovered contrasts within the Netherlands. Its Swiss dry spells are too short (Session 13). **A map that supports comparison within one country can fail between countries.**
+- **CHELSA exaggerates the frost contrast** by 19 days with 76 pairs (95% interval 5 to 32). With 17 pairs the interval includes zero. ERA5 is much worse because its Swiss grid cells are far too cold at these sites.
+
+With 76 pairs, most of the squared difference in warm days (94%), frost days (74%) and hot, dry days (72%) is one shared country contrast. It is a comparison of two regions, not 76 independent tests. Differences between KNMI and MeteoSwiss instruments, siting or observation times cannot be separated from climate.
+
 ## Is there enough evidence for the central claim?
 
 | Claim | Evidence |
@@ -135,6 +158,7 @@ The claim the evidence supports is narrower than the original: **averages hide e
 ```bash
 python -m src.highres_variability.fifteen_scores
 python -m src.highres_variability.fifteen_explore
+python -m src.highres_variability.fifteen_cross
 python -m src.highres_variability.fifteen_report
 python -m pytest -q
 ```

@@ -176,3 +176,9 @@ The work stays within analysis and validation. Two limits remain visible. Few pa
 The KNMI grid download is active, with all four variables continuous to late August 2017 at the check. The Session 4 comparison still needs review when it completes.
 
 Session 16 remains the next objective. Its screening should favour dense networks with many nearby stations at similar averages, since that limited this session more than the number of stations. Review storage before downloading anything for a new region.
+
+## 2026-12-22 · Session 15 extension, pairs across countries
+
+At the user's request, added Dutch–Swiss pairs with rules committed before counting or scoring them. The main results are unchanged. Only 17 pairs with three Swiss stations qualify, so no measure can be judged under the protocol. The looser rule with 76 pairs shows that CHELSA recovers the contrast in warm days, misses the one in hot, dry days and exaggerates the one in frost. All 97 tests passed.
+
+For Session 16, screen regions by how many stations match existing ones on annual averages. Test map transfer between regions separately from contrasts within them, since the hot, dry-day map worked within the Netherlands but not between the two countries.

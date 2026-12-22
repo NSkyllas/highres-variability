@@ -96,3 +96,5 @@ Use one kernel for stations, grids, swapped inputs and shuffled years so that ru
 ## 2026-12-22 · Validation beyond averages
 
 Fix the pair rule, measures, tests and labels in a [protocol](session-15-protocol.md) before scoring. Call a difference lasting only when it repeats between odd and even years. Credit a product only when it beats both no difference and a prediction from observed averages at left-out blocks. Resample stations, because pairs share them, and adjust for twelve measures. Keep checks added afterwards labelled exploratory. State the central claim in its narrower form: averages hide relevant differences, and products recover some of them. See [Session 15](session-15.md).
+
+Keep cross-country pairs as a separate extension. They compare two regions and two station networks, so they do not count as independent evidence on contrasts between nearby places.

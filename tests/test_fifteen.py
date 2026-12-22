@@ -79,3 +79,12 @@ def test_labels():
     assert label(50, 12, 0.3, 0.01, 1, 1, 0.01, 0.01) == "mostly noise"
     assert label(50, 12, 0.8, 0.01, 0.4, 0.2, 0.01, 0.2) == "real, recovery uncertain"
     assert label(50, 12, 0.8, 0.01, 0.4, -0.1, 0.01, 0.9) == "real but missed"
+
+
+def test_cross_country_pairs_join_two_countries_once():
+    z = {k: np.repeat(v[:, None, None], 30, 2) for k, v in dict(temp=np.array([9.0, 9.2, 9.1, 12]), rain=np.array([800.0, 805, 810, 800])).items()}
+    where = np.array(["NLD", "NLD", "CHE", "CHE"])
+    args = z, where, np.zeros(4), np.array([[52, 5], [52, 6], [47, 8], [47, 9.0]])
+    q = f.match(*args, across=True)
+    assert sorted(zip(q.a, q.b)) == [(0, 2), (1, 2)]
+    assert list(zip(f.match(*args).a, f.match(*args).b)) == [(0, 1)]

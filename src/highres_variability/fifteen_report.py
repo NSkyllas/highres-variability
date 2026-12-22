@@ -171,6 +171,33 @@ def main():
                 ax.text(x + 0.03, k, words, va="center", size=10.5)
         finish(pdf, f, "This concerns contrasts between similar places. Swiss maps can still show the large change from valley to summit.\n“Uncertain” means the evidence did not settle it. Several Swiss cases are hardly better than assuming no difference.")
 
+        f = page(7, "Extension: same averages in two countries", "17 pairs of one Dutch and one Swiss station (Basel, Chur or Payerne) that pass the same matching rule.")
+        t = read("cross-country-seasons").query('variable=="temp" and product=="Station"')
+        ax = f.add_axes([0.09, 0.3, 0.3, 0.38])
+        for col, colour, name in [("dutch", clay, "Dutch"), ("swiss", ink, "Swiss")]:
+            ax.plot(range(4), t[col], "-o", color=colour, lw=2, label=name)
+        ax.legend(frameon=False, loc="upper left")
+        ax.set_xticks(range(4), ["Winter", "Spring", "Summer", "Autumn"])
+        ax.set_ylim(0, 21)
+        ax.set_ylabel("Mean temperature (°C)")
+        ax.set_title("Equal years, different seasons", loc="left", size=10, weight="bold")
+        q = read("cross-country-split").query('rule=="main"')
+        ax = f.add_axes([0.58, 0.3, 0.35, 0.38])
+        ms = ["warm_days", "hot_dry", "frost_days", "frost_spell"]
+        for k, (p, colour, name) in enumerate([("Station", ink, "Stations"), ("CHELSA", teal, "CHELSA")]):
+            v = q[q["product"] == p].set_index("measure")["mean"].loc[ms]
+            ax.barh(np.arange(4) + 0.37 * k, v, 0.33, color=colour, label=name)
+            for j, w in enumerate(v):
+                ax.text(max(w, 0) + 0.8, j + 0.37 * k, f"{0.0 if abs(w) < 0.5 else w:+.0f}".replace("+0", "0"), va="center")
+        ax.set_yticks(np.arange(4) + 0.18, [TEXT[m] for m in ms])
+        ax.invert_yaxis()
+        ax.set_xticks([])
+        ax.spines["bottom"].set_visible(False)
+        ax.set_xlim(-1, 58)
+        ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.45, 0), ncol=2)
+        ax.set_title("Swiss minus Dutch (days per year)", loc="left", size=10, weight="bold")
+        finish(pdf, f, "CHELSA finds the extra Swiss warm days, but none of the extra hot, dry days. It doubles the frost contrast.\nOnly three Swiss stations qualify, so this illustrates the idea and cannot settle it. Instruments,\nsiting and observation times may also differ between the two national networks.")
+
 
 if __name__ == "__main__":
     main()

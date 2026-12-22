@@ -61,7 +61,7 @@ Preserve paired dates across variables and the sequence of days. Evaluate compou
 
 **Complete.** [Results and methods](session-15.md) · [Illustrated report](../reports/session-15.pdf) · [Protocol](session-15-protocol.md) · [Map guidance](../results/session-15/map-guidance.csv)
 
-Few pairs share no station (12 Dutch, 23 Swiss) or lie within 50 km (22 and 27), which limits local conclusions.
+Few pairs share no station (12 Dutch, 23 Swiss) or lie within 50 km (22 and 27), which limits local conclusions. An [extension](session-15.md#8-extension--pairs-across-the-two-countries) compares Dutch with Swiss stations, where only 17 pairs qualify.
 
 Match stations using observed temperature and precipitation means over common years. Quantify observed differences in variability, extremes and persistence. Test whether products recover their magnitude, sign and timing. Report uncertainty, sensitivity to matching criteria and limits imposed by station density.
 
