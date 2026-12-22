@@ -161,4 +161,4 @@ The maintainer agreed that the Session 17 report shows all eight predictions, wi
 
 ## 2026-12-22 · What the three reanalyses show
 
-After the first [three-way comparison](session-17-reanalysis-protocol.md), without 2019, the maintainer agreed with two conclusions. A CHELSA built on another reanalysis would probably still have too many rainy days and too few dry spells, though perhaps somewhat fewer errors. This was not tested. And differences between reanalyses understate the real uncertainty, so stations remain necessary. Both are checked again when 2019 is included.
+After the first [three-way comparison](session-17-reanalysis-protocol.md), without 2019, the maintainer agreed with two conclusions. A CHELSA built on another reanalysis would probably still have too many rainy days and too few dry spells, though perhaps somewhat fewer errors. This was not tested. And differences between reanalyses understate the real uncertainty, so stations remain necessary. Repeating it with 2019 later that day changed neither.

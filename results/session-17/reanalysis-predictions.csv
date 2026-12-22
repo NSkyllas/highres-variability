@@ -1,0 +1,19 @@
+test,region,quantity,value,holds
+R1,NLD,smallest excess of wet days,26.8883,True
+R1,NLD,smallest shortfall of 14-day dry spells,-0.755204,True
+R1,CHE,smallest excess of wet days,45.1016,True
+R1,CHE,smallest shortfall of 14-day dry spells,-1.39267,True
+R1,DEC,smallest excess of wet days,25.7557,True
+R1,DEC,smallest shortfall of 14-day dry spells,-0.883664,True
+R1,FRM,smallest excess of wet days,22.3891,True
+R1,FRM,smallest shortfall of 14-day dry spells,-1.62531,True
+R2,NLD,"yearly temperature correlation, ERA5 minus the best other",0.000762,True
+R2,CHE,"yearly temperature correlation, ERA5 minus the best other",-0.007234,False
+R2,DEC,"yearly temperature correlation, ERA5 minus the best other",-0.000335,False
+R2,FRM,"yearly temperature correlation, ERA5 minus the best other",0.01391,True
+R3,NLD,"wettest-day error, largest value among the three",-8.188,True
+R3,CHE,"wettest-day error, largest value among the three",-12.7954,True
+R3,DEC,"wettest-day error, largest value among the three",-11.5582,True
+R3,FRM,"wettest-day error, largest value among the three",-33.3312,True
+R3,all,regions where MERRA-2 weakens it most,4,True
+R4,all,cases where reanalyses differ more than the four ERA5-based products,0.884615,True

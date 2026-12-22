@@ -28,4 +28,4 @@ One row per dataset, for 1990–2019 without 2016. Nothing here is in Git. Paths
 
 `sixteen_archive` holds the German and French sites. Values at the Dutch and Swiss stations come from Sessions 2–13, whose guides name the scripts.
 
-The monthly products, both extra reanalyses and the KNMI maps were downloaded on or before 22 December 2026. December 2019 of JRA-3Q is still missing. Download dates of the older files are in the guides of their sessions.
+The monthly products, both extra reanalyses and the KNMI maps were downloaded on or before 22 December 2026. Download dates of the older files are in the guides of their sessions.

@@ -9,8 +9,8 @@ yearly correlation for use,0.7,0.8,28,212
 "monthly data, necessary and sufficient",50% and 80%,60% and 80%,6,117
 "monthly data, necessary and sufficient",50% and 80%,50% and 70%,16,117
 "monthly data, necessary and sufficient",50% and 80%,50% and 90%,6,117
-shared error among reanalyses,half and twice,{'share': 0.4},3,52
+shared error among reanalyses,half and twice,{'share': 0.4},2,52
 shared error among reanalyses,half and twice,{'share': 0.6},4,52
 shared error among reanalyses,half and twice,{'times': 1.5},4,52
 shared error among reanalyses,half and twice,{'times': 3},1,52
-height correction of reanalyses,6.5 degC per km,none,7,52
+height correction of reanalyses,6.5 degC per km,none,6,52
