@@ -5,7 +5,7 @@ description: Choosing, checking and interpreting climate and weather data for ec
 
 # Climate and ecology
 
-**Draft of 22 December 2026, waiting for the maintainer's corrections.** Page numbers refer to [the maintainer's thesis](https://pure.rug.nl/ws/files/1566565137/Complete_thesis.pdf). Rules without a page come from the projects that followed it. General rules on testing are in `science-analysis`, and on files and downloads in `science-data`.
+**First version, frozen on 22 December 2026 to be tried in use. Not yet corrected line by line.** Page numbers refer to [the maintainer's thesis](https://pure.rug.nl/ws/files/1566565137/Complete_thesis.pdf). Rules without a page come from the projects that followed it. General rules on testing are in `science-analysis`, and on files and downloads in `science-data`.
 
 ## Begin with the organism
 

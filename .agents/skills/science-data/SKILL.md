@@ -5,7 +5,7 @@ description: Keeping the chain from raw data to result traceable, repeatable and
 
 # Science data
 
-**Draft of 22 December 2026, waiting for the maintainer's corrections.** Anyone should be able to follow a number back to its source. How to judge whether data are good enough is in `science-analysis` and the field skill.
+**First version, frozen on 22 December 2026 to be tried in use. Not yet corrected line by line.** Anyone should be able to follow a number back to its source. How to judge whether data are good enough is in `science-analysis` and the field skill.
 
 ## Record the source
 

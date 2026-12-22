@@ -130,3 +130,7 @@ Added `science-philosophy`, a one-page draft in the maintainer's voice, from an 
 ## 2026-12-22 · Two more science skills
 
 Added drafts of `science-data` (sources, traceable steps, storage and sharing) and `science-story` (message, layers, readers and figures). The rules for large files moved from `science-climate-ecology` to `science-data`. Short parts on starting a project and literature joined `science-session`, and prediction models joined `science-analysis`. `science-session` is the entry point, so that an agent loads the others only when needed. No further science skills are planned until these have been used in a second project.
+
+## 2026-12-22 · Science skills frozen
+
+The maintainer froze the seven science skills to try them in Session 17. Problems are collected in [the trial notes](feedback/skills.md), and the skills stay as they are until the maintainer decides to revise them.

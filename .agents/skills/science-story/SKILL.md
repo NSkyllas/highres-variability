@@ -5,7 +5,7 @@ description: Turning results into a clear story with real-life meaning, in text,
 
 # Science story
 
-**Draft of 22 December 2026, waiting for the maintainer's corrections.** Start only from results the maintainer has understood. Afterwards, check the text with `science-review`.
+**First version, frozen on 22 December 2026 to be tried in use. Not yet corrected line by line.** Start only from results the maintainer has understood. Afterwards, check the text with `science-review`.
 
 ## Find the message
 

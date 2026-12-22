@@ -5,7 +5,7 @@ description: What the maintainer believes good science is, in their own voice, a
 
 # How I do science
 
-**Draft of 22 December 2026, waiting for my corrections.** From an interview, and from [my thesis](https://pure.rug.nl/ws/files/1566565137/Complete_thesis.pdf) where a page is given.
+**First version, frozen on 22 December 2026 to be tried in use. Not yet corrected line by line.** From an interview, and from [my thesis](https://pure.rug.nl/ws/files/1566565137/Complete_thesis.pdf) where a page is given.
 
 ## What it is for
 
