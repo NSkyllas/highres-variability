@@ -9,6 +9,12 @@ Read the `science-philosophy` skill once at the start. Load the others only when
 
 The plan, its numbering and any extra steps are in the `project` skill. This skill holds what applies to every session.
 
+## Messages in chat
+
+- Keep messages shorter than the report text.
+- Explain more for pivotal decisions with large consequences.
+- The maintainer will ask when something is unclear.
+
 ## Starting a new project
 
 Agree one page with the maintainer before downloading or coding: the question, who will use the answer and for what, the data available and who owns them, what is out of scope, and what would count as done. Split the work into sessions from there.
