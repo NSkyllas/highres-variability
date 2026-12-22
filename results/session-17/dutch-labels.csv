@@ -1,0 +1,49 @@
+measure,use,station_label,station_product,map_label,map_product,steps
+midpoint,amount,use,ERA5,use,ERA5,0
+midpoint,pattern,use,AgERA5,use,AgERA5,0
+midpoint,years,use,AgERA5,use,AgERA5,0
+rain,amount,don't use,CHELSA,use,CHELSA,2
+rain,pattern,use,CHELSA,use,CHELSA,0
+rain,years,use,CHELSA,use,CHELSA,0
+temp_sd,amount,use,Land,use,Land,0
+temp_sd,pattern,use with care,CHELSA,use with care,CHELSA,0
+rain_sd,amount,use,CHELSA,use,CHELSA,0
+rain_sd,pattern,use with care,CHELSA,use with care,CHELSA,0
+daily_change,amount,use with care,AgERA5,use,AgERA5,1
+daily_change,pattern,use,Land,use,Land,0
+daily_change,years,use,ERA5,use,ERA5,0
+wet_days,amount,don't use,Land,don't use,Land,0
+wet_days,pattern,use with care,CHELSA,don't use,CHELSA,-1
+wet_days,years,use,CHELSA,use,CHELSA,0
+heavy_days,amount,don't use,CHELSA,don't use,CHELSA,0
+heavy_days,pattern,don't use,CHELSA,use with care,CHELSA,1
+heavy_days,years,use with care,CHELSA,use with care,CHELSA,0
+frost_days,amount,don't use,AgERA5,don't use,AgERA5,0
+frost_days,pattern,use with care,Land,use,Land,1
+frost_days,years,use,AgERA5,use,AgERA5,0
+warm_days,amount,don't use,AgERA5,don't use,AgERA5,0
+warm_days,pattern,use,ERA5,use,Land,0
+warm_days,years,use,Land,use,Land,0
+wettest_day,amount,don't use,CHELSA,don't use,CHELSA,0
+wettest_day,pattern,use with care,CHELSA,don't use,CHELSA,-1
+wettest_day,years,use with care,CHELSA,don't use,CHELSA,-1
+dry_spell,amount,don't use,CHELSA,don't use,CHELSA,0
+dry_spell,pattern,use with care,AgERA5,don't use,AgERA5,-1
+dry_spell,years,use with care,CHELSA,use with care,CHELSA,0
+dry14,amount,don't use,CHELSA,don't use,CHELSA,0
+dry14,pattern,don't use,CHELSA,don't use,CHELSA,0
+dry14,years,use with care,Land,use with care,CHELSA,0
+dry_persistence,amount,don't use,CHELSA,don't use,CHELSA,0
+dry_persistence,pattern,don't use,AgERA5,don't use,CHELSA,0
+frost_spell,amount,use with care,AgERA5,use with care,AgERA5,0
+frost_spell,pattern,use with care,AgERA5,don't use,AgERA5,-1
+frost_spell,years,use,AgERA5,use,AgERA5,0
+late_frost,amount,don't use,CHELSA,don't use,CHELSA,0
+late_frost,pattern,don't use,CHELSA,don't use,CHELSA,0
+late_frost,years,use with care,CHELSA,use with care,CHELSA,0
+hot_dry,amount,don't use,AgERA5,don't use,AgERA5,0
+hot_dry,pattern,use,ERA5,use,ERA5,0
+hot_dry,years,use,CHELSA,use,CHELSA,0
+window14,amount,don't use,CHELSA,don't use,CHELSA,0
+window14,pattern,don't use,ERA5,don't use,CHELSA,0
+window14,years,don't use,CHELSA,use with care,CHELSA,1

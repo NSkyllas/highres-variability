@@ -210,3 +210,11 @@ Of 17 method predictions in the new regions, 15 held. The two failures, both in 
 Open items stay visible in the roadmap: dense-gauge analyses, Mediterranean daily means, regions outside Europe, and new maps. The work stays within analysis and validation. The Session 4 comparison still waits for the KNMI download, which is active.
 
 Session 17 is next and its scope fits. It should separate ERA5 errors from those CHELSA adds using ERA5's surface height, and consider event thresholds relative to local climate.
+
+## 2026-12-22 · Session 4 closeout and alignment review
+
+The official KNMI archive finished downloading, with all 43,828 daily files. Checked it against the raw files and without 2016, and completed the [results](session-4.md) and [report](../reports/session-4.pdf). An independent reader checked the PDF. Its main points were unanswered titles, unexplained terms and choices, and too strong wording on gridding. These were fixed. The automatic tables and maps had been committed before this review by mistake, and passed it unchanged.
+
+The maintainer decided that stations are the main reference in every country. The Dutch labels of Session 17 therefore stand and are no longer provisional. The maps give the same label in 39 of 48 cases. The largest difference is the amount of rain.
+
+Session 17 remains in progress and its scope fits. JRA-3Q and the ERA5 ensemble are still downloading.

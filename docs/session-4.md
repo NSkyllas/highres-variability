@@ -2,9 +2,41 @@
 
 Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session).
 
-[Interim illustrated report](../reports/session-4-interim.pdf) · [Results and maps](../results/session-4/) · [Balanced scale tests](../results/session-4/balanced.csv) · [Official KNMI sample](../results/session-4/knmi-panel-1990-1994.csv)
+[Report](../reports/session-4.pdf) · [Interim report](../reports/session-4-interim.pdf) · [Results and maps](../results/session-4/) · [Balanced scale tests](../results/session-4/balanced.csv) · [Official KNMI sample](../results/session-4/knmi-panel-1990-1994.csv)
 
-**Interim status.** The Dutch station and exploratory interpolation analyses cover 1990–2019. The official KNMI grid archive is downloading. Only the quarterly pilot and the 1 July 2015 test below use official gridded observations so far. The primary evidence comes from direct measurements.
+**Complete since 22 December 2026.** Stations are the main reference. The official KNMI maps, with 43,828 daily files, are a second check. No protocol was written before this session, so its results are exploratory. Interpretations are proposed until the maintainer has discussed them.
+
+## Official KNMI maps
+
+**How often CHELSA is closer than bilinear ERA5, 1990–2019** ([all measures](../results/session-4/check-2016.csv)).
+
+| Yearly measure | Share of cells | Average error, CHELSA / ERA5 |
+|---|---|---|
+| Rain | 98% | 29.2 / 60.8 mm |
+| Wettest five days | 96% | 10.5 / 14.1 mm |
+| Wettest day | 83% | 9.5 / 10.6 mm |
+| Frost-free period | 74% | 29.9 / 31.4 days |
+| Days of at least 25 °C | 74% | 7.7 / 8.0 days |
+| Longest dry spell | 66% | 3.6 / 3.9 days |
+| Average temperature | 39% | 0.17 / 0.16 °C |
+| Frost days | 36% | 10.8 / 10.6 days |
+
+For the coldest night CHELSA is closer nowhere, because of a faulty night in March 2007 ([Session 2](session-2.md)). At stations its error falls from 4.30 to 2.86 °C without that year, against 2.87 °C for ERA5. On the maps, CHELSA is then closer in 61% of cells.
+
+**What an observed 1 km grid changes by itself** ([all measures](../results/session-17/dutch-gridding.csv)). At the same 25 stations and years, without 2016, the map minus the station is a rough guide to the effect of gridding.
+
+| Yearly average | Station | KNMI map | CHELSA | Share of CHELSA's error also in the map |
+|---|---|---|---|---|
+| Rain (mm) | 804 | 856 | 855 | 103% |
+| Days with at least 1 mm | 130.3 | 136.7 | 163.0 | 20% |
+| Dry spells of 14 days or more | 2.83 | 2.67 | 1.91 | 17% |
+| Longest dry spell (days) | 21.6 | 21.4 | 18.8 | 8% |
+| Wettest day (mm) | 36.1 | 35.5 | 26.4 | 6% |
+| Days of at least 25 °C | 26.9 | 25.9 | 17.2 | 10% |
+
+The temperature maps are made from these same stations, so they stay close to them. The effect between stations is probably larger. The rain map uses other gauges and another rain day, so its extra 52 mm is not gridding alone. Its cause was not tested, and CHELSA may be adjusted to some of the same gauges.
+
+**Checks.** One year recalculated from the raw files at 29 stations agrees within one day for warm and frost days and 5 mm for rain ([table](../results/session-4/check-raw.csv)). Leaving out 2016 hardly changes the comparison.
 
 ## What changes an ecological interpretation?
 
@@ -22,7 +54,7 @@ All are climate diagnostics. No plant performance or animal response was observe
 
 1. **Point measurements.** KNMI [automatic stations](https://www.knmi.nl/nederland-nu/klimatologie/daggegevens) supply all four weather variables. Native ERA5 is the nearest quarter-degree grid point at the station. Bilinear ERA5 and CHELSA use the containing CHELSA land pixel. Selection requires 20 complete matched years per metric, location and analysis. We retain the minimum in the sensitivity run, which can change the station set. Full station results are in the four `stations-*.csv` files.
 2. **Official KNMI products.** We retrieved all four products for 20 dates, the 15th of January, April, July and October in 1990–1994. Across these dates, daily spatial MAE for CHELSA versus bilinear ERA5 was 0.364 vs 0.358 °C for mean temperature, 1.252 vs 1.240 °C for minima, 0.896 vs 0.902 °C for maxima and 1.486 vs 1.687 mm for rain. Nearest and bilinear sampling of the Dutch grid gave similar results. This small systematic sample only checks the workflow. See also the [1 July 2015 mean-temperature example](../results/session-4/pilot.csv) and [geographic associations](../results/session-4/geography.csv).
-3. **Exploratory daily station interpolation.** While awaiting the full archive we built a separate surface from KNMI automatic temperatures and [manual precipitation gauges](https://www.knmi.nl/nederland-nu/klimatologie/monv/reeksen). For each year and variable take up to 12 nearest sites with data that year within 110 km. Weight by inverse squared distance floored at 0.1 km and renormalise over daily available readings. This calculation differs from KNMI’s temperature block interpolation and precipitation kriging. It shares station inputs, smooths extremes and can displace threshold dates. Files prefixed `idw-` and the interim maps refer exclusively to this exploratory surface. They cannot establish accuracy at unsampled locations. Relative to this surface CHELSA reduced annual MAE at 38.4% of cells for mean temperature and 98.6% for precipitation. Treat these fractions as sensitive to reference construction.
+3. **Exploratory daily station interpolation.** Before the full archive arrived we built a separate surface from KNMI automatic temperatures and [manual precipitation gauges](https://www.knmi.nl/nederland-nu/klimatologie/monv/reeksen). For each year and variable take up to 12 nearest sites with data that year within 110 km. Weight by inverse squared distance floored at 0.1 km and renormalise over daily available readings. This calculation differs from KNMI’s temperature block interpolation and precipitation kriging. It shares station inputs, smooths extremes and can displace threshold dates. Files prefixed `idw-` and the interim maps refer exclusively to this exploratory surface. They cannot establish accuracy at unsampled locations. Relative to this surface CHELSA reduced annual MAE at 38.4% of cells for mean temperature and 98.6% for precipitation. Treat these fractions as sensitive to reference construction.
 
 ## Methods and uncertainty
 
@@ -49,6 +81,9 @@ python -m src.highres_variability.balanced
 python -m src.highres_variability.station_surface
 python -m src.highres_variability.added_value idw
 python -m src.highres_variability.session_four_report idw
+python -m src.highres_variability.session_four_check
+python -m src.highres_variability.seventeen_reference
+python -m src.highres_variability.session_four_report knmi
 ```
 
 The [download module](../src/highres_variability/knmi_grids.py) accepts KNMI_API_KEY. It starts with quarterly dates then fills remaining days. The [registered Open Data API](https://developer.dataplatform.knmi.nl/open-data-api) allows 1,000 requests per hour. The complete baseline requires 43,828 files. Each download checks the date, grid spacing, shape and presence of predictions before atomic replacement. Raw files and credentials stay outside Git. The installed user service `highres-knmi-archive` uses an encrypted systemd credential and resumes after restart. [Its completion routine](../src/highres_variability/finish_four.py) checks the expected archive, processes complete years, generates separate `knmi-` comparisons and produces the official report locally. Publication follows review. The quarterly diagnostic can be reproduced with `python -m src.highres_variability.knmi_panel` once the first 80 files are present.

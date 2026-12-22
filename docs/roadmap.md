@@ -2,7 +2,7 @@
 
 **How much do climate averages leave out, and how reliably do existing climate products capture the variability, extremes and sequences that matter to ecology?**
 
-**Next · Session 17, multi-product uncertainty and synthesis.** [Session 16](session-16.md) is complete. The main findings hold in central-eastern Germany and Mediterranean France, while rules based on averages and local recovery by products do not carry over. Sessions 1–10 established the baseline and validation methods. Session 4 has an outstanding grid comparison. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
+**Next · Session 17, multi-product uncertainty and synthesis.** [Session 16](session-16.md) is complete. The main findings hold in central-eastern Germany and Mediterranean France, while rules based on averages and local recovery by products do not carry over. Sessions 1–10 established the baseline and validation methods. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
 
 We calculate, analyse and validate existing climate products. We do not develop or improve downscaling methods. Keep the work species-independent and distinguish climate exposure from biological outcomes. Use the [distribution framework](distribution-framework.md), [research practice](research-practice.md) and [thesis notes](thesis-notes.md) to guide definitions. Start with the Netherlands and Switzerland over 1990–2019.
 
@@ -13,7 +13,7 @@ We calculate, analyse and validate existing climate products. We do not develop 
 | 1 | [Dutch CHELSA baseline](results.md) and the original eight maps | Complete |
 | 2 | [ERA5 comparison and quality audit](session-2.md) | Complete |
 | 3 | [Spatial validation](session-3.md) and [interpolated ERA5 comparison](session-3-extension.md) | Complete |
-| 4 | [Ecological exposure and spatial support](session-4.md) | Station tests complete. The report remains interim pending verification of the full official KNMI grid comparison. |
+| 4 | [Ecological exposure and spatial support](session-4.md) | Complete. The official KNMI maps are a second check beside the stations. |
 | 5 | [Dutch weather sequences, timing and opportunity windows](session-5.md) | Complete as a pilot |
 | 6 | [Observational network audit](session-6.md) | Complete |
 | 7 | [Swiss terrain and transferability](session-7.md) | Complete |

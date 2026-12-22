@@ -1,0 +1,4 @@
+quantity,year,stations,raw,project,median_gap,largest_gap
+annual_rain,2003,29,670.951,671.398,2.06485,4.64112
+annual_summer,2003,29,36.7931,36.7931,0,1
+annual_frost,2003,29,71.5517,71.6552,0,1

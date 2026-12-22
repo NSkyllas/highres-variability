@@ -1,0 +1,4 @@
+quantity,stations,station,knmi_map,chelsa,era5,map_higher_at,chelsa_error_station,chelsa_error_map,era5_error_station,era5_error_map
+rain,25,802.295,855.827,852.243,861.855,25,49.9476,16.3274,63.4029,37.3902
+warm_days,25,26.8927,25.8992,17.1555,16.9268,3,9.73719,8.74372,9.96587,8.9724
+frost_days,25,52.5228,52.7288,41.9416,42.077,13,10.692,10.7872,10.5583,10.6518

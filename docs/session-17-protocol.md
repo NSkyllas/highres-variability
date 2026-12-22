@@ -50,7 +50,7 @@ Skill is one minus the product's error divided by the alternative's error.
 - **Sensitivity.** A *use* label must also reach *use* without 1991, 2002 and 2007, and without stations showing sudden shifts of at least 0.5 °C, when at least 20 stations and 8 blocks remain. Otherwise it becomes *use with care*. For similar places the same downgrade applies, using the Session 16 sensitivity results.
 - For average temperature and annual rain, the prediction from averages is the measure itself, so *pattern* is judged against no difference only.
 - **Which product?** The one with the lowest error outside E-OBS. Others are called equivalent when the interval of the paired difference in error includes zero.
-- Dutch labels remain provisional until the Session 4 grid comparison is finished.
+- Dutch labels remain provisional until the Session 4 grid comparison is finished. *(Finished on 22 December 2026. See the end of this page.)*
 
 ## Four sources of uncertainty, side by side
 
