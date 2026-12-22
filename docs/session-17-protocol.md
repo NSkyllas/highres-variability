@@ -131,3 +131,11 @@ Their ratio is the share of CHELSA's average error that also appears in an obser
 - Size labels are repeated without 1991, 2002 and 2007 and without shifted stations. A label that changes is marked.
 - *Small error* in the assignment between ERA5 and CHELSA now means at most 0.5 on this scale. Measures without a size label are always assigned.
 - *Pattern*, *years* and *similar places* do not change.
+
+**A fairer yearly test of monthly data, 22 December 2026.** Requested by the maintainer after the first results were seen, so it is exploratory. P6 stays judged by the original test. The first yearly model learned 36 monthly values from 29 years, and for long dry spells it did worse than two annual averages. The rule below was written before calculating the new scores.
+
+- **Fewer values.** Yearly departures are predicted from eight numbers: average temperature and total rain in January–February with December of the same calendar year, March–May, June–August and September–November. The penalty, training stations and left-out three-year blocks stay the same. This is the only new monthly model. No other set of seasons or variables is tried.
+- **The same help for daily data.** The monthly model learns from stations how strongly to respond. CHELSA's daily result did not get this help. It now gets one slope, fitted to stations in the training years. The result without help is shown beside it.
+- **Comparison.** Explained share of the yearly departures, for station seasons, CHELSA seasons and CHELSA daily with help. The gain of daily is CHELSA daily with help minus CHELSA seasons. Its 95% interval comes from 2,000 joint resamples of 50 km station blocks and three-year blocks, without refitting the models.
+- **Reading.** *Daily better* when the interval lies above zero, *monthly better* when below, *no clear difference* otherwise. The first 36-value result is always shown beside it.
+- **Expected.** The seasonal model beats the 36 values for dry spells and the wettest day. CHELSA daily stays better for the wettest day, rainy days and dry spells. For frost and warm days, eight values do no better than 36, because averaging over seasons hides which month was cold or hot.

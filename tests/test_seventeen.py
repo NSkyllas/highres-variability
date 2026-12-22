@@ -72,3 +72,13 @@ def test_error_owner():
 
 def test_size_of_error():
     assert [S.size(q) for q in (0.5, 0.51, 1.0, 1.01)] == ["small", "moderate", "moderate", "large"]
+
+
+def test_seasons_weigh_months_by_length():
+    from src.highres_variability.seventeen_seasonal import seasons
+
+    q = np.zeros((1, 3, 30, 12))
+    q[:, :2, :, 11] = 31  # December only, minimum and maximum
+    q[:, 2] = np.arange(12)
+    x = seasons(q)[0, 1]  # 1991, no leap day
+    np.testing.assert_allclose(x, [31 * 31 / 90, 0, 0, 0, 12, 9, 18, 27])
