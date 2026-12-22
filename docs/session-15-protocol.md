@@ -59,3 +59,10 @@ Intervals use 2,000 resamples of stations, weighting a pair by the product of it
 - E-OBS is reported apart from the other products because it probably includes many of these stations.
 
 A separate check estimates how often Session 13 events would be detected by chance, by shifting product years and keeping the calendar day.
+
+## Changes after scoring
+
+- Added pairs within 50 km under the loose tolerance (1 °C, 10%), because the main rule left few nearby pairs.
+- Added four exploratory checks, which do not affect any label: simulated false-positive rate, leaving out one station at a time, errors in the product's own averages, and CHELSA against ERA5.
+- No measure, tolerance, test or label definition was changed.
+- The group of Swiss pairs at least 200 m apart in elevation contains 4 pairs and could not be scored.

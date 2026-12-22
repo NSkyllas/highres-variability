@@ -2,6 +2,8 @@
 
 [**Official 18-session plan and current status**](docs/roadmap.md) · [Analysis architecture](docs/architecture.md)
 
+[**Session 15 what averages hide (PDF)**](reports/session-15.pdf) · [Results and map guidance](docs/session-15.md) · [Scores](results/session-15/scores.csv)
+
 [**Session 14 joint conditions and opportunities (PDF)**](reports/session-14.pdf) · [Results and data guide](docs/session-14.md) · [Validation](results/session-14/scores.csv)
 
 [**Session 13 event distributions (PDF)**](reports/session-13.pdf) · [Results and data guide](docs/session-13.md) · [Event matching](results/session-13/scores.csv)

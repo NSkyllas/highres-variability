@@ -128,3 +128,5 @@ python -m src.highres_variability.thirteen_report
 python -m src.highres_variability.thirteen_bundle  # optional, writes 6 GB
 python -m pytest -q
 ```
+
+**Added in Session 15.** Dry and wet spells overlap often by chance. See [detection against chance](session-15.md#6-how-often-are-events-detected-by-chance) before ranking event types.

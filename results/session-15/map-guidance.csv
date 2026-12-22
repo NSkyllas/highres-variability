@@ -1,0 +1,25 @@
+country,map,measure,pairs,rank,sign,label,advice
+NLD,annual_temp_sd,Temperature SD,88,0.6440018,0.7045455,mostly noise,Describes 1990-2019 weather. Do not read small contrasts as lasting
+NLD,annual_rain_sd,Rainfall SD,88,0.7751794,0.7954545,mostly noise,Describes 1990-2019 weather. Do not read small contrasts as lasting
+NLD,annual_daily_change_mean,Daily temperature change,88,0.9197623,0.9318182,"real, recovery uncertain",Check against stations before comparing similar places
+NLD,annual_frost_mean,Frost days,88,0.8339087,0.8045977,"real, recovery uncertain",Check against stations before comparing similar places
+NLD,annual_summer_mean,Days ≥25 °C,88,0.9329869,0.9318182,real and recovered,Supported across the country. Promising but not confirmed within 50 km
+NLD,annual_rx1_mean,Wettest day,88,0.5018622,0.6590909,mostly noise,Describes 1990-2019 weather. Do not read small contrasts as lasting
+NLD,annual_dry_mean,Longest dry spell,88,0.4236363,0.5862069,too little data,Local contrasts untested
+NLD,dry_pct14_given7,7-day dry spells reaching 14,88,0.01712967,0.5113636,mostly noise,Describes 1990-2019 weather. Do not read small contrasts as lasting
+NLD,annual_frost_run_mean,Longest frost spell,88,0.7717136,0.7471264,real but missed,Do not use for comparing places with similar averages
+NLD,gdd250_frost30_pct,Frost after warming,88,0.593006,0.5731707,"real, recovery uncertain",Check against stations before comparing similar places
+NLD,hot25_dry7_days,"Hot, dry days",88,0.9122566,0.8863636,real and recovered,Supported across the country. Promising but not confirmed within 50 km
+NLD,apr_sep_fits14_pct,14-day favourable window,88,0.08165819,0.443038,mostly noise,Describes 1990-2019 weather. Do not read small contrasts as lasting
+CHE,annual_temp_sd,Temperature SD,84,0.0828124,0.5357143,real but missed,Do not use for comparing places with similar averages
+CHE,annual_rain_sd,Rainfall SD,84,0.5457276,0.75,"real, recovery uncertain",Check against stations before comparing similar places
+CHE,annual_daily_change_mean,Daily temperature change,84,0.1966127,0.5238095,"real, recovery uncertain",Check against stations before comparing similar places
+CHE,annual_frost_mean,Frost days,84,0.06218087,0.5714286,real but missed,Do not use for comparing places with similar averages
+CHE,annual_summer_mean,Days ≥25 °C,84,0.6551807,0.797619,"real, recovery uncertain",Check against stations before comparing similar places
+CHE,annual_rx1_mean,Wettest day,84,0.4133027,0.6785714,too little data,Local contrasts untested
+CHE,annual_dry_mean,Longest dry spell,84,0.0938498,0.4756098,"real, recovery uncertain",Check against stations before comparing similar places
+CHE,dry_pct14_given7,7-day dry spells reaching 14,84,0.3207777,0.6071429,too little data,Local contrasts untested
+CHE,annual_frost_run_mean,Longest frost spell,84,0.2389844,0.6024096,real but missed,Do not use for comparing places with similar averages
+CHE,gdd250_frost30_pct,Frost after warming,75,0.2010268,0.4333333,mostly noise,Describes 1990-2019 weather. Do not read small contrasts as lasting
+CHE,hot25_dry7_days,"Hot, dry days",84,0.6214811,0.7349398,"real, recovery uncertain",Check against stations before comparing similar places
+CHE,apr_sep_fits14_pct,14-day favourable window,84,0.251886,0.5138889,too little data,Local contrasts untested

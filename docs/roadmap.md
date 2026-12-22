@@ -2,7 +2,7 @@
 
 **How much do climate averages leave out, and how reliably do existing climate products capture the variability, extremes and sequences that matter to ecology?**
 
-**Next · Session 15, observational validation beyond averages.** [Session 14](session-14.md) is complete, which closes the four distribution studies. Sessions 1–10 established the baseline and validation methods. Session 4 has an outstanding grid comparison. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
+**Next · Session 16, geographical expansion.** [Session 15](session-15.md) is complete and found that averages hide lasting differences, of which products recover only some. Sessions 1–10 established the baseline and validation methods. Session 4 has an outstanding grid comparison. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
 
 We calculate, analyse and validate existing climate products. We do not develop or improve downscaling methods. Keep the work species-independent and distinguish climate exposure from biological outcomes. Use the [distribution framework](distribution-framework.md), [research practice](research-practice.md) and [thesis notes](thesis-notes.md) to guide definitions. Start with the Netherlands and Switzerland over 1990–2019.
 
@@ -43,7 +43,7 @@ Reuse the Session 10 atlas. Preserve one value per year or season, pixel and pro
 
 **Complete.** [Results and methods](session-13.md) · [Illustrated report](../reports/session-13.pdf) · [Event matching](../results/session-13/scores.csv) · [Distributions](../results/session-13/distributions.csv)
 
-Native CHELSA catalogues cover both countries. Other products are represented at station locations. Detection has no chance baseline yet, which Session 15 should add.
+Native CHELSA catalogues cover both countries. Other products are represented at station locations. [Session 15](session-15.md#6-how-often-are-events-detected-by-chance) adds the detection expected by chance.
 
 Catalogue individual frost, heat, precipitation and dry-spell events. Retain onset, end, duration, severity, waiting time, interruptions, cross-year events and incomplete follow-up. Distinguish no event from missing records. Validate both the distributions and agreement on actual dates. Report seasonal summaries alongside individual event records.
 
@@ -59,11 +59,15 @@ Preserve paired dates across variables and the sequence of days. Evaluate compou
 
 ### 15. Observational validation of information beyond averages
 
-**Next.** Match stations using observed temperature and precipitation means over common years. Quantify observed differences in variability, extremes and persistence. Test whether products recover their magnitude, sign and timing. Report uncertainty, sensitivity to matching criteria and limits imposed by station density.
+**Complete.** [Results and methods](session-15.md) · [Illustrated report](../reports/session-15.pdf) · [Protocol](session-15-protocol.md) · [Map guidance](../results/session-15/map-guidance.csv)
+
+Few pairs share no station (12 Dutch, 23 Swiss) or lie within 50 km (22 and 27), which limits local conclusions.
+
+Match stations using observed temperature and precipitation means over common years. Quantify observed differences in variability, extremes and persistence. Test whether products recover their magnitude, sign and timing. Report uncertainty, sensitivity to matching criteria and limits imposed by station density.
 
 ### 16. Geographical expansion
 
-**Planned.** Screen additional climatic and terrain gradients. Require observational networks comparable to the Netherlands in coverage, record quality and continuity before selecting regions. Document eligibility and repeat the same analyses in qualifying regions. Record gaps if no candidate qualifies.
+**Next.** Screen additional climatic and terrain gradients. Require observational networks comparable to the Netherlands in coverage, record quality and continuity before selecting regions. Document eligibility and repeat the same analyses in qualifying regions. Record gaps if no candidate qualifies.
 
 ### 17. Multi-product uncertainty and synthesis
 

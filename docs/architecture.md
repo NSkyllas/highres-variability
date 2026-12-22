@@ -1,6 +1,6 @@
 # Architecture
 
-Session 14, 22 December 2026.
+Session 15, 22 December 2026.
 
 ## Analysis flow
 
@@ -19,6 +19,8 @@ The project runs Python modules from the repository root. Downloaders and extrac
 | Read one event series | `src/highres_variability/thirteen_extract.py` |
 | Joint conditions, event order and windows | `src/highres_variability/fourteen.cpp`, `fourteen.py` |
 | Input swaps, shuffled years and chance detection | `src/highres_variability/fourteen_scores.py` |
+| Similar-average pairs, matching and pair statistics | `src/highres_variability/fifteen.py` |
+| Repeatability, recovery and event detection by chance | `src/highres_variability/fifteen_scores.py` |
 
 ## Data and processes
 

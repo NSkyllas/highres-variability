@@ -164,3 +164,15 @@ The work stays within analysis and validation of existing products. Input swaps 
 Joint detection now has a chance expectation. Session 13 single-event detection still lacks one and stays with Session 15. The KNMI grid download is active, with all four variables continuous through 20 June 2017. The Session 4 comparison needs review when it completes.
 
 Sessions 11–14 complete the distribution framework. Session 15 remains the next objective and its plan fits the evidence. It should test local contrasts from observed station pairs, where hot and dry days look recoverable and 14-day windows do not.
+
+## 2026-12-22 · Session 15 closeout and alignment review
+
+Reviewed the [official plan](roadmap.md) against the [results](session-15.md) and [report](../reports/session-15.pdf). Stations were matched on observed means over common years. Differences in variability, extremes, persistence and sequence were quantified, and products were tested on size, sign, rank and timing. Uncertainty, matching sensitivity and the limits of station density are reported. The [protocol](session-15-protocol.md) was committed before scoring and lists later additions. All 96 tests passed.
+
+The central claim needs narrower wording. Similar averages hide lasting differences in both countries. CHELSA convincingly recovers two of six in the Netherlands, where ERA5 does equally well, and none of eight in Switzerland. The Session 13 chance baseline is now complete.
+
+The work stays within analysis and validation. Two limits remain visible. Few pairs share no station or lie within 50 km, and repeatable differences may include instrument or exposure effects.
+
+The KNMI grid download is active, with all four variables continuous to late August 2017 at the check. The Session 4 comparison still needs review when it completes.
+
+Session 16 remains the next objective. Its screening should favour dense networks with many nearby stations at similar averages, since that limited this session more than the number of stations. Review storage before downloading anything for a new region.
