@@ -1,0 +1,50 @@
+---
+name: science-session
+description: How to start, run and close one piece of research (a session, phase or experiment). Use when planning an analysis, before scoring or testing anything, and when reporting a session as finished.
+---
+
+# Science session
+
+The plan, its numbering and any extra steps are in the `project` skill. This skill holds what applies to every session.
+
+## 1. Before starting
+
+- Read the research plan and the results this session builds on. Write down which relevant numbers are already known.
+- State the question in one sentence, and what answer would change a conclusion.
+- Say for each part whether it is a **test** (question and rule fixed beforehand) or **exploratory** (looking for patterns). Both are fine. Presenting one as the other is not.
+- Raise scope changes, large downloads and choices that need the maintainer now, not halfway.
+
+## 2. Fix the rules before scoring
+
+For every test, write a protocol and commit it before any new score is calculated. It holds:
+
+- the question, data, exclusions and minimum sample;
+- the measures, the simple alternatives to beat and the source of uncertainty;
+- the labels or thresholds that decide the outcome, each with its reason;
+- predictions with why they are expected and exactly when they hold;
+- which expected results are already partly known.
+
+Afterwards, list every deviation in a section "Changes after scoring", with its reason. Never edit the original rule silently.
+
+## 3. While working
+
+- Test code on made-up data with a known answer before using it on real data.
+- Keep the scripts that produce each table and figure.
+- When a result looks surprising, check the calculation first and the explanation second.
+- Checks added after seeing results are welcome. Label them exploratory.
+
+## 4. Check before reporting
+
+- Recalculate key numbers by a second, independent route. Investigate every mismatch, including one caused by the check itself.
+- Confirm units, dates, alignment, missing data and sample sizes.
+- Repeat the main result without doubtful data.
+- Run the project's tests and checks.
+
+## 5. Close the session
+
+- Compare the promised outputs with the files, tests and evidence delivered.
+- Report predictions that failed as failed, even when a later check explains them.
+- Record decisions that affect results, open items and limits. Update the plan and log in the same commit.
+- Do not change the plan's scope or numbering, or an agreed result, without the maintainer.
+- Pass any text the maintainer will read through the `science-review` skill.
+- Tell the maintainer what was found, how sure it is, what failed and what comes next.

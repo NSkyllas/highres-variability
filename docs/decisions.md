@@ -115,4 +115,8 @@ The maintainer approved Mediterranean France and central-eastern Germany, statio
 
 The maintainer changed Session 18 from a manuscript to one long, comprehensive report, to be read slowly and understood in full. The manuscript follows in a later session. Preparing the public dataset moves with it, because the final advice should be understood before release.
 
-Adopt the safeguards agreed in the arctic-geese-wind project as the [fresh-eyes skill](../.agents/skills/fresh-eyes/SKILL.md): a parameter register, methods compared with code, an independent reader, and a feedback log. They apply from Session 17 onward.
+Adopt the safeguards agreed in the arctic-geese-wind project as the [science-review skill](../.agents/skills/science-review/SKILL.md): a parameter register, methods compared with code, an independent reader, and a feedback log. They apply from Session 17 onward.
+
+## 2026-12-22 · Science skills
+
+Group the research rules in three skills without climate details: `science-session`, `science-analysis` and `science-review` (first named fresh-eyes). Project-specific rules stay in `project`. Try them on Sessions 17 and 18 before copying them to other repositories.

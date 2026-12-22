@@ -107,7 +107,7 @@ Screen additional climatic and terrain gradients. Require observational networks
 - Decisions, dead ends, predictions that failed and open questions.
 - Appendices: parameter register, glossary, data inventory with licences, and an index from each claim to its table and code.
 
-**Order of work.** Follow the [fresh-eyes rules](../.agents/skills/fresh-eyes/SKILL.md).
+**Order of work.** Follow the [science-review rules](../.agents/skills/science-review/SKILL.md).
 
 1. Build the parameter register and compare the methods with the code, before writing.
 2. Agree the outline with the maintainer.

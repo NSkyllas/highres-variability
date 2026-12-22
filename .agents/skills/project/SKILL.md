@@ -20,13 +20,17 @@ Use the solo workflow in this section where it differs from the guidelines.
   work, committing data, or changing agreed results.
 - The remote is `git@github.com:NSkyllas/highres-variability.git`.
 
-## Session alignment
+## Research sessions
 
-Read the official 18-session plan in `docs/roadmap.md` before starting a research session. At the end of every session, reopen it and follow “Required review after every session”. Check actual deliverables, log the review in `docs/log.md`, update roadmap status and open items, and report alignment and the next numbered objective to the user. Keep analysis, calculation and validation of existing climate products as the scope. Do not develop or improve downscaling methods.
+Follow the `science-session`, `science-analysis` and `science-review` skills. This project adds:
 
-From Session 16 onward, explain results through the products' own methods. Read `docs/chelsa-method.md` before planning, state what the method predicts before scoring, and add a short “Why?” section to the session guide. Label each explanation confirmed, consistent but untested, contradicted, or not explained by the method. Cite the original papers and code.
-
-Follow the `fresh-eyes` skill for every report or guide from Session 17 onward, including the independent reader before handover.
+- **Plan.** The official 18-session plan is `docs/roadmap.md`. Read it before a session, and follow its "Required review after every session" afterwards. Log the review in `docs/log.md` and decisions in `docs/decisions.md`. Tell the user how the session fits the plan and what the next numbered objective is.
+- **Scope.** Analysis, calculation and validation of existing climate products. Do not develop or improve downscaling methods.
+- **Protocols** are `docs/session-<n>-protocol.md`.
+- **Methods of the products.** Read `docs/chelsa-method.md` before planning. State what the method predicts before scoring, and add a short “Why?” section with evidence labels to the session guide. Cite the original papers and code.
+- **Preferences.** Read `docs/research-practice.md` before designing or interpreting an analysis. Start from the author's thesis methods. Keep physical units, timing and variation between years explicit.
+- **2016.** From Session 16 on, leave it out in every region and product, because of a fault in CHELSA. The original results of Sessions 7–15 stand, but use `docs/without-2016.md` for Swiss temperature.
+- **Reports.** `science-review` applies from Session 17 onward, including the independent reader before handover.
 
 ## Setup
 
@@ -65,10 +69,3 @@ The Claude skills directory is a symlink. Edit the original files.
 
 The laptop has 7 GB of RAM. Run every script that opens the large archives, quick checks included, under
 `systemd-run --user --scope -p MemoryMax=1500M -p MemorySwapMax=0`. Without it, systemd-oomd can kill the whole agent session.
-
-## Scientific approach
-
-Read `docs/research-practice.md` before designing analyses or interpreting results.
-Use the author's thesis methods as the starting point. Keep physical units,
-timing, interannual variability and uncertainty explicit. Introduce new
-statistics gradually when they answer a specific unresolved question.
