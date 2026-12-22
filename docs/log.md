@@ -218,3 +218,7 @@ The official KNMI archive finished downloading, with all 43,828 daily files. Che
 The maintainer decided that stations are the main reference in every country. The Dutch labels of Session 17 therefore stand and are no longer provisional. The maps give the same label in 39 of 48 cases. The largest difference is the amount of rain. (With the later rule for amounts, the size of the error gets the same label for 16 of 17 measures.)
 
 Session 17 remains in progress and its scope fits. JRA-3Q is still downloading. The maintainer cancelled the ERA5 ensemble. The effect of gridding joins the Session 17 report.
+
+## 2026-12-22 · Session 17 draft
+
+The three-way comparison of reanalyses was completed with 2019. The maintainer discussed the results on monthly data, heat, failed predictions and reanalyses, agreed with the main message and outline, and asked for the full draft. The [report](../reports/session-17.pdf) has 13 pages, with a [guide](session-17.md), a [parameter register](parameters.md) and a [dataset list](datasets.md). An independent reader checked the PDF, and [its points](feedback/session-17-reader.md) were handled. Other readings are marked as proposed. The session stays open until the maintainer has read the report. Eleven licences still need checking before anything derived from those datasets is shared.

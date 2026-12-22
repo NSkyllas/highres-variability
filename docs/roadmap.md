@@ -2,7 +2,7 @@
 
 **How much do climate averages leave out, and how reliably do existing climate products capture the variability, extremes and sequences that matter to ecology?**
 
-**Next · Session 17, multi-product uncertainty and synthesis.** [Session 16](session-16.md) is complete. The main findings hold in central-eastern Germany and Mediterranean France, while rules based on averages and local recovery by products do not carry over. Sessions 1–10 established the baseline and validation methods. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
+**Now · Session 17, multi-product uncertainty and synthesis.** The [draft](session-17.md) waits for the maintainer's reading. [Session 16](session-16.md) is complete. The main findings hold in central-eastern Germany and Mediterranean France, while rules based on averages and local recovery by products do not carry over. Sessions 1–10 established the baseline and validation methods. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
 
 We calculate, analyse and validate existing climate products. We do not develop or improve downscaling methods. Keep the work species-independent and distinguish climate exposure from biological outcomes. Use the [distribution framework](distribution-framework.md), [research practice](research-practice.md) and [thesis notes](thesis-notes.md) to guide definitions. Start with the Netherlands and Switzerland over 1990–2019.
 
@@ -85,7 +85,9 @@ Screen additional climatic and terrain gradients. Require observational networks
 
 ### 17. Multi-product uncertainty and synthesis
 
-**Planned.** Compare all supported distribution types across products, regions, terrain and time windows. Separate sampling uncertainty, observational limitations, product disagreement and shared forcing. Deliver metric-specific recommendations with explicit limits on interpretation.
+**Draft ready for the maintainer's reading.** [Guide](session-17.md) · [Report](../reports/session-17.pdf). The session closes after their feedback.
+
+Compare all supported distribution types across products, regions, terrain and time windows. Separate sampling uncertainty, observational limitations, product disagreement and shared forcing. Deliver metric-specific recommendations with explicit limits on interpretation.
 
 **Use of the CHELSA papers and code.** Separate errors inherited from ERA5 from those CHELSA adds. Read the published methods of the other products in the same way, so that shared inputs are not mistaken for agreement. Use the [Swiss temperature version without 2016](without-2016.md).
 

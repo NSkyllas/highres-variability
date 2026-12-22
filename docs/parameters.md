@@ -19,7 +19,7 @@ Counts of changed answers come from [`limits.csv`](../results/session-17/limits.
 | Fixed hot day | 25 °C | `seventeen.py` | `np.full(q.shape, 25.0)` | Convention: a “summer day” in climate statistics | Compared with the local limit |
 | Hot spell | 5 days | `seventeen.py` | `at least five days` | Judgement | Not tested |
 | Strength of the monthly model's penalty | 0.1 | `seventeen_monthly.py` | `penalty=0.1` | Judgement | Not tested. A model with 8 values instead of 36 was tested |
-| Monthly data needed or enough | Below 50%, above 80% explained | `seventeen_report.py` | `ax.axvspan(80, 100` | Judgement | Other limits change 6–16 of 117 |
+| Monthly data needed or enough | Below 50%, above 80% explained | `seventeen_checks.py` | `need(0.5, 0.8)` | Judgement | Other limits change 6–16 of 117 |
 | Seasons | Three months, December with January and February of the same year | `seventeen_seasonal.py` | `[[11, 0, 1], [2, 3, 4], [5, 6, 7], [8, 9, 10]]` | Convention, kept within the calendar year like the measures | Not tested |
 | Height correction of the reanalyses | 6.5 °C per km | `seventeen_reanalysis.py` | `RATE = 0.0065` | Source: standard atmosphere | Without it, 6 of 52 owners of errors change |
 | Error shared by all reanalyses | Same direction, and the smallest at least half of ERA5's | `seventeen_reanalysis.py` | `share=0.5` | Judgement | 0.4 or 0.6 changes 2–4 of 52 |

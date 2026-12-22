@@ -2,6 +2,8 @@
 
 [**Official 18-session plan and current status**](docs/roadmap.md) · [Analysis architecture](docs/architecture.md)
 
+[**Session 17 what CHELSA can be trusted for (PDF, draft)**](reports/session-17.pdf) · [Guide](docs/session-17.md) · [Parameters](docs/parameters.md) · [Datasets](docs/datasets.md)
+
 [**Session 16 beyond two countries (PDF)**](reports/session-16.pdf) · [Results](docs/session-16.md) · [Tests](results/session-16/transfer-tests.csv)
 
 [**Synthesis A why CHELSA behaves as it does (PDF)**](reports/synthesis-a.pdf) · [Results by session](docs/synthesis-a.md) · [Method guide](docs/chelsa-method.md) · [**Swiss temperature without 2016**](docs/without-2016.md)
