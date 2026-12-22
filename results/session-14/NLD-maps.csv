@@ -1,0 +1,86 @@
+topic,band,name,unit,definition,cells,p05,median,p95
+frost_after_warming,1,gdd100_reached_pct,%,Years reaching the cue by 30 June,66509,100,100,100
+frost_after_warming,2,gdd100_date_median,days since 1 March,Median cue date,66509,14.5,23.5,34.5
+frost_after_warming,3,gdd100_frost14_pct,%,Reached years with Tmin below 0 degC within 14 days after the cue,66509,0,43.33333,56.66667
+frost_after_warming,4,gdd100_frost30_pct,%,Reached years with Tmin below 0 degC within 30 days after the cue,66509,6.666667,60,76.66667
+frost_after_warming,5,gdd100_frost60_pct,%,Reached years with Tmin below 0 degC within 60 days after the cue,66509,6.666667,66.66667,80
+frost_after_warming,6,gdd100_frost30_m2_pct,%,As frost30 with Tmin below -2 degC,66509,0,23.33333,40
+frost_after_warming,7,gdd250_reached_pct,%,Years reaching the cue by 30 June,66509,100,100,100
+frost_after_warming,8,gdd250_date_median,days since 1 March,Median cue date,66509,54,59.5,68.5
+frost_after_warming,9,gdd250_frost14_pct,%,Reached years with Tmin below 0 degC within 14 days after the cue,66509,0,3.333333,16.66667
+frost_after_warming,10,gdd250_frost30_pct,%,Reached years with Tmin below 0 degC within 30 days after the cue,66509,0,3.333333,16.66667
+frost_after_warming,11,gdd250_frost60_pct,%,Reached years with Tmin below 0 degC within 60 days after the cue,66509,0,3.333333,16.66667
+frost_after_warming,12,gdd250_frost30_m2_pct,%,As frost30 with Tmin below -2 degC,66509,0,0,6.666667
+frost_after_warming,13,gdd500_reached_pct,%,Years reaching the cue by 30 June,66509,96.66667,100,100
+frost_after_warming,14,gdd500_date_median,days since 1 March,Median cue date,66509,84.5,88.5,98
+frost_after_warming,15,gdd500_frost14_pct,%,Reached years with Tmin below 0 degC within 14 days after the cue,66509,0,0,0
+frost_after_warming,16,gdd500_frost30_pct,%,Reached years with Tmin below 0 degC within 30 days after the cue,66509,0,0,0
+frost_after_warming,17,gdd500_frost60_pct,%,Reached years with Tmin below 0 degC within 60 days after the cue,66509,0,0,0
+frost_after_warming,18,gdd500_frost30_m2_pct,%,As frost30 with Tmin below -2 degC,66509,0,0,0
+frost_after_warming,19,warm10_reached_pct,%,Years reaching the cue by 30 June,66509,100,100,100
+frost_after_warming,20,warm10_date_median,days since 1 March,Median cue date,66509,49,55.5,66.5
+frost_after_warming,21,warm10_frost14_pct,%,Reached years with Tmin below 0 degC within 14 days after the cue,66509,0,3.333333,26.66667
+frost_after_warming,22,warm10_frost30_pct,%,Reached years with Tmin below 0 degC within 30 days after the cue,66509,0,10,30
+frost_after_warming,23,warm10_frost60_pct,%,Reached years with Tmin below 0 degC within 60 days after the cue,66509,0,10,30
+frost_after_warming,24,warm10_frost30_m2_pct,%,As frost30 with Tmin below -2 degC,66509,0,3.333333,10
+rain_after_drought,1,dry7_per_year,count,April-September dry spells of at least 7 days that end in rain,66509,4.233333,4.6,5.066667
+rain_after_drought,2,dry7_rain7_after,mm,Mean precipitation in the 7 days after such spells. Needs 20 spells,66509,17.04286,18.34583,19.64188
+rain_after_drought,3,dry7_heavy_after,%,Spells followed within 7 days by a day of at least 20 mm. Needs 20 spells,66509,1.481481,3.205128,6.25
+rain_after_drought,4,dry7_rain20_after,%,Spells followed by at least 20 mm over 7 days. Needs 20 spells,66509,30.95238,35.76642,40
+rain_after_drought,5,dry14_per_year,count,April-September dry spells of at least 14 days that end in rain,66509,0.7333333,0.9333333,1.2
+rain_after_drought,6,dry14_rain7_after,mm,Mean precipitation in the 7 days after such spells. Needs 20 spells,66117,16.81576,19.08518,22.99206
+rain_after_drought,7,dry14_heavy_after,%,Spells followed within 7 days by a day of at least 20 mm. Needs 20 spells,66117,0,4.166667,11.11111
+rain_after_drought,8,dry14_rain20_after,%,Spells followed by at least 20 mm over 7 days. Needs 20 spells,66117,25,35.71429,45.45454
+rain_after_drought,9,dry21_per_year,count,April-September dry spells of at least 21 days that end in rain,66509,0.1,0.1666667,0.3333333
+rain_after_drought,10,dry21_rain7_after,mm,Mean precipitation in the 7 days after such spells. Needs 20 spells,0,,,
+rain_after_drought,11,dry21_heavy_after,%,Spells followed within 7 days by a day of at least 20 mm. Needs 20 spells,0,,,
+rain_after_drought,12,dry21_rain20_after,%,Spells followed by at least 20 mm over 7 days. Needs 20 spells,0,,,
+hot_dry,1,hot25_days,days,April-September days with Tmax at least 25 degC,66509,3.433333,18.3,27.06667
+hot_dry,2,hot25_dry7_days,days,"Of these, days inside dry spells of at least 7 days",66509,1.866667,8.4,12
+hot_dry,3,hot25_dry7_share,%,Share of hot days inside such spells. Needs 20 hot days,65788,39.33078,46.06061,57.14286
+hot_dry,4,hot25_dry14_days,days,"Of these, days inside dry spells of at least 14 days",66509,0.7333333,3.033333,4.233333
+hot_dry,5,hot25_dry14_share,%,Share of hot days inside such spells. Needs 20 hot days,65788,12.44478,16.0396,22.97297
+hot_dry,6,hot30_days,days,April-September days with Tmax at least 30 degC,66509,0.06666667,2.566667,4.766667
+hot_dry,7,hot30_dry7_days,days,"Of these, days inside dry spells of at least 7 days",66509,0.03333334,1.333333,2.266667
+hot_dry,8,hot30_dry7_share,%,Share of hot days inside such spells. Needs 20 hot days,54912,40,50,65.38461
+hot_dry,9,hot30_dry14_days,days,"Of these, days inside dry spells of at least 14 days",66509,0,0.4666667,0.7666667
+hot_dry,10,hot30_dry14_share,%,Share of hot days inside such spells. Needs 20 hot days,54912,12.12121,17.30769,25.5814
+hot_dry,11,mam_warm_dry_third_pct,%,Years in the warmest and driest third. Chance is 11.1,66509,10,10,16.66667
+hot_dry,12,mam_warm_dry_fifth_pct,%,Years in the warmest and driest fifth. Chance is 4.0,66509,3.333333,6.666667,10
+hot_dry,13,jja_warm_dry_third_pct,%,Years in the warmest and driest third. Chance is 11.1,66509,10,16.66667,20
+hot_dry,14,jja_warm_dry_fifth_pct,%,Years in the warmest and driest fifth. Chance is 4.0,66509,6.666667,10,16.66667
+hot_dry,15,apr_sep_warm_dry_third_pct,%,Years in the warmest and driest third. Chance is 11.1,66509,10,16.66667,20
+hot_dry,16,apr_sep_warm_dry_fifth_pct,%,Years in the warmest and driest fifth. Chance is 4.0,66509,3.333333,10,13.33333
+windows,1,mam_days_mean,days,Favourable days,66509,44.5,46.76667,51.7
+windows,2,mam_days_sd,days,Interannual SD of favourable days,66509,8.065037,8.853923,9.877468
+windows,3,mam_spells_mean,count,Uninterrupted favourable spells,66509,12.26667,12.8,13.56667
+windows,4,mam_longest_mean,days,Longest uninterrupted run,66509,11.36667,12.5,14.8
+windows,5,mam_longest_sd,days,Interannual SD of the longest run,66509,5.285526,5.829473,6.44196
+windows,6,mam_fits7_pct,%,Years with a run of at least 7 days,66509,90,96.66667,100
+windows,7,mam_fits14_pct,%,Years with a run of at least 14 days,66509,20,33.33333,56.66667
+windows,8,mam_fits21_pct,%,Years with a run of at least 21 days,66509,3.333333,3.333333,13.33333
+windows,9,mam_bridge14_pct,%,"As fits14, allowing one interrupted day",66509,46.66667,63.33333,83.33333
+windows,10,mam_fits14_2mm_pct,%,As fits14 with rain below 2 mm,66509,43.33333,60,80
+windows,11,mam_fits14_5mm_pct,%,As fits14 with rain below 5 mm,66509,83.33333,93.33333,100
+windows,12,apr_sep_days_mean,days,Favourable days,66509,97.6,101.2,105.2
+windows,13,apr_sep_days_sd,days,Interannual SD of favourable days,66509,9.763902,11.17797,12.54257
+windows,14,apr_sep_spells_mean,count,Uninterrupted favourable spells,66509,26.56667,28.3,29.8
+windows,15,apr_sep_longest_mean,days,Longest uninterrupted run,66509,14.56667,15.6,17.53333
+windows,16,apr_sep_longest_sd,days,Interannual SD of the longest run,66509,4.83153,5.975525,8.124675
+windows,17,apr_sep_fits7_pct,%,Years with a run of at least 7 days,66509,100,100,100
+windows,18,apr_sep_fits14_pct,%,Years with a run of at least 14 days,66509,46.66667,56.66667,70
+windows,19,apr_sep_fits21_pct,%,Years with a run of at least 21 days,66509,6.666667,13.33333,26.66667
+windows,20,apr_sep_bridge14_pct,%,"As fits14, allowing one interrupted day",66509,80,90,96.66667
+windows,21,apr_sep_fits14_2mm_pct,%,As fits14 with rain below 2 mm,66509,73.33333,83.33333,90
+windows,22,apr_sep_fits14_5mm_pct,%,As fits14 with rain below 5 mm,66509,100,100,100
+windows,23,moving_days_mean,days,Favourable days,66509,49.66667,51.5,54.66667
+windows,24,moving_days_sd,days,Interannual SD of favourable days,66509,6.614943,7.550292,8.532102
+windows,25,moving_spells_mean,count,Uninterrupted favourable spells,66509,14.03333,14.73333,15.36667
+windows,26,moving_longest_mean,days,Longest uninterrupted run,66509,11.83333,13.06667,14.93333
+windows,27,moving_longest_sd,days,Interannual SD of the longest run,66509,4.180002,5.6366,8.149183
+windows,28,moving_fits7_pct,%,Years with a run of at least 7 days,66509,90,96.66667,100
+windows,29,moving_fits14_pct,%,Years with a run of at least 14 days,66509,30,36.66667,46.66667
+windows,30,moving_fits21_pct,%,Years with a run of at least 21 days,66509,3.333333,6.666667,13.33333
+windows,31,moving_bridge14_pct,%,"As fits14, allowing one interrupted day",66509,50,66.66667,83.33333
+windows,32,moving_fits14_2mm_pct,%,As fits14 with rain below 2 mm,66509,53.33333,63.33333,73.33333
+windows,33,moving_fits14_5mm_pct,%,As fits14 with rain below 5 mm,66509,86.66667,96.66667,100

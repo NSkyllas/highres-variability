@@ -88,3 +88,7 @@ Keep spells intact across New Year, assign them to the season of onset and count
 ## 2026-12-22 · Local storage
 
 Delete the ZIP bundles of Sessions 10–13 (9 GB) after matching every member to a file on disk. Keep the raw WorldClim, ClimateEU and CERRA downloads, because some were extracted only at station points and later sessions may need maps. Rebuild bundles for the Session 18 release. Review storage again before Session 16.
+
+## 2026-12-22 · Type IV joint conditions
+
+Use one kernel for stations, grids, swapped inputs and shuffled years so that rules cannot drift between them. Start follow-up on the day after a cue. Separate years without the cue from years with a cue and no frost. Report detection beside its chance expectation. Attribute errors with input swaps, and compare co-occurrence counts by their ratio to the shuffled value because additive differences shrink with the base rate. See [Session 14](session-14.md).

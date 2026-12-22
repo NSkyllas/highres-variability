@@ -1,6 +1,6 @@
 # Architecture
 
-Session 13, 21 December 2026, extending d59918d.
+Session 14, 22 December 2026.
 
 ## Analysis flow
 
@@ -17,6 +17,8 @@ The project runs Python modules from the repository root. Downloaders and extrac
 | Python interface and event definitions | `src/highres_variability/thirteen.py` |
 | Indexed events and NetCDF export | `src/highres_variability/thirteen_archive.py` |
 | Read one event series | `src/highres_variability/thirteen_extract.py` |
+| Joint conditions, event order and windows | `src/highres_variability/fourteen.cpp`, `fourteen.py` |
+| Input swaps, shuffled years and chance detection | `src/highres_variability/fourteen_scores.py` |
 
 ## Data and processes
 

@@ -2,7 +2,7 @@
 
 **How much do climate averages leave out, and how reliably do existing climate products capture the variability, extremes and sequences that matter to ecology?**
 
-**Next · Session 14, joint distributions and climatic opportunities.** [Session 13](session-13.md) is complete. Sessions 1–10 established the baseline and validation methods. Session 4 has an outstanding grid comparison. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
+**Next · Session 15, observational validation beyond averages.** [Session 14](session-14.md) is complete, which closes the four distribution studies. Sessions 1–10 established the baseline and validation methods. Session 4 has an outstanding grid comparison. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
 
 We calculate, analyse and validate existing climate products. We do not develop or improve downscaling methods. Keep the work species-independent and distinguish climate exposure from biological outcomes. Use the [distribution framework](distribution-framework.md), [research practice](research-practice.md) and [thesis notes](thesis-notes.md) to guide definitions. Start with the Netherlands and Switzerland over 1990–2019.
 
@@ -49,13 +49,17 @@ Catalogue individual frost, heat, precipitation and dry-spell events. Retain ons
 
 ### 14. Type IV · Joint distributions and climatic opportunities
 
-**Next.** Preserve paired dates across variables and the sequence of days. Evaluate compound exposures, frost after warming, rain after drought and uninterrupted 7-, 14- and 21-day windows. Compare fixed and moving windows, total suitable days, interruptions and qualifying runs. Document threshold sensitivity and distinguish overlapping starts from distinct spells.
+**Complete.** [Results and methods](session-14.md) · [Illustrated report](../reports/session-14.pdf) · [Validation](../results/session-14/scores.csv) · [Input swaps](../results/session-14/swaps.csv)
+
+Native CHELSA fields cover both countries. Other products are represented at station locations. Thresholds are general diagnostics without a species calibration.
+
+Preserve paired dates across variables and the sequence of days. Evaluate compound exposures, frost after warming, rain after drought and uninterrupted 7-, 14- and 21-day windows. Compare fixed and moving windows, total suitable days, interruptions and qualifying runs. Document threshold sensitivity and distinguish overlapping starts from distinct spells.
 
 ## Sessions 15–18 · Validation, transfer and publication
 
 ### 15. Observational validation of information beyond averages
 
-**Planned.** Match stations using observed temperature and precipitation means over common years. Quantify observed differences in variability, extremes and persistence. Test whether products recover their magnitude, sign and timing. Report uncertainty, sensitivity to matching criteria and limits imposed by station density.
+**Next.** Match stations using observed temperature and precipitation means over common years. Quantify observed differences in variability, extremes and persistence. Test whether products recover their magnitude, sign and timing. Report uncertainty, sensitivity to matching criteria and limits imposed by station density.
 
 ### 16. Geographical expansion
 

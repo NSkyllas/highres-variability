@@ -2,6 +2,8 @@
 
 [**Official 18-session plan and current status**](docs/roadmap.md) · [Analysis architecture](docs/architecture.md)
 
+[**Session 14 joint conditions and opportunities (PDF)**](reports/session-14.pdf) · [Results and data guide](docs/session-14.md) · [Validation](results/session-14/scores.csv)
+
 [**Session 13 event distributions (PDF)**](reports/session-13.pdf) · [Results and data guide](docs/session-13.md) · [Event matching](results/session-13/scores.csv)
 
 [**Session 12 exposure distributions (PDF)**](reports/session-12.pdf) · [Results and data guide](docs/session-12.md) · [Map catalogue](results/session-12/catalogue.csv)

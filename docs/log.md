@@ -154,3 +154,13 @@ The work remains within analysis and validation of existing products. Two limits
 The KNMI grid download is active, with all four variables continuous through 26 April 2017 at the check. The Session 4 comparison starts automatically when it completes and needs review before that session closes.
 
 Session 14 remains the next objective and its plan still fits. CHELSA places the last Dutch frost about two weeks early on average, so frost after warming needs observed comparisons from the start. Moisture windows should use thresholds of at least 1 mm.
+
+## 2026-12-22 · Session 14 closeout and alignment review
+
+Reviewed the [official plan](roadmap.md) against the [Type IV results](session-14.md) and [report](../reports/session-14.pdf). Paired dates and daily order are preserved throughout. Frost after warming, rain after drought, hot and dry conditions, and uninterrupted 7-, 14- and 21-day windows are covered, with fixed and moving starts, interruptions, overlapping starts, distinct spells and threshold sensitivity. Native CHELSA fields cover both countries. Session 5 window counts reproduced exactly and all 90 tests passed.
+
+The work stays within analysis and validation of existing products. Input swaps and shuffled years diagnose errors without correcting any product. Limits remain visible. Other products are at station locations only, thresholds have no species calibration, Swiss cue results cover mainly lower elevations, and E-OBS is not independent of the stations.
+
+Joint detection now has a chance expectation. Session 13 single-event detection still lacks one and stays with Session 15. The KNMI grid download is active, with all four variables continuous through 20 June 2017. The Session 4 comparison needs review when it completes.
+
+Sessions 11–14 complete the distribution framework. Session 15 remains the next objective and its plan fits the evidence. It should test local contrasts from observed station pairs, where hot and dry days look recoverable and 14-day windows do not.
