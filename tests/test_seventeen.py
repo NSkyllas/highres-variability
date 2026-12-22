@@ -82,3 +82,13 @@ def test_seasons_weigh_months_by_length():
     q[:, 2] = np.arange(12)
     x = seasons(q)[0, 1]  # 1991, no leap day
     np.testing.assert_allclose(x, [31 * 31 / 90, 0, 0, 0, 12, 9, 18, 27])
+
+
+def test_parameter_register_matches_code():
+    from pathlib import Path
+
+    rows = [r.split("|")[1:-1] for r in Path("docs/parameters.md").read_text().splitlines() if r.startswith("|")][2:]
+    assert len(rows) > 15
+    for name, _, file, code, anchor, tested in ([c.strip() for c in r] for r in rows):
+        assert code.strip("`") in Path("src/highres_variability", file.strip("`")).read_text(), name
+        assert anchor.startswith(("Source", "Our data", "Judgement", "Convention", "Scale")) and tested, name

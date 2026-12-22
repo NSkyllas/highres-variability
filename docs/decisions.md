@@ -158,3 +158,7 @@ The maintainer agreed with this guide for the report. CHELSA shows well when it 
 ## 2026-12-22 · Showing failed predictions
 
 The maintainer agreed that the Session 17 report shows all eight predictions, with failures as visible as successes. The French failure of P5 counts as a failure, although it comes mostly from a test that did not suit a hot climate. The TerraClimate result in Switzerland stays unexplained.
+
+## 2026-12-22 · What the three reanalyses show
+
+After the first [three-way comparison](session-17-reanalysis-protocol.md), without 2019, the maintainer agreed with two conclusions. A CHELSA built on another reanalysis would probably still have too many rainy days and too few dry spells, though perhaps somewhat fewer errors. This was not tested. And differences between reanalyses understate the real uncertainty, so stations remain necessary. Both are checked again when 2019 is included.

@@ -120,6 +120,40 @@ def alignment(s):
     print(pd.DataFrame(rows).round(3).to_string())
 
 
+def limits():
+    """How many answers change when a limit chosen by judgement moves? Added for the parameter register."""
+    from .seventeen_reanalysis import owner
+
+    rows = []
+
+    def add(name, used, tried, a, b):
+        a, b = np.asarray(a, str), np.asarray(b, str)
+        rows.append(dict(limit=name, used=used, tried=tried, changed=(a != b).sum(), of=len(a)))
+
+    r = read("amount").query("best").ratio.dropna()
+    size = lambda s, m: np.digitize(r, [s, m], right=True)
+    for s, m in ((0.4, 1), (0.6, 1), (0.5, 0.8), (0.5, 1.2)):
+        add("error size, small and moderate", "0.5 and 1", f"{s} and {m}", size(0.5, 1), size(s, m))
+    y = read("scores").query("use=='years' and product!='EOBS' and label!='untested'")
+    use = lambda r: (y.low > 0) & (y.r >= r)
+    for q in (0.6, 0.8):
+        add("yearly correlation for use", "0.7", q, use(0.7), use(q))
+    m = read("monthly-enough")
+    x = pd.concat([m.places_monthly, m.years_months]).dropna()
+    need = lambda a, b: np.where(x > b, 2, np.where(x >= a, 1, 0))
+    for a, b in ((0.4, 0.8), (0.6, 0.8), (0.5, 0.7), (0.5, 0.9)):
+        add("monthly data, necessary and sufficient", "50% and 80%", f"{a:.0%} and {b:.0%}", need(0.5, 0.8), need(a, b))
+    t, half = read(f"reanalysis-scores{TAG}"), read(f"reanalysis-spread{TAG}").set_index(["region", "measure"]).sampling
+    b = t.pivot_table(index=["region", "measure", "state"], columns="reanalysis", values="bias")[BASES]
+    whose = lambda state, **k: [owner(b.loc[(*i, state)].to_list(), h, **k) for i, h in half.items()]
+    base = whose("same height")
+    for k in (dict(share=0.4), dict(share=0.6), dict(times=1.5), dict(times=3)):
+        add("shared error among reanalyses", "half and twice", str(k), base, whose("same height", **k))
+    add("height correction of reanalyses", "6.5 degC per km", "none", base, whose("raw"))
+    save("limits", rows)
+    print(pd.DataFrame(rows).to_string())
+
+
 def by_hand(s):
     """Regional means and errors with plain pandas from the daily series."""
     rows = []
@@ -160,5 +194,5 @@ def by_hand(s):
 
 
 if __name__ == "__main__":
-    for name in [a for a in sys.argv[1:] if a not in ("interim", "to-2018")] or ["part_a", "by_hand", "part_b", "alignment"]:
+    for name in [a for a in sys.argv[1:] if a not in ("interim", "to-2018")] or ["part_a", "by_hand", "part_b", "alignment", "limits"]:
         globals()[name](*([stations()] if name in ("alignment", "by_hand") else []))

@@ -60,14 +60,14 @@ def panel(c, s):
         return {k: f[k].astype(float) for k in f.files}
 
 
-def owner(errors, half):
+def owner(errors, half, share=0.5, times=2):
     """Whose error is it? Errors of ERA5 and the two others at the same height."""
     e, others = errors[0], np.array(errors[1:])
     if abs(e) < half:
         return "too small to judge"
-    if (np.sign(others) == np.sign(e)).all() and abs(others).min() >= abs(e) / 2:
+    if (np.sign(others) == np.sign(e)).all() and abs(others).min() >= abs(e) * share:
         return "common"
-    if abs(e) >= 2 * abs(others).mean():
+    if abs(e) >= times * abs(others).mean():
         return "specific to ERA5"
     return "mixed"
 
