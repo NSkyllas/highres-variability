@@ -6,8 +6,7 @@ import sys
 import numpy as np
 import pandas as pd
 
-from .fifteen import MEASURES as RULES, summarise
-from .reanalysis_archive import MEMBER_YEARS, OUT as FILES, bilinear
+from .reanalysis_archive import OUT as FILES
 from .seventeen import CI, FAMILY, FAULT, MEASURES, NEEDS_MEAN, NOT_YEARLY, gaps, panel as part_a, save
 from .seventeen_archive import CACHE
 from .sixteen import ALL, NAMES, complete_years, draws, raw, stations, statistic, values
@@ -152,89 +151,10 @@ def compare(s):
     print(pd.DataFrame(spread).round(2).to_string())
 
 
-def member_days():
-    """Daily minimum, maximum and rain of ten members at the stations, on days ending at 24 UTC."""
-    path = CACHE / "eda-daily.npy"
-    if path.exists():
-        return np.load(path, mmap_mode="r")
-    import eccodes
-
-    s, keys = stations(), {"mn2t": 0, "mx2t": 1, "tp": 2}
-    n = 24 * sum(366 if y % 4 == 0 else 365 for y in MEMBER_YEARS) // 3
-    day0 = {y: pd.Timestamp(f"{y}-01-01") for y in MEMBER_YEARS}
-    first, total = {}, 0
-    for y in MEMBER_YEARS:
-        first[y] = total
-        total += (366 if y % 4 == 0 else 365) * 8
-    assert total == n
-    a, lat, lon = np.full((10, 3, n, len(s)), np.nan, "f4"), None, None
-    for f in sorted((FILES / "eda").glob("*.grib")):
-        with f.open("rb") as h:
-            while (g := eccodes.codes_grib_new_from_file(h)) is not None:
-                get = lambda k: eccodes.codes_get(g, k)
-                shape = get("Nj"), get("Ni")
-                if lat is None:
-                    lat = np.linspace(get("latitudeOfLastGridPointInDegrees"), get("latitudeOfFirstGridPointInDegrees"), shape[0])
-                    lon = np.linspace(get("longitudeOfFirstGridPointInDegrees"), get("longitudeOfLastGridPointInDegrees"), shape[1])
-                t = pd.Timestamp(str(get("validityDate"))) + pd.Timedelta(hours=get("validityTime") // 100)
-                # An interval ending at 00 UTC belongs to the day before.
-                e = t - pd.Timedelta(hours=3)
-                if e.year in day0:
-                    i = first[e.year] + int((e - day0[e.year]) / pd.Timedelta(hours=3))
-                    a[get("number"), keys[get("shortName")], i] = bilinear(eccodes.codes_get_values(g).reshape(shape)[::-1], lat, lon, s)
-                eccodes.codes_release(g)
-        print(f.name, flush=True)
-    a = a.reshape(10, 3, -1, 8, len(s))
-    # The last interval of each year is not in the request. The first interval holds the year before.
-    d = np.stack([np.nanmin(a[:, 0], 2) - 273.15, np.nanmax(a[:, 1], 2) - 273.15, np.nansum(a[:, 2], 2) * 1000], 1)
-    missing = np.isnan(a).sum((1, 3)).max((0, 2))
-    print("days with a missing interval", (missing > 0).sum(), "worst", missing.max())
-    np.save(path, d)
-    return d
-
-
-def nine(z, name):
-    """Station statistic over the ensemble's years only."""
-    ok = np.isfinite(z[name]).all(1)
-    v = summarise(z[name], RULES[name][3] if name in RULES else "mean", ok[:, None].astype(float), z["dry7"])
-    v[ok.sum(1) < 7] = np.nan
-    return v
-
-
-def ensemble(s):
-    d, rows = member_days(), []
-    use = np.isin(DATES.year, MEMBER_YEARS)
-    for c in ALL:
-        k = (s.country == c).to_numpy()
-        x, _ = complete_years(raw(c, s), (FAULT,))
-        y = np.full((k.sum(), 12, 4, len(DATES)), np.nan, "f4")
-        y[:, :2] = x[:, [0, 2]]
-        good = np.isfinite(x[:, 0, 1])
-        for m in range(10):
-            q = np.full((k.sum(), 3, len(DATES)), np.nan, "f4")
-            q[..., use] = np.asarray(d[m])[..., k].transpose(2, 0, 1)
-            y[:, m + 2, 1:] = np.where(good[:, None], q, np.nan)
-        y[:, :, 0] = (y[:, :, 1] + y[:, :, 2]) / 2
-        y[..., ~use] = np.nan
-        z = [values(y[i : i + 40]) for i in range(0, len(y), 40)]
-        z = {key: np.concatenate([q[key] for q in z]) for key in z[0]}
-        for name in LIST:
-            v = nine(z, name)
-            ok = np.isfinite(v).all(1)
-            v = v[ok]
-            rows.append(dict(region=c, measure=name, stations=ok.sum(), observed=v[:, 0].mean(), era5_bias=v[:, 1].mean() - v[:, 0].mean(), era5_error=abs(v[:, 1] - v[:, 0]).mean(),
-                             member_sd_region=v[:, 2:].mean(0).std(ddof=1), member_sd_station=v[:, 2:].std(1, ddof=1).mean(), member_mean=v[:, 2:].mean()))
-        print(c, flush=True)
-    save("era5-ensemble", rows)
-    print(pd.DataFrame(rows).round(3).to_string())
-
-
 def main():
     s = stations()
     compare(s)
     agreement(s)
-    if not INTERIM:
-        ensemble(s)
 
 
 if __name__ == "__main__":

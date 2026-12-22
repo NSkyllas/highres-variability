@@ -47,7 +47,7 @@ def labels(pdf):
         ax.set_title(title, size=9.5, weight="bold", pad=22)
         ax.tick_params(length=0)
     f.legend(handles=[Patch(color=v, label=k.capitalize()) for k, v in FILL.items()], loc="upper left", bbox_to_anchor=(0.055, 0.105), ncol=4, frameon=False)
-    finish(pdf, f, "C = CHELSA, E = ERA5, L = ERA5-Land, A = AgERA5. E-OBS probably uses these stations. Dutch labels are provisional.")
+    finish(pdf, f, "C = CHELSA, E = ERA5, L = ERA5-Land, A = AgERA5. E-OBS probably uses these stations.")
 
 
 def uncertainty(pdf):
@@ -154,30 +154,64 @@ def foundation(pdf):
 
 
 def spread(pdf):
-    q, e = read("reanalysis-spread"), read("era5-ensemble")
-    f = page(7, "SPREAD", "DECK")
-    names = ["midpoint", "rain", "wet_days", "frost_days", "warm_days", "wettest_day", "dry14", "hot_dry"]
-    kinds = [("range_same_height", "Three reanalyses, same height", clay), ("range_era5_products", "Four ERA5-based products", teal)]
-    a = q.merge(e[["region", "measure", "member_sd_region"]], on=["region", "measure"]).set_index(["region", "measure"])
+    q = read("reanalysis-uncertainty").set_index(["region", "measure"])
+    names = ["rain", "wet_days", "frost_days", "warm_days", "wettest_day", "dry_spell", "dry14", "hot_dry"]
+    f = page(7, "How far apart are the reanalyses, and how far from the stations?", "Percentage of the observed value. Short sand beside long red: they agree, but miss the stations.")
     for i, c in enumerate(ALL):
         ax = f.add_axes([0.21 + (i % 2) * 0.4, 0.455 - (i // 2) * 0.32, 0.33, 0.235])
-        p = a.loc[c].loc[names]
-        den = np.where(p.index == "midpoint", 10, p.observed)  # Temperature: 1 degC is drawn as 10
-        for j, (k, label, colour) in enumerate([*kinds, ("member_sd_region", "ERA5's own ensemble (SD)", ink)]):
-            ax.barh(np.arange(len(names)) + (j - 1.5) * 0.2, 100 * p[k] / den, 0.19, color=colour, label=label)
-        ax.set_yticks(range(len(names)), [TEXT[n] if n != "midpoint" else "Temperature (10 = 1 °C)" for n in names] if i % 2 == 0 else [""] * len(names))
+        p = q.loc[c].loc[names]
+        for j, (k, label, colour) in enumerate([("between", "Difference between reanalyses", sand), ("error", "Their error against stations", clay)]):
+            ax.barh(np.arange(len(names)) + (j - 0.5) * 0.36, 100 * p[k] / p.observed, 0.34, color=colour, label=label)
+        ax.set_yticks(range(len(names)), [TEXT[n] for n in names] if i % 2 == 0 else [""] * len(names))
         ax.invert_yaxis()
+        ax.set_xlim(0, 80)
         ax.set_title(FLAT[c], loc="left", weight="bold", size=10)
         clean(ax)
         if i > 1:
             ax.set_xlabel("% of the observed average")
-    f.legend(*ax.get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(0.055, 0.765), ncol=2, frameon=False, fontsize=8.5)
-    finish(pdf, f, "Range of regional averages. The third bar is what a user sees when comparing products that all start from ERA5.")
+    f.legend(*ax.get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(0.055, 0.765), ncol=2, frameon=False)
+    finish(pdf, f, "ERA5, MERRA-2 and JRA-3Q at station height. They share many observations, so their difference is a minimum uncertainty.")
+
+
+def owner(pdf):
+    o = read("error-owner").set_index(["use", "measure", "region"])
+    fill = {"small error": teal, "ERA5's, partly repaired": sand, "ERA5's, passed on": clay, "added by CHELSA": ink}
+    f = page(8, "Whose error is it, ERA5's or CHELSA's?", "The number is CHELSA's average station error as a percentage of ERA5's. Below 100, CHELSA repaired part of it.")
+    for i, (use, title) in enumerate([("amount", "How much?"), ("years", "Which year had more?")]):
+        ax = f.add_axes([0.27 + i * 0.34, 0.13, 0.3, 0.57])
+        text, colour = [], []
+        for m in TEXT:
+            have = [(use, m, c) in o.index for c in ALL]
+            q = [o.loc[(use, m, c)] if h else None for c, h in zip(ALL, have)]
+            text.append(["" if x is None else f"{100 * x.chelsa_error / x.era5_error:.0f}" for x in q])
+            colour.append([pale if x is None else fill[x.label] for x in q])
+        table(ax, text, colour, list(TEXT.values()) if i == 0 else [""] * len(TEXT), [SHORT[c] for c in ALL], 8)
+        ax.set_title(title, size=9.5, weight="bold", pad=22)
+        ax.tick_params(length=0)
+    f.legend(handles=[Patch(color=v, label=k[0].upper() + k[1:]) for k, v in fill.items()] + [Patch(color=pale, label="Untested")], loc="upper left", bbox_to_anchor=(0.055, 0.115), ncol=5, frameon=False, fontsize=9)
+    finish(pdf, f, "Small error: within 10% of the observed value, or 0.5 °C. A limit chosen by judgement.")
+
+
+def gridding(pdf):
+    t = read("dutch-gridding").set_index("measure")
+    names = ["rain", "wet_days", "dry14", "dry_spell", "wettest_day", "warm_days", "frost_days", "hot_dry"]
+    f = page(9, "How much error comes from making a 1 km grid?", "The Netherlands, at 25 stations. The KNMI maps are observations turned into a grid. Stations are zero.")
+    ax = f.add_axes([0.27, 0.16, 0.65, 0.52])
+    p = t.loc[names]
+    for j, (k, label, colour) in enumerate([("map_minus_station", "KNMI map minus station", sand), ("chelsa_minus_station", "CHELSA minus station", clay)]):
+        ax.barh(np.arange(len(names)) + (j - 0.5) * 0.36, 100 * p[k] / p.station, 0.34, color=colour, label=label)
+    ax.axvline(0, color="black", lw=0.8)
+    ax.set_yticks(range(len(names)), [TEXT[n] for n in names])
+    ax.invert_yaxis()
+    ax.set_xlabel("Difference from stations, % of the station average")
+    clean(ax)
+    f.legend(*ax.get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(0.055, 0.765), ncol=2, frameon=False)
+    finish(pdf, f, "Temperature maps use these same stations. The rain map uses other gauges, so its difference is not gridding alone.")
 
 
 def main():
     with PdfPages("reports/session-17.pdf") as pdf:
-        for draw in (labels, uncertainty, steps, heat, monthly, foundation, spread):
+        for draw in (labels, uncertainty, steps, heat, monthly, foundation, spread, owner, gridding):
             draw(pdf)
 
 

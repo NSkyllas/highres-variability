@@ -93,6 +93,8 @@ Screen additional climatic and terrain gradients. Require observational networks
 
 **Follow-up kept from Session 15.** Test how much of what annual averages hide can be predicted from monthly data, and when daily data adds more. Use WorldClim historical weather and TerraClimate (1990–2019, already stored locally) as a separate monthly group. Compare them directly only on temperature and rainfall SD and on monthly measures, because they contain no daily data. Fix the rules before scoring.
 
+**Sources of error to report side by side.** Errors inherited from ERA5, errors CHELSA adds or repairs, differences between ERA5, MERRA-2 and JRA-3Q, and the effect of turning observations into a 1 km grid, from the Dutch KNMI maps. Stations are the main reference everywhere.
+
 **Discuss before concluding.** From 22 December 2026, results are explained to the maintainer first. Conclusions are written as settled only after they have understood and agreed. This includes the comparison of reanalyses.
 
 ### 18. Comprehensive reading report

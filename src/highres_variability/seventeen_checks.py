@@ -79,9 +79,6 @@ def part_b():
     add("R3", "all", "regions where MERRA-2 weakens it most", big, big >= 3)
     n = (sp.range_same_height > sp.range_era5_products).mean()
     add("R4", "all", "cases where reanalyses differ more than the four ERA5-based products", n, n >= 2 / 3)
-    e = read("era5-ensemble")
-    n = (e.member_sd_region < e.era5_bias.abs() / 3).mean()
-    add("R6", "all", "cases with ensemble SD below a third of ERA5's error", n, n >= 0.8)
     save("reanalysis-predictions", rows)
     print(pd.DataFrame(rows).round(3).to_string())
 

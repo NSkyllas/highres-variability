@@ -85,3 +85,5 @@ Part B now compares the reanalyses with each other and with the stations, at sta
 - **what the range misses**: the typical difference between reanalyses divided by their typical error, the share of stations whose observed value lies within their range, and the share where all err to the same side.
 
 The error assignment between ERA5 and CHELSA stays, and so does ERA5's own ensemble.
+
+**ERA5's ensemble left out, 22 December 2026.** The maintainer cancelled this download before any file arrived. Part B uses ERA5, MERRA-2 and JRA-3Q only. Prediction R6 and result 5 are withdrawn and were never scored.

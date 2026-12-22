@@ -217,4 +217,4 @@ The official KNMI archive finished downloading, with all 43,828 daily files. Che
 
 The maintainer decided that stations are the main reference in every country. The Dutch labels of Session 17 therefore stand and are no longer provisional. The maps give the same label in 39 of 48 cases. The largest difference is the amount of rain.
 
-Session 17 remains in progress and its scope fits. JRA-3Q and the ERA5 ensemble are still downloading.
+Session 17 remains in progress and its scope fits. JRA-3Q is still downloading. The maintainer cancelled the ERA5 ensemble. The effect of gridding joins the Session 17 report.

@@ -1,7 +1,6 @@
-"""Two other global reanalyses and ERA5's own ensemble at our stations, for Session 17 Part B.
+"""Two other global reanalyses, MERRA-2 and JRA-3Q, at our stations, for Session 17 Part B.
 
-MERRA-2 comes from NASA POWER's public archive, JRA-3Q from NCAR's THREDDS server and the
-ERA5 ensemble from the Copernicus Climate Data Store. No global file is kept.
+MERRA-2 comes from NASA POWER and JRA-3Q from NCAR. No global file is kept.
 """
 
 import json
@@ -28,7 +27,6 @@ JRA = {
     "pr": ("fcst_phy2m", "0_1_52", "tprate1have-sfc-fc-gauss"),
 }
 ROWS, COLS = (95, 127), (4, 40)  # 53.9-42.1 N, 1.5-15 E
-MEMBER_YEARS = [1990, 1993, 1996, 1999, 2003, 2006, 2009, 2012, 2015]
 
 
 def get(url, tries=8):
@@ -164,32 +162,8 @@ def heights():
     np.save(OUT / "JRA3Q-height.npy", bilinear(h[::-1], lat[::-1], lon))
 
 
-def members():
-    import cdsapi
-
-    (OUT / "eda").mkdir(exist_ok=True)
-
-    def job(args):
-        year, half = args
-        path = OUT / f"eda/{year}-{half}.grib"
-        if path.exists():
-            return
-        tmp = path.with_suffix(".part")
-        cdsapi.Client(quiet=True, progress=False).retrieve("reanalysis-era5-single-levels", {
-            "product_type": ["ensemble_members"],
-            "variable": ["maximum_2m_temperature_since_previous_post_processing", "minimum_2m_temperature_since_previous_post_processing", "total_precipitation"],
-            "year": [str(year)], "month": [f"{k:02d}" for k in range(6 * half + 1, 6 * half + 7)],
-            "day": [f"{k:02d}" for k in range(1, 32)], "time": [f"{k:02d}:00" for k in range(0, 24, 3)],
-            "area": [53.5, 1.5, 42, 15], "data_format": "grib", "download_format": "unarchived"}, str(tmp))
-        tmp.replace(path)
-        print("EDA", year, half, f"{path.stat().st_size / 1e6:.0f} MB", flush=True)
-
-    with ThreadPoolExecutor(4) as pool:
-        list(pool.map(job, [(y, h) for y in MEMBER_YEARS for h in (0, 1)]))
-
-
 if __name__ == "__main__":
     OUT.mkdir(exist_ok=True, parents=True)
-    for name in sys.argv[1:] or ["merra", "jra", "members"]:
+    for name in sys.argv[1:] or ["merra", "jra"]:
         globals()[name]()
         print(name, "done", flush=True)
