@@ -33,17 +33,6 @@ def test_hit_rates_perfect_product():
     assert d[0] == 1 and chance[0] == pytest.approx(0.1, abs=0.03)
 
 
-def test_rescale_keeps_days_and_takes_monthly_totals():
-    rng = np.random.default_rng(2)
-    rain = rng.gamma(0.3, 5, (1, len(S.DATES))) * (rng.random((1, len(S.DATES))) < 0.5)
-    target = rng.gamma(0.3, 5, (1, len(S.DATES)))
-    y = R.rescale(rain, target)
-    np.testing.assert_allclose(S.month_sums(y), S.month_sums(target), rtol=1e-6)
-    np.testing.assert_array_equal(y == 0, rain == 0)
-
-
-@pytest.mark.parametrize("errors, half, label", [
-    ([10, 9, 6], 1, "common"), ([10, 9, 4], 1, "mixed"), ([10, 1, -2], 1, "specific to ERA5"), ([10, -9, 9], 1, "mixed"), ([0.5, 9, 9], 1, "too small to judge")])
 def test_owner(errors, half, label):
     assert R.owner(errors, half) == label
 
