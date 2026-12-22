@@ -67,3 +67,17 @@ def test_ridge_recovers_a_line_without_penalty():
     x = np.random.default_rng(3).normal(size=(50, 2))
     y = 1 + x @ [2, -1]
     np.testing.assert_allclose(M.ridge(x, y, x[:5], penalty=0), y[:5])
+
+
+def test_error_owner_and_other_foundation():
+    from src.highres_variability.seventeen_foundation import assign, verdict
+
+    assert assign(30, 5, -30, -20, 100, False, (30, 5), 3) == "small error"
+    assert assign(30, 40, 5, 15, 100, False, (30, 40), 3) == "added by CHELSA"
+    assert assign(30, 20, -15, -5, 100, False, (30, -20), 3) == "added by CHELSA"
+    assert assign(30, 20, -15, -5, 100, False, (30, 20), 3) == "ERA5's, partly repaired"
+    assert assign(30, 29, -4, 2, 100, False, (30, 29), 3) == "ERA5's, passed on"
+    assert assign(1.5, 0.4, -2, -1, 8, True, (1.5, 0.4), 0.1) == "small error"
+    assert verdict(10, 8, -3, -1) == "better"
+    assert verdict(10, 9.5, -0.8, -0.2) == "no clear difference"
+    assert verdict(10, 12, 1, 3) == "worse"

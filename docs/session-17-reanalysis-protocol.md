@@ -55,3 +55,20 @@ For each measure and region:
 - **13 of the 17 measures.** Temperature SD, daily temperature change, frost after warming and the 14-day window need a daily mean, which was not downloaded for JRA-3Q. They are left out for all three reanalyses.
 - **Average temperature** is the midpoint of daily minimum and maximum, for stations and products alike.
 - **Interim look at MERRA-2.** At the maintainer's request, ERA5 and MERRA-2 are compared before JRA-3Q and the ensemble have arrived. It uses the same code, and its tables end in `-interim`. No rule or prediction changes because of what it shows. With two reanalyses the range is that of a pair, and "whose error is it?" cannot be answered. Predictions R1–R6 are judged only when all data are in.
+
+**After the interim look at MERRA-2, before calculating what follows, 22 December 2026**
+
+The maintainer asked for a simple comparison: how far products and reanalyses are off, how uncertain that is, whose error it is, and whether CHELSA would improve on another reanalysis. Mechanisms of the reanalyses are not analysed further. ERA5's and CHELSA's average errors, and the interim MERRA-2 scores, were already known when these rules were written. The assignment is therefore descriptive and not a test. The Japanese results are not known yet.
+
+*Whose error?* Compare the average station error of ERA5 as delivered with that of CHELSA, at the same stations and years, with 2,000 resamples of station blocks. This is done for the amount and for departures by year.
+
+| Label | Rule |
+|---|---|
+| **Small error** | Amount only: CHELSA's average station error is at most 10% of the observed value (0.5 °C for temperature) |
+| **Added by CHELSA** | CHELSA's error is larger, with an interval above zero. Or its average error has the opposite sign to ERA5's and exceeds the station sampling uncertainty |
+| **ERA5's, partly repaired** | CHELSA's error is smaller, with an interval below zero |
+| **ERA5's, passed on** | No clear difference |
+
+*Would another foundation help?* Compare the rebuilt series on another reanalysis with the same series on ERA5. It is **better** or **worse** when the interval of the difference excludes zero and the error changes by at least 10%. Otherwise it makes **no clear difference**. Yearly and monthly rain totals cannot be tested, because the rebuilt series takes them from CHELSA. The rebuilt series imitates CHELSA without its daily lapse rates and daily wind effects. Its distance from the real CHELSA on ERA5 is reported beside the result.
+
+The 10% limits are judgements by the agent, for the maintainer to accept or change.
