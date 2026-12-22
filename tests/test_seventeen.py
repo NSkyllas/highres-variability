@@ -63,9 +63,12 @@ def test_ridge_recovers_a_line_without_penalty():
 def test_error_owner():
     from src.highres_variability.seventeen_owner import assign
 
-    assert assign(30, 5, -30, -20, 100, False, (30, 5), 3) == "small error"
-    assert assign(30, 40, 5, 15, 100, False, (30, 40), 3) == "added by CHELSA"
-    assert assign(30, 20, -15, -5, 100, False, (30, -20), 3) == "added by CHELSA"
-    assert assign(30, 20, -15, -5, 100, False, (30, 20), 3) == "ERA5's, partly repaired"
-    assert assign(30, 29, -4, 2, 100, False, (30, 29), 3) == "ERA5's, passed on"
-    assert assign(1.5, 0.4, -2, -1, 8, True, (1.5, 0.4), 0.1) == "small error"
+    assert assign(-30, -20, 0.4, (30, 5), 3) == "small error"
+    assert assign(5, 15, 1.2, (30, 40), 3) == "added by CHELSA"
+    assert assign(-15, -5, 1.2, (30, -20), 3) == "added by CHELSA"
+    assert assign(-15, -5, 1.2, (30, 20), 3) == "ERA5's, partly repaired"
+    assert assign(-4, 2, np.nan, (30, 29), 3) == "ERA5's, passed on"
+
+
+def test_size_of_error():
+    assert [S.size(q) for q in (0.5, 0.51, 1.0, 1.01)] == ["small", "moderate", "moderate", "large"]

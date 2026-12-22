@@ -120,3 +120,14 @@ The Dutch maps get a second use: **what does making a 1 km grid do by itself?** 
 - *CHELSA minus station*, the full CHELSA error.
 
 Their ratio is the share of CHELSA's average error that also appears in an observed grid. It is reported only when both have the same sign and CHELSA's error exceeds the uncertainty from the choice of stations. It is descriptive, since the first differences were already seen. Two limits apply. The temperature maps are made from these same stations, so they stay close to them, and the effect between stations is probably larger. The rain map uses other gauges and another rain day, so its difference mixes gridding with those.
+
+**Amount judged by two questions, 22 December 2026.** Agreed with the maintainer after they saw the results. It replaces the *amount* labels and the 10%, 25%, 0.5 °C and 1 °C limits, which were round numbers without a reason.
+
+1. **How large is the error?** The average station error divided by the normal variation between years, which is the observed SD between years at each station, averaged over the same stations. *Small* is at most 0.5, *moderate* at most 1, *large* above 1. The scale follows the thesis (pp. 84–91). The limits are a judgement and the ratio is always shown, with 2,000 resamples of station blocks.
+2. **Is it better than a simple guess?** The guess is the average of the region's stations outside the station's own 50 km block. *Yes* when the interval of the skill lies above zero, *no* when it lies below, *unclear* otherwise.
+
+- **Percentage only.** Temperature SD, rainfall SD and dry persistence have no yearly value. Frost after warming and the 14-day window either happen or not in a year, so their SD is large whatever the error. They get no size label.
+- The product shown is still the one with the lowest error outside E-OBS.
+- Size labels are repeated without 1991, 2002 and 2007 and without shifted stations. A label that changes is marked.
+- *Small error* in the assignment between ERA5 and CHELSA now means at most 0.5 on this scale. Measures without a size label are always assigned.
+- *Pattern*, *years* and *similar places* do not change.

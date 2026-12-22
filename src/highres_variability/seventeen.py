@@ -201,6 +201,60 @@ def paired(z, name, g, use, best, other):
     return np.quantile((w @ (e[1] - e[0])) / w.sum(1), CI)
 
 
+PERCENT_ONLY = [*NOT_YEARLY, "late_frost", "window14"]  # No yearly value, or an event that happens or not in a year
+SMALL, LARGE = 0.5, 1.0
+
+
+def size(ratio):
+    return "small" if ratio <= SMALL else "moderate" if ratio <= LARGE else "large"
+
+
+def amount_rows(z, name, g, c, products=NAMES[1:]):
+    """How large is the error against the variation between years, and does it beat the regional average?"""
+    v = statistic(z, name)
+    k = np.isfinite(v).all(1)
+    block = g.block.to_numpy()[k]
+    if k.sum() < 20 or len(np.unique(block)) < 8:
+        return []
+    v, w = v[k], draws(block)
+    o, away = v[:, 0], abs(leave_block(v[:, 0], block) - v[:, 0])
+    sd = None
+    if name not in PERCENT_ONLY:
+        ok = np.isfinite(z[name]).all(1)[k]
+        sd = np.nanstd(np.where(ok, z[name][k, 0], np.nan), 1, ddof=1)
+    rows = []
+    for p in products:
+        d = v[:, SOURCES.index(p)] - o
+        s, lo, hi = skill(abs(d), away, w)
+        row = dict(region=c, measure=name, product=p, stations=k.sum(), observed=o.mean(), bias=d.mean(), error=abs(d).mean(), percent=100 * abs(d).mean() / abs(o.mean()), guess_error=away.mean(),
+                   skill=s, skill_low=lo, skill_high=hi, better="yes" if lo > 0 else "no" if hi < 0 else "unclear", size="percentage only")
+        if sd is not None:
+            q = np.quantile((w @ abs(d)) / (w @ sd), CI)
+            row.update(yearly_sd=sd.mean(), ratio=abs(d).mean() / sd.mean(), ratio_low=q[0], ratio_high=q[1], size=size(abs(d).mean() / sd.mean()))
+        rows.append(row)
+    return rows
+
+
+def amount(s):
+    """The amount labels of all products, with the two sensitivity checks."""
+    rows, clean = [], steady(s)
+    for c in ALL:
+        z, g = panel(c, s), s[s.country == c].reset_index(drop=True)
+        cases = [z, subset(z, FLAGGED), subset(z, keep=g.station.isin(clean[c]).to_numpy())]
+        for name in measures(c):
+            t = [amount_rows(q, name, g, c) for q in cases]
+            for i, row in enumerate(t[0]):
+                other = [q[i] for q in t[1:] if q]
+                rows.append(dict(**row, size_stable=all(q["size"] == row["size"] for q in other), better_stable=all(q["better"] == row["better"] for q in other)))
+    t = pd.DataFrame(rows)
+    lowest = t[t["product"] != "EOBS"].groupby(["region", "measure"]).error.transform("min")
+    t["best"] = (t.error == lowest.reindex(t.index)) & (t["product"] != "EOBS")
+    save("amount", t.to_dict("records"))
+    b = t[t.best]
+    print(pd.crosstab(b["size"], b.better).to_string())
+    print(b[["region", "measure", "product", "error", "yearly_sd", "ratio", "percent", "size", "better", "size_stable", "better_stable"]].round(2).to_string())
+
+
 def subset(z, years=(), keep=None):
     out = {k: v.copy() for k, v in z.items()}
     for v in out.values():
@@ -426,6 +480,7 @@ def windows(s):
 def main():
     s = stations()
     labels(s)
+    amount(s)
     uncertainty(s)
     steps(s)
     heat(s)
