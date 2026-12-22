@@ -26,6 +26,8 @@ Read the official 18-session plan in `docs/roadmap.md` before starting a researc
 
 From Session 16 onward, explain results through the products' own methods. Read `docs/chelsa-method.md` before planning, state what the method predicts before scoring, and add a short “Why?” section to the session guide. Label each explanation confirmed, consistent but untested, contradicted, or not explained by the method. Cite the original papers and code.
 
+Follow the `fresh-eyes` skill for every report or guide from Session 17 onward, including the independent reader before handover.
+
 ## Setup
 
 The checks use Git, a POSIX shell, jq and Mike Farah’s yq. Notebook validation uses Python 3.

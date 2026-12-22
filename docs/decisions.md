@@ -110,3 +110,9 @@ Approved by the maintainer. Keep the original results of Sessions 7–15 and add
 ## 2026-12-22 · Regions beyond the Netherlands and Switzerland
 
 The maintainer approved Mediterranean France and central-eastern Germany, stations only, and a separate French test with minimum, maximum and rain. Admit a region only when its network matches the Dutch density and distance within 10%. Keep France out of the four-variable analyses, because its stations with daily means are too unevenly spread. Leave out 2016 in all regions, so that every comparison uses the same years. Keep predictions that failed as written recorded as failed, even where a later check explains them. See [Session 16](session-16.md).
+
+## 2026-12-22 · Session 18 becomes a reading report
+
+The maintainer changed Session 18 from a manuscript to one long, comprehensive report, to be read slowly and understood in full. The manuscript follows in a later session. Preparing the public dataset moves with it, because the final advice should be understood before release.
+
+Adopt the safeguards agreed in the arctic-geese-wind project as the [fresh-eyes skill](../.agents/skills/fresh-eyes/SKILL.md): a parameter register, methods compared with code, an independent reader, and a feedback log. They apply from Session 17 onward.

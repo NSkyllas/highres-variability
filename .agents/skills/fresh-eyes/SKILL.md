@@ -1,0 +1,48 @@
+---
+name: fresh-eyes
+description: Rules and review for any report, guide or manuscript text the maintainer will read. Use when writing or changing such a text, and always before handing over a version. Covers the parameter register, the comparison of methods with code, the independent reader and the feedback log.
+---
+
+# Fresh-eyes review
+
+Agreed with the maintainer in the arctic-geese-wind project on 21 December 2026 and adopted here on 22 December. A first reading there found dense paragraphs, thresholds without a reason, a method description that did not match the code, and questions written after the results. These steps catch such problems before the maintainer does.
+
+## 1. Parameter register
+
+- Every threshold or choice that can change a result has a row in `docs/parameters.md`: name, value, what it does, where it is set in the code, its anchor, the range tested and what changed.
+- The anchor is one of **source** (with citation), **our data** (with the table), or **judgement**. Do not present a judgement as anything else.
+- Mark a value chosen only to get work moving as **provisional** until it is anchored.
+- A test fails when a registered value differs from the code or a row has no anchor.
+
+## 2. Methods against code
+
+- Each rule in a methods text names the function that implements it.
+- Read that function and compare it with the sentence: inclusive or strict limits, units, order of steps, fallbacks, missing data.
+- Record each comparison and its outcome. When the two differ, find out which is wrong before changing either. Changing an agreed result needs the maintainer.
+
+## 3. Independent reader
+
+Before a version goes to the maintainer, start one subagent that gets **only the rendered PDF and the checklist below**. Give it no repository access, summary or intended message. This step is standing permission to use that one subagent.
+
+Checklist, answered with page numbers:
+
+1. Does each paragraph hold one idea?
+2. Is every term and abbreviation explained before it is used?
+3. Does every threshold have a stated reason, or is it called a judgement?
+4. Is each question traceable to text written before the results? Are checks added afterwards labelled so?
+5. Can each figure be understood from its title, labels and caption?
+6. Does each conclusion follow from the numbers shown? Is anything stated more strongly than they allow?
+7. Do numbers, names and definitions agree throughout?
+8. What would a careful reader still ask?
+
+Fix what it finds, or write down why not. Repeat with a new reader after a major rewrite. Save the findings and outcomes beside the feedback log.
+
+## 4. Feedback log
+
+The maintainer's reading is logged in `docs/feedback/`, one file per version read. Keep a filtered summary and not a transcript: date, page, the point, the short answer, and any action with its status (open, agreed, done or dropped).
+
+While the maintainer is reading a version, answer questions and log actions. Do not change that text or its analyses until they say so.
+
+## What stays human
+
+Scientific judgement, knowledge of the field and authorship belong to the maintainer and co-authors. Passing this review does not replace their reading.

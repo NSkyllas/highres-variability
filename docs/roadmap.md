@@ -55,7 +55,7 @@ Native CHELSA fields cover both countries. Other products are represented at sta
 
 Preserve paired dates across variables and the sequence of days. Evaluate compound exposures, frost after warming, rain after drought and uninterrupted 7-, 14- and 21-day windows. Compare fixed and moving windows, total suitable days, interruptions and qualifying runs. Document threshold sensitivity and distinguish overlapping starts from distinct spells.
 
-## Sessions 15–18 · Validation, transfer and publication
+## Sessions 15–18 · Validation, transfer and synthesis
 
 ### 15. Observational validation of information beyond averages
 
@@ -93,11 +93,35 @@ Screen additional climatic and terrain gradients. Require observational networks
 
 **Follow-up kept from Session 15.** Test how much of what annual averages hide can be predicted from monthly data, and when daily data adds more. Use WorldClim historical weather and TerraClimate (1990–2019, already stored locally) as a separate monthly group. Compare them directly only on temperature and rainfall SD and on monthly measures, because they contain no daily data. Fix the rules before scoring.
 
-### 18. Final dataset and manuscript preparation
+### 18. Comprehensive reading report
 
-**Planned.** Assemble versioned GeoTIFFs, multidimensional series, event catalogues, definitions, quality flags, uncertainty, provenance and reproducibility checks. Prepare the manuscript around additional information, reliability and transferability. Review licences and attribution before public release.
+**Planned. Scope changed by the maintainer on 22 December 2026.** Write one long report that lets the maintainer take their time, follow the whole project and understand exactly what was done, what was found and why. It is a text to learn from and not a manuscript, so completeness and clarity come before brevity.
 
-**Use of the CHELSA papers and code.** Base the account of CHELSA in the Methods on the [method guide](chelsa-method.md) and the explanations in the Discussion on [Synthesis A](synthesis-a.md). Cite the papers and the code version, and keep each explanation's evidence label.
+**Contents**
+
+- The question, the data and the regions, with every term explained before it is used.
+- Each session in order: the question, what was already known, the method and its reasons, results with figures, failures and corrections, and what it changed.
+- How CHELSA, ERA5 and the other products work, and why the errors look as they do.
+- What averages leave out, what products recover, what holds elsewhere and how certain each claim is, with its evidence label.
+- Worked examples that follow one station from daily values to a result.
+- Decisions, dead ends, predictions that failed and open questions.
+- Appendices: parameter register, glossary, data inventory with licences, and an index from each claim to its table and code.
+
+**Order of work.** Follow the [fresh-eyes rules](../.agents/skills/fresh-eyes/SKILL.md).
+
+1. Build the parameter register and compare the methods with the code, before writing.
+2. Agree the outline with the maintainer.
+3. Write, then trace every number to its table.
+4. Have an independent reader check the PDF and fix the findings.
+5. Hand it over. Log the maintainer's questions in `docs/feedback/` and change nothing until they say so.
+
+Say plainly which questions and rules were written before the results. Written protocols exist only for some sessions.
+
+**Use of the CHELSA papers and code.** Base the account of CHELSA on the [method guide](chelsa-method.md) and the explanations on [Synthesis A](synthesis-a.md). Cite the papers and the code version, and keep each explanation's evidence label.
+
+### After Session 18 · Manuscript and public dataset
+
+**Later, not numbered yet.** Starts once the maintainer has read the report. Shorten it into a manuscript around additional information, reliability and transferability. Assemble the public dataset of versioned GeoTIFFs, multidimensional series, event catalogues, definitions, quality flags, uncertainty and provenance. Review licences and attribution before release.
 
 ## Required review after every session
 
