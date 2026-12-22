@@ -73,6 +73,8 @@ Match stations using observed temperature and precipitation means over common ye
 
 **Planned.** Compare all supported distribution types across products, regions, terrain and time windows. Separate sampling uncertainty, observational limitations, product disagreement and shared forcing. Deliver metric-specific recommendations with explicit limits on interpretation.
 
+**Follow-up kept from Session 15.** Test how much of what annual averages hide can be predicted from monthly data, and when daily data adds more. Use WorldClim historical weather and TerraClimate (1990–2019, already stored locally) as a separate monthly group. Compare them directly only on temperature and rainfall SD and on monthly measures, because they contain no daily data. Fix the rules before scoring.
+
 ### 18. Final dataset and manuscript preparation
 
 **Planned.** Assemble versioned GeoTIFFs, multidimensional series, event catalogues, definitions, quality flags, uncertainty, provenance and reproducibility checks. Prepare the manuscript around additional information, reliability and transferability. Review licences and attribution before public release.
