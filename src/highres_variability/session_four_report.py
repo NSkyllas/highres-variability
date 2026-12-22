@@ -13,7 +13,7 @@ LABELS = {**NAMES, "gdd5": "GDD5", "ffp": "Frost-free period", "last": "Last fro
 UNITS = dict(temp="°C", cold="°C", hot="°C", gdd5="°C days", rain="mm", rx1="mm", rx5="mm")
 
 
-def page(n, title, lead, ref):
+def page(n, title, lead, ref, pages=4):
     fig = plt.figure(figsize=(10, 11), facecolor=PAPER)
     fig.text(
         0.065,
@@ -27,13 +27,14 @@ def page(n, title, lead, ref):
     fig.text(
         0.065, 0.035, "METHODS AND DATA", url=BASE + "docs/session-4.md", weight="bold", color=GREEN
     )
-    fig.text(0.935, 0.035, f"{n}   /   4", ha="right", color=GREEN)
+    fig.text(0.935, 0.035, f"{n}   /   {pages}", ha="right", color=GREEN)
     return fig
 
 
 def build(source="idw"):
     plt.rcParams.update({"pdf.fonttype": 42, "text.color": INK, "axes.titlecolor": INK})
     ref = "EXPLORATORY STATION IDW" if source == "idw" else "OFFICIAL KNMI GRIDS"
+    last = 4 if source == "idw" else 5
     data = pd.concat([pd.read_csv(OUT / f"scale-{v}.csv") for v in VARIABLES])
     grids = pd.concat([pd.read_csv(OUT / f"{source}-{v}.csv") for v in VARIABLES])
     annual = data.query("period=='annual' and km==0 and not omit2007").set_index(
@@ -44,8 +45,9 @@ def build(source="idw"):
         f = page(
             1,
             "Which exposures improve at stations?",
-            "Median root mean square error across Dutch automatic stations. Lower is better. Each row\nuses the same station-years across products. ERA5 is sampled at the CHELSA cell centre.",
+            "Median root mean square error across Dutch automatic stations. Lower is better. Each row\nuses the same stations and years. Terms and references are explained on the last page.",
             ref,
+            last,
         )
         for i, k in enumerate(["metric", *LABELS]):
             y = 0.757 - 0.038 * i
@@ -94,6 +96,7 @@ def build(source="idw"):
             "Does averaging over more land help?",
             "Each curve holds station-years fixed and averages land exposures within Dutch grid squares.\nThe point at zero uses the containing CHELSA pixel. Positive values favour CHELSA.",
             ref,
+            last,
         )
         for i, k in enumerate(["temp", "rain", "ffp", "dry"]):
             ax = axis(f, [0.115 + 0.45 * (i % 2), 0.55 - 0.29 * (i // 2), 0.345, 0.175])
@@ -116,6 +119,7 @@ def build(source="idw"):
             "Where does the error decrease?",
             "Annual mean absolute error of interpolated ERA5 minus that of CHELSA. Green favours CHELSA.\nEach panel has its own scale, clipped at the 98th percentile of absolute differences.",
             ref,
+            last,
         )
         for i, k in enumerate(["temp", "rain", "ffp", "dry"]):
             x = 0.07 + 0.45 * (i % 2)
@@ -153,10 +157,11 @@ def build(source="idw"):
             "How does the answer change by season?",
             "Station-average reduction in mean absolute error relative to bilinear ERA5. Each quantity keeps\nits own units. Green indicates a positive estimate with a joint 95% interval above zero.",
             ref,
+            last,
         )
         for j, k in enumerate(["temp", "gdd5", "rain", "rx5", "dry", "frost"]):
             y = 0.684 - j * 0.057
-            f.text(0.065, y, LABELS[k] + " (" + UNITS.get(k, "days") + ")", size=10.2)
+            f.text(0.065, y, LABELS[k].replace("Annual precipitation", "Precipitation") + " (" + UNITS.get(k, "days") + ")", size=10.2)
             for i, period in enumerate(["djf", "mam", "jja", "son", "apr_sep"]):
                 x = 0.43 + i * 0.115
                 if j == 0:
@@ -195,10 +200,35 @@ def build(source="idw"):
         note(
             f,
             0.17,
-            "Next test across elevation gradients",
-            "Repeat the same protocol across valleys, slopes and ridges. Separate station elevation mismatch\nfrom regional relief, and hold out watersheds before choosing thresholds or spatial scales.",
+            "What came next",
+            "The Netherlands is nearly flat. Session 7 repeated the comparison in the Swiss mountains, and\nSession 16 in Germany and France.",
         )
         export(pdf, f)
+        if source == "knmi":
+            two_references(pdf, ref)
+
+
+def two_references(pdf, ref):
+    """Station against map, and the words used in the report."""
+    f = page(5, "Does the answer depend on the reference?",
+             "Average at the same 25 stations and the same years, 1990–2019 without 2016. The KNMI maps are\ninterpolated from observations. CHELSA and ERA5 are the products being judged.", ref, 5)
+    t = pd.read_csv(OUT / "references.csv").set_index("quantity")
+    x = [0.065, 0.47, 0.6, 0.72, 0.83, 0.935]
+    for j, h in enumerate(["Per year", "Stations", "KNMI map", "CHELSA", "ERA5", ""][:5]):
+        f.text(x[j], 0.752, h, weight="bold", color=GREEN, ha="right" if j else "left")
+    for i, (k, name, d) in enumerate([("rain", "Rain (mm)", 0), ("warm_days", "Days of at least 25 °C", 1), ("frost_days", "Days with frost", 1)]):
+        for j, v in enumerate([name, *[f"{t.loc[k, c]:.{d}f}" for c in ("station", "knmi_map", "chelsa", "era5")]]):
+            f.text(x[j], 0.712 - 0.036 * i, v, ha="right" if j else "left")
+    a = t.loc["rain"]
+    note(f, 0.565, "Only the judgement of rain amount changes fully.",
+         f"The rain map is wetter than the automatic gauges at all {a.map_higher_at:.0f} stations. CHELSA's average error is\n{a.chelsa_error_station:.0f} mm against the gauges and {a.chelsa_error_map:.0f} mm against the map. Warm and frost days hardly differ.")
+    note(f, 0.455, "Why neither is the truth",
+         "The map smooths extremes, and its rain day runs from 08 to 08 UTC instead of midnight to midnight.\nCHELSA is adjusted to monthly gauges, perhaps some of the same ones, so agreement may be partly\nbuilt in. Why the automatic gauges give less rain has not been tested.")
+    note(f, 0.325, "Checks",
+         "All 43,828 daily files are present. One year recalculated from the raw files agrees with the results.\nLeaving out 2016, when CHELSA temperatures contain a fault, changes no comparison noticeably.")
+    note(f, 0.215, "Words used",
+         "ERA5: a weather model run over past years and steered by observations. CHELSA refines it to 1 km.\nNative ERA5 is the nearest original grid point. Bilinear ERA5 is a smooth average of the four nearest.\nGDD5: warmth above 5 °C added up over the year. Joint 95% interval: covers chance in years and places.")
+    export(pdf, f)
 
 
 if __name__ == "__main__":

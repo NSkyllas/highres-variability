@@ -1,4 +1,4 @@
-"""Do the Dutch labels depend on the reference? Stations against the official KNMI maps."""
+"""What does a 1 km grid change by itself? Dutch stations, the main reference, beside the official KNMI maps."""
 
 import numpy as np
 import pandas as pd
@@ -7,9 +7,9 @@ from scipy.spatial import cKDTree
 from .exposure import DATA, VARIABLES, YEARS
 from .grid_check import geometry
 from .scale import xy
-from .seventeen import RANK, daily, judge, measures, panel, save, subset
+from .seventeen import CI, RANK, daily, judge, measures, panel, save, subset
 from .seventeen_archive import CACHE
-from .sixteen import FLAGGED, stations, steady, values
+from .sixteen import FLAGGED, draws, stations, statistic, steady, values
 
 C = "NLD"
 ORDER = ["tas", "tasmin", "tasmax", "pr"]
@@ -63,14 +63,30 @@ def main():
         i, j = d.loc[d.error_station.idxmin()] if d.error_station.notna().any() else None, d.loc[d.error_map.idxmin()] if d.error_map.notna().any() else None
         if i is None or j is None or "untested" in (i.label_station, j.label_map):
             continue
-        same = i.label_station == j.label_map
         rows.append(dict(measure=name, use=use, station_label=i.label_station, station_product=i["product"], map_label=j.label_map, map_product=j["product"],
-                         label=i.label_station if same else "uncertain", steps=RANK[j.label_map] - RANK[i.label_station]))
+                         steps=RANK[j.label_map] - RANK[i.label_station]))
     r = pd.DataFrame(rows)
     save("dutch-labels", r)
     print(r.to_string())
-    c = t[(t["product"] == "CHELSA") & (t.use == "amount")]
-    print(c.round(2).to_string())
+    save("dutch-gridding", gridding(a, b, s))
+    print(pd.read_csv("results/session-17/dutch-gridding.csv").round(2).to_string())
+
+
+def gridding(a, b, s):
+    """Map minus station beside CHELSA and ERA5 minus station, at the same stations and years."""
+    block, rows = s[s.country == C].block.to_numpy(), []
+    for name in measures(C):
+        u, v = statistic(a, name), statistic(b, name)
+        k = np.isfinite(u).all(1) & np.isfinite(v).all(1)
+        o, w = u[k, 0], draws(block[k])
+        w = w[w.sum(1) > 0]
+        g, c, e = v[k, 0] - o, u[k, 1] - o, u[k, 2] - o
+        lo, hi = np.quantile((w @ g) / w.sum(1), CI)
+        half = np.ptp(np.quantile((w @ o) / w.sum(1), CI)) / 2
+        judged = abs(c.mean()) > half and np.sign(g.mean()) == np.sign(c.mean())
+        rows.append(dict(measure=name, stations=k.sum(), station=o.mean(), map_minus_station=g.mean(), low=lo, high=hi, chelsa_minus_station=c.mean(), era5_minus_station=e.mean(), sampling=half,
+                         share_percent=100 * g.mean() / c.mean() if judged else np.nan))
+    return rows
 
 
 if __name__ == "__main__":

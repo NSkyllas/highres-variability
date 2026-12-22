@@ -111,3 +111,12 @@ ERA5-Land: [Muñoz-Sabater et al. 2021](https://essd.copernicus.org/articles/13/
 - Show both labels. Where they differ, the label becomes **uncertain**. It does not take the better of the two.
 - The map is not the truth. It is interpolated from stations, which smooths extremes and adds rainy days. Its rain day runs from 08 to 08 UTC, against 00 to 24 for the automatic stations and products. CHELSA's monthly gauge correction may use some of the same gauges.
 - *Similar places* is not repeated, because it relies on real contrasts between neighbouring stations, which a map smooths.
+
+**Stations come first, 22 December 2026.** The maintainer decided that stations are the main reference in every country, because all of them have stations. This replaces the *uncertain* label above. Every label stays as judged against stations. The map label is shown beside it for the Netherlands only, as a check.
+
+The Dutch maps get a second use: **what does making a 1 km grid do by itself?** At the same stations and years, compare
+
+- *map minus station*, the change that comes with a gridded product made from observations;
+- *CHELSA minus station*, the full CHELSA error.
+
+Their ratio is the share of CHELSA's average error that also appears in an observed grid. It is reported only when both have the same sign and CHELSA's error exceeds the uncertainty from the choice of stations. It is descriptive, since the first differences were already seen. Two limits apply. The temperature maps are made from these same stations, so they stay close to them, and the effect between stations is probably larger. The rain map uses other gauges and another rain day, so its difference mixes gridding with those.

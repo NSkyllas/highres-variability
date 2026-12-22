@@ -135,6 +135,10 @@ Added drafts of `science-data` (sources, traceable steps, storage and sharing) a
 
 The maintainer froze the seven science skills to try them in Session 17. Problems are collected in [the trial notes](feedback/skills.md), and the skills stay as they are until the maintainer decides to revise them.
 
+## 2026-12-22 · Stations are the main reference
+
+All countries have stations, so stations are the main reference for validation everywhere. The Dutch 1 km KNMI maps are a second check. They show what changes when observations are turned into a grid, which may explain part of the CHELSA errors. Labels do not change because of the maps.
+
 ## 2026-12-22 · Keep the reanalysis comparison simple
 
 The maintainer asked to compare the reanalyses, quantify the uncertainty, assign each error to CHELSA or to ERA5 where that is fair. How each reanalysis works is not studied further. A test of CHELSA on another reanalysis was tried on MERRA-2 and then dropped at their request. A hypothetical product is only discussed. Rules are in the [Part B protocol](session-17-reanalysis-protocol.md).
