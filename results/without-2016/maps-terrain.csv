@@ -1,0 +1,5 @@
+layer,version,matched_pair_median,matched_pair_p90,stations,rank_r_relief,rank_r_height
+annual_temp_sd,original,0.0490054,0.200652,85,0.801485,0.310679
+annual_temp_sd,without_2016,0.0430148,0.134183,85,0.729431,0.40051
+annual_frost_sd,original,1.02414,2.6408,85,-0.22007,-0.715088
+annual_frost_sd,without_2016,0.999153,2.60101,85,-0.375298,-0.738804

@@ -1,0 +1,1270 @@
+file,band,name,unit,definition
+annual.tif,1,annual_temp_mean,degC,Mean daily mean 2 m air temperature
+annual.tif,2,annual_temp_sd,degC,Mean daily mean 2 m air temperature
+annual.tif,3,annual_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+annual.tif,4,annual_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+annual.tif,5,annual_temp_iqr,degC,Mean daily mean 2 m air temperature
+annual.tif,6,annual_temp_p10,degC,Mean daily mean 2 m air temperature
+annual.tif,7,annual_temp_p50,degC,Mean daily mean 2 m air temperature
+annual.tif,8,annual_temp_p90,degC,Mean daily mean 2 m air temperature
+annual.tif,9,annual_temp_years,years,Mean daily mean 2 m air temperature
+annual.tif,10,annual_tmin_mean,degC,Mean daily minimum temperature
+annual.tif,11,annual_tmin_sd,degC,Mean daily minimum temperature
+annual.tif,12,annual_tmin_residual_sd,degC,Mean daily minimum temperature
+annual.tif,13,annual_tmin_trend,degC per decade,Mean daily minimum temperature
+annual.tif,14,annual_tmin_iqr,degC,Mean daily minimum temperature
+annual.tif,15,annual_tmin_p10,degC,Mean daily minimum temperature
+annual.tif,16,annual_tmin_p50,degC,Mean daily minimum temperature
+annual.tif,17,annual_tmin_p90,degC,Mean daily minimum temperature
+annual.tif,18,annual_tmin_years,years,Mean daily minimum temperature
+annual.tif,19,annual_tmax_mean,degC,Mean daily maximum temperature
+annual.tif,20,annual_tmax_sd,degC,Mean daily maximum temperature
+annual.tif,21,annual_tmax_residual_sd,degC,Mean daily maximum temperature
+annual.tif,22,annual_tmax_trend,degC per decade,Mean daily maximum temperature
+annual.tif,23,annual_tmax_iqr,degC,Mean daily maximum temperature
+annual.tif,24,annual_tmax_p10,degC,Mean daily maximum temperature
+annual.tif,25,annual_tmax_p50,degC,Mean daily maximum temperature
+annual.tif,26,annual_tmax_p90,degC,Mean daily maximum temperature
+annual.tif,27,annual_tmax_years,years,Mean daily maximum temperature
+annual.tif,28,annual_dtr_mean,degC,Mean daily maximum minus minimum temperature
+annual.tif,29,annual_dtr_sd,degC,Mean daily maximum minus minimum temperature
+annual.tif,30,annual_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+annual.tif,31,annual_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+annual.tif,32,annual_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+annual.tif,33,annual_dtr_p10,degC,Mean daily maximum minus minimum temperature
+annual.tif,34,annual_dtr_p50,degC,Mean daily maximum minus minimum temperature
+annual.tif,35,annual_dtr_p90,degC,Mean daily maximum minus minimum temperature
+annual.tif,36,annual_dtr_years,years,Mean daily maximum minus minimum temperature
+annual.tif,37,annual_gdd5_mean,degC day,Sum of positive daily mean temperature departures above 5 degC
+annual.tif,38,annual_gdd5_sd,degC day,Sum of positive daily mean temperature departures above 5 degC
+annual.tif,39,annual_gdd5_residual_sd,degC day,Sum of positive daily mean temperature departures above 5 degC
+annual.tif,40,annual_gdd5_trend,degC day per decade,Sum of positive daily mean temperature departures above 5 degC
+annual.tif,41,annual_gdd5_iqr,degC day,Sum of positive daily mean temperature departures above 5 degC
+annual.tif,42,annual_gdd5_p10,degC day,Sum of positive daily mean temperature departures above 5 degC
+annual.tif,43,annual_gdd5_p50,degC day,Sum of positive daily mean temperature departures above 5 degC
+annual.tif,44,annual_gdd5_p90,degC day,Sum of positive daily mean temperature departures above 5 degC
+annual.tif,45,annual_gdd5_years,years,Sum of positive daily mean temperature departures above 5 degC
+annual.tif,46,annual_daily_change_mean,degC,Mean absolute difference between consecutive daily mean temperatures
+annual.tif,47,annual_daily_change_sd,degC,Mean absolute difference between consecutive daily mean temperatures
+annual.tif,48,annual_daily_change_residual_sd,degC,Mean absolute difference between consecutive daily mean temperatures
+annual.tif,49,annual_daily_change_trend,degC per decade,Mean absolute difference between consecutive daily mean temperatures
+annual.tif,50,annual_daily_change_iqr,degC,Mean absolute difference between consecutive daily mean temperatures
+annual.tif,51,annual_daily_change_p10,degC,Mean absolute difference between consecutive daily mean temperatures
+annual.tif,52,annual_daily_change_p50,degC,Mean absolute difference between consecutive daily mean temperatures
+annual.tif,53,annual_daily_change_p90,degC,Mean absolute difference between consecutive daily mean temperatures
+annual.tif,54,annual_daily_change_years,years,Mean absolute difference between consecutive daily mean temperatures
+annual.tif,55,annual_anomaly_sd_mean,degC,Sample SD of daily mean temperature anomalies
+annual.tif,56,annual_anomaly_sd_sd,degC,Sample SD of daily mean temperature anomalies
+annual.tif,57,annual_anomaly_sd_residual_sd,degC,Sample SD of daily mean temperature anomalies
+annual.tif,58,annual_anomaly_sd_trend,degC per decade,Sample SD of daily mean temperature anomalies
+annual.tif,59,annual_anomaly_sd_iqr,degC,Sample SD of daily mean temperature anomalies
+annual.tif,60,annual_anomaly_sd_p10,degC,Sample SD of daily mean temperature anomalies
+annual.tif,61,annual_anomaly_sd_p50,degC,Sample SD of daily mean temperature anomalies
+annual.tif,62,annual_anomaly_sd_p90,degC,Sample SD of daily mean temperature anomalies
+annual.tif,63,annual_anomaly_sd_years,years,Sample SD of daily mean temperature anomalies
+annual.tif,64,annual_lag1_mean,1,Pearson correlation of consecutive daily temperature anomalies
+annual.tif,65,annual_lag1_sd,1,Pearson correlation of consecutive daily temperature anomalies
+annual.tif,66,annual_lag1_residual_sd,1,Pearson correlation of consecutive daily temperature anomalies
+annual.tif,67,annual_lag1_trend,1 per decade,Pearson correlation of consecutive daily temperature anomalies
+annual.tif,68,annual_lag1_iqr,1,Pearson correlation of consecutive daily temperature anomalies
+annual.tif,69,annual_lag1_p10,1,Pearson correlation of consecutive daily temperature anomalies
+annual.tif,70,annual_lag1_p50,1,Pearson correlation of consecutive daily temperature anomalies
+annual.tif,71,annual_lag1_p90,1,Pearson correlation of consecutive daily temperature anomalies
+annual.tif,72,annual_lag1_years,years,Pearson correlation of consecutive daily temperature anomalies
+annual.tif,73,annual_cold_mean,degC,Lowest daily minimum
+annual.tif,74,annual_cold_sd,degC,Lowest daily minimum
+annual.tif,75,annual_cold_residual_sd,degC,Lowest daily minimum
+annual.tif,76,annual_cold_trend,degC per decade,Lowest daily minimum
+annual.tif,77,annual_cold_iqr,degC,Lowest daily minimum
+annual.tif,78,annual_cold_p10,degC,Lowest daily minimum
+annual.tif,79,annual_cold_p50,degC,Lowest daily minimum
+annual.tif,80,annual_cold_p90,degC,Lowest daily minimum
+annual.tif,81,annual_cold_years,years,Lowest daily minimum
+annual.tif,82,annual_frost_mean,days,Count of daily minima below 0 degC
+annual.tif,83,annual_frost_sd,days,Count of daily minima below 0 degC
+annual.tif,84,annual_frost_residual_sd,days,Count of daily minima below 0 degC
+annual.tif,85,annual_frost_trend,days per decade,Count of daily minima below 0 degC
+annual.tif,86,annual_frost_iqr,days,Count of daily minima below 0 degC
+annual.tif,87,annual_frost_p10,days,Count of daily minima below 0 degC
+annual.tif,88,annual_frost_p50,days,Count of daily minima below 0 degC
+annual.tif,89,annual_frost_p90,days,Count of daily minima below 0 degC
+annual.tif,90,annual_frost_years,years,Count of daily minima below 0 degC
+annual.tif,91,annual_frost_run_mean,days,Longest run of minima below 0 degC
+annual.tif,92,annual_frost_run_sd,days,Longest run of minima below 0 degC
+annual.tif,93,annual_frost_run_residual_sd,days,Longest run of minima below 0 degC
+annual.tif,94,annual_frost_run_trend,days per decade,Longest run of minima below 0 degC
+annual.tif,95,annual_frost_run_iqr,days,Longest run of minima below 0 degC
+annual.tif,96,annual_frost_run_p10,days,Longest run of minima below 0 degC
+annual.tif,97,annual_frost_run_p50,days,Longest run of minima below 0 degC
+annual.tif,98,annual_frost_run_p90,days,Longest run of minima below 0 degC
+annual.tif,99,annual_frost_run_years,years,Longest run of minima below 0 degC
+annual.tif,100,annual_hot_mean,degC,Highest daily maximum
+annual.tif,101,annual_hot_sd,degC,Highest daily maximum
+annual.tif,102,annual_hot_residual_sd,degC,Highest daily maximum
+annual.tif,103,annual_hot_trend,degC per decade,Highest daily maximum
+annual.tif,104,annual_hot_iqr,degC,Highest daily maximum
+annual.tif,105,annual_hot_p10,degC,Highest daily maximum
+annual.tif,106,annual_hot_p50,degC,Highest daily maximum
+annual.tif,107,annual_hot_p90,degC,Highest daily maximum
+annual.tif,108,annual_hot_years,years,Highest daily maximum
+annual.tif,109,annual_summer_mean,days,Count of maxima above 25 degC
+annual.tif,110,annual_summer_sd,days,Count of maxima above 25 degC
+annual.tif,111,annual_summer_residual_sd,days,Count of maxima above 25 degC
+annual.tif,112,annual_summer_trend,days per decade,Count of maxima above 25 degC
+annual.tif,113,annual_summer_iqr,days,Count of maxima above 25 degC
+annual.tif,114,annual_summer_p10,days,Count of maxima above 25 degC
+annual.tif,115,annual_summer_p50,days,Count of maxima above 25 degC
+annual.tif,116,annual_summer_p90,days,Count of maxima above 25 degC
+annual.tif,117,annual_summer_years,years,Count of maxima above 25 degC
+annual.tif,118,annual_warm_run_mean,days,Longest run of maxima at least 25 degC
+annual.tif,119,annual_warm_run_sd,days,Longest run of maxima at least 25 degC
+annual.tif,120,annual_warm_run_residual_sd,days,Longest run of maxima at least 25 degC
+annual.tif,121,annual_warm_run_trend,days per decade,Longest run of maxima at least 25 degC
+annual.tif,122,annual_warm_run_iqr,days,Longest run of maxima at least 25 degC
+annual.tif,123,annual_warm_run_p10,days,Longest run of maxima at least 25 degC
+annual.tif,124,annual_warm_run_p50,days,Longest run of maxima at least 25 degC
+annual.tif,125,annual_warm_run_p90,days,Longest run of maxima at least 25 degC
+annual.tif,126,annual_warm_run_years,years,Longest run of maxima at least 25 degC
+annual.tif,127,annual_gdd100_mean,days,First date reaching 100 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,128,annual_gdd100_sd,days,First date reaching 100 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,129,annual_gdd100_residual_sd,days,First date reaching 100 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,130,annual_gdd100_trend,days per decade,First date reaching 100 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,131,annual_gdd100_iqr,days,First date reaching 100 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,132,annual_gdd100_p10,days,First date reaching 100 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,133,annual_gdd100_p50,days,First date reaching 100 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,134,annual_gdd100_p90,days,First date reaching 100 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,135,annual_gdd100_years,years,First date reaching 100 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,136,annual_gdd250_mean,days,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,137,annual_gdd250_sd,days,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,138,annual_gdd250_residual_sd,days,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,139,annual_gdd250_trend,days per decade,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,140,annual_gdd250_iqr,days,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,141,annual_gdd250_p10,days,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,142,annual_gdd250_p50,days,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,143,annual_gdd250_p90,days,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,144,annual_gdd250_years,years,First date reaching 250 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,145,annual_gdd500_mean,days,First date reaching 500 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,146,annual_gdd500_sd,days,First date reaching 500 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,147,annual_gdd500_residual_sd,days,First date reaching 500 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,148,annual_gdd500_trend,days per decade,First date reaching 500 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,149,annual_gdd500_iqr,days,First date reaching 500 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,150,annual_gdd500_p10,days,First date reaching 500 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,151,annual_gdd500_p50,days,First date reaching 500 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,152,annual_gdd500_p90,days,First date reaching 500 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,153,annual_gdd500_years,years,First date reaching 500 degree days above 5 degC since Jan 1 relative to March 1
+annual.tif,154,annual_onset_mean,days,Start of first six-day run above 5 degC in Jan-Jun relative to March 1
+annual.tif,155,annual_onset_sd,days,Start of first six-day run above 5 degC in Jan-Jun relative to March 1
+annual.tif,156,annual_onset_residual_sd,days,Start of first six-day run above 5 degC in Jan-Jun relative to March 1
+annual.tif,157,annual_onset_trend,days per decade,Start of first six-day run above 5 degC in Jan-Jun relative to March 1
+annual.tif,158,annual_onset_iqr,days,Start of first six-day run above 5 degC in Jan-Jun relative to March 1
+annual.tif,159,annual_onset_p10,days,Start of first six-day run above 5 degC in Jan-Jun relative to March 1
+annual.tif,160,annual_onset_p50,days,Start of first six-day run above 5 degC in Jan-Jun relative to March 1
+annual.tif,161,annual_onset_p90,days,Start of first six-day run above 5 degC in Jan-Jun relative to March 1
+annual.tif,162,annual_onset_years,years,Start of first six-day run above 5 degC in Jan-Jun relative to March 1
+annual.tif,163,annual_end_mean,days,Start of first six-day run below 5 degC in Jul-Dec relative to March 1
+annual.tif,164,annual_end_sd,days,Start of first six-day run below 5 degC in Jul-Dec relative to March 1
+annual.tif,165,annual_end_residual_sd,days,Start of first six-day run below 5 degC in Jul-Dec relative to March 1
+annual.tif,166,annual_end_trend,days per decade,Start of first six-day run below 5 degC in Jul-Dec relative to March 1
+annual.tif,167,annual_end_iqr,days,Start of first six-day run below 5 degC in Jul-Dec relative to March 1
+annual.tif,168,annual_end_p10,days,Start of first six-day run below 5 degC in Jul-Dec relative to March 1
+annual.tif,169,annual_end_p50,days,Start of first six-day run below 5 degC in Jul-Dec relative to March 1
+annual.tif,170,annual_end_p90,days,Start of first six-day run below 5 degC in Jul-Dec relative to March 1
+annual.tif,171,annual_end_years,years,Start of first six-day run below 5 degC in Jul-Dec relative to March 1
+annual.tif,172,annual_length_mean,days,End minus onset
+annual.tif,173,annual_length_sd,days,End minus onset
+annual.tif,174,annual_length_residual_sd,days,End minus onset
+annual.tif,175,annual_length_trend,days per decade,End minus onset
+annual.tif,176,annual_length_iqr,days,End minus onset
+annual.tif,177,annual_length_p10,days,End minus onset
+annual.tif,178,annual_length_p50,days,End minus onset
+annual.tif,179,annual_length_p90,days,End minus onset
+annual.tif,180,annual_length_years,years,End minus onset
+annual.tif,181,annual_last_mean,days,Last Jan-Jun frost relative to March 1
+annual.tif,182,annual_last_sd,days,Last Jan-Jun frost relative to March 1
+annual.tif,183,annual_last_residual_sd,days,Last Jan-Jun frost relative to March 1
+annual.tif,184,annual_last_trend,days per decade,Last Jan-Jun frost relative to March 1
+annual.tif,185,annual_last_iqr,days,Last Jan-Jun frost relative to March 1
+annual.tif,186,annual_last_p10,days,Last Jan-Jun frost relative to March 1
+annual.tif,187,annual_last_p50,days,Last Jan-Jun frost relative to March 1
+annual.tif,188,annual_last_p90,days,Last Jan-Jun frost relative to March 1
+annual.tif,189,annual_last_years,years,Last Jan-Jun frost relative to March 1
+annual.tif,190,annual_first_frost_mean,days,First Jul-Dec frost relative to March 1
+annual.tif,191,annual_first_frost_sd,days,First Jul-Dec frost relative to March 1
+annual.tif,192,annual_first_frost_residual_sd,days,First Jul-Dec frost relative to March 1
+annual.tif,193,annual_first_frost_trend,days per decade,First Jul-Dec frost relative to March 1
+annual.tif,194,annual_first_frost_iqr,days,First Jul-Dec frost relative to March 1
+annual.tif,195,annual_first_frost_p10,days,First Jul-Dec frost relative to March 1
+annual.tif,196,annual_first_frost_p50,days,First Jul-Dec frost relative to March 1
+annual.tif,197,annual_first_frost_p90,days,First Jul-Dec frost relative to March 1
+annual.tif,198,annual_first_frost_years,years,First Jul-Dec frost relative to March 1
+annual.tif,199,annual_ffp_mean,days,Days strictly between last Jan-Jun and first Jul-Dec frost
+annual.tif,200,annual_ffp_sd,days,Days strictly between last Jan-Jun and first Jul-Dec frost
+annual.tif,201,annual_ffp_residual_sd,days,Days strictly between last Jan-Jun and first Jul-Dec frost
+annual.tif,202,annual_ffp_trend,days per decade,Days strictly between last Jan-Jun and first Jul-Dec frost
+annual.tif,203,annual_ffp_iqr,days,Days strictly between last Jan-Jun and first Jul-Dec frost
+annual.tif,204,annual_ffp_p10,days,Days strictly between last Jan-Jun and first Jul-Dec frost
+annual.tif,205,annual_ffp_p50,days,Days strictly between last Jan-Jun and first Jul-Dec frost
+annual.tif,206,annual_ffp_p90,days,Days strictly between last Jan-Jun and first Jul-Dec frost
+annual.tif,207,annual_ffp_years,years,Days strictly between last Jan-Jun and first Jul-Dec frost
+djf.tif,1,djf_temp_mean,degC,Mean daily mean 2 m air temperature
+djf.tif,2,djf_temp_sd,degC,Mean daily mean 2 m air temperature
+djf.tif,3,djf_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+djf.tif,4,djf_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+djf.tif,5,djf_temp_iqr,degC,Mean daily mean 2 m air temperature
+djf.tif,6,djf_temp_p10,degC,Mean daily mean 2 m air temperature
+djf.tif,7,djf_temp_p50,degC,Mean daily mean 2 m air temperature
+djf.tif,8,djf_temp_p90,degC,Mean daily mean 2 m air temperature
+djf.tif,9,djf_temp_years,years,Mean daily mean 2 m air temperature
+djf.tif,10,djf_tmin_mean,degC,Mean daily minimum temperature
+djf.tif,11,djf_tmin_sd,degC,Mean daily minimum temperature
+djf.tif,12,djf_tmin_residual_sd,degC,Mean daily minimum temperature
+djf.tif,13,djf_tmin_trend,degC per decade,Mean daily minimum temperature
+djf.tif,14,djf_tmin_iqr,degC,Mean daily minimum temperature
+djf.tif,15,djf_tmin_p10,degC,Mean daily minimum temperature
+djf.tif,16,djf_tmin_p50,degC,Mean daily minimum temperature
+djf.tif,17,djf_tmin_p90,degC,Mean daily minimum temperature
+djf.tif,18,djf_tmin_years,years,Mean daily minimum temperature
+djf.tif,19,djf_tmax_mean,degC,Mean daily maximum temperature
+djf.tif,20,djf_tmax_sd,degC,Mean daily maximum temperature
+djf.tif,21,djf_tmax_residual_sd,degC,Mean daily maximum temperature
+djf.tif,22,djf_tmax_trend,degC per decade,Mean daily maximum temperature
+djf.tif,23,djf_tmax_iqr,degC,Mean daily maximum temperature
+djf.tif,24,djf_tmax_p10,degC,Mean daily maximum temperature
+djf.tif,25,djf_tmax_p50,degC,Mean daily maximum temperature
+djf.tif,26,djf_tmax_p90,degC,Mean daily maximum temperature
+djf.tif,27,djf_tmax_years,years,Mean daily maximum temperature
+djf.tif,28,djf_dtr_mean,degC,Mean daily maximum minus minimum temperature
+djf.tif,29,djf_dtr_sd,degC,Mean daily maximum minus minimum temperature
+djf.tif,30,djf_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+djf.tif,31,djf_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+djf.tif,32,djf_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+djf.tif,33,djf_dtr_p10,degC,Mean daily maximum minus minimum temperature
+djf.tif,34,djf_dtr_p50,degC,Mean daily maximum minus minimum temperature
+djf.tif,35,djf_dtr_p90,degC,Mean daily maximum minus minimum temperature
+djf.tif,36,djf_dtr_years,years,Mean daily maximum minus minimum temperature
+djf.tif,37,djf_gdd5_mean,degC day,Sum of positive daily mean temperature departures above 5 degC
+djf.tif,38,djf_gdd5_sd,degC day,Sum of positive daily mean temperature departures above 5 degC
+djf.tif,39,djf_gdd5_residual_sd,degC day,Sum of positive daily mean temperature departures above 5 degC
+djf.tif,40,djf_gdd5_trend,degC day per decade,Sum of positive daily mean temperature departures above 5 degC
+djf.tif,41,djf_gdd5_iqr,degC day,Sum of positive daily mean temperature departures above 5 degC
+djf.tif,42,djf_gdd5_p10,degC day,Sum of positive daily mean temperature departures above 5 degC
+djf.tif,43,djf_gdd5_p50,degC day,Sum of positive daily mean temperature departures above 5 degC
+djf.tif,44,djf_gdd5_p90,degC day,Sum of positive daily mean temperature departures above 5 degC
+djf.tif,45,djf_gdd5_years,years,Sum of positive daily mean temperature departures above 5 degC
+djf.tif,46,djf_daily_change_mean,degC,Mean absolute difference between consecutive daily mean temperatures
+djf.tif,47,djf_daily_change_sd,degC,Mean absolute difference between consecutive daily mean temperatures
+djf.tif,48,djf_daily_change_residual_sd,degC,Mean absolute difference between consecutive daily mean temperatures
+djf.tif,49,djf_daily_change_trend,degC per decade,Mean absolute difference between consecutive daily mean temperatures
+djf.tif,50,djf_daily_change_iqr,degC,Mean absolute difference between consecutive daily mean temperatures
+djf.tif,51,djf_daily_change_p10,degC,Mean absolute difference between consecutive daily mean temperatures
+djf.tif,52,djf_daily_change_p50,degC,Mean absolute difference between consecutive daily mean temperatures
+djf.tif,53,djf_daily_change_p90,degC,Mean absolute difference between consecutive daily mean temperatures
+djf.tif,54,djf_daily_change_years,years,Mean absolute difference between consecutive daily mean temperatures
+djf.tif,55,djf_anomaly_sd_mean,degC,Sample SD of daily mean temperature anomalies
+djf.tif,56,djf_anomaly_sd_sd,degC,Sample SD of daily mean temperature anomalies
+djf.tif,57,djf_anomaly_sd_residual_sd,degC,Sample SD of daily mean temperature anomalies
+djf.tif,58,djf_anomaly_sd_trend,degC per decade,Sample SD of daily mean temperature anomalies
+djf.tif,59,djf_anomaly_sd_iqr,degC,Sample SD of daily mean temperature anomalies
+djf.tif,60,djf_anomaly_sd_p10,degC,Sample SD of daily mean temperature anomalies
+djf.tif,61,djf_anomaly_sd_p50,degC,Sample SD of daily mean temperature anomalies
+djf.tif,62,djf_anomaly_sd_p90,degC,Sample SD of daily mean temperature anomalies
+djf.tif,63,djf_anomaly_sd_years,years,Sample SD of daily mean temperature anomalies
+djf.tif,64,djf_lag1_mean,1,Pearson correlation of consecutive daily temperature anomalies
+djf.tif,65,djf_lag1_sd,1,Pearson correlation of consecutive daily temperature anomalies
+djf.tif,66,djf_lag1_residual_sd,1,Pearson correlation of consecutive daily temperature anomalies
+djf.tif,67,djf_lag1_trend,1 per decade,Pearson correlation of consecutive daily temperature anomalies
+djf.tif,68,djf_lag1_iqr,1,Pearson correlation of consecutive daily temperature anomalies
+djf.tif,69,djf_lag1_p10,1,Pearson correlation of consecutive daily temperature anomalies
+djf.tif,70,djf_lag1_p50,1,Pearson correlation of consecutive daily temperature anomalies
+djf.tif,71,djf_lag1_p90,1,Pearson correlation of consecutive daily temperature anomalies
+djf.tif,72,djf_lag1_years,years,Pearson correlation of consecutive daily temperature anomalies
+djf.tif,73,djf_cold_mean,degC,Lowest daily minimum
+djf.tif,74,djf_cold_sd,degC,Lowest daily minimum
+djf.tif,75,djf_cold_residual_sd,degC,Lowest daily minimum
+djf.tif,76,djf_cold_trend,degC per decade,Lowest daily minimum
+djf.tif,77,djf_cold_iqr,degC,Lowest daily minimum
+djf.tif,78,djf_cold_p10,degC,Lowest daily minimum
+djf.tif,79,djf_cold_p50,degC,Lowest daily minimum
+djf.tif,80,djf_cold_p90,degC,Lowest daily minimum
+djf.tif,81,djf_cold_years,years,Lowest daily minimum
+djf.tif,82,djf_frost_mean,days,Count of daily minima below 0 degC
+djf.tif,83,djf_frost_sd,days,Count of daily minima below 0 degC
+djf.tif,84,djf_frost_residual_sd,days,Count of daily minima below 0 degC
+djf.tif,85,djf_frost_trend,days per decade,Count of daily minima below 0 degC
+djf.tif,86,djf_frost_iqr,days,Count of daily minima below 0 degC
+djf.tif,87,djf_frost_p10,days,Count of daily minima below 0 degC
+djf.tif,88,djf_frost_p50,days,Count of daily minima below 0 degC
+djf.tif,89,djf_frost_p90,days,Count of daily minima below 0 degC
+djf.tif,90,djf_frost_years,years,Count of daily minima below 0 degC
+djf.tif,91,djf_frost_run_mean,days,Longest run of minima below 0 degC
+djf.tif,92,djf_frost_run_sd,days,Longest run of minima below 0 degC
+djf.tif,93,djf_frost_run_residual_sd,days,Longest run of minima below 0 degC
+djf.tif,94,djf_frost_run_trend,days per decade,Longest run of minima below 0 degC
+djf.tif,95,djf_frost_run_iqr,days,Longest run of minima below 0 degC
+djf.tif,96,djf_frost_run_p10,days,Longest run of minima below 0 degC
+djf.tif,97,djf_frost_run_p50,days,Longest run of minima below 0 degC
+djf.tif,98,djf_frost_run_p90,days,Longest run of minima below 0 degC
+djf.tif,99,djf_frost_run_years,years,Longest run of minima below 0 degC
+djf.tif,100,djf_hot_mean,degC,Highest daily maximum
+djf.tif,101,djf_hot_sd,degC,Highest daily maximum
+djf.tif,102,djf_hot_residual_sd,degC,Highest daily maximum
+djf.tif,103,djf_hot_trend,degC per decade,Highest daily maximum
+djf.tif,104,djf_hot_iqr,degC,Highest daily maximum
+djf.tif,105,djf_hot_p10,degC,Highest daily maximum
+djf.tif,106,djf_hot_p50,degC,Highest daily maximum
+djf.tif,107,djf_hot_p90,degC,Highest daily maximum
+djf.tif,108,djf_hot_years,years,Highest daily maximum
+djf.tif,109,djf_summer_mean,days,Count of maxima above 25 degC
+djf.tif,110,djf_summer_sd,days,Count of maxima above 25 degC
+djf.tif,111,djf_summer_residual_sd,days,Count of maxima above 25 degC
+djf.tif,112,djf_summer_trend,days per decade,Count of maxima above 25 degC
+djf.tif,113,djf_summer_iqr,days,Count of maxima above 25 degC
+djf.tif,114,djf_summer_p10,days,Count of maxima above 25 degC
+djf.tif,115,djf_summer_p50,days,Count of maxima above 25 degC
+djf.tif,116,djf_summer_p90,days,Count of maxima above 25 degC
+djf.tif,117,djf_summer_years,years,Count of maxima above 25 degC
+djf.tif,118,djf_warm_run_mean,days,Longest run of maxima at least 25 degC
+djf.tif,119,djf_warm_run_sd,days,Longest run of maxima at least 25 degC
+djf.tif,120,djf_warm_run_residual_sd,days,Longest run of maxima at least 25 degC
+djf.tif,121,djf_warm_run_trend,days per decade,Longest run of maxima at least 25 degC
+djf.tif,122,djf_warm_run_iqr,days,Longest run of maxima at least 25 degC
+djf.tif,123,djf_warm_run_p10,days,Longest run of maxima at least 25 degC
+djf.tif,124,djf_warm_run_p50,days,Longest run of maxima at least 25 degC
+djf.tif,125,djf_warm_run_p90,days,Longest run of maxima at least 25 degC
+djf.tif,126,djf_warm_run_years,years,Longest run of maxima at least 25 degC
+mam.tif,1,mam_temp_mean,degC,Mean daily mean 2 m air temperature
+mam.tif,2,mam_temp_sd,degC,Mean daily mean 2 m air temperature
+mam.tif,3,mam_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+mam.tif,4,mam_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+mam.tif,5,mam_temp_iqr,degC,Mean daily mean 2 m air temperature
+mam.tif,6,mam_temp_p10,degC,Mean daily mean 2 m air temperature
+mam.tif,7,mam_temp_p50,degC,Mean daily mean 2 m air temperature
+mam.tif,8,mam_temp_p90,degC,Mean daily mean 2 m air temperature
+mam.tif,9,mam_temp_years,years,Mean daily mean 2 m air temperature
+mam.tif,10,mam_tmin_mean,degC,Mean daily minimum temperature
+mam.tif,11,mam_tmin_sd,degC,Mean daily minimum temperature
+mam.tif,12,mam_tmin_residual_sd,degC,Mean daily minimum temperature
+mam.tif,13,mam_tmin_trend,degC per decade,Mean daily minimum temperature
+mam.tif,14,mam_tmin_iqr,degC,Mean daily minimum temperature
+mam.tif,15,mam_tmin_p10,degC,Mean daily minimum temperature
+mam.tif,16,mam_tmin_p50,degC,Mean daily minimum temperature
+mam.tif,17,mam_tmin_p90,degC,Mean daily minimum temperature
+mam.tif,18,mam_tmin_years,years,Mean daily minimum temperature
+mam.tif,19,mam_tmax_mean,degC,Mean daily maximum temperature
+mam.tif,20,mam_tmax_sd,degC,Mean daily maximum temperature
+mam.tif,21,mam_tmax_residual_sd,degC,Mean daily maximum temperature
+mam.tif,22,mam_tmax_trend,degC per decade,Mean daily maximum temperature
+mam.tif,23,mam_tmax_iqr,degC,Mean daily maximum temperature
+mam.tif,24,mam_tmax_p10,degC,Mean daily maximum temperature
+mam.tif,25,mam_tmax_p50,degC,Mean daily maximum temperature
+mam.tif,26,mam_tmax_p90,degC,Mean daily maximum temperature
+mam.tif,27,mam_tmax_years,years,Mean daily maximum temperature
+mam.tif,28,mam_dtr_mean,degC,Mean daily maximum minus minimum temperature
+mam.tif,29,mam_dtr_sd,degC,Mean daily maximum minus minimum temperature
+mam.tif,30,mam_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+mam.tif,31,mam_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+mam.tif,32,mam_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+mam.tif,33,mam_dtr_p10,degC,Mean daily maximum minus minimum temperature
+mam.tif,34,mam_dtr_p50,degC,Mean daily maximum minus minimum temperature
+mam.tif,35,mam_dtr_p90,degC,Mean daily maximum minus minimum temperature
+mam.tif,36,mam_dtr_years,years,Mean daily maximum minus minimum temperature
+mam.tif,37,mam_gdd5_mean,degC day,Sum of positive daily mean temperature departures above 5 degC
+mam.tif,38,mam_gdd5_sd,degC day,Sum of positive daily mean temperature departures above 5 degC
+mam.tif,39,mam_gdd5_residual_sd,degC day,Sum of positive daily mean temperature departures above 5 degC
+mam.tif,40,mam_gdd5_trend,degC day per decade,Sum of positive daily mean temperature departures above 5 degC
+mam.tif,41,mam_gdd5_iqr,degC day,Sum of positive daily mean temperature departures above 5 degC
+mam.tif,42,mam_gdd5_p10,degC day,Sum of positive daily mean temperature departures above 5 degC
+mam.tif,43,mam_gdd5_p50,degC day,Sum of positive daily mean temperature departures above 5 degC
+mam.tif,44,mam_gdd5_p90,degC day,Sum of positive daily mean temperature departures above 5 degC
+mam.tif,45,mam_gdd5_years,years,Sum of positive daily mean temperature departures above 5 degC
+mam.tif,46,mam_daily_change_mean,degC,Mean absolute difference between consecutive daily mean temperatures
+mam.tif,47,mam_daily_change_sd,degC,Mean absolute difference between consecutive daily mean temperatures
+mam.tif,48,mam_daily_change_residual_sd,degC,Mean absolute difference between consecutive daily mean temperatures
+mam.tif,49,mam_daily_change_trend,degC per decade,Mean absolute difference between consecutive daily mean temperatures
+mam.tif,50,mam_daily_change_iqr,degC,Mean absolute difference between consecutive daily mean temperatures
+mam.tif,51,mam_daily_change_p10,degC,Mean absolute difference between consecutive daily mean temperatures
+mam.tif,52,mam_daily_change_p50,degC,Mean absolute difference between consecutive daily mean temperatures
+mam.tif,53,mam_daily_change_p90,degC,Mean absolute difference between consecutive daily mean temperatures
+mam.tif,54,mam_daily_change_years,years,Mean absolute difference between consecutive daily mean temperatures
+mam.tif,55,mam_anomaly_sd_mean,degC,Sample SD of daily mean temperature anomalies
+mam.tif,56,mam_anomaly_sd_sd,degC,Sample SD of daily mean temperature anomalies
+mam.tif,57,mam_anomaly_sd_residual_sd,degC,Sample SD of daily mean temperature anomalies
+mam.tif,58,mam_anomaly_sd_trend,degC per decade,Sample SD of daily mean temperature anomalies
+mam.tif,59,mam_anomaly_sd_iqr,degC,Sample SD of daily mean temperature anomalies
+mam.tif,60,mam_anomaly_sd_p10,degC,Sample SD of daily mean temperature anomalies
+mam.tif,61,mam_anomaly_sd_p50,degC,Sample SD of daily mean temperature anomalies
+mam.tif,62,mam_anomaly_sd_p90,degC,Sample SD of daily mean temperature anomalies
+mam.tif,63,mam_anomaly_sd_years,years,Sample SD of daily mean temperature anomalies
+mam.tif,64,mam_lag1_mean,1,Pearson correlation of consecutive daily temperature anomalies
+mam.tif,65,mam_lag1_sd,1,Pearson correlation of consecutive daily temperature anomalies
+mam.tif,66,mam_lag1_residual_sd,1,Pearson correlation of consecutive daily temperature anomalies
+mam.tif,67,mam_lag1_trend,1 per decade,Pearson correlation of consecutive daily temperature anomalies
+mam.tif,68,mam_lag1_iqr,1,Pearson correlation of consecutive daily temperature anomalies
+mam.tif,69,mam_lag1_p10,1,Pearson correlation of consecutive daily temperature anomalies
+mam.tif,70,mam_lag1_p50,1,Pearson correlation of consecutive daily temperature anomalies
+mam.tif,71,mam_lag1_p90,1,Pearson correlation of consecutive daily temperature anomalies
+mam.tif,72,mam_lag1_years,years,Pearson correlation of consecutive daily temperature anomalies
+mam.tif,73,mam_cold_mean,degC,Lowest daily minimum
+mam.tif,74,mam_cold_sd,degC,Lowest daily minimum
+mam.tif,75,mam_cold_residual_sd,degC,Lowest daily minimum
+mam.tif,76,mam_cold_trend,degC per decade,Lowest daily minimum
+mam.tif,77,mam_cold_iqr,degC,Lowest daily minimum
+mam.tif,78,mam_cold_p10,degC,Lowest daily minimum
+mam.tif,79,mam_cold_p50,degC,Lowest daily minimum
+mam.tif,80,mam_cold_p90,degC,Lowest daily minimum
+mam.tif,81,mam_cold_years,years,Lowest daily minimum
+mam.tif,82,mam_frost_mean,days,Count of daily minima below 0 degC
+mam.tif,83,mam_frost_sd,days,Count of daily minima below 0 degC
+mam.tif,84,mam_frost_residual_sd,days,Count of daily minima below 0 degC
+mam.tif,85,mam_frost_trend,days per decade,Count of daily minima below 0 degC
+mam.tif,86,mam_frost_iqr,days,Count of daily minima below 0 degC
+mam.tif,87,mam_frost_p10,days,Count of daily minima below 0 degC
+mam.tif,88,mam_frost_p50,days,Count of daily minima below 0 degC
+mam.tif,89,mam_frost_p90,days,Count of daily minima below 0 degC
+mam.tif,90,mam_frost_years,years,Count of daily minima below 0 degC
+mam.tif,91,mam_frost_run_mean,days,Longest run of minima below 0 degC
+mam.tif,92,mam_frost_run_sd,days,Longest run of minima below 0 degC
+mam.tif,93,mam_frost_run_residual_sd,days,Longest run of minima below 0 degC
+mam.tif,94,mam_frost_run_trend,days per decade,Longest run of minima below 0 degC
+mam.tif,95,mam_frost_run_iqr,days,Longest run of minima below 0 degC
+mam.tif,96,mam_frost_run_p10,days,Longest run of minima below 0 degC
+mam.tif,97,mam_frost_run_p50,days,Longest run of minima below 0 degC
+mam.tif,98,mam_frost_run_p90,days,Longest run of minima below 0 degC
+mam.tif,99,mam_frost_run_years,years,Longest run of minima below 0 degC
+mam.tif,100,mam_hot_mean,degC,Highest daily maximum
+mam.tif,101,mam_hot_sd,degC,Highest daily maximum
+mam.tif,102,mam_hot_residual_sd,degC,Highest daily maximum
+mam.tif,103,mam_hot_trend,degC per decade,Highest daily maximum
+mam.tif,104,mam_hot_iqr,degC,Highest daily maximum
+mam.tif,105,mam_hot_p10,degC,Highest daily maximum
+mam.tif,106,mam_hot_p50,degC,Highest daily maximum
+mam.tif,107,mam_hot_p90,degC,Highest daily maximum
+mam.tif,108,mam_hot_years,years,Highest daily maximum
+mam.tif,109,mam_summer_mean,days,Count of maxima above 25 degC
+mam.tif,110,mam_summer_sd,days,Count of maxima above 25 degC
+mam.tif,111,mam_summer_residual_sd,days,Count of maxima above 25 degC
+mam.tif,112,mam_summer_trend,days per decade,Count of maxima above 25 degC
+mam.tif,113,mam_summer_iqr,days,Count of maxima above 25 degC
+mam.tif,114,mam_summer_p10,days,Count of maxima above 25 degC
+mam.tif,115,mam_summer_p50,days,Count of maxima above 25 degC
+mam.tif,116,mam_summer_p90,days,Count of maxima above 25 degC
+mam.tif,117,mam_summer_years,years,Count of maxima above 25 degC
+mam.tif,118,mam_warm_run_mean,days,Longest run of maxima at least 25 degC
+mam.tif,119,mam_warm_run_sd,days,Longest run of maxima at least 25 degC
+mam.tif,120,mam_warm_run_residual_sd,days,Longest run of maxima at least 25 degC
+mam.tif,121,mam_warm_run_trend,days per decade,Longest run of maxima at least 25 degC
+mam.tif,122,mam_warm_run_iqr,days,Longest run of maxima at least 25 degC
+mam.tif,123,mam_warm_run_p10,days,Longest run of maxima at least 25 degC
+mam.tif,124,mam_warm_run_p50,days,Longest run of maxima at least 25 degC
+mam.tif,125,mam_warm_run_p90,days,Longest run of maxima at least 25 degC
+mam.tif,126,mam_warm_run_years,years,Longest run of maxima at least 25 degC
+jja.tif,1,jja_temp_mean,degC,Mean daily mean 2 m air temperature
+jja.tif,2,jja_temp_sd,degC,Mean daily mean 2 m air temperature
+jja.tif,3,jja_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+jja.tif,4,jja_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+jja.tif,5,jja_temp_iqr,degC,Mean daily mean 2 m air temperature
+jja.tif,6,jja_temp_p10,degC,Mean daily mean 2 m air temperature
+jja.tif,7,jja_temp_p50,degC,Mean daily mean 2 m air temperature
+jja.tif,8,jja_temp_p90,degC,Mean daily mean 2 m air temperature
+jja.tif,9,jja_temp_years,years,Mean daily mean 2 m air temperature
+jja.tif,10,jja_tmin_mean,degC,Mean daily minimum temperature
+jja.tif,11,jja_tmin_sd,degC,Mean daily minimum temperature
+jja.tif,12,jja_tmin_residual_sd,degC,Mean daily minimum temperature
+jja.tif,13,jja_tmin_trend,degC per decade,Mean daily minimum temperature
+jja.tif,14,jja_tmin_iqr,degC,Mean daily minimum temperature
+jja.tif,15,jja_tmin_p10,degC,Mean daily minimum temperature
+jja.tif,16,jja_tmin_p50,degC,Mean daily minimum temperature
+jja.tif,17,jja_tmin_p90,degC,Mean daily minimum temperature
+jja.tif,18,jja_tmin_years,years,Mean daily minimum temperature
+jja.tif,19,jja_tmax_mean,degC,Mean daily maximum temperature
+jja.tif,20,jja_tmax_sd,degC,Mean daily maximum temperature
+jja.tif,21,jja_tmax_residual_sd,degC,Mean daily maximum temperature
+jja.tif,22,jja_tmax_trend,degC per decade,Mean daily maximum temperature
+jja.tif,23,jja_tmax_iqr,degC,Mean daily maximum temperature
+jja.tif,24,jja_tmax_p10,degC,Mean daily maximum temperature
+jja.tif,25,jja_tmax_p50,degC,Mean daily maximum temperature
+jja.tif,26,jja_tmax_p90,degC,Mean daily maximum temperature
+jja.tif,27,jja_tmax_years,years,Mean daily maximum temperature
+jja.tif,28,jja_dtr_mean,degC,Mean daily maximum minus minimum temperature
+jja.tif,29,jja_dtr_sd,degC,Mean daily maximum minus minimum temperature
+jja.tif,30,jja_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+jja.tif,31,jja_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+jja.tif,32,jja_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+jja.tif,33,jja_dtr_p10,degC,Mean daily maximum minus minimum temperature
+jja.tif,34,jja_dtr_p50,degC,Mean daily maximum minus minimum temperature
+jja.tif,35,jja_dtr_p90,degC,Mean daily maximum minus minimum temperature
+jja.tif,36,jja_dtr_years,years,Mean daily maximum minus minimum temperature
+jja.tif,37,jja_gdd5_mean,degC day,Sum of positive daily mean temperature departures above 5 degC
+jja.tif,38,jja_gdd5_sd,degC day,Sum of positive daily mean temperature departures above 5 degC
+jja.tif,39,jja_gdd5_residual_sd,degC day,Sum of positive daily mean temperature departures above 5 degC
+jja.tif,40,jja_gdd5_trend,degC day per decade,Sum of positive daily mean temperature departures above 5 degC
+jja.tif,41,jja_gdd5_iqr,degC day,Sum of positive daily mean temperature departures above 5 degC
+jja.tif,42,jja_gdd5_p10,degC day,Sum of positive daily mean temperature departures above 5 degC
+jja.tif,43,jja_gdd5_p50,degC day,Sum of positive daily mean temperature departures above 5 degC
+jja.tif,44,jja_gdd5_p90,degC day,Sum of positive daily mean temperature departures above 5 degC
+jja.tif,45,jja_gdd5_years,years,Sum of positive daily mean temperature departures above 5 degC
+jja.tif,46,jja_daily_change_mean,degC,Mean absolute difference between consecutive daily mean temperatures
+jja.tif,47,jja_daily_change_sd,degC,Mean absolute difference between consecutive daily mean temperatures
+jja.tif,48,jja_daily_change_residual_sd,degC,Mean absolute difference between consecutive daily mean temperatures
+jja.tif,49,jja_daily_change_trend,degC per decade,Mean absolute difference between consecutive daily mean temperatures
+jja.tif,50,jja_daily_change_iqr,degC,Mean absolute difference between consecutive daily mean temperatures
+jja.tif,51,jja_daily_change_p10,degC,Mean absolute difference between consecutive daily mean temperatures
+jja.tif,52,jja_daily_change_p50,degC,Mean absolute difference between consecutive daily mean temperatures
+jja.tif,53,jja_daily_change_p90,degC,Mean absolute difference between consecutive daily mean temperatures
+jja.tif,54,jja_daily_change_years,years,Mean absolute difference between consecutive daily mean temperatures
+jja.tif,55,jja_anomaly_sd_mean,degC,Sample SD of daily mean temperature anomalies
+jja.tif,56,jja_anomaly_sd_sd,degC,Sample SD of daily mean temperature anomalies
+jja.tif,57,jja_anomaly_sd_residual_sd,degC,Sample SD of daily mean temperature anomalies
+jja.tif,58,jja_anomaly_sd_trend,degC per decade,Sample SD of daily mean temperature anomalies
+jja.tif,59,jja_anomaly_sd_iqr,degC,Sample SD of daily mean temperature anomalies
+jja.tif,60,jja_anomaly_sd_p10,degC,Sample SD of daily mean temperature anomalies
+jja.tif,61,jja_anomaly_sd_p50,degC,Sample SD of daily mean temperature anomalies
+jja.tif,62,jja_anomaly_sd_p90,degC,Sample SD of daily mean temperature anomalies
+jja.tif,63,jja_anomaly_sd_years,years,Sample SD of daily mean temperature anomalies
+jja.tif,64,jja_lag1_mean,1,Pearson correlation of consecutive daily temperature anomalies
+jja.tif,65,jja_lag1_sd,1,Pearson correlation of consecutive daily temperature anomalies
+jja.tif,66,jja_lag1_residual_sd,1,Pearson correlation of consecutive daily temperature anomalies
+jja.tif,67,jja_lag1_trend,1 per decade,Pearson correlation of consecutive daily temperature anomalies
+jja.tif,68,jja_lag1_iqr,1,Pearson correlation of consecutive daily temperature anomalies
+jja.tif,69,jja_lag1_p10,1,Pearson correlation of consecutive daily temperature anomalies
+jja.tif,70,jja_lag1_p50,1,Pearson correlation of consecutive daily temperature anomalies
+jja.tif,71,jja_lag1_p90,1,Pearson correlation of consecutive daily temperature anomalies
+jja.tif,72,jja_lag1_years,years,Pearson correlation of consecutive daily temperature anomalies
+jja.tif,73,jja_cold_mean,degC,Lowest daily minimum
+jja.tif,74,jja_cold_sd,degC,Lowest daily minimum
+jja.tif,75,jja_cold_residual_sd,degC,Lowest daily minimum
+jja.tif,76,jja_cold_trend,degC per decade,Lowest daily minimum
+jja.tif,77,jja_cold_iqr,degC,Lowest daily minimum
+jja.tif,78,jja_cold_p10,degC,Lowest daily minimum
+jja.tif,79,jja_cold_p50,degC,Lowest daily minimum
+jja.tif,80,jja_cold_p90,degC,Lowest daily minimum
+jja.tif,81,jja_cold_years,years,Lowest daily minimum
+jja.tif,82,jja_frost_mean,days,Count of daily minima below 0 degC
+jja.tif,83,jja_frost_sd,days,Count of daily minima below 0 degC
+jja.tif,84,jja_frost_residual_sd,days,Count of daily minima below 0 degC
+jja.tif,85,jja_frost_trend,days per decade,Count of daily minima below 0 degC
+jja.tif,86,jja_frost_iqr,days,Count of daily minima below 0 degC
+jja.tif,87,jja_frost_p10,days,Count of daily minima below 0 degC
+jja.tif,88,jja_frost_p50,days,Count of daily minima below 0 degC
+jja.tif,89,jja_frost_p90,days,Count of daily minima below 0 degC
+jja.tif,90,jja_frost_years,years,Count of daily minima below 0 degC
+jja.tif,91,jja_frost_run_mean,days,Longest run of minima below 0 degC
+jja.tif,92,jja_frost_run_sd,days,Longest run of minima below 0 degC
+jja.tif,93,jja_frost_run_residual_sd,days,Longest run of minima below 0 degC
+jja.tif,94,jja_frost_run_trend,days per decade,Longest run of minima below 0 degC
+jja.tif,95,jja_frost_run_iqr,days,Longest run of minima below 0 degC
+jja.tif,96,jja_frost_run_p10,days,Longest run of minima below 0 degC
+jja.tif,97,jja_frost_run_p50,days,Longest run of minima below 0 degC
+jja.tif,98,jja_frost_run_p90,days,Longest run of minima below 0 degC
+jja.tif,99,jja_frost_run_years,years,Longest run of minima below 0 degC
+jja.tif,100,jja_hot_mean,degC,Highest daily maximum
+jja.tif,101,jja_hot_sd,degC,Highest daily maximum
+jja.tif,102,jja_hot_residual_sd,degC,Highest daily maximum
+jja.tif,103,jja_hot_trend,degC per decade,Highest daily maximum
+jja.tif,104,jja_hot_iqr,degC,Highest daily maximum
+jja.tif,105,jja_hot_p10,degC,Highest daily maximum
+jja.tif,106,jja_hot_p50,degC,Highest daily maximum
+jja.tif,107,jja_hot_p90,degC,Highest daily maximum
+jja.tif,108,jja_hot_years,years,Highest daily maximum
+jja.tif,109,jja_summer_mean,days,Count of maxima above 25 degC
+jja.tif,110,jja_summer_sd,days,Count of maxima above 25 degC
+jja.tif,111,jja_summer_residual_sd,days,Count of maxima above 25 degC
+jja.tif,112,jja_summer_trend,days per decade,Count of maxima above 25 degC
+jja.tif,113,jja_summer_iqr,days,Count of maxima above 25 degC
+jja.tif,114,jja_summer_p10,days,Count of maxima above 25 degC
+jja.tif,115,jja_summer_p50,days,Count of maxima above 25 degC
+jja.tif,116,jja_summer_p90,days,Count of maxima above 25 degC
+jja.tif,117,jja_summer_years,years,Count of maxima above 25 degC
+jja.tif,118,jja_warm_run_mean,days,Longest run of maxima at least 25 degC
+jja.tif,119,jja_warm_run_sd,days,Longest run of maxima at least 25 degC
+jja.tif,120,jja_warm_run_residual_sd,days,Longest run of maxima at least 25 degC
+jja.tif,121,jja_warm_run_trend,days per decade,Longest run of maxima at least 25 degC
+jja.tif,122,jja_warm_run_iqr,days,Longest run of maxima at least 25 degC
+jja.tif,123,jja_warm_run_p10,days,Longest run of maxima at least 25 degC
+jja.tif,124,jja_warm_run_p50,days,Longest run of maxima at least 25 degC
+jja.tif,125,jja_warm_run_p90,days,Longest run of maxima at least 25 degC
+jja.tif,126,jja_warm_run_years,years,Longest run of maxima at least 25 degC
+son.tif,1,son_temp_mean,degC,Mean daily mean 2 m air temperature
+son.tif,2,son_temp_sd,degC,Mean daily mean 2 m air temperature
+son.tif,3,son_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+son.tif,4,son_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+son.tif,5,son_temp_iqr,degC,Mean daily mean 2 m air temperature
+son.tif,6,son_temp_p10,degC,Mean daily mean 2 m air temperature
+son.tif,7,son_temp_p50,degC,Mean daily mean 2 m air temperature
+son.tif,8,son_temp_p90,degC,Mean daily mean 2 m air temperature
+son.tif,9,son_temp_years,years,Mean daily mean 2 m air temperature
+son.tif,10,son_tmin_mean,degC,Mean daily minimum temperature
+son.tif,11,son_tmin_sd,degC,Mean daily minimum temperature
+son.tif,12,son_tmin_residual_sd,degC,Mean daily minimum temperature
+son.tif,13,son_tmin_trend,degC per decade,Mean daily minimum temperature
+son.tif,14,son_tmin_iqr,degC,Mean daily minimum temperature
+son.tif,15,son_tmin_p10,degC,Mean daily minimum temperature
+son.tif,16,son_tmin_p50,degC,Mean daily minimum temperature
+son.tif,17,son_tmin_p90,degC,Mean daily minimum temperature
+son.tif,18,son_tmin_years,years,Mean daily minimum temperature
+son.tif,19,son_tmax_mean,degC,Mean daily maximum temperature
+son.tif,20,son_tmax_sd,degC,Mean daily maximum temperature
+son.tif,21,son_tmax_residual_sd,degC,Mean daily maximum temperature
+son.tif,22,son_tmax_trend,degC per decade,Mean daily maximum temperature
+son.tif,23,son_tmax_iqr,degC,Mean daily maximum temperature
+son.tif,24,son_tmax_p10,degC,Mean daily maximum temperature
+son.tif,25,son_tmax_p50,degC,Mean daily maximum temperature
+son.tif,26,son_tmax_p90,degC,Mean daily maximum temperature
+son.tif,27,son_tmax_years,years,Mean daily maximum temperature
+son.tif,28,son_dtr_mean,degC,Mean daily maximum minus minimum temperature
+son.tif,29,son_dtr_sd,degC,Mean daily maximum minus minimum temperature
+son.tif,30,son_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+son.tif,31,son_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+son.tif,32,son_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+son.tif,33,son_dtr_p10,degC,Mean daily maximum minus minimum temperature
+son.tif,34,son_dtr_p50,degC,Mean daily maximum minus minimum temperature
+son.tif,35,son_dtr_p90,degC,Mean daily maximum minus minimum temperature
+son.tif,36,son_dtr_years,years,Mean daily maximum minus minimum temperature
+son.tif,37,son_gdd5_mean,degC day,Sum of positive daily mean temperature departures above 5 degC
+son.tif,38,son_gdd5_sd,degC day,Sum of positive daily mean temperature departures above 5 degC
+son.tif,39,son_gdd5_residual_sd,degC day,Sum of positive daily mean temperature departures above 5 degC
+son.tif,40,son_gdd5_trend,degC day per decade,Sum of positive daily mean temperature departures above 5 degC
+son.tif,41,son_gdd5_iqr,degC day,Sum of positive daily mean temperature departures above 5 degC
+son.tif,42,son_gdd5_p10,degC day,Sum of positive daily mean temperature departures above 5 degC
+son.tif,43,son_gdd5_p50,degC day,Sum of positive daily mean temperature departures above 5 degC
+son.tif,44,son_gdd5_p90,degC day,Sum of positive daily mean temperature departures above 5 degC
+son.tif,45,son_gdd5_years,years,Sum of positive daily mean temperature departures above 5 degC
+son.tif,46,son_daily_change_mean,degC,Mean absolute difference between consecutive daily mean temperatures
+son.tif,47,son_daily_change_sd,degC,Mean absolute difference between consecutive daily mean temperatures
+son.tif,48,son_daily_change_residual_sd,degC,Mean absolute difference between consecutive daily mean temperatures
+son.tif,49,son_daily_change_trend,degC per decade,Mean absolute difference between consecutive daily mean temperatures
+son.tif,50,son_daily_change_iqr,degC,Mean absolute difference between consecutive daily mean temperatures
+son.tif,51,son_daily_change_p10,degC,Mean absolute difference between consecutive daily mean temperatures
+son.tif,52,son_daily_change_p50,degC,Mean absolute difference between consecutive daily mean temperatures
+son.tif,53,son_daily_change_p90,degC,Mean absolute difference between consecutive daily mean temperatures
+son.tif,54,son_daily_change_years,years,Mean absolute difference between consecutive daily mean temperatures
+son.tif,55,son_anomaly_sd_mean,degC,Sample SD of daily mean temperature anomalies
+son.tif,56,son_anomaly_sd_sd,degC,Sample SD of daily mean temperature anomalies
+son.tif,57,son_anomaly_sd_residual_sd,degC,Sample SD of daily mean temperature anomalies
+son.tif,58,son_anomaly_sd_trend,degC per decade,Sample SD of daily mean temperature anomalies
+son.tif,59,son_anomaly_sd_iqr,degC,Sample SD of daily mean temperature anomalies
+son.tif,60,son_anomaly_sd_p10,degC,Sample SD of daily mean temperature anomalies
+son.tif,61,son_anomaly_sd_p50,degC,Sample SD of daily mean temperature anomalies
+son.tif,62,son_anomaly_sd_p90,degC,Sample SD of daily mean temperature anomalies
+son.tif,63,son_anomaly_sd_years,years,Sample SD of daily mean temperature anomalies
+son.tif,64,son_lag1_mean,1,Pearson correlation of consecutive daily temperature anomalies
+son.tif,65,son_lag1_sd,1,Pearson correlation of consecutive daily temperature anomalies
+son.tif,66,son_lag1_residual_sd,1,Pearson correlation of consecutive daily temperature anomalies
+son.tif,67,son_lag1_trend,1 per decade,Pearson correlation of consecutive daily temperature anomalies
+son.tif,68,son_lag1_iqr,1,Pearson correlation of consecutive daily temperature anomalies
+son.tif,69,son_lag1_p10,1,Pearson correlation of consecutive daily temperature anomalies
+son.tif,70,son_lag1_p50,1,Pearson correlation of consecutive daily temperature anomalies
+son.tif,71,son_lag1_p90,1,Pearson correlation of consecutive daily temperature anomalies
+son.tif,72,son_lag1_years,years,Pearson correlation of consecutive daily temperature anomalies
+son.tif,73,son_cold_mean,degC,Lowest daily minimum
+son.tif,74,son_cold_sd,degC,Lowest daily minimum
+son.tif,75,son_cold_residual_sd,degC,Lowest daily minimum
+son.tif,76,son_cold_trend,degC per decade,Lowest daily minimum
+son.tif,77,son_cold_iqr,degC,Lowest daily minimum
+son.tif,78,son_cold_p10,degC,Lowest daily minimum
+son.tif,79,son_cold_p50,degC,Lowest daily minimum
+son.tif,80,son_cold_p90,degC,Lowest daily minimum
+son.tif,81,son_cold_years,years,Lowest daily minimum
+son.tif,82,son_frost_mean,days,Count of daily minima below 0 degC
+son.tif,83,son_frost_sd,days,Count of daily minima below 0 degC
+son.tif,84,son_frost_residual_sd,days,Count of daily minima below 0 degC
+son.tif,85,son_frost_trend,days per decade,Count of daily minima below 0 degC
+son.tif,86,son_frost_iqr,days,Count of daily minima below 0 degC
+son.tif,87,son_frost_p10,days,Count of daily minima below 0 degC
+son.tif,88,son_frost_p50,days,Count of daily minima below 0 degC
+son.tif,89,son_frost_p90,days,Count of daily minima below 0 degC
+son.tif,90,son_frost_years,years,Count of daily minima below 0 degC
+son.tif,91,son_frost_run_mean,days,Longest run of minima below 0 degC
+son.tif,92,son_frost_run_sd,days,Longest run of minima below 0 degC
+son.tif,93,son_frost_run_residual_sd,days,Longest run of minima below 0 degC
+son.tif,94,son_frost_run_trend,days per decade,Longest run of minima below 0 degC
+son.tif,95,son_frost_run_iqr,days,Longest run of minima below 0 degC
+son.tif,96,son_frost_run_p10,days,Longest run of minima below 0 degC
+son.tif,97,son_frost_run_p50,days,Longest run of minima below 0 degC
+son.tif,98,son_frost_run_p90,days,Longest run of minima below 0 degC
+son.tif,99,son_frost_run_years,years,Longest run of minima below 0 degC
+son.tif,100,son_hot_mean,degC,Highest daily maximum
+son.tif,101,son_hot_sd,degC,Highest daily maximum
+son.tif,102,son_hot_residual_sd,degC,Highest daily maximum
+son.tif,103,son_hot_trend,degC per decade,Highest daily maximum
+son.tif,104,son_hot_iqr,degC,Highest daily maximum
+son.tif,105,son_hot_p10,degC,Highest daily maximum
+son.tif,106,son_hot_p50,degC,Highest daily maximum
+son.tif,107,son_hot_p90,degC,Highest daily maximum
+son.tif,108,son_hot_years,years,Highest daily maximum
+son.tif,109,son_summer_mean,days,Count of maxima above 25 degC
+son.tif,110,son_summer_sd,days,Count of maxima above 25 degC
+son.tif,111,son_summer_residual_sd,days,Count of maxima above 25 degC
+son.tif,112,son_summer_trend,days per decade,Count of maxima above 25 degC
+son.tif,113,son_summer_iqr,days,Count of maxima above 25 degC
+son.tif,114,son_summer_p10,days,Count of maxima above 25 degC
+son.tif,115,son_summer_p50,days,Count of maxima above 25 degC
+son.tif,116,son_summer_p90,days,Count of maxima above 25 degC
+son.tif,117,son_summer_years,years,Count of maxima above 25 degC
+son.tif,118,son_warm_run_mean,days,Longest run of maxima at least 25 degC
+son.tif,119,son_warm_run_sd,days,Longest run of maxima at least 25 degC
+son.tif,120,son_warm_run_residual_sd,days,Longest run of maxima at least 25 degC
+son.tif,121,son_warm_run_trend,days per decade,Longest run of maxima at least 25 degC
+son.tif,122,son_warm_run_iqr,days,Longest run of maxima at least 25 degC
+son.tif,123,son_warm_run_p10,days,Longest run of maxima at least 25 degC
+son.tif,124,son_warm_run_p50,days,Longest run of maxima at least 25 degC
+son.tif,125,son_warm_run_p90,days,Longest run of maxima at least 25 degC
+son.tif,126,son_warm_run_years,years,Longest run of maxima at least 25 degC
+apr_sep.tif,1,apr_sep_temp_mean,degC,Mean daily mean 2 m air temperature
+apr_sep.tif,2,apr_sep_temp_sd,degC,Mean daily mean 2 m air temperature
+apr_sep.tif,3,apr_sep_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+apr_sep.tif,4,apr_sep_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+apr_sep.tif,5,apr_sep_temp_iqr,degC,Mean daily mean 2 m air temperature
+apr_sep.tif,6,apr_sep_temp_p10,degC,Mean daily mean 2 m air temperature
+apr_sep.tif,7,apr_sep_temp_p50,degC,Mean daily mean 2 m air temperature
+apr_sep.tif,8,apr_sep_temp_p90,degC,Mean daily mean 2 m air temperature
+apr_sep.tif,9,apr_sep_temp_years,years,Mean daily mean 2 m air temperature
+apr_sep.tif,10,apr_sep_tmin_mean,degC,Mean daily minimum temperature
+apr_sep.tif,11,apr_sep_tmin_sd,degC,Mean daily minimum temperature
+apr_sep.tif,12,apr_sep_tmin_residual_sd,degC,Mean daily minimum temperature
+apr_sep.tif,13,apr_sep_tmin_trend,degC per decade,Mean daily minimum temperature
+apr_sep.tif,14,apr_sep_tmin_iqr,degC,Mean daily minimum temperature
+apr_sep.tif,15,apr_sep_tmin_p10,degC,Mean daily minimum temperature
+apr_sep.tif,16,apr_sep_tmin_p50,degC,Mean daily minimum temperature
+apr_sep.tif,17,apr_sep_tmin_p90,degC,Mean daily minimum temperature
+apr_sep.tif,18,apr_sep_tmin_years,years,Mean daily minimum temperature
+apr_sep.tif,19,apr_sep_tmax_mean,degC,Mean daily maximum temperature
+apr_sep.tif,20,apr_sep_tmax_sd,degC,Mean daily maximum temperature
+apr_sep.tif,21,apr_sep_tmax_residual_sd,degC,Mean daily maximum temperature
+apr_sep.tif,22,apr_sep_tmax_trend,degC per decade,Mean daily maximum temperature
+apr_sep.tif,23,apr_sep_tmax_iqr,degC,Mean daily maximum temperature
+apr_sep.tif,24,apr_sep_tmax_p10,degC,Mean daily maximum temperature
+apr_sep.tif,25,apr_sep_tmax_p50,degC,Mean daily maximum temperature
+apr_sep.tif,26,apr_sep_tmax_p90,degC,Mean daily maximum temperature
+apr_sep.tif,27,apr_sep_tmax_years,years,Mean daily maximum temperature
+apr_sep.tif,28,apr_sep_dtr_mean,degC,Mean daily maximum minus minimum temperature
+apr_sep.tif,29,apr_sep_dtr_sd,degC,Mean daily maximum minus minimum temperature
+apr_sep.tif,30,apr_sep_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+apr_sep.tif,31,apr_sep_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+apr_sep.tif,32,apr_sep_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+apr_sep.tif,33,apr_sep_dtr_p10,degC,Mean daily maximum minus minimum temperature
+apr_sep.tif,34,apr_sep_dtr_p50,degC,Mean daily maximum minus minimum temperature
+apr_sep.tif,35,apr_sep_dtr_p90,degC,Mean daily maximum minus minimum temperature
+apr_sep.tif,36,apr_sep_dtr_years,years,Mean daily maximum minus minimum temperature
+apr_sep.tif,37,apr_sep_gdd5_mean,degC day,Sum of positive daily mean temperature departures above 5 degC
+apr_sep.tif,38,apr_sep_gdd5_sd,degC day,Sum of positive daily mean temperature departures above 5 degC
+apr_sep.tif,39,apr_sep_gdd5_residual_sd,degC day,Sum of positive daily mean temperature departures above 5 degC
+apr_sep.tif,40,apr_sep_gdd5_trend,degC day per decade,Sum of positive daily mean temperature departures above 5 degC
+apr_sep.tif,41,apr_sep_gdd5_iqr,degC day,Sum of positive daily mean temperature departures above 5 degC
+apr_sep.tif,42,apr_sep_gdd5_p10,degC day,Sum of positive daily mean temperature departures above 5 degC
+apr_sep.tif,43,apr_sep_gdd5_p50,degC day,Sum of positive daily mean temperature departures above 5 degC
+apr_sep.tif,44,apr_sep_gdd5_p90,degC day,Sum of positive daily mean temperature departures above 5 degC
+apr_sep.tif,45,apr_sep_gdd5_years,years,Sum of positive daily mean temperature departures above 5 degC
+apr_sep.tif,46,apr_sep_daily_change_mean,degC,Mean absolute difference between consecutive daily mean temperatures
+apr_sep.tif,47,apr_sep_daily_change_sd,degC,Mean absolute difference between consecutive daily mean temperatures
+apr_sep.tif,48,apr_sep_daily_change_residual_sd,degC,Mean absolute difference between consecutive daily mean temperatures
+apr_sep.tif,49,apr_sep_daily_change_trend,degC per decade,Mean absolute difference between consecutive daily mean temperatures
+apr_sep.tif,50,apr_sep_daily_change_iqr,degC,Mean absolute difference between consecutive daily mean temperatures
+apr_sep.tif,51,apr_sep_daily_change_p10,degC,Mean absolute difference between consecutive daily mean temperatures
+apr_sep.tif,52,apr_sep_daily_change_p50,degC,Mean absolute difference between consecutive daily mean temperatures
+apr_sep.tif,53,apr_sep_daily_change_p90,degC,Mean absolute difference between consecutive daily mean temperatures
+apr_sep.tif,54,apr_sep_daily_change_years,years,Mean absolute difference between consecutive daily mean temperatures
+apr_sep.tif,55,apr_sep_anomaly_sd_mean,degC,Sample SD of daily mean temperature anomalies
+apr_sep.tif,56,apr_sep_anomaly_sd_sd,degC,Sample SD of daily mean temperature anomalies
+apr_sep.tif,57,apr_sep_anomaly_sd_residual_sd,degC,Sample SD of daily mean temperature anomalies
+apr_sep.tif,58,apr_sep_anomaly_sd_trend,degC per decade,Sample SD of daily mean temperature anomalies
+apr_sep.tif,59,apr_sep_anomaly_sd_iqr,degC,Sample SD of daily mean temperature anomalies
+apr_sep.tif,60,apr_sep_anomaly_sd_p10,degC,Sample SD of daily mean temperature anomalies
+apr_sep.tif,61,apr_sep_anomaly_sd_p50,degC,Sample SD of daily mean temperature anomalies
+apr_sep.tif,62,apr_sep_anomaly_sd_p90,degC,Sample SD of daily mean temperature anomalies
+apr_sep.tif,63,apr_sep_anomaly_sd_years,years,Sample SD of daily mean temperature anomalies
+apr_sep.tif,64,apr_sep_lag1_mean,1,Pearson correlation of consecutive daily temperature anomalies
+apr_sep.tif,65,apr_sep_lag1_sd,1,Pearson correlation of consecutive daily temperature anomalies
+apr_sep.tif,66,apr_sep_lag1_residual_sd,1,Pearson correlation of consecutive daily temperature anomalies
+apr_sep.tif,67,apr_sep_lag1_trend,1 per decade,Pearson correlation of consecutive daily temperature anomalies
+apr_sep.tif,68,apr_sep_lag1_iqr,1,Pearson correlation of consecutive daily temperature anomalies
+apr_sep.tif,69,apr_sep_lag1_p10,1,Pearson correlation of consecutive daily temperature anomalies
+apr_sep.tif,70,apr_sep_lag1_p50,1,Pearson correlation of consecutive daily temperature anomalies
+apr_sep.tif,71,apr_sep_lag1_p90,1,Pearson correlation of consecutive daily temperature anomalies
+apr_sep.tif,72,apr_sep_lag1_years,years,Pearson correlation of consecutive daily temperature anomalies
+apr_sep.tif,73,apr_sep_cold_mean,degC,Lowest daily minimum
+apr_sep.tif,74,apr_sep_cold_sd,degC,Lowest daily minimum
+apr_sep.tif,75,apr_sep_cold_residual_sd,degC,Lowest daily minimum
+apr_sep.tif,76,apr_sep_cold_trend,degC per decade,Lowest daily minimum
+apr_sep.tif,77,apr_sep_cold_iqr,degC,Lowest daily minimum
+apr_sep.tif,78,apr_sep_cold_p10,degC,Lowest daily minimum
+apr_sep.tif,79,apr_sep_cold_p50,degC,Lowest daily minimum
+apr_sep.tif,80,apr_sep_cold_p90,degC,Lowest daily minimum
+apr_sep.tif,81,apr_sep_cold_years,years,Lowest daily minimum
+apr_sep.tif,82,apr_sep_frost_mean,days,Count of daily minima below 0 degC
+apr_sep.tif,83,apr_sep_frost_sd,days,Count of daily minima below 0 degC
+apr_sep.tif,84,apr_sep_frost_residual_sd,days,Count of daily minima below 0 degC
+apr_sep.tif,85,apr_sep_frost_trend,days per decade,Count of daily minima below 0 degC
+apr_sep.tif,86,apr_sep_frost_iqr,days,Count of daily minima below 0 degC
+apr_sep.tif,87,apr_sep_frost_p10,days,Count of daily minima below 0 degC
+apr_sep.tif,88,apr_sep_frost_p50,days,Count of daily minima below 0 degC
+apr_sep.tif,89,apr_sep_frost_p90,days,Count of daily minima below 0 degC
+apr_sep.tif,90,apr_sep_frost_years,years,Count of daily minima below 0 degC
+apr_sep.tif,91,apr_sep_frost_run_mean,days,Longest run of minima below 0 degC
+apr_sep.tif,92,apr_sep_frost_run_sd,days,Longest run of minima below 0 degC
+apr_sep.tif,93,apr_sep_frost_run_residual_sd,days,Longest run of minima below 0 degC
+apr_sep.tif,94,apr_sep_frost_run_trend,days per decade,Longest run of minima below 0 degC
+apr_sep.tif,95,apr_sep_frost_run_iqr,days,Longest run of minima below 0 degC
+apr_sep.tif,96,apr_sep_frost_run_p10,days,Longest run of minima below 0 degC
+apr_sep.tif,97,apr_sep_frost_run_p50,days,Longest run of minima below 0 degC
+apr_sep.tif,98,apr_sep_frost_run_p90,days,Longest run of minima below 0 degC
+apr_sep.tif,99,apr_sep_frost_run_years,years,Longest run of minima below 0 degC
+apr_sep.tif,100,apr_sep_hot_mean,degC,Highest daily maximum
+apr_sep.tif,101,apr_sep_hot_sd,degC,Highest daily maximum
+apr_sep.tif,102,apr_sep_hot_residual_sd,degC,Highest daily maximum
+apr_sep.tif,103,apr_sep_hot_trend,degC per decade,Highest daily maximum
+apr_sep.tif,104,apr_sep_hot_iqr,degC,Highest daily maximum
+apr_sep.tif,105,apr_sep_hot_p10,degC,Highest daily maximum
+apr_sep.tif,106,apr_sep_hot_p50,degC,Highest daily maximum
+apr_sep.tif,107,apr_sep_hot_p90,degC,Highest daily maximum
+apr_sep.tif,108,apr_sep_hot_years,years,Highest daily maximum
+apr_sep.tif,109,apr_sep_summer_mean,days,Count of maxima above 25 degC
+apr_sep.tif,110,apr_sep_summer_sd,days,Count of maxima above 25 degC
+apr_sep.tif,111,apr_sep_summer_residual_sd,days,Count of maxima above 25 degC
+apr_sep.tif,112,apr_sep_summer_trend,days per decade,Count of maxima above 25 degC
+apr_sep.tif,113,apr_sep_summer_iqr,days,Count of maxima above 25 degC
+apr_sep.tif,114,apr_sep_summer_p10,days,Count of maxima above 25 degC
+apr_sep.tif,115,apr_sep_summer_p50,days,Count of maxima above 25 degC
+apr_sep.tif,116,apr_sep_summer_p90,days,Count of maxima above 25 degC
+apr_sep.tif,117,apr_sep_summer_years,years,Count of maxima above 25 degC
+apr_sep.tif,118,apr_sep_warm_run_mean,days,Longest run of maxima at least 25 degC
+apr_sep.tif,119,apr_sep_warm_run_sd,days,Longest run of maxima at least 25 degC
+apr_sep.tif,120,apr_sep_warm_run_residual_sd,days,Longest run of maxima at least 25 degC
+apr_sep.tif,121,apr_sep_warm_run_trend,days per decade,Longest run of maxima at least 25 degC
+apr_sep.tif,122,apr_sep_warm_run_iqr,days,Longest run of maxima at least 25 degC
+apr_sep.tif,123,apr_sep_warm_run_p10,days,Longest run of maxima at least 25 degC
+apr_sep.tif,124,apr_sep_warm_run_p50,days,Longest run of maxima at least 25 degC
+apr_sep.tif,125,apr_sep_warm_run_p90,days,Longest run of maxima at least 25 degC
+apr_sep.tif,126,apr_sep_warm_run_years,years,Longest run of maxima at least 25 degC
+m01.tif,1,m01_temp_mean,degC,Mean daily mean 2 m air temperature
+m01.tif,2,m01_temp_sd,degC,Mean daily mean 2 m air temperature
+m01.tif,3,m01_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+m01.tif,4,m01_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+m01.tif,5,m01_temp_iqr,degC,Mean daily mean 2 m air temperature
+m01.tif,6,m01_temp_p10,degC,Mean daily mean 2 m air temperature
+m01.tif,7,m01_temp_p50,degC,Mean daily mean 2 m air temperature
+m01.tif,8,m01_temp_p90,degC,Mean daily mean 2 m air temperature
+m01.tif,9,m01_temp_years,years,Mean daily mean 2 m air temperature
+m01.tif,10,m01_tmin_mean,degC,Mean daily minimum temperature
+m01.tif,11,m01_tmin_sd,degC,Mean daily minimum temperature
+m01.tif,12,m01_tmin_residual_sd,degC,Mean daily minimum temperature
+m01.tif,13,m01_tmin_trend,degC per decade,Mean daily minimum temperature
+m01.tif,14,m01_tmin_iqr,degC,Mean daily minimum temperature
+m01.tif,15,m01_tmin_p10,degC,Mean daily minimum temperature
+m01.tif,16,m01_tmin_p50,degC,Mean daily minimum temperature
+m01.tif,17,m01_tmin_p90,degC,Mean daily minimum temperature
+m01.tif,18,m01_tmin_years,years,Mean daily minimum temperature
+m01.tif,19,m01_tmax_mean,degC,Mean daily maximum temperature
+m01.tif,20,m01_tmax_sd,degC,Mean daily maximum temperature
+m01.tif,21,m01_tmax_residual_sd,degC,Mean daily maximum temperature
+m01.tif,22,m01_tmax_trend,degC per decade,Mean daily maximum temperature
+m01.tif,23,m01_tmax_iqr,degC,Mean daily maximum temperature
+m01.tif,24,m01_tmax_p10,degC,Mean daily maximum temperature
+m01.tif,25,m01_tmax_p50,degC,Mean daily maximum temperature
+m01.tif,26,m01_tmax_p90,degC,Mean daily maximum temperature
+m01.tif,27,m01_tmax_years,years,Mean daily maximum temperature
+m01.tif,28,m01_dtr_mean,degC,Mean daily maximum minus minimum temperature
+m01.tif,29,m01_dtr_sd,degC,Mean daily maximum minus minimum temperature
+m01.tif,30,m01_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+m01.tif,31,m01_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+m01.tif,32,m01_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+m01.tif,33,m01_dtr_p10,degC,Mean daily maximum minus minimum temperature
+m01.tif,34,m01_dtr_p50,degC,Mean daily maximum minus minimum temperature
+m01.tif,35,m01_dtr_p90,degC,Mean daily maximum minus minimum temperature
+m01.tif,36,m01_dtr_years,years,Mean daily maximum minus minimum temperature
+m02.tif,1,m02_temp_mean,degC,Mean daily mean 2 m air temperature
+m02.tif,2,m02_temp_sd,degC,Mean daily mean 2 m air temperature
+m02.tif,3,m02_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+m02.tif,4,m02_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+m02.tif,5,m02_temp_iqr,degC,Mean daily mean 2 m air temperature
+m02.tif,6,m02_temp_p10,degC,Mean daily mean 2 m air temperature
+m02.tif,7,m02_temp_p50,degC,Mean daily mean 2 m air temperature
+m02.tif,8,m02_temp_p90,degC,Mean daily mean 2 m air temperature
+m02.tif,9,m02_temp_years,years,Mean daily mean 2 m air temperature
+m02.tif,10,m02_tmin_mean,degC,Mean daily minimum temperature
+m02.tif,11,m02_tmin_sd,degC,Mean daily minimum temperature
+m02.tif,12,m02_tmin_residual_sd,degC,Mean daily minimum temperature
+m02.tif,13,m02_tmin_trend,degC per decade,Mean daily minimum temperature
+m02.tif,14,m02_tmin_iqr,degC,Mean daily minimum temperature
+m02.tif,15,m02_tmin_p10,degC,Mean daily minimum temperature
+m02.tif,16,m02_tmin_p50,degC,Mean daily minimum temperature
+m02.tif,17,m02_tmin_p90,degC,Mean daily minimum temperature
+m02.tif,18,m02_tmin_years,years,Mean daily minimum temperature
+m02.tif,19,m02_tmax_mean,degC,Mean daily maximum temperature
+m02.tif,20,m02_tmax_sd,degC,Mean daily maximum temperature
+m02.tif,21,m02_tmax_residual_sd,degC,Mean daily maximum temperature
+m02.tif,22,m02_tmax_trend,degC per decade,Mean daily maximum temperature
+m02.tif,23,m02_tmax_iqr,degC,Mean daily maximum temperature
+m02.tif,24,m02_tmax_p10,degC,Mean daily maximum temperature
+m02.tif,25,m02_tmax_p50,degC,Mean daily maximum temperature
+m02.tif,26,m02_tmax_p90,degC,Mean daily maximum temperature
+m02.tif,27,m02_tmax_years,years,Mean daily maximum temperature
+m02.tif,28,m02_dtr_mean,degC,Mean daily maximum minus minimum temperature
+m02.tif,29,m02_dtr_sd,degC,Mean daily maximum minus minimum temperature
+m02.tif,30,m02_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+m02.tif,31,m02_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+m02.tif,32,m02_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+m02.tif,33,m02_dtr_p10,degC,Mean daily maximum minus minimum temperature
+m02.tif,34,m02_dtr_p50,degC,Mean daily maximum minus minimum temperature
+m02.tif,35,m02_dtr_p90,degC,Mean daily maximum minus minimum temperature
+m02.tif,36,m02_dtr_years,years,Mean daily maximum minus minimum temperature
+m03.tif,1,m03_temp_mean,degC,Mean daily mean 2 m air temperature
+m03.tif,2,m03_temp_sd,degC,Mean daily mean 2 m air temperature
+m03.tif,3,m03_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+m03.tif,4,m03_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+m03.tif,5,m03_temp_iqr,degC,Mean daily mean 2 m air temperature
+m03.tif,6,m03_temp_p10,degC,Mean daily mean 2 m air temperature
+m03.tif,7,m03_temp_p50,degC,Mean daily mean 2 m air temperature
+m03.tif,8,m03_temp_p90,degC,Mean daily mean 2 m air temperature
+m03.tif,9,m03_temp_years,years,Mean daily mean 2 m air temperature
+m03.tif,10,m03_tmin_mean,degC,Mean daily minimum temperature
+m03.tif,11,m03_tmin_sd,degC,Mean daily minimum temperature
+m03.tif,12,m03_tmin_residual_sd,degC,Mean daily minimum temperature
+m03.tif,13,m03_tmin_trend,degC per decade,Mean daily minimum temperature
+m03.tif,14,m03_tmin_iqr,degC,Mean daily minimum temperature
+m03.tif,15,m03_tmin_p10,degC,Mean daily minimum temperature
+m03.tif,16,m03_tmin_p50,degC,Mean daily minimum temperature
+m03.tif,17,m03_tmin_p90,degC,Mean daily minimum temperature
+m03.tif,18,m03_tmin_years,years,Mean daily minimum temperature
+m03.tif,19,m03_tmax_mean,degC,Mean daily maximum temperature
+m03.tif,20,m03_tmax_sd,degC,Mean daily maximum temperature
+m03.tif,21,m03_tmax_residual_sd,degC,Mean daily maximum temperature
+m03.tif,22,m03_tmax_trend,degC per decade,Mean daily maximum temperature
+m03.tif,23,m03_tmax_iqr,degC,Mean daily maximum temperature
+m03.tif,24,m03_tmax_p10,degC,Mean daily maximum temperature
+m03.tif,25,m03_tmax_p50,degC,Mean daily maximum temperature
+m03.tif,26,m03_tmax_p90,degC,Mean daily maximum temperature
+m03.tif,27,m03_tmax_years,years,Mean daily maximum temperature
+m03.tif,28,m03_dtr_mean,degC,Mean daily maximum minus minimum temperature
+m03.tif,29,m03_dtr_sd,degC,Mean daily maximum minus minimum temperature
+m03.tif,30,m03_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+m03.tif,31,m03_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+m03.tif,32,m03_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+m03.tif,33,m03_dtr_p10,degC,Mean daily maximum minus minimum temperature
+m03.tif,34,m03_dtr_p50,degC,Mean daily maximum minus minimum temperature
+m03.tif,35,m03_dtr_p90,degC,Mean daily maximum minus minimum temperature
+m03.tif,36,m03_dtr_years,years,Mean daily maximum minus minimum temperature
+m04.tif,1,m04_temp_mean,degC,Mean daily mean 2 m air temperature
+m04.tif,2,m04_temp_sd,degC,Mean daily mean 2 m air temperature
+m04.tif,3,m04_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+m04.tif,4,m04_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+m04.tif,5,m04_temp_iqr,degC,Mean daily mean 2 m air temperature
+m04.tif,6,m04_temp_p10,degC,Mean daily mean 2 m air temperature
+m04.tif,7,m04_temp_p50,degC,Mean daily mean 2 m air temperature
+m04.tif,8,m04_temp_p90,degC,Mean daily mean 2 m air temperature
+m04.tif,9,m04_temp_years,years,Mean daily mean 2 m air temperature
+m04.tif,10,m04_tmin_mean,degC,Mean daily minimum temperature
+m04.tif,11,m04_tmin_sd,degC,Mean daily minimum temperature
+m04.tif,12,m04_tmin_residual_sd,degC,Mean daily minimum temperature
+m04.tif,13,m04_tmin_trend,degC per decade,Mean daily minimum temperature
+m04.tif,14,m04_tmin_iqr,degC,Mean daily minimum temperature
+m04.tif,15,m04_tmin_p10,degC,Mean daily minimum temperature
+m04.tif,16,m04_tmin_p50,degC,Mean daily minimum temperature
+m04.tif,17,m04_tmin_p90,degC,Mean daily minimum temperature
+m04.tif,18,m04_tmin_years,years,Mean daily minimum temperature
+m04.tif,19,m04_tmax_mean,degC,Mean daily maximum temperature
+m04.tif,20,m04_tmax_sd,degC,Mean daily maximum temperature
+m04.tif,21,m04_tmax_residual_sd,degC,Mean daily maximum temperature
+m04.tif,22,m04_tmax_trend,degC per decade,Mean daily maximum temperature
+m04.tif,23,m04_tmax_iqr,degC,Mean daily maximum temperature
+m04.tif,24,m04_tmax_p10,degC,Mean daily maximum temperature
+m04.tif,25,m04_tmax_p50,degC,Mean daily maximum temperature
+m04.tif,26,m04_tmax_p90,degC,Mean daily maximum temperature
+m04.tif,27,m04_tmax_years,years,Mean daily maximum temperature
+m04.tif,28,m04_dtr_mean,degC,Mean daily maximum minus minimum temperature
+m04.tif,29,m04_dtr_sd,degC,Mean daily maximum minus minimum temperature
+m04.tif,30,m04_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+m04.tif,31,m04_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+m04.tif,32,m04_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+m04.tif,33,m04_dtr_p10,degC,Mean daily maximum minus minimum temperature
+m04.tif,34,m04_dtr_p50,degC,Mean daily maximum minus minimum temperature
+m04.tif,35,m04_dtr_p90,degC,Mean daily maximum minus minimum temperature
+m04.tif,36,m04_dtr_years,years,Mean daily maximum minus minimum temperature
+m05.tif,1,m05_temp_mean,degC,Mean daily mean 2 m air temperature
+m05.tif,2,m05_temp_sd,degC,Mean daily mean 2 m air temperature
+m05.tif,3,m05_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+m05.tif,4,m05_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+m05.tif,5,m05_temp_iqr,degC,Mean daily mean 2 m air temperature
+m05.tif,6,m05_temp_p10,degC,Mean daily mean 2 m air temperature
+m05.tif,7,m05_temp_p50,degC,Mean daily mean 2 m air temperature
+m05.tif,8,m05_temp_p90,degC,Mean daily mean 2 m air temperature
+m05.tif,9,m05_temp_years,years,Mean daily mean 2 m air temperature
+m05.tif,10,m05_tmin_mean,degC,Mean daily minimum temperature
+m05.tif,11,m05_tmin_sd,degC,Mean daily minimum temperature
+m05.tif,12,m05_tmin_residual_sd,degC,Mean daily minimum temperature
+m05.tif,13,m05_tmin_trend,degC per decade,Mean daily minimum temperature
+m05.tif,14,m05_tmin_iqr,degC,Mean daily minimum temperature
+m05.tif,15,m05_tmin_p10,degC,Mean daily minimum temperature
+m05.tif,16,m05_tmin_p50,degC,Mean daily minimum temperature
+m05.tif,17,m05_tmin_p90,degC,Mean daily minimum temperature
+m05.tif,18,m05_tmin_years,years,Mean daily minimum temperature
+m05.tif,19,m05_tmax_mean,degC,Mean daily maximum temperature
+m05.tif,20,m05_tmax_sd,degC,Mean daily maximum temperature
+m05.tif,21,m05_tmax_residual_sd,degC,Mean daily maximum temperature
+m05.tif,22,m05_tmax_trend,degC per decade,Mean daily maximum temperature
+m05.tif,23,m05_tmax_iqr,degC,Mean daily maximum temperature
+m05.tif,24,m05_tmax_p10,degC,Mean daily maximum temperature
+m05.tif,25,m05_tmax_p50,degC,Mean daily maximum temperature
+m05.tif,26,m05_tmax_p90,degC,Mean daily maximum temperature
+m05.tif,27,m05_tmax_years,years,Mean daily maximum temperature
+m05.tif,28,m05_dtr_mean,degC,Mean daily maximum minus minimum temperature
+m05.tif,29,m05_dtr_sd,degC,Mean daily maximum minus minimum temperature
+m05.tif,30,m05_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+m05.tif,31,m05_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+m05.tif,32,m05_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+m05.tif,33,m05_dtr_p10,degC,Mean daily maximum minus minimum temperature
+m05.tif,34,m05_dtr_p50,degC,Mean daily maximum minus minimum temperature
+m05.tif,35,m05_dtr_p90,degC,Mean daily maximum minus minimum temperature
+m05.tif,36,m05_dtr_years,years,Mean daily maximum minus minimum temperature
+m06.tif,1,m06_temp_mean,degC,Mean daily mean 2 m air temperature
+m06.tif,2,m06_temp_sd,degC,Mean daily mean 2 m air temperature
+m06.tif,3,m06_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+m06.tif,4,m06_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+m06.tif,5,m06_temp_iqr,degC,Mean daily mean 2 m air temperature
+m06.tif,6,m06_temp_p10,degC,Mean daily mean 2 m air temperature
+m06.tif,7,m06_temp_p50,degC,Mean daily mean 2 m air temperature
+m06.tif,8,m06_temp_p90,degC,Mean daily mean 2 m air temperature
+m06.tif,9,m06_temp_years,years,Mean daily mean 2 m air temperature
+m06.tif,10,m06_tmin_mean,degC,Mean daily minimum temperature
+m06.tif,11,m06_tmin_sd,degC,Mean daily minimum temperature
+m06.tif,12,m06_tmin_residual_sd,degC,Mean daily minimum temperature
+m06.tif,13,m06_tmin_trend,degC per decade,Mean daily minimum temperature
+m06.tif,14,m06_tmin_iqr,degC,Mean daily minimum temperature
+m06.tif,15,m06_tmin_p10,degC,Mean daily minimum temperature
+m06.tif,16,m06_tmin_p50,degC,Mean daily minimum temperature
+m06.tif,17,m06_tmin_p90,degC,Mean daily minimum temperature
+m06.tif,18,m06_tmin_years,years,Mean daily minimum temperature
+m06.tif,19,m06_tmax_mean,degC,Mean daily maximum temperature
+m06.tif,20,m06_tmax_sd,degC,Mean daily maximum temperature
+m06.tif,21,m06_tmax_residual_sd,degC,Mean daily maximum temperature
+m06.tif,22,m06_tmax_trend,degC per decade,Mean daily maximum temperature
+m06.tif,23,m06_tmax_iqr,degC,Mean daily maximum temperature
+m06.tif,24,m06_tmax_p10,degC,Mean daily maximum temperature
+m06.tif,25,m06_tmax_p50,degC,Mean daily maximum temperature
+m06.tif,26,m06_tmax_p90,degC,Mean daily maximum temperature
+m06.tif,27,m06_tmax_years,years,Mean daily maximum temperature
+m06.tif,28,m06_dtr_mean,degC,Mean daily maximum minus minimum temperature
+m06.tif,29,m06_dtr_sd,degC,Mean daily maximum minus minimum temperature
+m06.tif,30,m06_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+m06.tif,31,m06_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+m06.tif,32,m06_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+m06.tif,33,m06_dtr_p10,degC,Mean daily maximum minus minimum temperature
+m06.tif,34,m06_dtr_p50,degC,Mean daily maximum minus minimum temperature
+m06.tif,35,m06_dtr_p90,degC,Mean daily maximum minus minimum temperature
+m06.tif,36,m06_dtr_years,years,Mean daily maximum minus minimum temperature
+m07.tif,1,m07_temp_mean,degC,Mean daily mean 2 m air temperature
+m07.tif,2,m07_temp_sd,degC,Mean daily mean 2 m air temperature
+m07.tif,3,m07_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+m07.tif,4,m07_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+m07.tif,5,m07_temp_iqr,degC,Mean daily mean 2 m air temperature
+m07.tif,6,m07_temp_p10,degC,Mean daily mean 2 m air temperature
+m07.tif,7,m07_temp_p50,degC,Mean daily mean 2 m air temperature
+m07.tif,8,m07_temp_p90,degC,Mean daily mean 2 m air temperature
+m07.tif,9,m07_temp_years,years,Mean daily mean 2 m air temperature
+m07.tif,10,m07_tmin_mean,degC,Mean daily minimum temperature
+m07.tif,11,m07_tmin_sd,degC,Mean daily minimum temperature
+m07.tif,12,m07_tmin_residual_sd,degC,Mean daily minimum temperature
+m07.tif,13,m07_tmin_trend,degC per decade,Mean daily minimum temperature
+m07.tif,14,m07_tmin_iqr,degC,Mean daily minimum temperature
+m07.tif,15,m07_tmin_p10,degC,Mean daily minimum temperature
+m07.tif,16,m07_tmin_p50,degC,Mean daily minimum temperature
+m07.tif,17,m07_tmin_p90,degC,Mean daily minimum temperature
+m07.tif,18,m07_tmin_years,years,Mean daily minimum temperature
+m07.tif,19,m07_tmax_mean,degC,Mean daily maximum temperature
+m07.tif,20,m07_tmax_sd,degC,Mean daily maximum temperature
+m07.tif,21,m07_tmax_residual_sd,degC,Mean daily maximum temperature
+m07.tif,22,m07_tmax_trend,degC per decade,Mean daily maximum temperature
+m07.tif,23,m07_tmax_iqr,degC,Mean daily maximum temperature
+m07.tif,24,m07_tmax_p10,degC,Mean daily maximum temperature
+m07.tif,25,m07_tmax_p50,degC,Mean daily maximum temperature
+m07.tif,26,m07_tmax_p90,degC,Mean daily maximum temperature
+m07.tif,27,m07_tmax_years,years,Mean daily maximum temperature
+m07.tif,28,m07_dtr_mean,degC,Mean daily maximum minus minimum temperature
+m07.tif,29,m07_dtr_sd,degC,Mean daily maximum minus minimum temperature
+m07.tif,30,m07_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+m07.tif,31,m07_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+m07.tif,32,m07_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+m07.tif,33,m07_dtr_p10,degC,Mean daily maximum minus minimum temperature
+m07.tif,34,m07_dtr_p50,degC,Mean daily maximum minus minimum temperature
+m07.tif,35,m07_dtr_p90,degC,Mean daily maximum minus minimum temperature
+m07.tif,36,m07_dtr_years,years,Mean daily maximum minus minimum temperature
+m08.tif,1,m08_temp_mean,degC,Mean daily mean 2 m air temperature
+m08.tif,2,m08_temp_sd,degC,Mean daily mean 2 m air temperature
+m08.tif,3,m08_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+m08.tif,4,m08_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+m08.tif,5,m08_temp_iqr,degC,Mean daily mean 2 m air temperature
+m08.tif,6,m08_temp_p10,degC,Mean daily mean 2 m air temperature
+m08.tif,7,m08_temp_p50,degC,Mean daily mean 2 m air temperature
+m08.tif,8,m08_temp_p90,degC,Mean daily mean 2 m air temperature
+m08.tif,9,m08_temp_years,years,Mean daily mean 2 m air temperature
+m08.tif,10,m08_tmin_mean,degC,Mean daily minimum temperature
+m08.tif,11,m08_tmin_sd,degC,Mean daily minimum temperature
+m08.tif,12,m08_tmin_residual_sd,degC,Mean daily minimum temperature
+m08.tif,13,m08_tmin_trend,degC per decade,Mean daily minimum temperature
+m08.tif,14,m08_tmin_iqr,degC,Mean daily minimum temperature
+m08.tif,15,m08_tmin_p10,degC,Mean daily minimum temperature
+m08.tif,16,m08_tmin_p50,degC,Mean daily minimum temperature
+m08.tif,17,m08_tmin_p90,degC,Mean daily minimum temperature
+m08.tif,18,m08_tmin_years,years,Mean daily minimum temperature
+m08.tif,19,m08_tmax_mean,degC,Mean daily maximum temperature
+m08.tif,20,m08_tmax_sd,degC,Mean daily maximum temperature
+m08.tif,21,m08_tmax_residual_sd,degC,Mean daily maximum temperature
+m08.tif,22,m08_tmax_trend,degC per decade,Mean daily maximum temperature
+m08.tif,23,m08_tmax_iqr,degC,Mean daily maximum temperature
+m08.tif,24,m08_tmax_p10,degC,Mean daily maximum temperature
+m08.tif,25,m08_tmax_p50,degC,Mean daily maximum temperature
+m08.tif,26,m08_tmax_p90,degC,Mean daily maximum temperature
+m08.tif,27,m08_tmax_years,years,Mean daily maximum temperature
+m08.tif,28,m08_dtr_mean,degC,Mean daily maximum minus minimum temperature
+m08.tif,29,m08_dtr_sd,degC,Mean daily maximum minus minimum temperature
+m08.tif,30,m08_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+m08.tif,31,m08_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+m08.tif,32,m08_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+m08.tif,33,m08_dtr_p10,degC,Mean daily maximum minus minimum temperature
+m08.tif,34,m08_dtr_p50,degC,Mean daily maximum minus minimum temperature
+m08.tif,35,m08_dtr_p90,degC,Mean daily maximum minus minimum temperature
+m08.tif,36,m08_dtr_years,years,Mean daily maximum minus minimum temperature
+m09.tif,1,m09_temp_mean,degC,Mean daily mean 2 m air temperature
+m09.tif,2,m09_temp_sd,degC,Mean daily mean 2 m air temperature
+m09.tif,3,m09_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+m09.tif,4,m09_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+m09.tif,5,m09_temp_iqr,degC,Mean daily mean 2 m air temperature
+m09.tif,6,m09_temp_p10,degC,Mean daily mean 2 m air temperature
+m09.tif,7,m09_temp_p50,degC,Mean daily mean 2 m air temperature
+m09.tif,8,m09_temp_p90,degC,Mean daily mean 2 m air temperature
+m09.tif,9,m09_temp_years,years,Mean daily mean 2 m air temperature
+m09.tif,10,m09_tmin_mean,degC,Mean daily minimum temperature
+m09.tif,11,m09_tmin_sd,degC,Mean daily minimum temperature
+m09.tif,12,m09_tmin_residual_sd,degC,Mean daily minimum temperature
+m09.tif,13,m09_tmin_trend,degC per decade,Mean daily minimum temperature
+m09.tif,14,m09_tmin_iqr,degC,Mean daily minimum temperature
+m09.tif,15,m09_tmin_p10,degC,Mean daily minimum temperature
+m09.tif,16,m09_tmin_p50,degC,Mean daily minimum temperature
+m09.tif,17,m09_tmin_p90,degC,Mean daily minimum temperature
+m09.tif,18,m09_tmin_years,years,Mean daily minimum temperature
+m09.tif,19,m09_tmax_mean,degC,Mean daily maximum temperature
+m09.tif,20,m09_tmax_sd,degC,Mean daily maximum temperature
+m09.tif,21,m09_tmax_residual_sd,degC,Mean daily maximum temperature
+m09.tif,22,m09_tmax_trend,degC per decade,Mean daily maximum temperature
+m09.tif,23,m09_tmax_iqr,degC,Mean daily maximum temperature
+m09.tif,24,m09_tmax_p10,degC,Mean daily maximum temperature
+m09.tif,25,m09_tmax_p50,degC,Mean daily maximum temperature
+m09.tif,26,m09_tmax_p90,degC,Mean daily maximum temperature
+m09.tif,27,m09_tmax_years,years,Mean daily maximum temperature
+m09.tif,28,m09_dtr_mean,degC,Mean daily maximum minus minimum temperature
+m09.tif,29,m09_dtr_sd,degC,Mean daily maximum minus minimum temperature
+m09.tif,30,m09_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+m09.tif,31,m09_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+m09.tif,32,m09_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+m09.tif,33,m09_dtr_p10,degC,Mean daily maximum minus minimum temperature
+m09.tif,34,m09_dtr_p50,degC,Mean daily maximum minus minimum temperature
+m09.tif,35,m09_dtr_p90,degC,Mean daily maximum minus minimum temperature
+m09.tif,36,m09_dtr_years,years,Mean daily maximum minus minimum temperature
+m10.tif,1,m10_temp_mean,degC,Mean daily mean 2 m air temperature
+m10.tif,2,m10_temp_sd,degC,Mean daily mean 2 m air temperature
+m10.tif,3,m10_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+m10.tif,4,m10_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+m10.tif,5,m10_temp_iqr,degC,Mean daily mean 2 m air temperature
+m10.tif,6,m10_temp_p10,degC,Mean daily mean 2 m air temperature
+m10.tif,7,m10_temp_p50,degC,Mean daily mean 2 m air temperature
+m10.tif,8,m10_temp_p90,degC,Mean daily mean 2 m air temperature
+m10.tif,9,m10_temp_years,years,Mean daily mean 2 m air temperature
+m10.tif,10,m10_tmin_mean,degC,Mean daily minimum temperature
+m10.tif,11,m10_tmin_sd,degC,Mean daily minimum temperature
+m10.tif,12,m10_tmin_residual_sd,degC,Mean daily minimum temperature
+m10.tif,13,m10_tmin_trend,degC per decade,Mean daily minimum temperature
+m10.tif,14,m10_tmin_iqr,degC,Mean daily minimum temperature
+m10.tif,15,m10_tmin_p10,degC,Mean daily minimum temperature
+m10.tif,16,m10_tmin_p50,degC,Mean daily minimum temperature
+m10.tif,17,m10_tmin_p90,degC,Mean daily minimum temperature
+m10.tif,18,m10_tmin_years,years,Mean daily minimum temperature
+m10.tif,19,m10_tmax_mean,degC,Mean daily maximum temperature
+m10.tif,20,m10_tmax_sd,degC,Mean daily maximum temperature
+m10.tif,21,m10_tmax_residual_sd,degC,Mean daily maximum temperature
+m10.tif,22,m10_tmax_trend,degC per decade,Mean daily maximum temperature
+m10.tif,23,m10_tmax_iqr,degC,Mean daily maximum temperature
+m10.tif,24,m10_tmax_p10,degC,Mean daily maximum temperature
+m10.tif,25,m10_tmax_p50,degC,Mean daily maximum temperature
+m10.tif,26,m10_tmax_p90,degC,Mean daily maximum temperature
+m10.tif,27,m10_tmax_years,years,Mean daily maximum temperature
+m10.tif,28,m10_dtr_mean,degC,Mean daily maximum minus minimum temperature
+m10.tif,29,m10_dtr_sd,degC,Mean daily maximum minus minimum temperature
+m10.tif,30,m10_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+m10.tif,31,m10_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+m10.tif,32,m10_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+m10.tif,33,m10_dtr_p10,degC,Mean daily maximum minus minimum temperature
+m10.tif,34,m10_dtr_p50,degC,Mean daily maximum minus minimum temperature
+m10.tif,35,m10_dtr_p90,degC,Mean daily maximum minus minimum temperature
+m10.tif,36,m10_dtr_years,years,Mean daily maximum minus minimum temperature
+m11.tif,1,m11_temp_mean,degC,Mean daily mean 2 m air temperature
+m11.tif,2,m11_temp_sd,degC,Mean daily mean 2 m air temperature
+m11.tif,3,m11_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+m11.tif,4,m11_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+m11.tif,5,m11_temp_iqr,degC,Mean daily mean 2 m air temperature
+m11.tif,6,m11_temp_p10,degC,Mean daily mean 2 m air temperature
+m11.tif,7,m11_temp_p50,degC,Mean daily mean 2 m air temperature
+m11.tif,8,m11_temp_p90,degC,Mean daily mean 2 m air temperature
+m11.tif,9,m11_temp_years,years,Mean daily mean 2 m air temperature
+m11.tif,10,m11_tmin_mean,degC,Mean daily minimum temperature
+m11.tif,11,m11_tmin_sd,degC,Mean daily minimum temperature
+m11.tif,12,m11_tmin_residual_sd,degC,Mean daily minimum temperature
+m11.tif,13,m11_tmin_trend,degC per decade,Mean daily minimum temperature
+m11.tif,14,m11_tmin_iqr,degC,Mean daily minimum temperature
+m11.tif,15,m11_tmin_p10,degC,Mean daily minimum temperature
+m11.tif,16,m11_tmin_p50,degC,Mean daily minimum temperature
+m11.tif,17,m11_tmin_p90,degC,Mean daily minimum temperature
+m11.tif,18,m11_tmin_years,years,Mean daily minimum temperature
+m11.tif,19,m11_tmax_mean,degC,Mean daily maximum temperature
+m11.tif,20,m11_tmax_sd,degC,Mean daily maximum temperature
+m11.tif,21,m11_tmax_residual_sd,degC,Mean daily maximum temperature
+m11.tif,22,m11_tmax_trend,degC per decade,Mean daily maximum temperature
+m11.tif,23,m11_tmax_iqr,degC,Mean daily maximum temperature
+m11.tif,24,m11_tmax_p10,degC,Mean daily maximum temperature
+m11.tif,25,m11_tmax_p50,degC,Mean daily maximum temperature
+m11.tif,26,m11_tmax_p90,degC,Mean daily maximum temperature
+m11.tif,27,m11_tmax_years,years,Mean daily maximum temperature
+m11.tif,28,m11_dtr_mean,degC,Mean daily maximum minus minimum temperature
+m11.tif,29,m11_dtr_sd,degC,Mean daily maximum minus minimum temperature
+m11.tif,30,m11_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+m11.tif,31,m11_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+m11.tif,32,m11_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+m11.tif,33,m11_dtr_p10,degC,Mean daily maximum minus minimum temperature
+m11.tif,34,m11_dtr_p50,degC,Mean daily maximum minus minimum temperature
+m11.tif,35,m11_dtr_p90,degC,Mean daily maximum minus minimum temperature
+m11.tif,36,m11_dtr_years,years,Mean daily maximum minus minimum temperature
+m12.tif,1,m12_temp_mean,degC,Mean daily mean 2 m air temperature
+m12.tif,2,m12_temp_sd,degC,Mean daily mean 2 m air temperature
+m12.tif,3,m12_temp_residual_sd,degC,Mean daily mean 2 m air temperature
+m12.tif,4,m12_temp_trend,degC per decade,Mean daily mean 2 m air temperature
+m12.tif,5,m12_temp_iqr,degC,Mean daily mean 2 m air temperature
+m12.tif,6,m12_temp_p10,degC,Mean daily mean 2 m air temperature
+m12.tif,7,m12_temp_p50,degC,Mean daily mean 2 m air temperature
+m12.tif,8,m12_temp_p90,degC,Mean daily mean 2 m air temperature
+m12.tif,9,m12_temp_years,years,Mean daily mean 2 m air temperature
+m12.tif,10,m12_tmin_mean,degC,Mean daily minimum temperature
+m12.tif,11,m12_tmin_sd,degC,Mean daily minimum temperature
+m12.tif,12,m12_tmin_residual_sd,degC,Mean daily minimum temperature
+m12.tif,13,m12_tmin_trend,degC per decade,Mean daily minimum temperature
+m12.tif,14,m12_tmin_iqr,degC,Mean daily minimum temperature
+m12.tif,15,m12_tmin_p10,degC,Mean daily minimum temperature
+m12.tif,16,m12_tmin_p50,degC,Mean daily minimum temperature
+m12.tif,17,m12_tmin_p90,degC,Mean daily minimum temperature
+m12.tif,18,m12_tmin_years,years,Mean daily minimum temperature
+m12.tif,19,m12_tmax_mean,degC,Mean daily maximum temperature
+m12.tif,20,m12_tmax_sd,degC,Mean daily maximum temperature
+m12.tif,21,m12_tmax_residual_sd,degC,Mean daily maximum temperature
+m12.tif,22,m12_tmax_trend,degC per decade,Mean daily maximum temperature
+m12.tif,23,m12_tmax_iqr,degC,Mean daily maximum temperature
+m12.tif,24,m12_tmax_p10,degC,Mean daily maximum temperature
+m12.tif,25,m12_tmax_p50,degC,Mean daily maximum temperature
+m12.tif,26,m12_tmax_p90,degC,Mean daily maximum temperature
+m12.tif,27,m12_tmax_years,years,Mean daily maximum temperature
+m12.tif,28,m12_dtr_mean,degC,Mean daily maximum minus minimum temperature
+m12.tif,29,m12_dtr_sd,degC,Mean daily maximum minus minimum temperature
+m12.tif,30,m12_dtr_residual_sd,degC,Mean daily maximum minus minimum temperature
+m12.tif,31,m12_dtr_trend,degC per decade,Mean daily maximum minus minimum temperature
+m12.tif,32,m12_dtr_iqr,degC,Mean daily maximum minus minimum temperature
+m12.tif,33,m12_dtr_p10,degC,Mean daily maximum minus minimum temperature
+m12.tif,34,m12_dtr_p50,degC,Mean daily maximum minus minimum temperature
+m12.tif,35,m12_dtr_p90,degC,Mean daily maximum minus minimum temperature
+m12.tif,36,m12_dtr_years,years,Mean daily maximum minus minimum temperature

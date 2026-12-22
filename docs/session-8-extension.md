@@ -1,6 +1,6 @@
 # Session 8 extension · What does downscaling add?
 
-Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault).
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault). Use the [version without 2016](without-2016.md) for those.
 
 [Illustrated report](../reports/session-8-extension.pdf) · [Scores](../results/extension-8/scores.csv) · [Paired comparisons](../results/extension-8/parents.csv) · [All outputs](../results/extension-8/)
 

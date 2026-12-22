@@ -102,3 +102,7 @@ Keep cross-country pairs as a separate extension. They compare two regions and t
 ## 2026-12-22 · Explaining CHELSA from its method
 
 Call an explanation confirmed only when a check written beforehand supports it, and report checks that narrowly fail as failed. Keep the original session results unchanged. Report the 2016 fault as a separate sensitivity beside the planned analysis. The maintainer decides whether 2016 joins the flagged years. See [Synthesis A](synthesis-a.md).
+
+## 2026-12-22 · Swiss temperature without 2016
+
+Approved by the maintainer. Keep the original results of Sessions 7–15 and add a version without 2016. Use that version for Swiss temperature, also in the paper. Keep the originals for the Netherlands and for rain. Remove the whole year from all sources, so that every product is compared on the same complete years. Run the original scoring code without changes. See [Swiss temperature without 2016](without-2016.md).

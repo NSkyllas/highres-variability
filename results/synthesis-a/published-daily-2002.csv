@@ -1,0 +1,176 @@
+date,place,reference,size
+2001-11-15,Alps,True,0.970552
+2001-12-15,Alps,True,0.96481
+2003-11-15,Alps,True,1.03242
+2003-12-15,Alps,True,1.03222
+2002-11-15,Alps,False,0.962314
+2002-11-16,Alps,False,0.930585
+2002-11-17,Alps,False,0.974826
+2002-11-18,Alps,False,0.966437
+2002-11-19,Alps,False,0.969126
+2002-11-20,Alps,False,1.00892
+2002-11-21,Alps,False,2.20586
+2002-11-22,Alps,False,0.986861
+2002-11-23,Alps,False,1.01276
+2002-11-24,Alps,False,0.990121
+2002-11-25,Alps,False,0.975082
+2002-11-26,Alps,False,0.966026
+2002-11-27,Alps,False,2.20873
+2002-11-28,Alps,False,2.18928
+2002-11-29,Alps,False,2.26992
+2002-11-30,Alps,False,2.24909
+2002-12-01,Alps,False,1.01701
+2002-12-02,Alps,False,1.00568
+2002-12-03,Alps,False,1.01035
+2002-12-04,Alps,False,2.20919
+2002-12-05,Alps,False,0.980749
+2002-12-06,Alps,False,1.0701
+2002-12-07,Alps,False,2.24841
+2002-12-08,Alps,False,2.18151
+2002-12-09,Alps,False,1.01134
+2002-12-10,Alps,False,0.993897
+2002-12-11,Alps,False,0.979982
+2002-12-12,Alps,False,1.01091
+2002-12-13,Alps,False,0.985441
+2002-12-14,Alps,False,1.00656
+2002-12-15,Alps,False,1.00312
+2001-11-15,Rocky Mountains,True,1.09343
+2001-12-15,Rocky Mountains,True,0.856384
+2003-11-15,Rocky Mountains,True,0.989749
+2003-12-15,Rocky Mountains,True,1.06044
+2002-11-15,Rocky Mountains,False,1.02974
+2002-11-16,Rocky Mountains,False,0.908028
+2002-11-17,Rocky Mountains,False,0.737504
+2002-11-18,Rocky Mountains,False,0.924477
+2002-11-19,Rocky Mountains,False,0.877852
+2002-11-20,Rocky Mountains,False,0.795364
+2002-11-21,Rocky Mountains,False,1.93684
+2002-11-22,Rocky Mountains,False,0.699042
+2002-11-23,Rocky Mountains,False,0.88551
+2002-11-24,Rocky Mountains,False,0.998062
+2002-11-25,Rocky Mountains,False,0.954877
+2002-11-26,Rocky Mountains,False,0.886382
+2002-11-27,Rocky Mountains,False,1.83943
+2002-11-28,Rocky Mountains,False,1.81573
+2002-11-29,Rocky Mountains,False,1.79526
+2002-11-30,Rocky Mountains,False,1.89878
+2002-12-01,Rocky Mountains,False,0.781765
+2002-12-02,Rocky Mountains,False,0.935441
+2002-12-03,Rocky Mountains,False,0.753249
+2002-12-04,Rocky Mountains,False,1.88341
+2002-12-05,Rocky Mountains,False,0.937935
+2002-12-06,Rocky Mountains,False,0.848255
+2002-12-07,Rocky Mountains,False,1.92633
+2002-12-08,Rocky Mountains,False,1.93632
+2002-12-09,Rocky Mountains,False,0.727389
+2002-12-10,Rocky Mountains,False,0.619472
+2002-12-11,Rocky Mountains,False,0.774721
+2002-12-12,Rocky Mountains,False,1.07083
+2002-12-13,Rocky Mountains,False,0.944132
+2002-12-14,Rocky Mountains,False,0.81862
+2002-12-15,Rocky Mountains,False,0.811821
+2001-11-15,Andes,True,1.05987
+2001-12-15,Andes,True,0.8612
+2003-11-15,Andes,True,1.00252
+2003-12-15,Andes,True,1.07641
+2002-11-15,Andes,False,1.00318
+2002-11-16,Andes,False,1.00468
+2002-11-17,Andes,False,1.01873
+2002-11-18,Andes,False,1.02056
+2002-11-19,Andes,False,1.01694
+2002-11-20,Andes,False,1.0103
+2002-11-21,Andes,False,1.96169
+2002-11-22,Andes,False,0.91306
+2002-11-23,Andes,False,0.876125
+2002-11-24,Andes,False,0.938154
+2002-11-25,Andes,False,1.00425
+2002-11-26,Andes,False,1.00049
+2002-11-27,Andes,False,1.90654
+2002-11-28,Andes,False,1.90366
+2002-11-29,Andes,False,2.0152
+2002-11-30,Andes,False,2.01655
+2002-12-01,Andes,False,1.05647
+2002-12-02,Andes,False,1.04958
+2002-12-03,Andes,False,1.01722
+2002-12-04,Andes,False,2.02089
+2002-12-05,Andes,False,1.05408
+2002-12-06,Andes,False,1.03994
+2002-12-07,Andes,False,2.03905
+2002-12-08,Andes,False,2.06531
+2002-12-09,Andes,False,1.08348
+2002-12-10,Andes,False,1.07146
+2002-12-11,Andes,False,1.0089
+2002-12-12,Andes,False,0.97077
+2002-12-13,Andes,False,0.977129
+2002-12-14,Andes,False,0.958372
+2002-12-15,Andes,False,1.0444
+2001-11-15,Himalaya,True,0.873806
+2001-12-15,Himalaya,True,1.05372
+2003-11-15,Himalaya,True,1.07983
+2003-12-15,Himalaya,True,0.99264
+2002-11-15,Himalaya,False,1.0458
+2002-11-16,Himalaya,False,1.05022
+2002-11-17,Himalaya,False,0.94826
+2002-11-18,Himalaya,False,0.917974
+2002-11-19,Himalaya,False,0.969388
+2002-11-20,Himalaya,False,0.936644
+2002-11-21,Himalaya,False,1.67318
+2002-11-22,Himalaya,False,0.871471
+2002-11-23,Himalaya,False,0.792132
+2002-11-24,Himalaya,False,0.825497
+2002-11-25,Himalaya,False,0.937575
+2002-11-26,Himalaya,False,0.976208
+2002-11-27,Himalaya,False,1.61301
+2002-11-28,Himalaya,False,1.53705
+2002-11-29,Himalaya,False,1.51949
+2002-11-30,Himalaya,False,1.57629
+2002-12-01,Himalaya,False,1.01309
+2002-12-02,Himalaya,False,0.911993
+2002-12-03,Himalaya,False,0.924133
+2002-12-04,Himalaya,False,1.71533
+2002-12-05,Himalaya,False,1.00657
+2002-12-06,Himalaya,False,1.04114
+2002-12-07,Himalaya,False,1.76766
+2002-12-08,Himalaya,False,1.76544
+2002-12-09,Himalaya,False,1.01227
+2002-12-10,Himalaya,False,0.985591
+2002-12-11,Himalaya,False,1.02432
+2002-12-12,Himalaya,False,0.982748
+2002-12-13,Himalaya,False,0.850736
+2002-12-14,Himalaya,False,0.85386
+2002-12-15,Himalaya,False,0.90111
+2001-11-15,Caucasus,True,1.08193
+2001-12-15,Caucasus,True,1.00262
+2003-11-15,Caucasus,True,0.955739
+2003-12-15,Caucasus,True,0.959707
+2002-11-15,Caucasus,False,1.03587
+2002-11-16,Caucasus,False,1.01985
+2002-11-17,Caucasus,False,1.01755
+2002-11-18,Caucasus,False,1.01702
+2002-11-19,Caucasus,False,1.00549
+2002-11-20,Caucasus,False,1.00513
+2002-11-21,Caucasus,False,2.27312
+2002-11-22,Caucasus,False,0.978922
+2002-11-23,Caucasus,False,0.960524
+2002-11-24,Caucasus,False,1.02224
+2002-11-25,Caucasus,False,0.984217
+2002-11-26,Caucasus,False,0.938814
+2002-11-27,Caucasus,False,1.98972
+2002-11-28,Caucasus,False,2.2037
+2002-11-29,Caucasus,False,2.13415
+2002-11-30,Caucasus,False,1.92176
+2002-12-01,Caucasus,False,0.662723
+2002-12-02,Caucasus,False,0.676191
+2002-12-03,Caucasus,False,0.806873
+2002-12-04,Caucasus,False,2.00197
+2002-12-05,Caucasus,False,0.998808
+2002-12-06,Caucasus,False,0.903367
+2002-12-07,Caucasus,False,1.82737
+2002-12-08,Caucasus,False,1.6
+2002-12-09,Caucasus,False,0.548863
+2002-12-10,Caucasus,False,0.779978
+2002-12-11,Caucasus,False,0.990866
+2002-12-12,Caucasus,False,1.02592
+2002-12-13,Caucasus,False,1.09721
+2002-12-14,Caucasus,False,1.14162
+2002-12-15,Caucasus,False,1.02906

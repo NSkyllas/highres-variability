@@ -24,6 +24,7 @@ The project runs Python modules from the repository root. Downloaders and extrac
 | Repeatability, recovery and event detection by chance | `src/highres_variability/fifteen_scores.py` |
 | Checks of the CHELSA method and their explanations | `src/highres_variability/synthesis_a.py` |
 | Effect of the 2016 fault, and a check of the published files | `src/highres_variability/synthesis_a_impact.py`, `synthesis_a_remote.py` |
+| Swiss temperature results without 2016, tables and maps | `src/highres_variability/without_2016.py`, `without_2016_maps.py` |
 
 ## Data and processes
 

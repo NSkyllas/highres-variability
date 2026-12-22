@@ -1,6 +1,6 @@
 # Session 13 · Do climate products capture individual events?
 
-Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault).
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault). Use the [version without 2016](without-2016.md) for those.
 
 [Six-page report](../reports/session-13.pdf) · [Distributions](../results/session-13/distributions.csv) · [Event matching](../results/session-13/scores.csv) · [Intervals](../results/session-13/intervals.csv) · [Local data checksums](../results/session-13/manifest.csv)
 

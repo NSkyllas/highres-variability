@@ -1,6 +1,6 @@
 # Session 12 · Which years stand out?
 
-Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault).
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault). Use the [version without 2016](without-2016.md) for those.
 
 [Six-page report](../reports/session-12.pdf) · [Indicator definitions](../results/session-12/indicators.csv) · [New map bands](../results/session-12/catalogue.csv) · [Station validation](../results/session-12/validation.csv) · [Local data checksums](../results/session-12/manifest.csv)
 

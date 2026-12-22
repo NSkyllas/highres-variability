@@ -192,3 +192,11 @@ The work found a fault in the published CHELSA temperatures from 3 September to 
 The work stays within analysis and validation of existing products. The Session 4 comparison still waits for the KNMI download, which is active.
 
 Session 16 remains the next objective and its scope fits. Screen any new mountain region for the 2016 fault first, and check the height correction by day before using a new CHELSA variable or region.
+
+## 2026-12-22 · Swiss temperature without 2016
+
+At the maintainer's request, recalculated the affected station results of Sessions 7–15 and the Swiss temperature maps of Sessions 10 and 12 without 2016. Three conclusions change, all on year-to-year variability. Averages, frost, events and joint conditions hold. On the original pairs, Session 15 now shows 7 instead of 8 lasting Swiss differences. See the [comparison](without-2016.md).
+
+A daily check of the published files found the same 107 affected days in five mountain regions, and the same fault on eight days in 2002. A [note to the CHELSA authors](note-to-chelsa-authors.md) is drafted and has not been sent.
+
+The maps of Sessions 11, 13 and 14 were not rebuilt. Session 16 remains next, and Session 17 should use the version without 2016 for Swiss temperature.

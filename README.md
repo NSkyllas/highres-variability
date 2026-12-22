@@ -2,7 +2,7 @@
 
 [**Official 18-session plan and current status**](docs/roadmap.md) · [Analysis architecture](docs/architecture.md)
 
-[**Synthesis A why CHELSA behaves as it does (PDF)**](reports/synthesis-a.pdf) · [Results by session](docs/synthesis-a.md) · [Method guide](docs/chelsa-method.md)
+[**Synthesis A why CHELSA behaves as it does (PDF)**](reports/synthesis-a.pdf) · [Results by session](docs/synthesis-a.md) · [Method guide](docs/chelsa-method.md) · [**Swiss temperature without 2016**](docs/without-2016.md)
 
 [**Session 15 what averages hide (PDF)**](reports/session-15.pdf) · [Results and map guidance](docs/session-15.md) · [Scores](results/session-15/scores.csv)
 

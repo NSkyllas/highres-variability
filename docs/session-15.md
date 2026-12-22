@@ -1,6 +1,6 @@
 # Session 15 · What do averages hide, and can products find it?
 
-Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault).
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault). Use the [version without 2016](without-2016.md) for those.
 
 [Seven-page report](../reports/session-15.pdf) · [Protocol, written before scoring](session-15-protocol.md) · [Product scores](../results/session-15/scores.csv) · [Observed differences](../results/session-15/real.csv) · [Map guidance](../results/session-15/map-guidance.csv)
 

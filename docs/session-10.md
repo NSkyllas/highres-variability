@@ -1,6 +1,6 @@
 # Session 10 · What do climate averages leave out?
 
-Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault).
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault). Use the [version without 2016](without-2016.md) for those.
 
 [Six-page atlas](../reports/session-10.pdf) · [Core layers](../results/session-10/core.csv) · [Band catalogue](../results/session-10/catalogue.csv) · [Use guide](../results/session-10/use-guide.csv) · [Checksums](../results/session-10/manifest.csv)
 

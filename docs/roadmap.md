@@ -69,7 +69,7 @@ Match stations using observed temperature and precipitation means over common ye
 
 **Complete. A supplement between Sessions 15 and 16, outside the numbering.** [Results by session](synthesis-a.md) · [Illustrated report](../reports/synthesis-a.pdf) · [Method guide](chelsa-method.md) · [Protocol](synthesis-a-protocol.md)
 
-Most errors were already in ERA5. The work also found a fault in CHELSA mountain temperatures from 3 September to 22 December 2016. **Open decision for the maintainer:** how Sessions 7–15 should treat 2016. Until then their results stay as published, with a warning.
+Most errors were already in ERA5. The work also found a fault in CHELSA mountain temperatures from 3 September to 22 December 2016. The original results of Sessions 7–15 stay as published. **For Swiss temperature, use the [version without 2016](without-2016.md)**, also in the paper.
 
 Read Sessions 1–15 through the published CHELSA method and code. Write a method guide, test whether the code's fingerprints appear in our station data, and label each explanation as confirmed, consistent but untested, contradicted, or not explained by the method. Test valley cold air, variability from changing lapse rates, and the origin of dry-spell errors, with predictions written first. Original session results stay unchanged. This explains an existing product and develops no downscaling.
 

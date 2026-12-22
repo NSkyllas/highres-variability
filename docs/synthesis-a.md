@@ -19,11 +19,11 @@ CHELSA warms places below the ERA5 surface and cools places above it. At Swiss s
 
 **It is in the published files.** We read the originals again from the CHELSA server, and they match our copies. On 15 October 2016 Visp has 24.4 °C in the file and 11.4 °C at the station.
 
-**It is not only Switzerland.** On sampled days in October, November and December 2016, the temperature contrast within half a degree was 1.7 to 2.2 times that of 2015 and 2017 in the Alps, Rocky Mountains, Andes, Himalaya and Caucasus. In March, August, early September and on 28 December it was 0.8 to 1.2 times. We checked eight dates, so this is a sample. [Check](../results/synthesis-a/published-files.csv)
+**It is not only Switzerland.** We read every published mean-temperature file from 25 August to 31 December 2016 in the Alps, Rocky Mountains, Andes, Himalaya and Caucasus. In all five places the same 107 days stand out, with a local temperature pattern 1.6 to 2.2 times its normal size (medians). On the other 22 days it is 0.9 to 1.0 times, and the two groups do not overlap anywhere. This points to a fault in the production of whole daily files. [Daily check](../results/synthesis-a/published-daily.csv)
 
 **The cause is unknown.** Daily mean, minimum and maximum are affected equally. The published lapse rate for 15 October 2016 looks normal, so the problem seems to arise when the height correction is applied. Rain is made by a different step, and we saw no sign of the fault in it.
 
-Eight days between 21 November and 8 December 2002 show a similar jump. Seven days in January–March 2007 are flagged for the maximum temperature. Those years were already on our warning list. 2016 was not. [All 122 days](../results/synthesis-a/suspect-days.csv)
+Eight days between 21 November and 8 December 2002 show the same jump in all five places. [Check](../results/synthesis-a/published-daily-2002.csv) Seven days in January–March 2007 are flagged for the maximum temperature. Those years were already on our warning list. 2016 was not. [All 122 days](../results/synthesis-a/suspect-days.csv)
 
 ### What it changes in earlier results
 
@@ -38,7 +38,7 @@ Eight days between 21 November and 8 December 2002 show a similar jump. Seven da
 | Session 15 verdicts, 12 measures in two countries | – | 23 of 24 unchanged | Swiss temperature SD becomes “too little data” |
 | Dutch results and all rain results | – | No visible fault | No |
 
-Rows two and three use this project's common station table, so they differ slightly from the original reports. We did not recalculate every earlier table. Daily event matching, thresholds and maps for autumn 2016 in Switzerland should be treated as unreliable. [Stations](../results/synthesis-a/impact-stations.csv) · [Neighbours](../results/synthesis-a/impact-neighbours.csv) · [Verdicts](../results/synthesis-a/impact-session-15.csv) · [Maps](../results/synthesis-a/impact-maps.csv)
+Rows two and three use this project's common station table, so they differ slightly from the original reports. The [version without 2016](without-2016.md) recalculates the affected results of Sessions 7–15 with their original code. Daily event matching, thresholds and maps for autumn 2016 in Switzerland should be treated as unreliable. [Stations](../results/synthesis-a/impact-stations.csv) · [Neighbours](../results/synthesis-a/impact-neighbours.csv) · [Verdicts](../results/synthesis-a/impact-session-15.csv) · [Maps](../results/synthesis-a/impact-maps.csv)
 
 ## 2. Does our archive behave like the published method?
 

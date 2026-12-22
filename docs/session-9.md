@@ -1,6 +1,6 @@
 # Session 9 · What does daily downscaling add beyond the local climatology?
 
-Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault).
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault). Use the [version without 2016](without-2016.md) for those.
 
 [Illustrated report](../reports/session-9.pdf) · [Station maps](../results/session-9/added-value.png) · [Scores](../results/session-9/scores.csv) · [All tables](../results/session-9/)
 

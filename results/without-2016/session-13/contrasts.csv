@@ -1,0 +1,13 @@
+country,event,stat,reference,difference,low,high,draws
+CHE,frost,detection,ERA5,0.1503564,0.09635322,0.2061096,1000
+CHE,frost,persistence,ERA5,-0.008929982,-0.02787032,0.009880417,1000
+CHE,frost,persistence,Station,0.002688411,-0.0135524,0.01776273,1000
+CHE,ice,detection,ERA5,0.160762,0.1073255,0.2064771,1000
+CHE,ice,persistence,ERA5,-0.04806219,-0.08497855,-0.002131157,1000
+CHE,ice,persistence,Station,0.07141182,0.02208642,0.1177764,1000
+CHE,warm,detection,ERA5,0.2745478,0.1932089,0.3564633,1000
+CHE,warm,persistence,ERA5,0.07579917,0.005678611,0.1520588,1000
+CHE,warm,persistence,Station,-0.06866468,-0.1119194,-0.0303232,1000
+CHE,heatwave,detection,ERA5,0.263101,0.1724245,0.3538757,1000
+CHE,heatwave,persistence,ERA5,0.1638624,-0.1131453,0.3645336,1000
+CHE,heatwave,persistence,Station,-0.04814338,-0.1763765,0.0606552,1000

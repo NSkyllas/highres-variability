@@ -1,6 +1,6 @@
 # Session 8 · How much does climate product choice matter?
 
-Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault).
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault). Use the [version without 2016](without-2016.md) for those.
 
 [Illustrated report](../reports/session-8.pdf) · [Protocol](session-8-protocol.md) · [Scores](../results/session-8/exact-scores.csv) · [Station maps and values](../results/session-8/exact-sites.csv) · [Events](../results/session-8/exact-events.csv)
 
