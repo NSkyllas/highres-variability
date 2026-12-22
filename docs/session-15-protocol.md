@@ -66,3 +66,16 @@ A separate check estimates how often Session 13 events would be detected by chan
 - Added four exploratory checks, which do not affect any label: simulated false-positive rate, leaving out one station at a time, errors in the product's own averages, and CHELSA against ERA5.
 - No measure, tolerance, test or label definition was changed.
 - The group of Swiss pairs at least 200 m apart in elevation contains 4 pairs and could not be scored.
+
+## Cross-country extension · Written before scoring
+
+Requested after the main results were known. All main results stay unchanged. No Dutch–Swiss pair had been counted or scored when this was written.
+
+**Question.** When a Dutch and a Swiss place have nearly the same average temperature and rainfall, do they have the same climate, and do products show the difference? This concerns comparison between regions, not between nearby places.
+
+- **Pairs.** One Dutch and one Swiss station, with the same rule (0.5 °C, 5%, at least 20 shared years), measures, tests, intervals, labels and Holm adjustment over 12 measures. Differences are Swiss minus Dutch.
+- **Averages.** One linear model with squared temperature, trained on stations of both countries and leaving out the blocks of both stations.
+- **Shared country difference.** All pairs compare the same two countries, so a common difference makes odd and even years agree and signs easy to predict. Report the mean difference separately. Then remove the mean of the pairs, separately in the observations and in each product, and repeat the repeatability and rank tests on what remains. A result that disappears then concerns the two countries, not individual places.
+- **Independence.** Two countries are one regional contrast. Station resampling describes these stations and cannot show how far the result extends to other countries. Differences between KNMI and MeteoSwiss instruments, siting and daily observation times cannot be separated from climate.
+- **Seasons.** Describe the seasonal temperature and rainfall of the pairs, to show how equal annual averages arise.
+- **Sensitivity.** The stricter and looser tolerances, matching on spring or summer averages, and omission of 1991, 2002 and 2007.
