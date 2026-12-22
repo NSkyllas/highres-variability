@@ -1,11 +1,11 @@
 ---
 name: science-climate-ecology
-description: Choosing, checking and interpreting climate and weather data for ecological questions, and handling animal tracks and large gridded files. Use when a project works with climate products, weather stations, phenology, species exposure or tracking data, before choosing variables or downloading anything.
+description: Choosing, checking and interpreting climate and weather data for ecological questions, and handling animal tracks. Use when a project works with climate products, weather stations, phenology, species exposure or tracking data, before choosing variables or downloading anything.
 ---
 
 # Climate and ecology
 
-**Draft of 22 December 2026, waiting for the maintainer's corrections.** Page numbers refer to [the maintainer's thesis](https://pure.rug.nl/ws/files/1566565137/Complete_thesis.pdf). Rules without a page come from the projects that followed it. General rules on testing, uncertainty and wording are in the `science-analysis` skill.
+**Draft of 22 December 2026, waiting for the maintainer's corrections.** Page numbers refer to [the maintainer's thesis](https://pure.rug.nl/ws/files/1566565137/Complete_thesis.pdf). Rules without a page come from the projects that followed it. General rules on testing are in `science-analysis`, and on files and downloads in `science-data`.
 
 ## Begin with the organism
 
@@ -58,12 +58,3 @@ Observations used to build a product cannot validate it independently. Say so wh
 - **A quantity computed from weather inherits its error.** Airspeed comes from ground speed and wind, so wind errors alone can imitate compensation. Simulate an animal that does not respond before claiming that one does.
 - Do not assume straight-line responses. Look at the shape first.
 - Unpublished tracks belong to collaborators. Never commit or send them without permission.
-
-## Large data, small computer
-
-- Estimate the size first. Read a time series at points, or one region, instead of whole files. The `project` skill holds the limits agreed with the maintainer.
-- Try one file, then check values against a second reader before the full run.
-- Process in blocks, one heavy job at a time, under a memory limit. Write to disk and not to a RAM-backed `/tmp`.
-- Save finished pieces, so that an interrupted run can continue.
-- Keep only what the project needs, cropped where no used value changes. Ask before deleting anything you did not create. Record what was removed and how to get it back.
-- Keep credentials and raw data out of Git.

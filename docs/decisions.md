@@ -126,3 +126,7 @@ Added a fourth skill, `science-climate-ecology`, for what the maintainer's clima
 ## 2026-12-22 · The maintainer's philosophy and the right to interpret
 
 Added `science-philosophy`, a one-page draft in the maintainer's voice, from an interview and the thesis. Its central limit applies to all work: an agent does not decide or interpret results before the maintainer understands them. Session 18 therefore includes a slow read, several feedback rounds, and a list of earlier choices that still need the maintainer's judgement. Existing results do not change.
+
+## 2026-12-22 · Two more science skills
+
+Added drafts of `science-data` (sources, traceable steps, storage and sharing) and `science-story` (message, layers, readers and figures). The rules for large files moved from `science-climate-ecology` to `science-data`. Short parts on starting a project and literature joined `science-session`, and prediction models joined `science-analysis`. `science-session` is the entry point, so that an agent loads the others only when needed. No further science skills are planned until these have been used in a second project.

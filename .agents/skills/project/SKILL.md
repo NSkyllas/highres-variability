@@ -22,7 +22,7 @@ Use the solo workflow in this section where it differs from the guidelines.
 
 ## Research sessions
 
-Read the `science-philosophy` skill first. Then follow the `science-session`, `science-analysis`, `science-climate-ecology` and `science-review` skills. This project adds:
+Start with the `science-session` skill. It says when to load the other `science-*` skills. The field skill here is `science-climate-ecology`. This project adds:
 
 - **Plan.** The official 18-session plan is `docs/roadmap.md`. Read it before a session, and follow its "Required review after every session" afterwards. Log the review in `docs/log.md` and decisions in `docs/decisions.md`. Tell the user how the session fits the plan and what the next numbered objective is.
 - **Scope.** Analysis, calculation and validation of existing climate products. Do not develop or improve downscaling methods.

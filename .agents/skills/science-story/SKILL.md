@@ -1,0 +1,48 @@
+---
+name: science-story
+description: Turning results into a clear story with real-life meaning, in text, figures and maps. Use when outlining or writing a report, manuscript, summary or talk, and when making a figure for a reader.
+---
+
+# Science story
+
+**Draft of 22 December 2026, waiting for the maintainer's corrections.** Start only from results the maintainer has understood. Afterwards, check the text with `science-review`.
+
+## Find the message
+
+- Write the main message in one sentence without jargon. If that fails, the result is not yet understood.
+- Say what it means for a real animal, place or decision, and only as far as the evidence reaches.
+- Agree the message and outline with the maintainer before writing.
+
+## Build it in layers
+
+1. **Story:** the question, what we found, how sure we are and what it means.
+2. **Steps:** how raw data became that conclusion, and what could go wrong.
+3. **Record:** tables, checks, failed attempts and code.
+
+Keep everything, but not everything in the story. A limit that changes the conclusion belongs in the story, never only in the record.
+
+## Fit the reader
+
+| Reader | Lead with |
+|---|---|
+| Nature manager | What to do differently, where, and when not to rely on it |
+| Ecologist | Which data and method suit their question, and why |
+| Climate or data scientist | Method, validation and uncertainty |
+
+The evidence and its certainty stay the same for everyone. Only the order, detail and words change.
+
+## Write simply
+
+- One idea per paragraph, its main point first. Short sentences and familiar words.
+- Explain a term before using it. Use one name for one thing.
+- Give a number something to compare with, such as "3 days, about half the usual difference between years".
+- Follow one real example, such as a station or an animal, from data to meaning. Say whether it is typical.
+
+## Figures and maps
+
+- One message per figure, stated in its title. A reader should understand it without the text.
+- Label directly, with units. Show the uncertainty and sample size.
+- Use the same colours for the same things throughout, and colours that colour-blind readers can tell apart.
+- Give panels that are compared the same scale. Say so when an axis does not start at zero and that could mislead.
+- On a map, mark where data are missing, untested or unreliable. Fine detail must not suggest more accuracy than there is.
+- Look at the finished figure at its real size before using it.

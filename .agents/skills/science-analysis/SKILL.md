@@ -23,6 +23,14 @@ Field-specific preferences are in the `project` skill and the documents it names
 - Compare all candidates on the same cases.
 - Adjust for many tests, or say how many were made.
 
+## Prediction models
+
+- Say first whether the aim is to predict or to explain. A black box may predict, cautiously. It does not explain.
+- Prefer the simplest model that does the job. A complex one must clearly beat it on the same unseen data.
+- Test on whole places, years or individuals the model has not seen, matching how it will be used. Tune on the training data only, and touch the final test once.
+- Say where the model leaves the range of its training data. Do not trust it there without a separate test.
+- Check whether its stated certainty is right, not only its average error.
+
 ## Uncertainty
 
 - Keep sources apart: limited sample, measurement, choice of data or model, and error shared by all. Do not add up sources that overlap.

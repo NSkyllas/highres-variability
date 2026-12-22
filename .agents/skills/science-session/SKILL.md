@@ -5,11 +5,18 @@ description: How to start, run and close one piece of research (a session, phase
 
 # Science session
 
+Read the `science-philosophy` skill once at the start. Load the others only when the work reaches them: `science-data` for files, `science-analysis` for tests, `science-story` for writing, `science-review` before handover, and the field skill for the subject.
+
 The plan, its numbering and any extra steps are in the `project` skill. This skill holds what applies to every session.
+
+## Starting a new project
+
+Agree one page with the maintainer before downloading or coding: the question, who will use the answer and for what, the data available and who owns them, what is out of scope, and what would count as done. Split the work into sessions from there.
 
 ## 1. Before starting
 
 - Read the research plan and the results this session builds on. Write down which relevant numbers are already known.
+- Look for what is already published: reviews, the papers behind the data and methods, and work that disagrees. Read the passage that supports a claim before citing it. Never cite from memory or from a search summary, and say when only the abstract was read.
 - State the question in one sentence, and what answer would change a conclusion.
 - Say for each part whether it is a **test** (question and rule fixed beforehand) or **exploratory** (looking for patterns). Both are fine. Presenting one as the other is not.
 - Raise scope changes, large downloads and choices that need the maintainer now, not halfway.
@@ -30,7 +37,6 @@ Afterwards, list every deviation in a section "Changes after scoring", with its 
 ## 3. While working
 
 - Test code on made-up data with a known answer before using it on real data.
-- Keep the scripts that produce each table and figure.
 - When a result looks surprising, check the calculation first and the explanation second.
 - Checks added after seeing results are welcome. Label them exploratory.
 
