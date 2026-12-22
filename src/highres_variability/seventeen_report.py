@@ -125,12 +125,12 @@ def answer(n):
         ["When was it unusually hot at this place?", "Yes", f"Finds {span(h)} of hot days, if hot is judged against CHELSA's own climate"],
         ["Which places in a region are warmer or wetter on average?", "Yes", f"Order of places agrees {k('midpoint')} for temperature and {k('rain')} for rain"],
         ["Which years had long dry spells or an extreme wettest day?", "Yes, with care", f"Agreement only {span(s.r['years'][['dry_spell', 'dry14']], 1, 2, '')} and {r('wettest_day')}"],
-        ["How many rainy, hot or dry days were there?", "No", f"Rainy days {off['wet_days']} too many. Days of 25+ °C {off['warm_days']} and dry spells of 14+ days {off['dry14']} too few"],
+        ["How many rainy days, hot days or long dry spells were there?", "No", f"Rainy days {off['wet_days']} too many. Days of 25+ °C {off['warm_days']} and dry spells of 14+ days {off['dry14']} too few"],
         ["Which of two places with similar averages is more extreme?", "No", "Convincing in only 2 of 27 tested cases, both Dutch"],
     ]
     y = grid(f, cells, 0.065, 0.67, [0.34, 0.14, 0.39], 0.066, ["Your question", "Use CHELSA?", "Why"], wrap=(46, 20, 52))
-    para(f, 0.065, y - 0.008, "For these counts and other amounts, simply taking the average of other stations in the region is more often better than CHELSA than worse (page 4). Long averages are a different matter. CHELSA clearly improves average temperature and yearly rain over ERA5 in the three regions with hills or mountains (page 6). All results are for 1990–2019 in four European regions.", 116, 10)
-    note(f, "This is a draft. Boxes called “What it means” were agreed with the maintainer where marked, and are otherwise proposals. The technical guide, docs/session-17.md, links every number to its table.", 0.085)
+    para(f, 0.065, y - 0.008, "For amounts, simply taking the average of other stations in the region is more often better than CHELSA than worse (page 4). Long averages are a different matter. CHELSA clearly improves average temperature and yearly rain over ERA5 in the three regions with hills or mountains (page 6). All results are for 1990–2019 in four European regions.", 116, 10)
+    note(f, "This is a draft. Boxes called “What it means” are marked as agreed or proposed. Agreed means by the maintainer, the researcher who leads this project. The technical guide, docs/session-17.md, links every number to its table.", 0.085)
     return f
 
 
@@ -150,7 +150,7 @@ def compared(n):
         if g["properties"]["iso_3166_2"] in sum(REGIONS.values(), []):
             outline(ax, g["geometry"], color="#7d929b", lw=0.8)
     used = read("amount").groupby("region").stations.max()
-    for c, x, y, t in [("NLD", 1.3, 52.9, "Netherlands"), ("CHE", 10.7, 46.0, "Switzerland"), ("DEC", 9.6, 54.6, "Central-eastern Germany"), ("FRM", 1.2, 44.9, "Mediterranean\nFrance")]:
+    for c, x, y, t in [("NLD", 0.7, 53.6, "Netherlands"), ("CHE", 10.7, 46.0, "Switzerland"), ("DEC", 9.6, 54.6, "Central-eastern Germany"), ("FRM", 1.2, 44.9, "Mediterranean\nFrance")]:
         g = s[s.country == c]
         ax.scatter(g.lon, g.lat, s=8, color=COLOUR[c], zorder=3)
         ax.text(x, y, f"{t}\n{used[c]} stations", color=COLOUR[c] if c != "NLD" else "#6f838c", weight="bold", size=9, bbox=dict(fc="white", ec="none", pad=1), zorder=4)
@@ -179,23 +179,23 @@ def measured(n):
         "Each measure is calculated per station and year, in the same way for stations and products. We checked 17 measures. The ten most useful for ecology are shown in this report.",
     )
     cells = [
-        ["Average temperature", "Midpoint of each day's lowest and highest temperature, averaged over the year"],
+        ["Average temperature, annual rain", "Midpoint of each day's lowest and highest temperature, averaged over the year. Rain is added up over the year"],
         ["Rainy day, dry day", "At least 1 mm of rain. Below that, the day is dry"],
         ["Wettest day, days of 20+ mm", "The largest daily rain of the year, and the number of days with at least 20 mm"],
         ["Longest dry spell, dry spells of 14+ days", "Dry days in a row: the longest run of the year, and the number of runs of at least 14 days"],
         ["Frost day, day of 25+ °C", "Lowest temperature below 0 °C, and highest temperature of at least 25 °C"],
         ["Hot, dry day", "April–September day of 25+ °C inside a dry spell of at least 7 days"],
     ]
-    y = grid(f, cells, 0.065, 0.775, [0.31, 0.56], [0.037, 0.037, 0.037, 0.054, 0.037, 0.04], ["Measure", "Definition"], 9.5, (50, 80))
+    y = grid(f, cells, 0.065, 0.775, [0.31, 0.56], [0.056, 0.037, 0.037, 0.056, 0.037, 0.04], ["Measure", "Definition"], 9.5, (50, 80))
     y = para(f, 0.065, y - 0.004, "The seven others: how much temperature and rain vary between years, the change from day to day, the share of 7-day dry spells that reach 14 days, the longest frost spell, frost after spring warming, and a mild 14-day spring window. "
-             "Four of these need a recorded daily average temperature. French stations lack it, and we did not download it for JRA-3Q.", 116, 9.5) - 0.012
+             "Four of these need a recorded daily average temperature, which is missing for France and JRA-3Q. That gives 64 cases: 17 measures in three regions and 13 in France.", 116, 9.5) - 0.012
     cells = [
         ["Planned or added?", "All questions were planned before scoring, except whose error it is (page 6) and the Dutch maps (page 9). The limits for a small error (page 4) and a second monthly test (page 11) were also added afterwards"],
-        ["“Clearly” or “clear”", "The 95% range excludes no difference. We get that range by recalculating 2,000 times with different groups of stations, each group within about 50 km"],
+        ["“Clearly” or “clear”", "The 95% range of the difference does not include zero. We get it by recalculating 2,000 times with different groups of stations. Groups are blocks of 50 km, a judgement"],
         ["Enough data", "At least 20 complete years per station, 20 stations and 8 groups. This is a judgement"],
         ["Limits in the definitions", "1 mm, 20 mm, 0 °C and 25 °C are common in climate statistics. Seven and 14 days, the hottest 10% and spells of 5 days are judgements, not limits of a species"],
     ]
-    grid(f, cells, 0.065, y, [0.22, 0.65], [0.074, 0.056, 0.036, 0.056], ["How we judged", ""], 9.5, (32, 88))
+    grid(f, cells, 0.065, y, [0.22, 0.65], [0.078, 0.056, 0.036, 0.056], ["How we judged", ""], 9.5, (32, 88))
     return f
 
 
@@ -206,8 +206,8 @@ def counts(n):
         n,
         "How far off are the numbers?",
         f"CHELSA counts {span(b['wet_days'])} too many rainy days, {span(b['warm_days'])} too few days of 25+ °C and {span(b['dry14'])} too few dry spells of 14+ days. "
-        f"A simple guess, the average of the region's other stations, beats CHELSA in {c['no']} of 64 cases. CHELSA beats the guess in {c['yes']}, mostly for averages, and {c['unclear']} are unclear.",
-        "Is an error large? We divide it by how much a normal year differs from the average at that station. Dutch stations have 27 days of 25+ °C a year, give or take about 10. "
+        f"A simple guess, the average of the region's other stations, beats CHELSA in {c['no']} of 64 cases. CHELSA beats the guess in {c['yes']}, including 7 of 8 for average temperature and annual rain, and {c['unclear']} are unclear.",
+        "Is an error large? We divide it by the normal variation between years at that station (standard deviation). Dutch stations have 27 days of 25+ °C a year, give or take about 10. "
         "CHELSA counts 17, so its error is as large as that normal variation.",
     )
     ax = f.add_axes([0.27, 0.272, 0.665, 0.37])
@@ -223,7 +223,7 @@ def counts(n):
     f.legend(handles=[Patch(color=c, label=k) for k, c in zip(["Small error (up to 0.5)", "Moderate (up to 1)", "Large (above 1)"], SIZE.values())], loc="upper left", bbox_to_anchor=(0.26, 0.272), ncol=3, frameon=False, fontsize=9)
     note(f, "Stations → CHELSA, average per station and year. Colour: average size of the error at single stations, divided by the normal variation between years. Opposite errors cancel in the numbers but not in the colour: "
          f"French frost days look right, but single stations are {a.error['frost_days', 'FRM']:.0f} days off. CHELSA is clearly better (+) or worse (−) than the guess, or it is unclear (?). "
-         "The limits 0.5 and 1 are a judgement, set after seeing the results. Moving them changes 2–8 of 47 colours (40 shown).", 0.235)
+         "The limits 0.5 and 1 are a judgement, set after seeing the results. Moving them changes 2–8 of 47 colours (40 shown). The other 17 cases have no useful yearly variation.", 0.235)
     box(f, "Do not use CHELSA's counts of extremes as they are. A large error can still be the best choice: Swiss stations are on average 1.0 °C off, which is large, but with the regional guess they are 2.9 °C off.", "What it means · proposed")
     return f
 
@@ -236,10 +236,10 @@ def order(n):
         "CHELSA ranks places and years better than it counts",
         "A product can count wrongly and still be useful, if places or years with more are also the ones where it shows more. Here 1 means the same order or the same ups and downs as the stations, "
         "and 0 means no link.",
-        "Most places are ranked well. Dutch dry spells of 14+ days are the exception. Between years, temperature and yearly rain follow the stations closely, dry spells only partly, and the wettest day least of all.",
+        "Most places are ranked well. Dutch dry spells of 14+ days are the exception. Between years, temperature and yearly rain follow the stations closely, dry spells and the wettest day only partly.",
     )
     for i, (use, col, title) in enumerate([("pattern", "rank", "Which places have more?"), ("years", "r", "Which years had more?")]):
-        ax = f.add_axes([0.25 + i * 0.36, 0.275, 0.32, 0.34])
+        ax = f.add_axes([0.25 + i * 0.36, 0.29, 0.32, 0.325])
         for c in ALL:
             ax.scatter([s[col][use, m, c] for m in MAIN], np.arange(len(MAIN)) + (ALL.index(c) - 1.5) * 0.17, color=COLOUR[c], s=30, label=PLACE[c], zorder=3)
         rows(ax, MAIN, i == 0)
@@ -249,8 +249,9 @@ def order(n):
         ax.set_xlabel("Agreement with stations")
     f.legend(*ax.get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(0.24, 0.695), ncol=4, frameon=False, fontsize=9.5)
     note(f, "Left: Spearman rank correlation of station averages. Right: correlation of yearly departures from each station's own average, averaged over stations. For places, part of the agreement is simple: "
-         f"warmer places have more hot days. Beyond what average temperature and rain already tell, CHELSA adds clear information in only {(beyond > 0).sum()} of {len(beyond)} cases.", 0.205)
-    box(f, "Use CHELSA to compare years, and places across a region. Be careful with yearly dry spells, and more so with the yearly wettest day. For two places with similar averages, check local stations.", "What it means · partly agreed (heat), otherwise proposed")
+         f"warmer places have more hot days. Beyond average temperature and rain, CHELSA adds clear information in only {(beyond > 0).sum()} of {len(beyond)} cases (all but those two measures). "
+         "A stricter test in Session 16 used pairs of stations within 0.5 °C and 5% of rain. CHELSA clearly recovered their other differences in 2 of the 27 cases with enough pairs.", 0.222)
+    box(f, "Use CHELSA to compare years, and places across a region. Be careful with yearly dry spells and the yearly wettest day. For two places with similar averages, check local stations.", "What it means · partly agreed (heat), otherwise proposed")
     return f
 
 
@@ -262,7 +263,7 @@ def owner(n):
     f = page(
         n,
         "Most of CHELSA's error is already in ERA5",
-        "CHELSA starts from ERA5, so we compared their errors at the same stations. If CHELSA's error is clearly smaller, it repaired part of ERA5's. If there is no clear difference, it passed the error on. "
+        "CHELSA starts from ERA5, so we compared their errors at the same stations. If CHELSA's error is clearly smaller, it repaired part of ERA5's. If there is no clear difference, we call it passed on. "
         "Only a clearly larger error counts as added by CHELSA.",
         f"CHELSA added error in {k['amount', 'added by CHELSA']} of 64 cases for amounts and {k['years', 'added by CHELSA']} of 53 for years: Swiss frost after spring warming, and by about 0.01 °C the yearly temperature in three regions. Its repairs are largest for yearly rain, and for temperature where the land is not flat.",
     )
@@ -273,8 +274,8 @@ def owner(n):
         ax.tick_params(axis="x", labelsize=8.5)
         ax.set_title(title, size=10.5, weight="bold", pad=20, loc="left")
     f.legend(handles=[Patch(color=c, label=t) for t, c in zip(names, fill.values())], loc="upper left", bbox_to_anchor=(0.055, 0.24), ncol=4, frameon=False, fontsize=9)
-    note(f, "The number is CHELSA's average station error as a percentage of ERA5's. 100 means no change, below 100 is better. Ten main measures are shown. The counts in the text cover all 17. "
-         "This page compares two products. It does not show why ERA5 has the error.", 0.19)
+    note(f, "The number is CHELSA's average station error as a percentage of ERA5's. 100 means no change, below 100 is better. Green: small error, whatever its source. "
+         "The text counts all 17 measures, of which 53 cases have a yearly value. This comparison was added after the first results. It does not show why ERA5 has the error.", 0.2)
     box(f, "A finer map does not repair wrong weather. The likely reason: CHELSA corrects height and monthly rain, but no step in its published method moves rain to another day. So most of ERA5's extra rainy days and missing dry spells stay.", "What it means · proposed")
     return f
 
@@ -307,7 +308,7 @@ def foundation(n):
         clean(ax)
     f.text(0.54, 0.23, "Too few or too weak  ←  error, % of the station average  →  too many or too strong", ha="center", size=9.5)
     f.legend(*ax.get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(0.14, 0.655), ncol=3, frameon=False, fontsize=9.5)
-    note(f, "Shared: all three err in the same direction, and the smallest error is at least half of ERA5's. ERA5 alone: its error is at least twice the average of the other two. Both limits are a judgement. "
+    note(f, "Shared: all three err in the same direction, and the smallest error is at least half of ERA5's. ERA5 alone: its error is at least twice the average of the other two. Too small: below the uncertainty from the choice of stations. These limits are a judgement. "
          "Thirteen of the 17 measures. MERRA-2's rain is partly adjusted to gauges.", 0.205)
     box(f, "A CHELSA built on another reanalysis would probably still have too many rainy days and too few dry spells, though perhaps with somewhat smaller errors. We did not test this.", "What it means · agreed")
     return f
@@ -334,11 +335,14 @@ def uncertainty(n):
             ax.barh(np.arange(len(names)) + (j - 1.5) * 0.2, 100 * p[k].abs() / p.observed, 0.19, color=colour, label=label)
         rows(ax, names, i % 2 == 0)
         ax.set_xlim(0, 90)
+        for m in names:
+            if 100 * abs(p.shared_error[m]) / p.observed[m] < 1:
+                ax.text(19, names.index(m) + 0.2, "near 0", color=clay, size=6.5, va="center")
         ax.tick_params(labelsize=8.5)
         ax.set_title(PLACE[c], loc="left", size=9.5, weight="bold", pad=3)
     f.legend(*ax.get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(0.055, 0.675), ncol=4, frameon=False, fontsize=8.5, columnspacing=1.2)
     note(f, "Bars are percentages of the station average. Years and stations: half of the 95% range. Products: lowest to highest. Shared error: the average of the four products minus the stations. The four overlap, so do not add them up.", 0.19)
-    box(f, "Differences between products or reanalyses understate the real uncertainty. Stations remain necessary.", "What it means · agreed")
+    box(f, "Differences between products or reanalyses often understate the real uncertainty. Stations remain necessary.", "What it means · agreed, “often” added after the independent reading")
     return f
 
 
@@ -350,8 +354,8 @@ def gridding(n):
     f = page(
         n,
         "In the Netherlands, mapping explains little of the error",
-        "Turning point measurements into a map smooths the weather. To see how much this matters, we used the official Dutch 1 km maps, which KNMI makes from measurements, and compared them with 25 stations.",
-        f"The Dutch maps also have too many rainy days and too few long dry spells, but far less so. The same difference makes up {share('wet_days')} of CHELSA's error in rainy days, {share('dry14')} for dry spells of 14+ days, "
+        "Turning point measurements into a map smooths the weather. To see how much this matters, we used the official Dutch 1 km maps, which the weather institute KNMI makes from measurements, and compared them with 25 stations.",
+        f"The Dutch maps also have too many rainy days and too few long dry spells, but far less so. The maps' difference equals {share('wet_days')} of CHELSA's error in rainy days, {share('dry14')} for dry spells of 14+ days, "
         f"{share('warm_days')} for days of 25+ °C and {share('wettest_day')} for the wettest day.",
     )
     ax = f.add_axes([0.25, 0.28, 0.67, 0.335])
@@ -361,8 +365,8 @@ def gridding(n):
     rows(ax, names)
     ax.set_xlabel("Difference from the stations, % of the station average")
     f.legend(*ax.get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(0.24, 0.66), ncol=2, frameon=False, fontsize=9.5)
-    note(f, "Netherlands only. The temperature maps are made from these same stations, so they stay close to them, and the effect between stations is probably larger. The rain map uses other gauges and another 24 hours, "
-         "so its difference is not gridding alone. That is why we draw no conclusion from yearly rain, where the map and CHELSA are both 6% wetter than the stations.", 0.205)
+    note(f, "Added after the first results. The temperature maps are made from these same stations, so they stay close to them, and the effect between stations is probably larger. The rain map uses other gauges and a different 24-hour period, "
+         "so its difference is not mapping alone. That is why we draw no conclusion from yearly rain, where the map and CHELSA are both 6% wetter than the stations.", 0.205)
     box(f, "Some difference between a map and a station is normal, but in the Netherlands it seems too small to explain most of CHELSA's error. For temperature our test gives a minimum. The other regions were not tested.", "What it means · proposed")
     return f
 
@@ -374,8 +378,8 @@ def heat(n):
     f = page(
         n,
         "CHELSA knows when it was hot, but not how hot",
-        f"CHELSA's hottest days are {span(own.threshold - own.product_threshold, 1, 1, ' °C')} too cool, so many of them stay below a fixed limit such as 25 °C. "
-        "We therefore also asked a different question: was the day hot for that place? A hot day is then one of the hottest 10% from April to September.",
+        f"CHELSA's limit for the hottest 10% of days is {span(own.threshold - own.product_threshold, 1, 1, ' °C')} too low, so many hot days stay below a fixed limit such as 25 °C. "
+        "We therefore also planned a second question: was the day hot for that place, so among the hottest 10% from April to September?",
         f"With the station's limit for both, CHELSA finds {span(same.detected)} of the hot days. If CHELSA uses its own limit, it finds {span(own.detected)}, and {span(own.detected * own.observed_days / own.product_days)} of the hot days it shows are real. Hot spells are harder: it then finds {span(own.spell_detected)} of them, fewest in France.",
     )
     rules = [("25 °C", "25 °C for both", grey), ("station's local", "The station's limit for both", sand), ("own local", "Each its own limit", teal)]
@@ -406,10 +410,10 @@ def monthly(n):
         "Monthly data can be enough, but not for dry spells",
         f"Many ecologists use monthly data. For showing where frost or heat is common, that can be enough: with months measured at stations, a simple model explains {100 * m.frost_days:.0f}% of the differences between places in frost days and "
         f"{100 * m.warm_days:.0f}% in days of 25+ °C. For the longest dry spell it explains only {100 * m.dry_spell:.0f}%.",
-        "For unusual years, daily data usually do better. The difference is largest for long dry spells, which monthly and seasonal values hardly show. For days of 20+ mm rain, seasonal values and daily data do not clearly differ, except in France, where seasonal values are slightly better. Even daily data show the wettest day poorly.",
+        "For unusual years, daily data usually do better. The difference is largest for long dry spells, which monthly and seasonal values hardly show. For days of 20+ mm rain, seasonal values and daily data do not clearly differ, except in France, where seasonal values are slightly better.",
     )
     for i, c in enumerate(ALL):
-        ax = f.add_axes([0.21 + i * 0.185, 0.285, 0.17, 0.28])
+        ax = f.add_axes([0.21 + i * 0.185, 0.295, 0.17, 0.27])
         q = d[d.region == c].set_index("measure").loc[names]
         y = np.arange(len(names))
         ax.scatter(100 * q.chelsa_36, y - 0.24, s=28, facecolor="white", edgecolor=clay, label="36 monthly values (planned test)")
@@ -421,11 +425,11 @@ def monthly(n):
         ax.set_axisbelow(True)
         ax.set_xlim(-35, 100)
         ax.set_title(PLACE[c], loc="left", weight="bold", size=10)
-    f.text(0.575, 0.228, "Differences between years explained by CHELSA (%)", ha="center", size=9.5)
+    f.text(0.575, 0.24, "Differences between years explained by CHELSA (%)", ha="center", size=9.5)
     f.legend(*ax.get_legend_handles_labels(), loc="upper left", bbox_to_anchor=(0.2, 0.645), ncol=3, frameon=False, fontsize=9)
     note(f, "Tested on years left out of the model. Below zero is worse than assuming a normal year. The planned test asked too much of 29 years, so we added a fairer one after seeing the results, "
-         "with fewer monthly values and daily data also adjusted to stations. The first paragraph uses station data, the figure CHELSA. Both use straight-line links, so a better monthly method might do more.", 0.215)
-    box(f, "Monthly: where frost or heat is common. Seasonal totals: years with many days of 20+ mm. Daily: years with long dry spells, more rainy days or an extreme wettest day, and usually also frost and warm days.", "What it means · agreed")
+         "with daily data also adjusted to stations. 36 values: lowest and highest temperature and rain of 12 months. 8 values: average temperature and rain of four seasons. The first paragraph uses station data, the figure CHELSA. All links are straight lines, so a better monthly method might do more.", 0.225)
+    box(f, "Monthly data may be enough for where frost or heat is common, and seasonal values for years with many days of 20+ mm, though poorly in the Netherlands. For other unusual years use daily data, but expect them to show dry spells and the wettest day only partly.", "What it means · agreed, limits added after the independent reading", y=0.012, height=0.12)
     return f
 
 
@@ -442,7 +446,7 @@ def predictions(n):
         ["ERA5-Land has the same rain as ERA5", "Held", f"Same rainy and dry days, {span(v('P1'))}"],
         ["Products based on ERA5 share their errors *", "Held", "For most measures, most stations fall outside the range of the four products"],
         ["Missing dry spells are already in ERA5", "Held", "ERA5's error is as large or larger"],
-        ["A fixed height correction gives most of CHELSA's gain in temperature", "Held", f"At least {100 * v('P4').min():.0f}% in Switzerland and France"],
+        ["A fixed height correction gives most of CHELSA's gain in temperature", "Held", f"At least {100 * v('P4').min():.0f}% in the two regions tested"],
         ["E-OBS also makes the wettest day too weak, but less so *", "Held", f"{span(v('P8'))} of the ERA5-based error"],
         ["All three reanalyses have too many rainy days and too few dry spells *", "Held", "In all four regions"],
         ["All three make the wettest day too weak, MERRA-2 most *", "Held", "In all four regions"],
@@ -452,9 +456,9 @@ def predictions(n):
         ["TerraClimate follows ERA5's yearly temperature above 0.98", "Failed: Switzerland", f"{v('P7', 'CHE').iloc[0]:.3f}. We do not know why"],
         ["ERA5 follows yearly temperature best of the three", "Failed: Switzerland, Germany", "Practically a tie, within 0.01"],
     ]
-    grid(f, cells, 0.065, 0.765, [0.43, 0.165, 0.28], 0.052, ["We expected", "Result", "What we saw"], 9, (60, 22, 40))
-    note(f, "* Partly known beforehand. Either earlier sessions had shown it, or ERA5's own error was known when we wrote the prediction about the other two reanalyses. Two more predictions were withdrawn with the tests they belonged to: CHELSA on another reanalysis, and ERA5's ensemble. "
-         "The rule for passing each one is in the protocols. The failures count as failures, also where we think we know the reason.", 0.095)
+    grid(f, cells, 0.065, 0.765, [0.43, 0.165, 0.28], 0.0525, ["We expected", "Result", "What we saw"], 9, (60, 22, 40))
+    note(f, "* Partly known beforehand. Either earlier sessions had shown it, or ERA5's own error was known when we wrote the prediction about the other two reanalyses. Two more predictions were withdrawn with the tests they belonged to: CHELSA on another reanalysis, and a set of ERA5 versions meant to show its own uncertainty. "
+         "The rule for passing each one is in the protocols. The failures count as failures, also where we think we know the reason.", 0.1)
     return f
 
 
@@ -464,7 +468,8 @@ def limits(n):
     f.text(0.065, y, "Limits", weight="bold", size=12, color=teal, va="top")
     y -= 0.035
     for t in [
-        "Four regions in Europe, all with many stations. Those stations may also feed ERA5 and the gauges behind CHELSA. In regions with few stations, errors could be larger. We have not tested that.",
+        "Four regions in Europe, all with many stations. Trends over time and separate seasons are not in this report.",
+        "Those stations may also feed ERA5 and the gauges behind CHELSA. In regions with few stations, errors could be larger. We have not tested that.",
         "We tested weather, not nature. No animal or plant data are used here, so we cannot say which errors matter for a species.",
         "A station is one point and CHELSA gives one value for about 1 km. Some difference is normal, and stations have their own errors.",
         "Many earlier results were known when we planned this session. The limits for a small error, and the fairer monthly test, were set after seeing results.",
@@ -480,14 +485,14 @@ def limits(n):
         "Ask first whether your question is about when, where or how much. CHELSA suits the first two better than the third.",
         "To compare years at one place, use departures from CHELSA's own average, not its raw counts.",
         "For heat, use CHELSA's own local limit when you need timing. When the real temperature matters, check a nearby station first.",
-        "Before using counts of rainy days, hot days or dry spells, compare them with nearby stations at a similar height and report the difference.",
+        "Before using counts of rainy days, hot days or dry spells, compare them with nearby stations at a similar height and report the difference. We did not test how near is near enough. Without a station, avoid the counts.",
         "This project tests existing products and does not correct their counts. Whether a correction would work is untested here.",
         "Do not take agreement between CHELSA, ERA5, ERA5-Land and AgERA5 as confirmation. They share the same weather.",
         "Leave out 2016 when using CHELSA temperature in hilly land.",
     ]:
         f.text(0.07, y, "•", va="top", size=10.5, color=teal)
         y = para(f, 0.085, y, t, 118, 9.8) + 0.003
-    note(f, "Technical guide: docs/session-17.md. Rules written before scoring: docs/session-17-protocol.md and docs/session-17-reanalysis-protocol.md. Choices: docs/parameters.md. Data: docs/datasets.md.", 0.06)
+    note(f, "Technical guide: docs/session-17.md. Rules written before scoring: docs/session-17-protocol.md and docs/session-17-reanalysis-protocol.md. Choices: docs/parameters.md. Data: docs/datasets.md.", 0.052)
     return f
 
 

@@ -19,3 +19,19 @@ One reader saw only the 12-page PDF of 22 December 2026, as `science-review` ask
 | Overlapping text | Fixed |
 | Hidden dots on pages 5 and 11 | Dots are now drawn beside each other |
 | Can counts be corrected? | Page 13 says that we did not test this |
+
+## Second reader, 13-page version
+
+All nine required points and most of the optional ones were applied after checking them against the tables.
+
+| Point | Outcome |
+|---|---|
+| The verdict on places with similar averages has no evidence in the report | Test and numbers added on page 5 |
+| CHELSA does not beat the guess "mostly for averages" | Corrected to 7 of 8 for average temperature and annual rain |
+| The wettest day is not the weakest in every region | Corrected |
+| Agreed boxes on uncertainty and monthly data are too general | Limits added, and marked as added |
+| "Excludes no difference" can be misread | Reworded |
+| "Passed on" treats an unclear result as proof | Now called a name for it, not a finding |
+| Monthly and seasonal values, 47, 53, 56 and 64 cases, and "too small" not explained | Explained |
+| Later additions not labelled on their own pages | Labelled |
+| Trends, seasons and distance to a station | Named on page 13 as not covered |

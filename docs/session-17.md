@@ -70,7 +70,7 @@ Of 52 errors, 31 are shared by all three, 2 belong to ERA5 alone, 8 are mixed an
 
 [Products](../results/session-17/uncertainty.csv) · [Reanalyses](../results/session-17/reanalysis-uncertainty.csv). In 24 of the 28 cases shown in the report, the error that the four ERA5-based products share is larger than the uncertainty from the years, the stations or the choice among them. For rainy days, dry spells of 14+ days and the wettest day, the three reanalyses differ by 26–28% of their error.
 
-**Agreed.** Differences between reanalyses understate the real uncertainty. Stations remain necessary.
+**Agreed**, with “often” added after the independent reading. Differences between reanalyses often understate the real uncertainty. Stations remain necessary.
 
 ## 6. What does making a 1 km map do?
 
@@ -95,7 +95,7 @@ Of 52 errors, 31 are shared by all three, 2 belong to ERA5 alone, 8 are mixed an
 | Wettest day | 3% | 10% | 30% |
 | Longest dry spell | −22% | −7% | 43% |
 
-**Agreed.** Monthly data may be enough to map where frost or heat is common, and seasonal totals for years with many days of 20+ mm. Daily data are needed for years with long dry spells, more rainy days or an extreme wettest day, and are usually better for frost and warm days. The model uses straight-line links, so a better monthly method might do more.
+**Agreed.** Monthly data may be enough to map where frost or heat is common, and seasonal totals for years with many days of 20+ mm, though these explain only 16% in the Netherlands. Daily data are needed for years with long dry spells, more rainy days or an extreme wettest day, and are usually better for frost and warm days. The model uses straight-line links, so a better monthly method might do more.
 
 ## 9. Predictions
 
