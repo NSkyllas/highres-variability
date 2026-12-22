@@ -77,15 +77,21 @@ Read Sessions 1–15 through the published CHELSA method and code. Write a metho
 
 **Next.** Screen additional climatic and terrain gradients. Require observational networks comparable to the Netherlands in coverage, record quality and continuity before selecting regions. Document eligibility and repeat the same analyses in qualifying regions. Record gaps if no candidate qualifies.
 
+**Use of the CHELSA papers and code.** Before scoring, write down where the [published method](chelsa-method.md) should help or fail in each region, then test those predictions against stations. Check every region for the 2016 temperature fault first.
+
 ### 17. Multi-product uncertainty and synthesis
 
 **Planned.** Compare all supported distribution types across products, regions, terrain and time windows. Separate sampling uncertainty, observational limitations, product disagreement and shared forcing. Deliver metric-specific recommendations with explicit limits on interpretation.
+
+**Use of the CHELSA papers and code.** Separate errors inherited from ERA5 from those CHELSA adds. Read the published methods of the other products in the same way, so that shared inputs are not mistaken for agreement. Use the [Swiss temperature version without 2016](without-2016.md).
 
 **Follow-up kept from Session 15.** Test how much of what annual averages hide can be predicted from monthly data, and when daily data adds more. Use WorldClim historical weather and TerraClimate (1990–2019, already stored locally) as a separate monthly group. Compare them directly only on temperature and rainfall SD and on monthly measures, because they contain no daily data. Fix the rules before scoring.
 
 ### 18. Final dataset and manuscript preparation
 
 **Planned.** Assemble versioned GeoTIFFs, multidimensional series, event catalogues, definitions, quality flags, uncertainty, provenance and reproducibility checks. Prepare the manuscript around additional information, reliability and transferability. Review licences and attribution before public release.
+
+**Use of the CHELSA papers and code.** Base the account of CHELSA in the Methods on the [method guide](chelsa-method.md) and the explanations in the Discussion on [Synthesis A](synthesis-a.md). Cite the papers and the code version, and keep each explanation's evidence label.
 
 ## Required review after every session
 
