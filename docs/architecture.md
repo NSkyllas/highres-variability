@@ -16,6 +16,7 @@ The project runs Python modules from the repository root. Downloaders and extrac
 | Event detection and window aggregation | `src/highres_variability/thirteen.cpp` |
 | Python interface and event definitions | `src/highres_variability/thirteen.py` |
 | Indexed events and NetCDF export | `src/highres_variability/thirteen_archive.py` |
+| Read one event series | `src/highres_variability/thirteen_extract.py` |
 
 ## Data and processes
 

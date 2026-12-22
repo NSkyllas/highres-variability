@@ -144,3 +144,13 @@ Reviewed the [official plan](roadmap.md) against the [Type II results](session-1
 The project still analyses existing products and keeps exposure separate from biological effects. The common-year comparisons distinguish errors in magnitude from agreement on severe years. Product comparisons are limited to station locations. Session 15 retains the paired spatial validation. Continuous coverage across all four KNMI grids reached 18 May 2001 at the check. The download remains active. Recheck during Session 13 and finish the outstanding Session 4 comparison when coverage permits.
 
 Session 13 remains the next objective. The relatively weak agreement on years with exceptional daily precipitation makes checking individual event dates, duration and severity particularly relevant.
+
+## 2026-12-22 · Session 13 closeout and alignment review
+
+Reviewed the [official plan](roadmap.md) against the [Type III results](session-13.md) and [report](../reports/session-13.pdf). The catalogues retain onset, end, duration, severity, waiting time, interruptions, cross-year spells and open boundaries for 586 million native CHELSA events and 3.1 million station-series events. Missing records are separate from event absence. Distributions, date agreement and seasonal summaries are all covered. Frost, warm, dry and wet runs reconcile with Session 12. The [manifest](../results/session-13/manifest.csv) lists checksums and all 86 tests passed.
+
+The work remains within analysis and validation of existing products. Two limits stay visible. Product comparisons other than CHELSA are at station locations only, and detection has no chance baseline. Session 15 should add one before event types are ranked. The mapped contrasts between cells with similar climates are smaller than station errors and also await Session 15.
+
+The KNMI grid download is active, with all four variables continuous through 26 April 2017 at the check. The Session 4 comparison starts automatically when it completes and needs review before that session closes.
+
+Session 14 remains the next objective and its plan still fits. CHELSA places the last Dutch frost about two weeks early on average, so frost after warming needs observed comparisons from the start. Moisture windows should use thresholds of at least 1 mm.

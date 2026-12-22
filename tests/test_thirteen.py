@@ -54,3 +54,25 @@ def test_pooled_persistence_and_censoring():
     assert p["p50_days"] == 10.5
     p = dict(zip(POOL, pool(*scan([0, 0, 0], "dry"))[0]))
     assert p["n"] == 0 and np.isnan(p["pct14_given7"])
+
+
+def test_extract_reads_one_series(tmp_path, monkeypatch):
+    import h5py
+    import pytest
+    from src.highres_variability import thirteen_extract as module
+
+    e, _ = scan([1, 0, 0, 1, 0, 1], "dry")
+    with h5py.File(tmp_path / "stations.h5", "w") as f:
+        f["station"] = np.array([b"260", b"260"])
+        f["product"] = np.array([b"Station", b"CHELSA"])
+        f["country"] = np.array([b"NLD", b"NLD"])
+        f["lat"] = f["lon"] = np.array([52.0, 52.0])
+        f["dry/offset"] = np.array([0, 0, len(e)])
+        f["dry/events"] = e
+    monkeypatch.setattr(module, "CACHE", tmp_path)
+    assert module.extract("stations", "dry", "260").empty
+    t = module.extract("stations", "dry", "260", "CHELSA")
+    assert t.duration.tolist() == [2, 1]
+    assert t.start.dt.strftime("%m-%d").tolist() == ["01-02", "01-05"]
+    with pytest.raises(ValueError):
+        module.extract("stations", "dry", "JUN")

@@ -41,7 +41,7 @@ The exploratory [observed pairs](../results/session-12/station-pairs.csv) use wi
 
 ## Reading the data
 
-The local archive at `~/data/highres/s12/session-12.zip` contains the following files. Keep source-derived data local pending licence review.
+The local folder `~/data/highres/s12` contains the following files. The ZIP bundle was deleted on 22 December 2026 to save space. Rebuild it with `twelve_bundle`. Keep source-derived data local pending licence review.
 
 - Each country’s `exposure.nc` holds 207 CHELSA Daily v2.1 variables with dimensions year × latitude × longitude, a land mask, calendar coverage and monthly counts of inverted extrema and means outside the extrema. All four daily fields were complete on 66,509 Dutch and 69,408 Swiss cells. Off-mask values are missing. Every annual series was read back and checked against its calculation cache.
 - `stations.nc` holds station × product × year values for 115 locations and six series, daily support counts by input and window, location metadata and yearly flag counts. Link to [Session 8](session-8.md) by station ID, product and date. Land means ERA5-Land and EOBS means E-OBS. Only CHELSA has full native maps. All products use the existing extraction at station locations.

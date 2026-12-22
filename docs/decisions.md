@@ -80,3 +80,11 @@ Retain 31 days as the reference window and compare 15 and 61 days. Keep temporal
 ## 2026-12-21 · Type II exposure distributions
 
 Retain Session 10 values and observation windows unchanged. Store annual or seasonal series on the native CHELSA grid and for each comparison product at existing station locations. Compare all six series on common years by indicator, preserving incomplete records separately. Summarise empirical distributions and year rankings separately. Use fractional ties at decile boundaries and show denominator sensitivity. Fixed exceedance levels in the catalogue describe climate exposure without implying biological thresholds. The station-pair exploration uses broader mean tolerances than the mapped pairs and supports no direct claim of spatial validation. See [Session 12](session-12.md).
+
+## 2026-12-22 · Type III event distributions
+
+Keep spells intact across New Year, assign them to the season of onset and count exposed days separately by window. Exclude spells with an open boundary from duration and persistence. Report detection by overlap alongside onset agreement, since frequent dry and wet spells overlap partly by chance. Use 1 mm as the lowest dry-day threshold for CHELSA because agreement collapses at 0.1 mm. See [Session 13](session-13.md).
+
+## 2026-12-22 · Local storage
+
+Delete the ZIP bundles of Sessions 10–13 (9 GB) after matching every member to a file on disk. Keep the raw WorldClim, ClimateEU and CERRA downloads, because some were extracted only at station points and later sessions may need maps. Rebuild bundles for the Session 18 release. Review storage again before Session 16.

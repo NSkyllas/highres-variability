@@ -59,6 +59,9 @@ in the project skill. Document the analysis structure as it develops.
 
 The Claude skills directory is a symlink. Edit the original files.
 
+The laptop has 7 GB of RAM. Run every script that opens the large archives, quick checks included, under
+`systemd-run --user --scope -p MemoryMax=1500M -p MemorySwapMax=0`. Without it, systemd-oomd can kill the whole agent session.
+
 ## Scientific approach
 
 Read `docs/research-practice.md` before designing analyses or interpreting results.

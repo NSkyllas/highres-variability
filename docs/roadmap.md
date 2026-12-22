@@ -2,7 +2,7 @@
 
 **How much do climate averages leave out, and how reliably do existing climate products capture the variability, extremes and sequences that matter to ecology?**
 
-**Next · Session 13, event distributions.** [Session 12](session-12.md) is complete. Sessions 1–10 established the baseline and validation methods. Session 4 has an outstanding grid comparison. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
+**Next · Session 14, joint distributions and climatic opportunities.** [Session 13](session-13.md) is complete. Sessions 1–10 established the baseline and validation methods. Session 4 has an outstanding grid comparison. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
 
 We calculate, analyse and validate existing climate products. We do not develop or improve downscaling methods. Keep the work species-independent and distinguish climate exposure from biological outcomes. Use the [distribution framework](distribution-framework.md), [research practice](research-practice.md) and [thesis notes](thesis-notes.md) to guide definitions. Start with the Netherlands and Switzerland over 1990–2019.
 
@@ -41,11 +41,15 @@ Reuse the Session 10 atlas. Preserve one value per year or season, pixel and pro
 
 ### 13. Type III · Event distributions
 
-**Next.** Catalogue individual frost, heat, precipitation and dry-spell events. Retain onset, end, duration, severity, waiting time, interruptions, cross-year events and incomplete follow-up. Distinguish no event from missing records. Validate both the distributions and agreement on actual dates. Report seasonal summaries alongside individual event records.
+**Complete.** [Results and methods](session-13.md) · [Illustrated report](../reports/session-13.pdf) · [Event matching](../results/session-13/scores.csv) · [Distributions](../results/session-13/distributions.csv)
+
+Native CHELSA catalogues cover both countries. Other products are represented at station locations. Detection has no chance baseline yet, which Session 15 should add.
+
+Catalogue individual frost, heat, precipitation and dry-spell events. Retain onset, end, duration, severity, waiting time, interruptions, cross-year events and incomplete follow-up. Distinguish no event from missing records. Validate both the distributions and agreement on actual dates. Report seasonal summaries alongside individual event records.
 
 ### 14. Type IV · Joint distributions and climatic opportunities
 
-**Planned.** Preserve paired dates across variables and the sequence of days. Evaluate compound exposures, frost after warming, rain after drought and uninterrupted 7-, 14- and 21-day windows. Compare fixed and moving windows, total suitable days, interruptions and qualifying runs. Document threshold sensitivity and distinguish overlapping starts from distinct spells.
+**Next.** Preserve paired dates across variables and the sequence of days. Evaluate compound exposures, frost after warming, rain after drought and uninterrupted 7-, 14- and 21-day windows. Compare fixed and moving windows, total suitable days, interruptions and qualifying runs. Document threshold sensitivity and distinguish overlapping starts from distinct spells.
 
 ## Sessions 15–18 · Validation, transfer and publication
 
