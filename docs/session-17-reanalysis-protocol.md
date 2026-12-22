@@ -1,0 +1,49 @@
+# Session 17, Part B protocol · How uncertain is ERA5 itself?
+
+Added at the maintainer's request on 22 December 2026, after Part A's labels were scored but before any other reanalysis was compared with the stations. ERA5's own errors were therefore known; those of the others were not. Changes after scoring are listed at the end.
+
+## Question
+
+CHELSA, ERA5-Land, AgERA5 and TerraClimate all start from ERA5. How different would the answers be with another reanalysis underneath, and which errors belong to ERA5 rather than to coarse weather models in general?
+
+## Global reanalyses and choice
+
+| Reanalysis | Producer | Grid here | Choice |
+|---|---|---|---|
+| ERA5 | ECMWF | 0.25° | Reference |
+| **MERRA-2** | NASA | 0.5° × 0.625° | Used. Daily UTC values from [NASA POWER](https://power.larc.nasa.gov/) |
+| **JRA-3Q** | Japan Meteorological Agency | 0.375° | Used. Hourly extremes and rain from [NCAR](https://gdex.ucar.edu/datasets/d640000/) |
+| **ERA5 ensemble** | ECMWF | 0.5°, 10 members, 3-hourly | Used for nine years: 1990, 1993, 1996, 1999, 2003, 2006, 2009, 2012, 2015 |
+| CFSR and CFSv2 | NCEP | 0.3–0.5°, then 0.2° | Left out. The system and grid change in 2011, and only whole global files are offered, far above 5 GB |
+| CRA-40 | China Meteorological Administration | about 34 km | Left out. Ends in 2018 and needs a registered account |
+| 20CRv3 | NOAA | about 75 km | Left out. Uses only surface observations and ends before 2019 |
+
+**They are not independent.** All three use largely the same satellites, balloons and surface pressure. Agreement does not prove they are right, so their spread is a lower bound on uncertainty. MERRA-2's rain is not pure model rain: it is adjusted to gauges, fully at 42.5° N and fading to nothing at 62.5° N.
+
+## Treatment
+
+- Same stations, years and measures as Part A. Every series is interpolated to the station between the four nearest cells and uses 00–24 UTC days, as ERA5 was.
+- **Raw.** Each reanalysis as delivered.
+- **Same height.** Temperatures moved to station height with one rate, 6.5 °C per km, from each model's own surface height. This keeps coarse terrain from counting as weather uncertainty.
+- **CHELSA's foundation replaced.** The fixed-step series of Part A (monthly height slopes, CHELSA's monthly rain totals on the reanalysis's days) is rebuilt on MERRA-2 and JRA-3Q. It is a diagnostic and not a product. It shows how much of the choice survives the kind of processing CHELSA applies.
+
+## Results to report
+
+For each measure and region:
+
+1. Error and bias of each reanalysis at the same height, and paired differences from ERA5 with 2,000 resamples of station blocks.
+2. **Foundation spread.** The range of the three regional means, raw, at the same height and after replacing the foundation. Compared with the range among the four ERA5-based products and with their shared error.
+3. **Whose error is it?** *Common* when all three err in the same direction and the smallest error is at least half of ERA5's. *Specific to ERA5* when ERA5's error is at least twice the average absolute error of the other two. *Mixed* otherwise. Not judged when ERA5's error is below the half 95% range from station sampling.
+4. Correlation of yearly departures with stations.
+5. **ERA5's own ensemble.** The SD among members of the regional mean and of station values, against the foundation spread and ERA5's actual error in the same nine years. ECMWF states that the ensemble covers random and not systematic errors and is generally too narrow. Three-hourly rain and the coarser grid make its level differ from ERA5's, so only the spread is used.
+
+## Predictions
+
+| | Prediction | Why | It holds if |
+|---|---|---|---|
+| R1 | Too many wet days and too few long dry spells are common to all three | Coarse models spread rain over cells | Same sign for all three in all four regions |
+| R2 | ERA5 follows yearly temperature best | It uses station temperatures in its land analysis and has the finest grid. MERRA-2 does not use them | Highest mean correlation in each region |
+| R3 | All three weaken the wettest day, MERRA-2 most | Coarsest grid | Negative in all regions, and largest for MERRA-2 in at least three |
+| R4 | The four ERA5-based products hide the foundation's uncertainty | They share one source | Same-height range among reanalyses larger than the range among the four products in at least two-thirds of cases |
+| R5 | CHELSA's processing removes most of the choice for averages but not for dry spells | Height and monthly totals are fixed, days are not | Range of average temperature falls by at least half from raw to replaced foundation in Switzerland and France, and that of 14-day dry spells by less than half |
+| R6 | ERA5's ensemble is far too narrow as an error estimate | It leaves out systematic error | Member SD of the regional mean below a third of ERA5's absolute error in at least 80% of cases |
