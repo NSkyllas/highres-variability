@@ -1,5 +1,6 @@
-"""How much would the answers change with another reanalysis underneath? Session 17 Part B."""
+"""How much do global reanalyses differ from each other and from the stations? Session 17 Part B."""
 
+from itertools import combinations
 import sys
 
 import numpy as np
@@ -7,7 +8,7 @@ import pandas as pd
 
 from .fifteen import MEASURES as RULES, summarise
 from .reanalysis_archive import MEMBER_YEARS, OUT as FILES, bilinear
-from .seventeen import CI, FAMILY, FAULT, MEASURES, MONTH, NEEDS_MEAN, NOT_YEARLY, YEAR, YM, gaps, month_sums, panel as part_a, save, slopes
+from .seventeen import CI, FAMILY, FAULT, MEASURES, NEEDS_MEAN, NOT_YEARLY, gaps, panel as part_a, save
 from .seventeen_archive import CACHE
 from .sixteen import ALL, NAMES, complete_years, draws, raw, stations, statistic, values
 from .ten import DATES
@@ -17,7 +18,7 @@ INTERIM = "interim" in sys.argv  # Compare ERA5 and MERRA-2 before JRA-3Q is com
 TAG = "-interim" if INTERIM else ""
 BASES = ["ERA5", "MERRA-2"] if INTERIM else ["ERA5", "MERRA-2", "JRA-3Q"]
 FILE = {"MERRA-2": "MERRA2", "JRA-3Q": "JRA3Q"}
-STATES = ["raw", "same height", "foundation"]
+STATES = ["raw", "same height"]
 RATE = 0.0065
 COLUMNS = ["Station", *[f"{b}|{k}" for k in STATES for b in BASES]]
 
@@ -26,16 +27,8 @@ def column(base, state):
     return COLUMNS.index(f"{base}|{state}")
 
 
-def rescale(rain, target):
-    """Keep the days of one series and the monthly totals of another."""
-    a, b = month_sums(rain.astype(float)), month_sums(target.astype(float))
-    with np.errstate(invalid="ignore", divide="ignore"):
-        f = np.where(a > 0, b / a, np.where(np.isfinite(a), 1.0, np.nan))
-    return rain * f[:, YM]
-
-
 def series(c, s):
-    """Station, then three reanalyses in three states. The first input is always the midpoint."""
+    """Station, then the reanalyses, raw and at station height. The first input is always the midpoint."""
     x, _ = complete_years(raw(c, s), (FAULT,))
     k = (s.country == c).to_numpy()
     out = np.full((len(x), len(COLUMNS), 4, len(DATES)), np.nan, "f4")
@@ -52,9 +45,6 @@ def series(c, s):
             y = q.copy()
             if state == "same height":
                 y[:, 1:3] += (RATE * gap)[:, None, None]
-            if state == "foundation":
-                y[:, 1:3] += (gap[:, None] * slopes(s)[MONTH][None])[:, None]
-                y[:, 3] = rescale(q[:, 3], x[:, 1, 3])
             out[:, column(b, state)] = y
     out[:, :, 0] = (out[:, :, 1] + out[:, :, 2]) / 2
     return out
@@ -91,6 +81,46 @@ def yearly_r(z, name, j):
         if ok.sum() >= 20 and np.ptp(q[0, ok]) > 0 and np.ptp(q[j, ok]) > 0:
             r.append(np.corrcoef(q[0, ok], q[j, ok])[0, 1])
     return np.mean(r) if r else np.nan
+
+
+def departures(z, name):
+    """Yearly departures from each series' own average, on complete years."""
+    a = np.where(np.isfinite(z[name]).all(1)[:, None], z[name], np.nan)
+    return a - np.nanmean(a, 2, keepdims=True)
+
+
+def agreement(s):
+    """Reanalyses against each other, and how much of their error their differences reveal."""
+    pairs, stats = [], []
+    for c in ALL:
+        z = panel(c, s)
+        block = s[s.country == c].block.to_numpy()
+        for name in LIST:
+            v = statistic(z, name)
+            k = np.isfinite(v).all(1)
+            j = [column(b, "same height") for b in BASES]
+            o, q, w = v[k, 0], v[k][:, j], draws(block[k])
+            w = w[w.sum(1) > 0]
+            a = None if name in NOT_YEARLY else departures({name: z[name][k]}, name)
+            for (i, x), (l, y) in combinations(enumerate(BASES), 2):
+                d = q[:, l] - q[:, i]
+                lo, hi = np.quantile((w @ d) / w.sum(1), CI)
+                row = dict(region=c, measure=name, first=x, second=y, stations=k.sum(), observed=o.mean(), difference=d.mean(), low=lo, high=hi, station_difference=abs(d).mean())
+                if a is not None:
+                    e, f = a[:, j[i]], a[:, j[l]]
+                    with np.errstate(invalid="ignore", divide="ignore"):
+                        r = np.nansum(e * f, 1) / np.sqrt(np.nansum(e**2, 1) * np.nansum(f**2, 1))
+                    row.update(yearly_r=np.nanmean(r), yearly_difference=np.nanmean(abs(e - f)))
+                pairs.append(row)
+            error = abs(q - o[:, None]).mean()
+            between = np.mean([abs(q[:, x] - q[:, y]).mean() for x, y in combinations(range(len(BASES)), 2)])
+            stats.append(dict(region=c, measure=name, stations=k.sum(), observed=o.mean(), range_region=np.ptp(q.mean(0)), range_percent=100 * np.ptp(q.mean(0)) / abs(o.mean()),
+                              sampling=np.ptp(np.quantile((w @ o) / w.sum(1), CI)) / 2, between=between, error=error, between_over_error=between / error,
+                              inside=((o >= q.min(1)) & (o <= q.max(1))).mean(), same_side=(np.sign(q - o[:, None]) == np.sign(q[:, :1] - o[:, None])).all(1).mean()))
+    save(f"reanalysis-pairs{TAG}", pairs)
+    save(f"reanalysis-uncertainty{TAG}", stats)
+    print(pd.DataFrame(pairs).round(3).to_string())
+    print(pd.DataFrame(stats).round(3).to_string())
 
 
 def compare(s):
@@ -202,6 +232,7 @@ def ensemble(s):
 def main():
     s = stations()
     compare(s)
+    agreement(s)
     if not INTERIM:
         ensemble(s)
 

@@ -157,7 +157,7 @@ def spread(pdf):
     q, e = read("reanalysis-spread"), read("era5-ensemble")
     f = page(7, "SPREAD", "DECK")
     names = ["midpoint", "rain", "wet_days", "frost_days", "warm_days", "wettest_day", "dry14", "hot_dry"]
-    kinds = [("range_same_height", "Three reanalyses, same height", clay), ("range_foundation", "Three reanalyses after CHELSA-like steps", sand), ("range_era5_products", "Four ERA5-based products", teal)]
+    kinds = [("range_same_height", "Three reanalyses, same height", clay), ("range_era5_products", "Four ERA5-based products", teal)]
     a = q.merge(e[["region", "measure", "member_sd_region"]], on=["region", "measure"]).set_index(["region", "measure"])
     for i, c in enumerate(ALL):
         ax = f.add_axes([0.21 + (i % 2) * 0.4, 0.455 - (i // 2) * 0.32, 0.33, 0.235])

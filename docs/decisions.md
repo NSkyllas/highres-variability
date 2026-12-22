@@ -137,4 +137,4 @@ The maintainer froze the seven science skills to try them in Session 17. Problem
 
 ## 2026-12-22 · Keep the reanalysis comparison simple
 
-The maintainer asked to compare the reanalyses, quantify the uncertainty, assign each error to CHELSA or to ERA5 where that is fair, and test whether another foundation would improve CHELSA. How each reanalysis works is not studied further. The rebuilt series used for this is a diagnostic, not a new product. Rules are in the [Part B protocol](session-17-reanalysis-protocol.md).
+The maintainer asked to compare the reanalyses, quantify the uncertainty, assign each error to CHELSA or to ERA5 where that is fair. How each reanalysis works is not studied further. A test of CHELSA on another reanalysis was tried on MERRA-2 and then dropped at their request. A hypothetical product is only discussed. Rules are in the [Part B protocol](session-17-reanalysis-protocol.md).

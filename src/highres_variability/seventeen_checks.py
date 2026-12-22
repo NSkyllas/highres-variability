@@ -79,11 +79,6 @@ def part_b():
     add("R3", "all", "regions where MERRA-2 weakens it most", big, big >= 3)
     n = (sp.range_same_height > sp.range_era5_products).mean()
     add("R4", "all", "cases where reanalyses differ more than the four ERA5-based products", n, n >= 2 / 3)
-    q = sp.set_index(["region", "measure"])
-    for c in ("CHE", "FRM"):
-        f = [1 - q.range_foundation[c, m] / q.range_raw[c, m] for m in ("midpoint", "dry14")]
-        add("R5", c, "fall in the range of average temperature", f[0], f[0] >= 0.5)
-        add("R5", c, "fall in the range of 14-day dry spells", f[1], f[1] < 0.5)
     e = read("era5-ensemble")
     n = (e.member_sd_region < e.era5_bias.abs() / 3).mean()
     add("R6", "all", "cases with ensemble SD below a third of ERA5's error", n, n >= 0.8)

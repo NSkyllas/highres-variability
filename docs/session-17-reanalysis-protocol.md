@@ -72,3 +72,16 @@ The maintainer asked for a simple comparison: how far products and reanalyses ar
 *Would another foundation help?* Compare the rebuilt series on another reanalysis with the same series on ERA5. It is **better** or **worse** when the interval of the difference excludes zero and the error changes by at least 10%. Otherwise it makes **no clear difference**. Yearly and monthly rain totals cannot be tested, because the rebuilt series takes them from CHELSA. The rebuilt series imitates CHELSA without its daily lapse rates and daily wind effects. Its distance from the real CHELSA on ERA5 is reported beside the result.
 
 The 10% limits are judgements by the agent, for the maintainer to accept or change.
+
+**Narrowed by the maintainer, 22 December 2026**
+
+The test of CHELSA on another reanalysis is withdrawn, after an interim look at MERRA-2 only. Its table is removed, and prediction R5 is no longer judged. The history keeps both. What such a product might look like is left for discussion, without a calculation.
+
+Part B now compares the reanalyses with each other and with the stations, at station height. For each measure and region it reports:
+
+- the difference between each pair, with 2,000 resamples of station blocks;
+- how closely their yearly ups and downs agree;
+- their range in the regional average, beside the uncertainty from the choice of stations;
+- **what the range misses**: the typical difference between reanalyses divided by their typical error, the share of stations whose observed value lies within their range, and the share where all err to the same side.
+
+The error assignment between ERA5 and CHELSA stays, and so does ERA5's own ensemble.
