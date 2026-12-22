@@ -32,6 +32,8 @@ Field-specific preferences are in the `project` skill and the documents it names
 
 ## Explanations
 
+An explanation stays a proposal until the maintainer has understood and agreed with it. The label below says how strong the evidence is, not whether it is agreed.
+
 Say which kind each explanation is:
 
 | Label | Meaning |

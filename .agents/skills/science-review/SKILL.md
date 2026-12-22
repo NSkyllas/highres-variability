@@ -41,6 +41,8 @@ Fix what it finds, or write down why not. Repeat with a new reader after a major
 
 The maintainer's reading is logged in `docs/feedback/`, one file per version read. Keep a filtered summary and not a transcript: date, page, the point, the short answer, and any action with its status (open, agreed, done or dropped).
 
+Plan several rounds of slow reading and feedback. A text is final only when the maintainer says so.
+
 While the maintainer is reading a version, answer questions and log actions. Do not change that text or its analyses until they say so.
 
 ## What stays human

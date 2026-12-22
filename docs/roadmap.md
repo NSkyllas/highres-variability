@@ -93,6 +93,8 @@ Screen additional climatic and terrain gradients. Require observational networks
 
 **Follow-up kept from Session 15.** Test how much of what annual averages hide can be predicted from monthly data, and when daily data adds more. Use WorldClim historical weather and TerraClimate (1990–2019, already stored locally) as a separate monthly group. Compare them directly only on temperature and rainfall SD and on monthly measures, because they contain no daily data. Fix the rules before scoring.
 
+**Discuss before concluding.** From 22 December 2026, results are explained to the maintainer first. Conclusions are written as settled only after they have understood and agreed. This includes the comparison of reanalyses.
+
 ### 18. Comprehensive reading report
 
 **Planned. Scope changed by the maintainer on 22 December 2026.** Write one long report that lets the maintainer take their time, follow the whole project and understand exactly what was done, what was found and why. It is a text to learn from and not a manuscript, so completeness and clarity come before brevity.
@@ -105,6 +107,7 @@ Screen additional climatic and terrain gradients. Require observational networks
 - What averages leave out, what products recover, what holds elsewhere and how certain each claim is, with its evidence label.
 - Worked examples that follow one station from daily values to a result.
 - Decisions, dead ends, predictions that failed and open questions.
+- **Choices for the maintainer to judge.** Thresholds, labels and explanations that the agent chose during Sessions 1–17 and that were approved only as part of a plan. They are open, not settled.
 - Appendices: parameter register, glossary, data inventory with licences, and an index from each claim to its table and code.
 
 **Order of work.** Follow the [science-review rules](../.agents/skills/science-review/SKILL.md).
@@ -113,7 +116,11 @@ Screen additional climatic and terrain gradients. Require observational networks
 2. Agree the outline with the maintainer.
 3. Write, then trace every number to its table.
 4. Have an independent reader check the PDF and fix the findings.
-5. Hand it over. Log the maintainer's questions in `docs/feedback/` and change nothing until they say so.
+5. Hand it over for a slow first read. Log the maintainer's questions in `docs/feedback/` and change nothing until they say so.
+6. Revise together over several feedback rounds. Each round ends with a new version and a list of what changed.
+7. The session is complete only when the maintainer says they understand the work and agree with its interpretations.
+
+Each chapter opens with the story, then shows the chain from raw data to conclusion, then points to tables and code. Interpretations stay marked as proposed until agreed.
 
 Say plainly which questions and rules were written before the results. Written protocols exist only for some sessions.
 
