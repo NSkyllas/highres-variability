@@ -1,6 +1,6 @@
 # Architecture
 
-Synthesis A, 22 December 2026.
+Session 16, 22 December 2026.
 
 ## Analysis flow
 
@@ -25,6 +25,9 @@ The project runs Python modules from the repository root. Downloaders and extrac
 | Checks of the CHELSA method and their explanations | `src/highres_variability/synthesis_a.py` |
 | Effect of the 2016 fault, and a check of the published files | `src/highres_variability/synthesis_a_impact.py`, `synthesis_a_remote.py` |
 | Swiss temperature results without 2016, tables and maps | `src/highres_variability/without_2016.py`, `without_2016_maps.py` |
+| Station audit and land coverage of new regions | `src/highres_variability/sixteen_sites.py` |
+| Product values read remotely at station points | `src/highres_variability/sixteen_archive.py` |
+| Method and transfer tests across four regions | `src/highres_variability/sixteen.py`, `sixteen_checks.py` |
 
 ## Data and processes
 

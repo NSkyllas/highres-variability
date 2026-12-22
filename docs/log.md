@@ -200,3 +200,13 @@ At the maintainer's request, recalculated the affected station results of Sessio
 A daily check of the published files found the same 107 affected days in five mountain regions, and the same fault on eight days in 2002. A [note to the CHELSA authors](note-to-chelsa-authors.md) is drafted and has not been sent.
 
 The maps of Sessions 11, 13 and 14 were not rebuilt. Session 16 remains next, and Session 17 should use the version without 2016 for Swiss temperature.
+
+## 2026-12-22 · Session 16 closeout and alignment review
+
+Reviewed the [official plan](roadmap.md) against the [results](session-16.md) and [report](../reports/session-16.pdf). Eligibility was fixed before the audit and predictions before scoring. Germany qualified with four variables. France failed that standard and entered only through minimum, maximum and rain, a test agreed beforehand. Variability, extremes, spells, joint conditions, events and similar-average pairs were repeated where the data allow.
+
+Of 17 method predictions in the new regions, 15 held. The two failures, both in France, mostly disappear with ERA5's own surface height, a check added after scoring. The expectation that German pairs behave like Dutch ones was wrong. Rules from averages failed in 18 of 20 cases.
+
+Open items stay visible in the roadmap: dense-gauge analyses, Mediterranean daily means, regions outside Europe, and new maps. The work stays within analysis and validation. The Session 4 comparison still waits for the KNMI download, which is active.
+
+Session 17 is next and its scope fits. It should separate ERA5 errors from those CHELSA adds using ERA5's surface height, and consider event thresholds relative to local climate.

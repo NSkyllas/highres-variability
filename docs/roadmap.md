@@ -2,7 +2,7 @@
 
 **How much do climate averages leave out, and how reliably do existing climate products capture the variability, extremes and sequences that matter to ecology?**
 
-**Next · Session 16, geographical expansion.** [Session 15](session-15.md) is complete and found that averages hide lasting differences, of which products recover only some. Sessions 1–10 established the baseline and validation methods. Session 4 has an outstanding grid comparison. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
+**Next · Session 17, multi-product uncertainty and synthesis.** [Session 16](session-16.md) is complete. The main findings hold in central-eastern Germany and Mediterranean France, while rules based on averages and local recovery by products do not carry over. Sessions 1–10 established the baseline and validation methods. Session 4 has an outstanding grid comparison. Earlier work on distributions counts toward Sessions 11–14 wherever it meets their criteria. Extensions to Sessions 3 and 8 stay within their original numbers.
 
 We calculate, analyse and validate existing climate products. We do not develop or improve downscaling methods. Keep the work species-independent and distinguish climate exposure from biological outcomes. Use the [distribution framework](distribution-framework.md), [research practice](research-practice.md) and [thesis notes](thesis-notes.md) to guide definitions. Start with the Netherlands and Switzerland over 1990–2019.
 
@@ -75,7 +75,11 @@ Read Sessions 1–15 through the published CHELSA method and code. Write a metho
 
 ### 16. Geographical expansion
 
-**Next.** Screen additional climatic and terrain gradients. Require observational networks comparable to the Netherlands in coverage, record quality and continuity before selecting regions. Document eligibility and repeat the same analyses in qualifying regions. Record gaps if no candidate qualifies.
+**Complete.** [Results and methods](session-16.md) · [Illustrated report](../reports/session-16.pdf) · [Protocol](session-16-protocol.md)
+
+Central-eastern Germany qualifies with four variables. Mediterranean France qualifies only with minimum, maximum and rain. **Gaps.** Dense-gauge analyses were not repeated, because neither region has enough gauges. Four measures that need daily means are untested in a Mediterranean climate. Sweden, Norway, Spain and Austria were not assessed further. Results are at stations only, without new maps.
+
+Screen additional climatic and terrain gradients. Require observational networks comparable to the Netherlands in coverage, record quality and continuity before selecting regions. Document eligibility and repeat the same analyses in qualifying regions. Record gaps if no candidate qualifies.
 
 **Use of the CHELSA papers and code.** Before scoring, write down where the [published method](chelsa-method.md) should help or fail in each region, then test those predictions against stations. Check every region for the 2016 temperature fault first.
 
@@ -84,6 +88,8 @@ Read Sessions 1–15 through the published CHELSA method and code. Write a metho
 **Planned.** Compare all supported distribution types across products, regions, terrain and time windows. Separate sampling uncertainty, observational limitations, product disagreement and shared forcing. Deliver metric-specific recommendations with explicit limits on interpretation.
 
 **Use of the CHELSA papers and code.** Separate errors inherited from ERA5 from those CHELSA adds. Read the published methods of the other products in the same way, so that shared inputs are not mistaken for agreement. Use the [Swiss temperature version without 2016](without-2016.md).
+
+**Follow-up from Session 16.** Use ERA5's own surface height when separating the height correction from other errors. Test event thresholds relative to the local climate beside fixed ones, since 25 °C is ordinary in a Mediterranean summer.
 
 **Follow-up kept from Session 15.** Test how much of what annual averages hide can be predicted from monthly data, and when daily data adds more. Use WorldClim historical weather and TerraClimate (1990–2019, already stored locally) as a separate monthly group. Compare them directly only on temperature and rainfall SD and on monthly measures, because they contain no daily data. Fix the rules before scoring.
 

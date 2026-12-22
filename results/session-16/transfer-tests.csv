@@ -1,0 +1,68 @@
+test,region,detail,value,holds
+T1,DEC,mean rank correlation with CHE,0.7,True
+T1,FRM,mean rank correlation with CHE,0.775,True
+T1,DEC,mean rank correlation with NLD,0.666667,True
+T1,FRM,mean rank correlation with NLD,0.6875,True
+T2,DEC,temp_sd,28.8733,False
+T2,DEC,rain_sd,0,True
+T2,DEC,daily_change,0,True
+T2,DEC,frost_days,0,True
+T2,DEC,warm_days,5.27246,True
+T2,DEC,wettest_day,0,True
+T2,DEC,dry_spell,0,True
+T2,DEC,dry_persistence,0,True
+T2,DEC,frost_spell,0,True
+T2,DEC,late_frost,0,True
+T2,DEC,hot_dry,7.06457,True
+T2,DEC,window14,0,True
+T2,FRM,rain_sd,0,True
+T2,FRM,frost_days,0,True
+T2,FRM,warm_days,0,True
+T2,FRM,wettest_day,25.1993,False
+T2,FRM,dry_spell,0,True
+T2,FRM,dry_persistence,0,True
+T2,FRM,frost_spell,0,True
+T2,FRM,hot_dry,4.82526,True
+T3,DEC,frost_days,0.990003,True
+T3,DEC,warm_days,0.982027,True
+T3,DEC,hot_dry,0.771233,True
+T3,FRM,frost_days,0.996652,True
+T3,FRM,warm_days,0.993591,True
+T3,FRM,hot_dry,0.974665,True
+T4,DEC,warm_days recovered,,False
+T4,DEC,hot_dry recovered,,False
+T4,FRM,nothing recovered. Found: dry_spell,1,False
+T5,DEC,temp_sd,3.32018,False
+T5,DEC,rain_sd,1.57866,False
+T5,DEC,daily_change,3.6849,False
+T5,DEC,frost_days,1.23065,True
+T5,DEC,warm_days,2.89218,False
+T5,DEC,wettest_day,1.72197,False
+T5,DEC,dry_spell,1.66596,False
+T5,DEC,dry_persistence,1.73109,False
+T5,DEC,frost_spell,1.85806,False
+T5,DEC,late_frost,1.0065,True
+T5,DEC,hot_dry,1.77113,False
+T5,DEC,window14,1.49659,False
+T5,FRM,rain_sd,1.9325,False
+T5,FRM,frost_days,2.45928,False
+T5,FRM,warm_days,1.42646,False
+T5,FRM,wettest_day,3.80182,False
+T5,FRM,dry_spell,2.19346,False
+T5,FRM,dry_persistence,2.57723,False
+T5,FRM,frost_spell,1.64315,False
+T5,FRM,hot_dry,3.25736,False
+T6,DEC,dry,0.788258,True
+T6,FRM,dry,0.840949,True
+T6,DEC,frost,0.702807,True
+T6,FRM,frost,0.515001,True
+T6,DEC,heatwave,0.300082,False
+T6,FRM,heatwave,0.574624,False
+T6,DEC,heavy,0.284803,True
+T6,FRM,heavy,0.506924,True
+T6,DEC,ice,0.723558,True
+T6,FRM,ice,0.584283,True
+T6,DEC,warm,0.647545,True
+T6,FRM,warm,0.546441,True
+T6,DEC,wet,0.764042,True
+T6,FRM,wet,0.777701,True

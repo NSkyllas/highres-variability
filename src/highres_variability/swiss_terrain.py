@@ -19,13 +19,16 @@ def sample(lon, lat):
     for y, x in set(zip(np.floor(lat.ravel()).astype(int), np.floor(lon.ravel()).astype(int))):
         key = f"Copernicus_DSM_COG_30_N{y:02}_00_E{x:03}_00_DEM"
         path = ROOT / f"grid-comparison/dem/{key}.tif"
+        ix = (np.floor(lat) == y) & (np.floor(lon) == x)
         if not path.exists():
             r = requests.get(
                 f"https://copernicus-dem-90m.s3.amazonaws.com/{key}/{key}.tif", timeout=90
             )
+            if r.status_code == 404:  # The dataset has no tiles for open sea.
+                out[ix] = 0
+                continue
             r.raise_for_status()
             path.write_bytes(r.content)
-        ix = (np.floor(lat) == y) & (np.floor(lon) == x)
         with rasterio.open(path) as src:
             rr, cc = rasterio.transform.rowcol(src.transform, lon[ix], lat[ix])
             rr = np.clip(rr, 0, src.height - 1)

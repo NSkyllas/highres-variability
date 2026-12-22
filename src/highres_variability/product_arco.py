@@ -39,8 +39,9 @@ def collect(source):
                 )
                 r.raise_for_status()
                 return r
-            except requests.RequestException:
-                if attempt == 5:
+            except requests.RequestException as exc:
+                missing = getattr(exc.response, "status_code", 0) == 404
+                if attempt == 5 or missing:
                     raise
                 time.sleep(2**attempt)
 
@@ -86,8 +87,15 @@ def collect(source):
             if path.exists():
                 return
             wait_for_ram(2048)
-            raw = get(f"{field}/{j}.{b}.{d}").content
-            z = np.frombuffer(numcodecs.blosc.decompress(raw), "<f4").reshape(nt, h, w)
+            try:
+                raw = get(f"{field}/{j}.{b}.{d}").content
+                z = np.frombuffer(numcodecs.blosc.decompress(raw), "<f4").reshape(nt, h, w)
+            except requests.HTTPError as exc:
+                # Zarr leaves out chunks without any land.
+                if exc.response.status_code != 404:
+                    raise
+                print("no land in chunk", field, j, b, d, flush=True)
+                z = np.full((nt, h, w), np.nan, "f4")
             mask = (r // h == b) & (c // w == d)
             tmp = path.with_suffix(".part")
             with tmp.open("wb") as f:

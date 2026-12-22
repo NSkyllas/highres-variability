@@ -1,0 +1,10 @@
+region,height,stations,flat,median_correction,slope_per_km,r2,ratio,low,high
+NLD,terrain cell,27,27,0.0258568,0.827916,0.115217,,,
+NLD,ERA5 surface,27,27,0.0258568,3.89316,0.754256,,,
+CHE,terrain cell,85,12,0.770568,5.56042,0.872003,,,
+CHE,ERA5 surface,85,7,0.151141,5.91459,0.987966,,,
+DEC,terrain cell,48,33,0.0921014,6.18933,0.889994,,,
+DEC,ERA5 surface,48,34,0.0890326,4.9076,0.991655,,,
+FRM,terrain cell,170,94,0.46394,3.96427,0.551955,,,
+FRM,ERA5 surface,170,74,0.294635,5.60331,0.965441,,,
+FRM,M9 with ERA5 surface,24,24,,,,0.920564,0.855001,0.965302

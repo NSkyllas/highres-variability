@@ -86,3 +86,10 @@ Height gap means the average height of the surrounding ERA5 cell minus the stati
 ### Sensitivity
 
 With 2016, without 1991, 2002 and 2007, without stations showing a sudden shift of at least 0.5 °C, the stricter and looser pair tolerances of Session 15, and a German comparison before and after the change of observation hours in 2001.
+
+## Changes after scoring
+
+- No prediction, measure, tolerance or label was changed.
+- Added three exploratory checks, which change no verdict: the height ERA5 uses instead of a terrain average, average errors in daily minimum and maximum, and contrasts between regional averages.
+- Five CHELSA files from January to March 2007 (minimum on 21 January, 28 February, 2 and 28 March, maximum on 21 January) have another internal layout and were read with a standard reader.
+- Dutch height gaps, left blank in Session 7, were calculated with the same code.

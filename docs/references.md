@@ -21,6 +21,11 @@ The university adds a dated cover, so subsequent downloads may differ.
 [Chapter notes and their implications for the Dutch pilot](thesis-notes.md)
 cover chapters 1, 4, 5 and 6.
 
+## Station records for Session 16
+
+- Météo-France, [daily climatological data](https://www.data.gouv.fr/datasets/donnees-climatologiques-de-base-quotidiennes), Licence Ouverte 2.0.
+- Deutscher Wetterdienst, [daily station observations for Germany](https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/), version 24.3, [CC BY 4.0](https://opendata.dwd.de/climate_environment/CDC/Terms_of_use.txt).
+
 ## CHELSA
 
 Saved outside Git on 22 December 2026 under `$HIGHRES_DATA/references/chelsa/`. See the [method guide](chelsa-method.md).

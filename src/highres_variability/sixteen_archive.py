@@ -10,6 +10,7 @@ import netCDF4 as nc
 import numcodecs
 import numpy as np
 import pandas as pd
+import rasterio
 import requests
 import tifffile
 
@@ -51,8 +52,25 @@ def centre(r, c):
     return -180.000138889 + (c + 0.5) / 120, 83.999860415 - (r + 0.5) / 120
 
 
+def slow(source, r, c):
+    """GDAL reader for the few files that store their tile offsets elsewhere."""
+    with rasterio.Env(GDAL_DISABLE_READDIR_ON_OPEN="EMPTY_DIR", GDAL_CACHEMAX=16000000), rasterio.open("/vsicurl/" + source) as f:
+        if f.shape != (20880, 43200) or f.nodata != 65535 or f.scales[0] != 0.1 or f.offsets[0] != 0:
+            raise ValueError("Unexpected grid or encoding")
+        out = np.empty(len(r), "u2")
+        for row in np.unique(r // 512):
+            k = r // 512 == row
+            top, left = r[k].min(), c[k].min()
+            a = f.read(1, window=((top, r[k].max() + 1), (left, c[k].max() + 1)))
+            out[k] = a[r[k] - top, c[k] - left]
+    return out
+
+
 def points(source, r, c):
     p, offsets, etag = tiff(source)
+    if not offsets[(r[0] // 512) * 85 + c[0] // 512]:
+        print("other layout", source.rsplit("/", 1)[1], flush=True)
+        return slow(source, r, c)
     out = np.full(len(r), 65535, "u2")
     tile = (r // 512) * 85 + c // 512
     for row in np.unique(r // 512):

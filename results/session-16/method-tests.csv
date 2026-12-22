@@ -1,0 +1,46 @@
+test,region,quantity,holds,stations,value,observed,chelsa,era5,low,high
+M1,NLD,"median absolute CHELSA minus ERA5, daily minimum, flat",True,27,0.0591678,,,,,
+M1,NLD,"median absolute CHELSA minus ERA5, daily maximum, flat",True,27,0.0205506,,,,,
+M2,NLD,"error of average temperature, CHELSA over ERA5, large gap",,0,,,,,,
+M3,NLD,wet-day agreement CHELSA and ERA5,True,27,0.962453,,,,,
+M3,NLD,dry ERA5 days made wet,True,27,6.71763e-05,,,,,
+M3,NLD,"for reference, wet-day agreement CHELSA and stations",,27,0.857828,,,,,
+M4,NLD,"dry spells of 14 days, shortfall CHELSA over shortfall ERA5",True,27,0.920545,2.81984,1.92745,1.85043,,
+M5,NLD,"correlation of frost-day errors, CHELSA and ERA5, flat",True,27,0.995394,,-11.7804,-11.601,,
+M6,NLD,"days with at least 20 mm, CHELSA minus stations",True,27,-2.02711,4.08666,2.05955,1.91487,-2.1701,-1.88345
+M7,NLD,"error of annual rain, CHELSA over ERA5",True,27,0.682311,,52.5664,77.0417,0.523701,0.916089
+M8,NLD,"error of temperature SD between years, CHELSA over ERA5",True,27,0.990159,,0.0198986,0.0200964,0.966623,1.01863
+M1,CHE,"median absolute CHELSA minus ERA5, daily minimum, flat",False,12,0.835178,,,,,
+M1,CHE,"median absolute CHELSA minus ERA5, daily maximum, flat",False,12,0.705958,,,,,
+M2,CHE,"error of average temperature, CHELSA over ERA5, large gap",True,48,0.255275,,1.29985,5.09195,0.198093,0.31778
+M3,CHE,wet-day agreement CHELSA and ERA5,True,85,0.953938,,,,,
+M3,CHE,dry ERA5 days made wet,True,85,9.99576e-05,,,,,
+M3,CHE,"for reference, wet-day agreement CHELSA and stations",,85,0.780226,,,,,
+M4,CHE,"dry spells of 14 days, shortfall CHELSA over shortfall ERA5",True,85,0.871358,2.71076,1.20553,0.983312,,
+M5,CHE,"correlation of frost-day errors, CHELSA and ERA5, flat",False,12,0.68877,,0.0532604,11.4445,,
+M6,CHE,"days with at least 20 mm, CHELSA minus stations",True,85,-3.46149,15.224,11.7625,15.0217,-4.36757,-2.50012
+M7,CHE,"error of annual rain, CHELSA over ERA5",True,85,0.464111,,191.587,412.804,0.35033,0.592609
+M8,CHE,"error of temperature SD between years, CHELSA over ERA5",True,85,1.02101,,0.0917398,0.0898524,0.992151,1.04611
+M1,DEC,"median absolute CHELSA minus ERA5, daily minimum, flat",True,33,0.11851,,,,,
+M1,DEC,"median absolute CHELSA minus ERA5, daily maximum, flat",True,33,0.0764129,,,,,
+M2,DEC,"error of average temperature, CHELSA over ERA5, large gap",,4,,,,,,
+M3,DEC,wet-day agreement CHELSA and ERA5,True,48,0.951619,,,,,
+M3,DEC,dry ERA5 days made wet,True,48,7.90468e-05,,,,,
+M3,DEC,"for reference, wet-day agreement CHELSA and stations",,48,0.807754,,,,,
+M4,DEC,"dry spells of 14 days, shortfall CHELSA over shortfall ERA5",True,48,0.755793,2.68366,1.63354,1.29424,,
+M5,DEC,"correlation of frost-day errors, CHELSA and ERA5, flat",True,33,0.959442,,-2.38063,-0.687524,,
+M6,DEC,"days with at least 20 mm, CHELSA minus stations",True,48,-2.49391,5.01015,2.51623,2.21792,-3.0361,-1.95719
+M7,DEC,"error of annual rain, CHELSA over ERA5",True,48,0.285674,,52.4274,183.522,0.209839,0.3505
+M8,DEC,"error of temperature SD between years, CHELSA over ERA5",True,48,1.00546,,0.040563,0.0403427,0.831965,1.1791
+M1,FRM,"median absolute CHELSA minus ERA5, daily minimum, flat",False,94,0.446205,,,,,
+M1,FRM,"median absolute CHELSA minus ERA5, daily maximum, flat",False,94,0.507458,,,,,
+M2,FRM,"error of average temperature, CHELSA over ERA5, large gap",True,23,0.357409,,0.853477,2.38795,0.253094,0.465521
+M3,FRM,wet-day agreement CHELSA and ERA5,True,170,0.959487,,,,,
+M3,FRM,dry ERA5 days made wet,True,170,0.000155908,,,,,
+M3,FRM,"for reference, wet-day agreement CHELSA and stations",,170,0.842215,,,,,
+M4,FRM,"dry spells of 14 days, shortfall CHELSA over shortfall ERA5",True,170,0.953772,6.1167,3.94724,3.84209,,
+M5,FRM,"correlation of frost-day errors, CHELSA and ERA5, flat",True,94,0.894269,,-7.17008,-5.75494,,
+M6,FRM,"days with at least 20 mm, CHELSA minus stations",True,170,-1.75016,11.9357,10.1855,9.89806,-2.14158,-1.36418
+M7,FRM,"error of annual rain, CHELSA over ERA5",True,170,0.598992,,79.1367,132.117,0.463475,0.765405
+M8,FRM,"error of temperature SD between years, CHELSA over ERA5",True,170,0.988732,,0.0830919,0.0840388,0.957977,1.01685
+M9,FRM,"error of warm days, CHELSA over ERA5, flat coast",False,24,0.838447,,32.3357,38.5662,0.715963,0.933505

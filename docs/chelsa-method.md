@@ -37,6 +37,8 @@ For example, a valley 1,000 m below the ERA5 surface, on a day with a lapse rate
 
 The daily minimum, mean and maximum all use the same lapse rate: [maximum](https://code.wsl.ch/karger/chelsa_v2/-/blob/adde9c60b6767e159c86d92bff28d98a04672db4/functions/chelsa_main.py#L711), [mean](https://code.wsl.ch/karger/chelsa_v2/-/blob/adde9c60b6767e159c86d92bff28d98a04672db4/functions/chelsa_main.py#L757), [minimum](https://code.wsl.ch/karger/chelsa_v2/-/blob/adde9c60b6767e159c86d92bff28d98a04672db4/functions/chelsa_main.py#L805).
 
+**Use the right ERA5 height.** ERA5 has its own smooth surface, published as geopotential. With it, a straight line explains 97–99% of the differences in average correction between stations in three regions. An average from a terrain map explains only 55–89% ([Session 16](session-16.md#4-why)).
+
 **What follows from this**
 - On flat land the height difference is near zero, so CHELSA temperature is almost ERA5 temperature.
 - Cold air pooling in valleys at night cannot appear unless ERA5 has it, because the rate comes from the air well above the ground.

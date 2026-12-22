@@ -106,3 +106,7 @@ Call an explanation confirmed only when a check written beforehand supports it, 
 ## 2026-12-22 · Swiss temperature without 2016
 
 Approved by the maintainer. Keep the original results of Sessions 7–15 and add a version without 2016. Use that version for Swiss temperature, also in the paper. Keep the originals for the Netherlands and for rain. Remove the whole year from all sources, so that every product is compared on the same complete years. Run the original scoring code without changes. See [Swiss temperature without 2016](without-2016.md).
+
+## 2026-12-22 · Regions beyond the Netherlands and Switzerland
+
+The maintainer approved Mediterranean France and central-eastern Germany, stations only, and a separate French test with minimum, maximum and rain. Admit a region only when its network matches the Dutch density and distance within 10%. Keep France out of the four-variable analyses, because its stations with daily means are too unevenly spread. Leave out 2016 in all regions, so that every comparison uses the same years. Keep predictions that failed as written recorded as failed, even where a later check explains them. See [Session 16](session-16.md).
