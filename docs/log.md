@@ -182,3 +182,13 @@ Session 16 remains the next objective. Its screening should favour dense network
 At the user's request, added Dutch–Swiss pairs with rules committed before counting or scoring them. The main results are unchanged. Only 17 pairs with three Swiss stations qualify, so no measure can be judged under the protocol. The looser rule with 76 pairs shows that CHELSA recovers the contrast in warm days, misses the one in hot, dry days and exaggerates the one in frost. All 97 tests passed.
 
 For Session 16, screen regions by how many stations match existing ones on annual averages. Test map transfer between regions separately from contrasts within them, since the hot, dry-day map worked within the Netherlands but not between the two countries.
+
+## 2026-12-22 · Synthesis A closeout and alignment review
+
+Reviewed the [official plan](roadmap.md) against the [results](synthesis-a.md), [method guide](chelsa-method.md) and [report](../reports/synthesis-a.pdf). The papers and code were read and saved outside Git. Predictions were committed before testing. Three of five checks missed a limit set in advance, two narrowly, so explanations that need them are labelled consistent and not confirmed. Every session has an explanation and a label. One planned split in the rain test was not done.
+
+The work found a fault in the published CHELSA temperatures from 3 September to 22 December 2016. It affects Swiss temperature variability in Sessions 7–15 and little else we checked. Earlier numbers are unchanged and carry a warning. Whether to exclude 2016 and recalculate them awaits the maintainer's decision.
+
+The work stays within analysis and validation of existing products. The Session 4 comparison still waits for the KNMI download, which is active.
+
+Session 16 remains the next objective and its scope fits. Screen any new mountain region for the 2016 fault first, and check the height correction by day before using a new CHELSA variable or region.

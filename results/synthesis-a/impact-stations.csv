@@ -1,0 +1,211 @@
+measure,statistic,group,product,sites,all,error_all,without_2016,error_without_2016
+Mean temperature,mean,Netherlands,Station,26,10.419,0,10.4125,0
+Mean temperature,mean,Netherlands,CHELSA,26,10.56,0.173926,10.5542,0.174558
+Mean temperature,mean,Netherlands,ERA5,26,10.5611,0.172809,10.5553,0.173456
+Mean temperature,mean,Switzerland,Station,86,7.48875,0,7.48173,0
+Mean temperature,mean,Switzerland,CHELSA,86,7.57712,0.740572,7.54371,0.734236
+Mean temperature,mean,Switzerland,ERA5,86,5.89813,2.78797,5.88441,2.79551
+Mean temperature,mean,"Swiss, below ERA5 surface",Station,36,7.84651,0,7.83915,0
+Mean temperature,mean,"Swiss, below ERA5 surface",CHELSA,36,7.83245,0.790945,7.75526,0.783476
+Mean temperature,mean,"Swiss, below ERA5 surface",ERA5,36,3.25425,4.59227,3.23251,4.60664
+Mean temperature,mean,"Swiss, above ERA5 surface",Station,12,2.59747,0,2.58483,0
+Mean temperature,mean,"Swiss, above ERA5 surface",CHELSA,12,2.30592,0.612612,2.34235,0.601675
+Mean temperature,mean,"Swiss, above ERA5 surface",ERA5,12,6.42552,3.82806,6.41137,3.82654
+Mean temperature,mean,"Swiss, 500-999 m",Station,19,9.0162,0,9.00986,0
+Mean temperature,mean,"Swiss, 500-999 m",CHELSA,19,9.45873,0.52261,9.40881,0.509685
+Mean temperature,mean,"Swiss, 500-999 m",ERA5,19,6.25326,3.01123,6.24157,3.01934
+Mean temperature,SD,Netherlands,Station,26,0.689039,0,0.700444,0
+Mean temperature,SD,Netherlands,CHELSA,26,0.675212,0.0195588,0.686503,0.0198187
+Mean temperature,SD,Netherlands,ERA5,26,0.674955,0.0197847,0.686216,0.0200594
+Mean temperature,SD,Switzerland,Station,86,0.608518,0,0.616579,0
+Mean temperature,SD,Switzerland,CHELSA,86,0.732634,0.1499,0.677974,0.0945186
+Mean temperature,SD,Switzerland,ERA5,86,0.67127,0.0964554,0.675522,0.0926999
+Mean temperature,SD,"Swiss, below ERA5 surface",Station,36,0.585674,0,0.591436,0
+Mean temperature,SD,"Swiss, below ERA5 surface",CHELSA,36,0.850263,0.264589,0.726111,0.13642
+Mean temperature,SD,"Swiss, below ERA5 surface",ERA5,36,0.721295,0.136404,0.721367,0.130903
+Mean temperature,SD,"Swiss, above ERA5 surface",Station,12,0.650636,0,0.658668,0
+Mean temperature,SD,"Swiss, above ERA5 surface",CHELSA,12,0.683658,0.0756515,0.657856,0.0824108
+Mean temperature,SD,"Swiss, above ERA5 surface",ERA5,12,0.647353,0.092536,0.651245,0.088162
+Mean temperature,SD,"Swiss, 500-999 m",Station,19,0.608166,0,0.617429,0
+Mean temperature,SD,"Swiss, 500-999 m",CHELSA,19,0.753674,0.188653,0.669398,0.0958097
+Mean temperature,SD,"Swiss, 500-999 m",ERA5,19,0.659586,0.0945616,0.666106,0.0918084
+Mean temperature,trend per decade,Netherlands,Station,26,0.348976,0,0.359925,0
+Mean temperature,trend per decade,Netherlands,CHELSA,26,0.32413,0.0360775,0.334627,0.0372089
+Mean temperature,trend per decade,Netherlands,ERA5,26,0.324006,0.0365406,0.334423,0.0376243
+Mean temperature,trend per decade,Switzerland,Station,86,0.326476,0,0.335758,0
+Mean temperature,trend per decade,Switzerland,CHELSA,86,0.496595,0.214504,0.474365,0.173966
+Mean temperature,trend per decade,Switzerland,ERA5,86,0.467754,0.177166,0.475318,0.172172
+Mean temperature,trend per decade,"Swiss, below ERA5 surface",Station,36,0.321832,0,0.329513,0
+Mean temperature,trend per decade,"Swiss, below ERA5 surface",CHELSA,36,0.65587,0.334038,0.568395,0.238883
+Mean temperature,trend per decade,"Swiss, below ERA5 surface",ERA5,36,0.567972,0.24614,0.566676,0.237163
+Mean temperature,trend per decade,"Swiss, above ERA5 surface",Station,12,0.309067,0,0.309563,0
+Mean temperature,trend per decade,"Swiss, above ERA5 surface",CHELSA,12,0.356707,0.140001,0.448292,0.152983
+Mean temperature,trend per decade,"Swiss, above ERA5 surface",ERA5,12,0.444007,0.153477,0.452109,0.153219
+Mean temperature,trend per decade,"Swiss, 500-999 m",Station,19,0.329332,0,0.340602,0
+Mean temperature,trend per decade,"Swiss, 500-999 m",CHELSA,19,0.502352,0.21919,0.452524,0.153589
+Mean temperature,trend per decade,"Swiss, 500-999 m",ERA5,19,0.44119,0.153091,0.451095,0.149907
+Frost days,mean,Netherlands,Station,26,52.86,0,52.697,0
+Frost days,mean,Netherlands,CHELSA,26,42.0946,10.8673,42.1625,10.6411
+Frost days,mean,Netherlands,ERA5,26,42.2656,10.6977,42.3312,10.4741
+Frost days,mean,Switzerland,Station,86,117.988,0,118.016,0
+Frost days,mean,Switzerland,CHELSA,86,134.47,21.9712,134.871,22.0995
+Frost days,mean,Switzerland,ERA5,86,162.306,54.5338,162.418,54.582
+Frost days,mean,"Swiss, below ERA5 surface",Station,36,117.276,0,117.298,0
+Frost days,mean,"Swiss, below ERA5 surface",CHELSA,36,134.634,23.6364,135.601,24.1839
+Frost days,mean,"Swiss, below ERA5 surface",ERA5,36,208.242,90.9656,208.487,91.1891
+Frost days,mean,"Swiss, above ERA5 surface",Station,12,181.374,0,181.388,0
+Frost days,mean,"Swiss, above ERA5 surface",CHELSA,12,220.071,38.6969,219.391,38.003
+Frost days,mean,"Swiss, above ERA5 surface",ERA5,12,153.186,34.2353,153.353,34.1688
+Frost days,mean,"Swiss, 500-999 m",Station,19,94.4655,0,94.4409,0
+Frost days,mean,"Swiss, 500-999 m",CHELSA,19,104.988,13.74,105.391,14.0052
+Frost days,mean,"Swiss, 500-999 m",ERA5,19,156.579,63.3555,156.593,63.4625
+Frost days,SD,Netherlands,Station,26,17.5979,0,17.8853,0
+Frost days,SD,Netherlands,CHELSA,26,18.1209,1.40102,18.437,1.44464
+Frost days,SD,Netherlands,ERA5,26,18.3206,1.49187,18.6392,1.53435
+Frost days,SD,Switzerland,Station,86,14.5206,0,14.693,0
+Frost days,SD,Switzerland,CHELSA,86,14.7514,1.67592,14.2928,1.53043
+Frost days,SD,Switzerland,ERA5,86,13.8393,1.83854,13.9832,1.85578
+Frost days,SD,"Swiss, below ERA5 surface",Station,36,13.7631,0,13.8742,0
+Frost days,SD,"Swiss, below ERA5 surface",CHELSA,36,14.9819,2.05216,14.0088,1.69296
+Frost days,SD,"Swiss, below ERA5 surface",ERA5,36,12.7887,2.49205,12.888,2.4679
+Frost days,SD,"Swiss, above ERA5 surface",Station,12,13.3539,0,13.5739,0
+Frost days,SD,"Swiss, above ERA5 surface",CHELSA,12,12.723,1.69078,12.1354,1.80501
+Frost days,SD,"Swiss, above ERA5 surface",ERA5,12,13.4238,1.14215,13.559,1.25111
+Frost days,SD,"Swiss, 500-999 m",Station,19,15.4032,0,15.5857,0
+Frost days,SD,"Swiss, 500-999 m",CHELSA,19,15.6686,1.53124,15.4152,1.33599
+Frost days,SD,"Swiss, 500-999 m",ERA5,19,13.8191,2.40632,14.0273,2.38038
+Frost days,trend per decade,Netherlands,Station,26,-3.08539,0,-3.55866,0
+Frost days,trend per decade,Netherlands,CHELSA,26,-4.42373,2.09496,-4.59495,2.0334
+Frost days,trend per decade,Netherlands,ERA5,26,-4.51691,2.15432,-4.69729,2.09304
+Frost days,trend per decade,Switzerland,Station,86,-2.85433,0,-3.01019,0
+Frost days,trend per decade,Switzerland,CHELSA,86,-4.44118,3.45838,-4.07851,3.27731
+Frost days,trend per decade,Switzerland,ERA5,86,-4.70655,3.44341,-4.82046,3.49954
+Frost days,trend per decade,"Swiss, below ERA5 surface",Station,36,-3.09862,0,-3.2578,0
+Frost days,trend per decade,"Swiss, below ERA5 surface",CHELSA,36,-6.86032,4.40786,-5.67307,4.07279
+Frost days,trend per decade,"Swiss, below ERA5 surface",ERA5,36,-6.85188,4.53718,-6.86223,4.4628
+Frost days,trend per decade,"Swiss, above ERA5 surface",Station,12,-5.50287,0,-5.92516,0
+Frost days,trend per decade,"Swiss, above ERA5 surface",CHELSA,12,-3.88638,2.03402,-5.36481,1.95135
+Frost days,trend per decade,"Swiss, above ERA5 surface",ERA5,12,-4.58623,2.10363,-4.62726,2.45298
+Frost days,trend per decade,"Swiss, 500-999 m",Station,19,-1.33777,0,-1.46438,0
+Frost days,trend per decade,"Swiss, 500-999 m",CHELSA,19,-3.50689,4.13961,-3.0658,4.05827
+Frost days,trend per decade,"Swiss, 500-999 m",ERA5,19,-4.43534,4.69332,-4.70426,4.69517
+Days ≥25 °C,mean,Netherlands,Station,26,27.4801,0,27.4029,0
+Days ≥25 °C,mean,Netherlands,CHELSA,26,17.6484,9.83162,17.6212,9.78172
+Days ≥25 °C,mean,Netherlands,ERA5,26,17.4081,10.072,17.3831,10.0198
+Days ≥25 °C,mean,Switzerland,Station,86,32.6496,0,32.6013,0
+Days ≥25 °C,mean,Switzerland,CHELSA,86,22.3681,10.4248,22.0856,10.6496
+Days ≥25 °C,mean,Switzerland,ERA5,86,11.3521,23.3952,11.3668,23.334
+Days ≥25 °C,mean,"Swiss, below ERA5 surface",Station,36,35.427,0,35.3983,0
+Days ≥25 °C,mean,"Swiss, below ERA5 surface",CHELSA,36,24.0818,11.4192,23.4909,11.9534
+Days ≥25 °C,mean,"Swiss, below ERA5 surface",ERA5,36,3.22478,32.2022,3.24594,32.1524
+Days ≥25 °C,mean,"Swiss, above ERA5 surface",Station,12,1.76121,0,1.77362,0
+Days ≥25 °C,mean,"Swiss, above ERA5 surface",CHELSA,12,1.74938,0.816372,1.76126,0.833539
+Days ≥25 °C,mean,"Swiss, above ERA5 surface",ERA5,12,9.14729,7.38608,9.17013,7.39651
+Days ≥25 °C,mean,"Swiss, 500-999 m",Station,19,39.588,0,39.569,0
+Days ≥25 °C,mean,"Swiss, 500-999 m",CHELSA,19,26.4779,13.1101,25.9782,13.5909
+Days ≥25 °C,mean,"Swiss, 500-999 m",ERA5,19,11.449,28.139,11.4721,28.0969
+Days ≥25 °C,SD,Netherlands,Station,26,9.80147,0,9.96546,0
+Days ≥25 °C,SD,Netherlands,CHELSA,26,7.67173,2.12975,7.80467,2.16079
+Days ≥25 °C,SD,Netherlands,ERA5,26,7.59503,2.20644,7.72526,2.2402
+Days ≥25 °C,SD,Switzerland,Station,86,9.18228,0,9.31149,0
+Days ≥25 °C,SD,Switzerland,CHELSA,86,8.72876,1.44416,8.50014,1.52862
+Days ≥25 °C,SD,Switzerland,ERA5,86,6.14187,4.39371,6.24344,4.45244
+Days ≥25 °C,SD,"Swiss, below ERA5 surface",Station,36,9.80809,0,9.93483,0
+Days ≥25 °C,SD,"Swiss, below ERA5 surface",CHELSA,36,8.53927,2.22477,7.79448,2.40671
+Days ≥25 °C,SD,"Swiss, below ERA5 surface",ERA5,36,2.4985,7.30959,2.53163,7.40321
+Days ≥25 °C,SD,"Swiss, above ERA5 surface",Station,12,1.72499,0,1.75233,0
+Days ≥25 °C,SD,"Swiss, above ERA5 surface",CHELSA,12,2.02768,0.519257,2.06203,0.527523
+Days ≥25 °C,SD,"Swiss, above ERA5 surface",ERA5,12,5.90754,4.18255,6.00996,4.25763
+Days ≥25 °C,SD,"Swiss, 500-999 m",Station,19,11.8951,0,12.0679,0
+Days ≥25 °C,SD,"Swiss, 500-999 m",CHELSA,19,11.8586,1.31188,11.2984,1.24689
+Days ≥25 °C,SD,"Swiss, 500-999 m",ERA5,19,6.45778,5.69805,6.56609,5.7835
+Days ≥25 °C,trend per decade,Netherlands,Station,26,2.84594,0,2.90684,0
+Days ≥25 °C,trend per decade,Netherlands,CHELSA,26,1.65531,1.35785,1.72006,1.38052
+Days ≥25 °C,trend per decade,Netherlands,ERA5,26,1.63773,1.36255,1.70614,1.38249
+Days ≥25 °C,trend per decade,Switzerland,Station,86,3.40192,0,3.53323,0
+Days ≥25 °C,trend per decade,Switzerland,CHELSA,86,3.54155,1.15699,3.29685,1.28217
+Days ≥25 °C,trend per decade,Switzerland,ERA5,86,2.31792,2.13843,2.48773,2.18492
+Days ≥25 °C,trend per decade,"Swiss, below ERA5 surface",Station,36,3.57199,0,3.74689,0
+Days ≥25 °C,trend per decade,"Swiss, below ERA5 surface",CHELSA,36,3.57135,1.28347,2.81439,1.55974
+Days ≥25 °C,trend per decade,"Swiss, below ERA5 surface",ERA5,36,0.869075,2.96116,0.954879,3.04577
+Days ≥25 °C,trend per decade,"Swiss, above ERA5 surface",Station,12,0.625912,0,0.688781,0
+Days ≥25 °C,trend per decade,"Swiss, above ERA5 surface",CHELSA,12,0.867546,0.316791,0.947115,0.337724
+Days ≥25 °C,trend per decade,"Swiss, above ERA5 surface",ERA5,12,2.29686,1.67095,2.49513,1.80635
+Days ≥25 °C,trend per decade,"Swiss, 500-999 m",Station,19,3.30535,0,3.49267,0
+Days ≥25 °C,trend per decade,"Swiss, 500-999 m",CHELSA,19,4.42034,1.71589,3.87632,1.97979
+Days ≥25 °C,trend per decade,"Swiss, 500-999 m",ERA5,19,2.40493,2.81378,2.59927,2.9185
+Longest frost spell,mean,Netherlands,Station,26,12.4538,0,12.6093,0
+Longest frost spell,mean,Netherlands,CHELSA,26,11.9716,0.767154,12.1497,0.770224
+Longest frost spell,mean,Netherlands,ERA5,26,11.9894,0.758328,12.1693,0.752626
+Longest frost spell,mean,Switzerland,Station,86,36.2348,0,36.3764,0
+Longest frost spell,mean,Switzerland,CHELSA,86,51.8327,16.5017,52.1384,16.6092
+Longest frost spell,mean,Switzerland,ERA5,86,69.0456,34.8799,69.4194,35.0816
+Longest frost spell,mean,"Swiss, below ERA5 surface",Station,36,37.0637,0,37.169,0
+Longest frost spell,mean,"Swiss, below ERA5 surface",CHELSA,36,51.3142,15.6076,51.8256,15.8892
+Longest frost spell,mean,"Swiss, below ERA5 surface",ERA5,36,99.874,62.8104,100.341,63.1719
+Longest frost spell,mean,"Swiss, above ERA5 surface",Station,12,61.7039,0,61.9613,0
+Longest frost spell,mean,"Swiss, above ERA5 surface",CHELSA,12,103.139,41.4347,103.407,41.4458
+Longest frost spell,mean,"Swiss, above ERA5 surface",ERA5,12,60.6625,12.8593,61.14,12.8575
+Longest frost spell,mean,"Swiss, 500-999 m",Station,19,23.962,0,24.0173,0
+Longest frost spell,mean,"Swiss, 500-999 m",CHELSA,19,29.7322,6.14488,29.9607,6.22809
+Longest frost spell,mean,"Swiss, 500-999 m",ERA5,19,65.1231,41.161,65.4617,41.4444
+Daily temperature change,mean,Netherlands,Station,26,1.58688,0,1.58625,0
+Daily temperature change,mean,Netherlands,CHELSA,26,1.49629,0.0906782,1.49632,0.0901609
+Daily temperature change,mean,Netherlands,ERA5,26,1.48986,0.0970962,1.48992,0.0965574
+Daily temperature change,mean,Switzerland,Station,86,1.73711,0,1.73732,0
+Daily temperature change,mean,Switzerland,CHELSA,86,1.59662,0.194445,1.59273,0.196503
+Daily temperature change,mean,Switzerland,ERA5,86,1.54691,0.212052,1.54605,0.213067
+Daily temperature change,mean,"Swiss, below ERA5 surface",Station,36,1.67717,0,1.67764,0
+Daily temperature change,mean,"Swiss, below ERA5 surface",CHELSA,36,1.58098,0.150848,1.57513,0.153289
+Daily temperature change,mean,"Swiss, below ERA5 surface",ERA5,36,1.53795,0.170576,1.53647,0.171712
+Daily temperature change,mean,"Swiss, above ERA5 surface",Station,12,2.07434,0,2.07388,0
+Daily temperature change,mean,"Swiss, above ERA5 surface",CHELSA,12,1.62504,0.449294,1.62022,0.453662
+Daily temperature change,mean,"Swiss, above ERA5 surface",ERA5,12,1.54259,0.53175,1.54167,0.532215
+Daily temperature change,mean,"Swiss, 500-999 m",Station,19,1.73541,0,1.73537,0
+Daily temperature change,mean,"Swiss, 500-999 m",CHELSA,19,1.58848,0.164845,1.58418,0.167215
+Daily temperature change,mean,"Swiss, 500-999 m",ERA5,19,1.56156,0.179801,1.56068,0.180268
+"Hot, dry days",mean,Netherlands,Station,26,16.39,0,16.3542,0
+"Hot, dry days",mean,Netherlands,CHELSA,26,7.8851,8.50486,7.91962,8.43454
+"Hot, dry days",mean,Netherlands,ERA5,26,7.60394,8.78603,7.61812,8.73603
+"Hot, dry days",mean,Switzerland,Station,86,13.5431,0,13.4662,0
+"Hot, dry days",mean,Switzerland,CHELSA,86,3.41364,10.1295,3.33023,10.136
+"Hot, dry days",mean,Switzerland,ERA5,86,1.91029,11.838,1.88985,11.789
+"Hot, dry days",mean,"Swiss, below ERA5 surface",Station,36,13.8753,0,13.8551,0
+"Hot, dry days",mean,"Swiss, below ERA5 surface",CHELSA,36,3.07232,10.803,3.01651,10.8386
+"Hot, dry days",mean,"Swiss, below ERA5 surface",ERA5,36,0.582755,13.2926,0.584611,13.2705
+"Hot, dry days",mean,"Swiss, above ERA5 surface",Station,12,0.840558,0,0.837898,0
+"Hot, dry days",mean,"Swiss, above ERA5 surface",CHELSA,12,0.322222,0.518336,0.333542,0.504356
+"Hot, dry days",mean,"Swiss, above ERA5 surface",ERA5,12,1.2699,1.04122,1.31529,1.04635
+"Hot, dry days",mean,"Swiss, 500-999 m",Station,19,15.1393,0,15.0934,0
+"Hot, dry days",mean,"Swiss, 500-999 m",CHELSA,19,3.13628,12.003,3.04443,12.049
+"Hot, dry days",mean,"Swiss, 500-999 m",ERA5,19,1.88669,13.2526,1.85489,13.2385
+Frost after warming,mean,Netherlands,Station,26,0.166338,0,0.172497,0
+Frost after warming,mean,Netherlands,CHELSA,26,0.0369005,0.129438,0.0382541,0.134243
+Frost after warming,mean,Netherlands,ERA5,26,0.0298126,0.136526,0.0309867,0.141511
+Frost after warming,mean,Switzerland,Station,63,0.0595378,0,0.0608765,0
+Frost after warming,mean,Switzerland,CHELSA,63,0.0875545,0.0481955,0.0875303,0.0475311
+Frost after warming,mean,Switzerland,ERA5,63,0.0556479,0.0587345,0.0567515,0.0595715
+Frost after warming,mean,"Swiss, below ERA5 surface",Station,20,0.0852065,0,0.0859261,0
+Frost after warming,mean,"Swiss, below ERA5 surface",CHELSA,20,0.163316,0.0781096,0.159457,0.0735314
+Frost after warming,mean,"Swiss, below ERA5 surface",ERA5,20,0.0786199,0.106747,0.0791671,0.107034
+Frost after warming,mean,"Swiss, above ERA5 surface",Station,8,0.0217057,0,0.0224868,0
+Frost after warming,mean,"Swiss, above ERA5 surface",CHELSA,8,0.038516,0.0168103,0.0395947,0.017108
+Frost after warming,mean,"Swiss, above ERA5 surface",ERA5,8,0.025585,0.0211207,0.0262019,0.0215722
+Frost after warming,mean,"Swiss, 500-999 m",Station,17,0.0985829,0,0.0998582,0
+Frost after warming,mean,"Swiss, 500-999 m",CHELSA,17,0.127899,0.0609593,0.128927,0.0618127
+Frost after warming,mean,"Swiss, 500-999 m",ERA5,17,0.0524312,0.099382,0.0534683,0.100123
+14-day window,mean,Netherlands,Station,26,0.752542,0,0.758411,0
+14-day window,mean,Netherlands,CHELSA,26,0.566321,0.18622,0.584448,0.173962
+14-day window,mean,Netherlands,ERA5,26,0.521209,0.231333,0.537796,0.220614
+14-day window,mean,Switzerland,Station,86,0.427724,0,0.431043,0
+14-day window,mean,Switzerland,CHELSA,86,0.0948481,0.332876,0.0981604,0.332883
+14-day window,mean,Switzerland,ERA5,86,0.063041,0.364683,0.0652821,0.365761
+14-day window,mean,"Swiss, below ERA5 surface",Station,36,0.419585,0,0.420672,0
+14-day window,mean,"Swiss, below ERA5 surface",CHELSA,36,0.0767986,0.342786,0.0793333,0.341338
+14-day window,mean,"Swiss, below ERA5 surface",ERA5,36,0.0168015,0.402783,0.0173861,0.403286
+14-day window,mean,"Swiss, above ERA5 surface",Station,12,0.238608,0,0.238095,0
+14-day window,mean,"Swiss, above ERA5 surface",CHELSA,12,0.0200328,0.218576,0.0207459,0.217349
+14-day window,mean,"Swiss, above ERA5 surface",ERA5,12,0.0570265,0.181582,0.0590487,0.179047
+14-day window,mean,"Swiss, 500-999 m",Station,19,0.435558,0,0.441724,0
+14-day window,mean,"Swiss, 500-999 m",CHELSA,19,0.100943,0.334615,0.10446,0.337264
+14-day window,mean,"Swiss, 500-999 m",ERA5,19,0.0532164,0.382341,0.0550747,0.386649

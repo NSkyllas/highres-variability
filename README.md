@@ -2,6 +2,8 @@
 
 [**Official 18-session plan and current status**](docs/roadmap.md) · [Analysis architecture](docs/architecture.md)
 
+[**Synthesis A why CHELSA behaves as it does (PDF)**](reports/synthesis-a.pdf) · [Results by session](docs/synthesis-a.md) · [Method guide](docs/chelsa-method.md)
+
 [**Session 15 what averages hide (PDF)**](reports/session-15.pdf) · [Results and map guidance](docs/session-15.md) · [Scores](results/session-15/scores.csv)
 
 [**Session 14 joint conditions and opportunities (PDF)**](reports/session-14.pdf) · [Results and data guide](docs/session-14.md) · [Validation](results/session-14/scores.csv)
@@ -34,7 +36,7 @@
 
 [**Session 2 illustrated report (PDF)**](reports/session-2.pdf) · [Matched station results and methods](docs/session-2.md)
 
-**Temperature quality warning.** The [Session 2 audit](docs/session-2.md) identified suspect CHELSA grids in 2007 and minimum–maximum inversions in 1991 and 2002. The original maps remain unchanged. Check the flagged dates before using cold extremes.
+**Temperature quality warning.** The [Session 2 audit](docs/session-2.md) identified suspect CHELSA grids in 2007 and minimum–maximum inversions in 1991 and 2002. [Synthesis A](docs/synthesis-a.md#1-the-2016-fault) found a larger fault in mountains from 3 September to 22 December 2016. The original maps remain unchanged. Check the flagged dates before using cold extremes or Swiss temperature variability.
 
 [Session 2 · ERA5 temperature extremes and validation, 1990–2019](docs/earthhub.md)
 

@@ -1,5 +1,7 @@
 # Session 12 · Which years stand out?
 
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault).
+
 [Six-page report](../reports/session-12.pdf) · [Indicator definitions](../results/session-12/indicators.csv) · [New map bands](../results/session-12/catalogue.csv) · [Station validation](../results/session-12/validation.csv) · [Local data checksums](../results/session-12/manifest.csv)
 
 **CHELSA identifies unusually warm years more reliably than years with exceptionally heavy one-day precipitation.** The magnitude of exposure and the dates of the highest exposures answer different questions. We assessed both over 1990–2019 using existing products, without fitting or correcting any climate fields.

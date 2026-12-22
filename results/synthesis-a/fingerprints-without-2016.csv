@@ -1,0 +1,29 @@
+test,quantity,value
+F1,Swiss sites with mean correction above 1 degC,65
+F1,"median daily correlation, tasmin with tas",0.716859
+F1,"median absolute difference in mean correction, tasmin",0.0707669
+F1,"median daily correlation, tasmax with tas",0.552592
+F1,"median absolute difference in mean correction, tasmax",0.0216284
+F2,"Swiss slope, degC per km",5.55982
+F2,Swiss R2,0.871986
+F2,"median absolute Dutch correction, tas",0.0107202
+F2,"median absolute Dutch correction, tasmin",0.0591678
+F2,"median absolute Dutch correction, tasmax",0.0205506
+F3,slope December-February,5.26454
+F3,slope April-September,5.7372
+F3,day-to-day SD of slope,0.403072
+F3,median daily R2 with height,0.866865
+F4,NLD wet-day agreement CHELSA-ERA5,0.962453
+F4,NLD wet-day agreement CHELSA-stations,0.857828
+F4,NLD dry ERA5 days (<0.1 mm) wet in CHELSA,6.71763e-05
+F4,CHE wet-day agreement CHELSA-ERA5,0.953938
+F4,CHE wet-day agreement CHELSA-stations,0.780226
+F4,CHE dry ERA5 days (<0.1 mm) wet in CHELSA,9.99576e-05
+F5,CHE within-month SD of log ratio,0.132148
+F5,CHE between-month SD of log ratio,0.237718
+F5,CHE long-term factor,0.837993
+F5,CHE monthly correlation of the factor with stations over ERA5,0.800916
+F5,NLD within-month SD of log ratio,0.114088
+F5,NLD between-month SD of log ratio,0.230491
+F5,NLD long-term factor,0.988908
+F5,NLD monthly correlation of the factor with stations over ERA5,0.826264

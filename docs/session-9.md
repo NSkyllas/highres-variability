@@ -1,5 +1,7 @@
 # Session 9 · What does daily downscaling add beyond the local climatology?
 
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault).
+
 [Illustrated report](../reports/session-9.pdf) · [Station maps](../results/session-9/added-value.png) · [Scores](../results/session-9/scores.csv) · [All tables](../results/session-9/)
 
 **For annual temperature, a fixed monthly adjustment to ERA5 captured most of CHELSA’s improvement at the Swiss stations. For annual precipitation, daily CHELSA added measurable value in all three Swiss elevation bands.** Daily rainfall was still too widespread, too frequent and too weak at middle elevations. The choice of climate statistic matters as much as the grid spacing.

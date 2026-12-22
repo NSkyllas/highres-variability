@@ -1,5 +1,7 @@
 # Session 5 · Do the right days occur together?
 
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session).
+
 [Four-page report](../reports/session-5.pdf) · [Annual and seasonal records](../results/session-5/years.csv) · [Paired scores](../results/session-5/scores.csv) · [Individual stations](../results/session-5/stations.csv) · [Event tests](../results/session-5/events.csv)
 
 **Dutch result, 1990–2019.** CHELSA locates the date of accumulated warmth quite closely, but it misses many frosts after that date. It also distributes precipitation over more days than observed, changing whether an uninterrupted interval appears available. A timing estimate alone would give a misleading impression of how well the product describes the subsequent weather.

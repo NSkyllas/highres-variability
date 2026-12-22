@@ -1,5 +1,7 @@
 # Session 10 · What do climate averages leave out?
 
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault).
+
 [Six-page atlas](../reports/session-10.pdf) · [Core layers](../results/session-10/core.csv) · [Band catalogue](../results/session-10/catalogue.csv) · [Use guide](../results/session-10/use-guide.csv) · [Checksums](../results/session-10/manifest.csv)
 
 **Locations with similar climate averages can differ appreciably in exposure. The maps resolve some of those differences more convincingly than others.** We calculated and validated existing CHELSA Daily v2.1 fields on their native 30 arc-second grid. We made no changes to downscaling, forcing, bias correction or source observations. The analysis is species-independent and establishes no biological effects.

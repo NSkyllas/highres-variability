@@ -1,5 +1,7 @@
 # Session 14 · Do the right conditions occur together?
 
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault).
+
 [Six-page report](../reports/session-14.pdf) · [Validation](../results/session-14/scores.csv) · [Input swaps](../results/session-14/swaps.csv) · [Shuffled years](../results/session-14/pairing.csv) · [Fixed and moving windows](../results/session-14/fixed-moving.csv)
 
 **CHELSA misses many frosts after spring warming and many two-week favourable windows. The errors come from single variables, minimum temperature in the Netherlands and rain in both countries. We found no evidence that products pair temperature and rain wrongly.** All results describe climate. No organism has been calibrated and no climate field was corrected.

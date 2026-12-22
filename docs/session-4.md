@@ -1,5 +1,7 @@
 # Session 4 · Does downscaling improve ecological exposure estimates?
 
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session).
+
 [Interim illustrated report](../reports/session-4-interim.pdf) · [Results and maps](../results/session-4/) · [Balanced scale tests](../results/session-4/balanced.csv) · [Official KNMI sample](../results/session-4/knmi-panel-1990-1994.csv)
 
 **Interim status.** The Dutch station and exploratory interpolation analyses cover 1990–2019. The official KNMI grid archive is downloading. Only the quarterly pilot and the 1 July 2015 test below use official gridded observations so far. The primary evidence comes from direct measurements.

@@ -98,3 +98,7 @@ Use one kernel for stations, grids, swapped inputs and shuffled years so that ru
 Fix the pair rule, measures, tests and labels in a [protocol](session-15-protocol.md) before scoring. Call a difference lasting only when it repeats between odd and even years. Credit a product only when it beats both no difference and a prediction from observed averages at left-out blocks. Resample stations, because pairs share them, and adjust for twelve measures. Keep checks added afterwards labelled exploratory. State the central claim in its narrower form: averages hide relevant differences, and products recover some of them. See [Session 15](session-15.md).
 
 Keep cross-country pairs as a separate extension. They compare two regions and two station networks, so they do not count as independent evidence on contrasts between nearby places.
+
+## 2026-12-22 · Explaining CHELSA from its method
+
+Call an explanation confirmed only when a check written beforehand supports it, and report checks that narrowly fail as failed. Keep the original session results unchanged. Report the 2016 fault as a separate sensitivity beside the planned analysis. The maintainer decides whether 2016 joins the flagged years. See [Synthesis A](synthesis-a.md).

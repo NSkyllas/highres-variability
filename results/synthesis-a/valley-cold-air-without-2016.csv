@@ -1,0 +1,109 @@
+years,nights,group,variable,product,sites,share,selected,other,difference,low,high
+all years,inversion,below ERA5 surface,tasmin,CHELSA,36,0.0131046,-1.87102,-1.68615,-0.184869,-1.23219,0.811897
+all years,inversion,below ERA5 surface,tasmin,ERA5,36,0.0131046,-6.04635,-6.21292,0.166561,-0.791665,1.06533
+all years,inversion,below ERA5 surface,tasmin,correction,36,0.0131046,4.17533,4.52676,-0.351429,-0.589095,-0.139758
+all years,inversion,below ERA5 surface,tas,CHELSA,36,0.0131046,-1.04176,-0.441584,-0.600179,-1.52045,0.211102
+all years,inversion,below ERA5 surface,tas,ERA5,36,0.0131046,-5.1973,-4.89775,-0.299547,-1.20833,0.475091
+all years,inversion,below ERA5 surface,tas,correction,36,0.0131046,4.15554,4.45617,-0.300633,-0.5183,-0.0971214
+all years,inversion,below ERA5 surface,tasmax,CHELSA,36,0.0131046,-1.01752,-1.4053,0.387772,-0.56745,1.31741
+all years,inversion,below ERA5 surface,tasmax,ERA5,36,0.0131046,-5.14401,-5.83457,0.690566,-0.268456,1.67298
+all years,inversion,below ERA5 surface,tasmax,correction,36,0.0131046,4.12648,4.42928,-0.302794,-0.51508,-0.109553
+all years,inversion,near ERA5 surface,tasmin,CHELSA,37,0.011402,-0.693837,-0.579779,-0.114058,-1.19302,0.643774
+all years,inversion,near ERA5 surface,tasmin,ERA5,37,0.011402,-0.769063,-1.33401,0.564943,-0.598496,1.31812
+all years,inversion,near ERA5 surface,tasmin,correction,37,0.011402,0.075226,0.754227,-0.679001,-0.937089,-0.454187
+all years,inversion,near ERA5 surface,tas,CHELSA,37,0.011402,-0.314764,0.212491,-0.527255,-1.67893,0.318744
+all years,inversion,near ERA5 surface,tas,ERA5,37,0.011402,-0.37913,-0.476994,0.0978641,-1.18696,0.975997
+all years,inversion,near ERA5 surface,tas,correction,37,0.011402,0.064366,0.689485,-0.625119,-0.874837,-0.398353
+all years,inversion,near ERA5 surface,tasmax,CHELSA,37,0.011402,1.13664,-0.105936,1.24258,-0.0733359,2.22187
+all years,inversion,near ERA5 surface,tasmax,ERA5,37,0.011402,1.06988,-0.766834,1.83672,0.42962,2.88159
+all years,inversion,near ERA5 surface,tasmax,correction,37,0.011402,0.0667575,0.660898,-0.594141,-0.861536,-0.360907
+all years,inversion,above ERA5 surface,tasmin,CHELSA,12,0.0127892,-8.60763,-3.03804,-5.5696,-7.03212,-4.24289
+all years,inversion,above ERA5 surface,tasmin,ERA5,12,0.0127892,-6.60411,0.641229,-7.24534,-8.39124,-6.12125
+all years,inversion,above ERA5 surface,tasmin,correction,12,0.0127892,-2.00352,-3.67927,1.67574,0.792,2.48944
+all years,inversion,above ERA5 surface,tas,CHELSA,12,0.0127892,-6.77122,-1.04705,-5.72418,-6.78975,-4.71145
+all years,inversion,above ERA5 surface,tas,ERA5,12,0.0127892,-4.76635,2.6967,-7.46305,-8.51073,-6.45087
+all years,inversion,above ERA5 surface,tas,correction,12,0.0127892,-2.00487,-3.74375,1.73888,0.866212,2.54659
+all years,inversion,above ERA5 surface,tasmax,CHELSA,12,0.0127892,-3.00031,-0.398553,-2.60176,-3.51276,-1.61799
+all years,inversion,above ERA5 surface,tasmax,ERA5,12,0.0127892,-0.965862,3.37849,-4.34435,-5.11713,-3.55727
+all years,inversion,above ERA5 surface,tasmax,correction,12,0.0127892,-2.03445,-3.77704,1.74259,0.865855,2.58574
+all years,weak lapse,below ERA5 surface,tasmin,CHELSA,36,0.11065,-1.78823,-1.6762,-0.112027,-0.817124,0.568547
+all years,weak lapse,below ERA5 surface,tasmin,ERA5,36,0.11065,-6.05458,-6.22938,0.174797,-0.465394,0.783381
+all years,weak lapse,below ERA5 surface,tasmin,correction,36,0.11065,4.26635,4.55318,-0.286824,-0.468934,-0.122604
+all years,weak lapse,below ERA5 surface,tas,CHELSA,36,0.11065,-0.764014,-0.411868,-0.352146,-0.925859,0.165234
+all years,weak lapse,below ERA5 surface,tas,ERA5,36,0.11065,-5.00637,-4.88922,-0.117141,-0.697731,0.402084
+all years,weak lapse,below ERA5 surface,tas,correction,36,0.11065,4.24235,4.47736,-0.235005,-0.40499,-0.0859275
+all years,weak lapse,below ERA5 surface,tasmax,CHELSA,36,0.11065,-0.827039,-1.46712,0.640079,0.136246,1.1607
+all years,weak lapse,below ERA5 surface,tasmax,ERA5,36,0.11065,-5.05336,-5.91619,0.862835,0.296095,1.48064
+all years,weak lapse,below ERA5 surface,tasmax,correction,36,0.11065,4.22632,4.44908,-0.222756,-0.391092,-0.0725876
+all years,weak lapse,near ERA5 surface,tasmin,CHELSA,37,0.105257,-0.749368,-0.562943,-0.186425,-1.02839,0.371471
+all years,weak lapse,near ERA5 surface,tasmin,ERA5,37,0.105257,-1.00281,-1.36667,0.363862,-0.492709,0.917712
+all years,weak lapse,near ERA5 surface,tasmin,correction,37,0.105257,0.253439,0.803726,-0.550288,-0.750415,-0.366977
+all years,weak lapse,near ERA5 surface,tas,CHELSA,37,0.105257,-0.152275,0.247337,-0.399612,-1.2279,0.134159
+all years,weak lapse,near ERA5 surface,tas,ERA5,37,0.105257,-0.376611,-0.488142,0.111531,-0.804191,0.699853
+all years,weak lapse,near ERA5 surface,tas,correction,37,0.105257,0.224336,0.735479,-0.511143,-0.707943,-0.328753
+all years,weak lapse,near ERA5 surface,tasmax,CHELSA,37,0.105257,1.02597,-0.22059,1.24656,0.447397,1.88661
+all years,weak lapse,near ERA5 surface,tasmax,ERA5,37,0.105257,0.806046,-0.925117,1.73116,0.846701,2.42481
+all years,weak lapse,near ERA5 surface,tasmax,correction,37,0.105257,0.219924,0.704527,-0.484603,-0.692934,-0.287531
+all years,weak lapse,above ERA5 surface,tasmin,CHELSA,12,0.109747,-6.73886,-2.64361,-4.09526,-5.23098,-3.04337
+all years,weak lapse,above ERA5 surface,tasmin,ERA5,12,0.109747,-4.25541,1.15014,-5.40554,-6.30573,-4.61649
+all years,weak lapse,above ERA5 surface,tasmin,correction,12,0.109747,-2.48345,-3.79374,1.31029,0.614593,1.90583
+all years,weak lapse,above ERA5 surface,tas,CHELSA,12,0.109747,-4.62775,-0.677702,-3.95004,-4.67956,-3.25114
+all years,weak lapse,above ERA5 surface,tas,ERA5,12,0.109747,-2.12786,3.18584,-5.3137,-5.9117,-4.65653
+all years,weak lapse,above ERA5 surface,tas,correction,12,0.109747,-2.49989,-3.86354,1.36365,0.673796,1.96129
+all years,weak lapse,above ERA5 surface,tasmax,CHELSA,12,0.109747,-1.52642,-0.291374,-1.23505,-1.82213,-0.613592
+all years,weak lapse,above ERA5 surface,tasmax,ERA5,12,0.109747,0.992196,3.60731,-2.61512,-3.07853,-2.14511
+all years,weak lapse,above ERA5 surface,tasmax,correction,12,0.109747,-2.51862,-3.89869,1.38007,0.690831,1.98482
+without flagged years,inversion,below ERA5 surface,tasmin,CHELSA,36,0.0133829,-1.76251,-1.66527,-0.0972322,-1.16319,0.91978
+without flagged years,inversion,below ERA5 surface,tasmin,ERA5,36,0.0133829,-5.93899,-6.19571,0.256723,-0.719778,1.15652
+without flagged years,inversion,below ERA5 surface,tasmin,correction,36,0.0133829,4.17648,4.53044,-0.353955,-0.588795,-0.149548
+without flagged years,inversion,below ERA5 surface,tas,CHELSA,36,0.0133829,-0.966071,-0.431952,-0.534119,-1.48361,0.28812
+without flagged years,inversion,below ERA5 surface,tas,ERA5,36,0.0133829,-5.12282,-4.88115,-0.241664,-1.16489,0.55247
+without flagged years,inversion,below ERA5 surface,tas,correction,36,0.0133829,4.15674,4.4492,-0.292455,-0.511192,-0.0954941
+without flagged years,inversion,below ERA5 surface,tasmax,CHELSA,36,0.0133829,-1.05803,-1.3795,0.321475,-0.681645,1.29722
+without flagged years,inversion,below ERA5 surface,tasmax,ERA5,36,0.0133829,-5.1868,-5.83075,0.643949,-0.382243,1.6658
+without flagged years,inversion,below ERA5 surface,tasmax,correction,36,0.0133829,4.12878,4.45125,-0.322474,-0.525282,-0.140793
+without flagged years,inversion,near ERA5 surface,tasmin,CHELSA,37,0.0118147,-0.621557,-0.559983,-0.0615738,-1.16092,0.717078
+without flagged years,inversion,near ERA5 surface,tasmin,ERA5,37,0.0118147,-0.695994,-1.32388,0.627882,-0.556056,1.4295
+without flagged years,inversion,near ERA5 surface,tasmin,correction,37,0.0118147,0.0744369,0.763893,-0.689456,-0.948872,-0.464156
+without flagged years,inversion,near ERA5 surface,tas,CHELSA,37,0.0118147,-0.301165,0.219378,-0.520543,-1.68149,0.35085
+without flagged years,inversion,near ERA5 surface,tas,ERA5,37,0.0118147,-0.366449,-0.469272,0.102822,-1.16322,0.990891
+without flagged years,inversion,near ERA5 surface,tas,correction,37,0.0118147,0.0652848,0.68865,-0.623365,-0.878308,-0.397504
+without flagged years,inversion,near ERA5 surface,tasmax,CHELSA,37,0.0118147,1.00732,-0.0751334,1.08246,-0.187087,2.04561
+without flagged years,inversion,near ERA5 surface,tasmax,ERA5,37,0.0118147,0.939635,-0.771045,1.71068,0.292083,2.73532
+without flagged years,inversion,near ERA5 surface,tasmax,correction,37,0.0118147,0.0676895,0.695912,-0.628223,-0.887826,-0.397842
+without flagged years,inversion,above ERA5 surface,tasmin,CHELSA,12,0.013155,-8.56281,-3.00228,-5.56053,-7.00929,-4.1864
+without flagged years,inversion,above ERA5 surface,tasmin,ERA5,12,0.013155,-6.54216,0.662148,-7.20431,-8.38929,-6.03701
+without flagged years,inversion,above ERA5 surface,tasmin,correction,12,0.013155,-2.02065,-3.66443,1.64378,0.776366,2.48443
+without flagged years,inversion,above ERA5 surface,tas,CHELSA,12,0.013155,-6.73784,-1.02443,-5.71341,-6.79984,-4.68557
+without flagged years,inversion,above ERA5 surface,tas,ERA5,12,0.013155,-4.71552,2.71589,-7.43141,-8.5004,-6.40347
+without flagged years,inversion,above ERA5 surface,tas,correction,12,0.013155,-2.02232,-3.74032,1.718,0.845779,2.5424
+without flagged years,inversion,above ERA5 surface,tasmax,CHELSA,12,0.013155,-3.04142,-0.355968,-2.68545,-3.63551,-1.66769
+without flagged years,inversion,above ERA5 surface,tasmax,ERA5,12,0.013155,-0.989238,3.38251,-4.37175,-5.26438,-3.56919
+without flagged years,inversion,above ERA5 surface,tasmax,correction,12,0.013155,-2.05218,-3.73848,1.6863,0.809402,2.52127
+without flagged years,weak lapse,below ERA5 surface,tasmin,CHELSA,36,0.11044,-1.69054,-1.6636,-0.0269467,-0.724469,0.644774
+without flagged years,weak lapse,below ERA5 surface,tasmin,ERA5,36,0.11044,-5.96133,-6.22005,0.258712,-0.384875,0.862661
+without flagged years,weak lapse,below ERA5 surface,tasmin,correction,36,0.11044,4.27079,4.55645,-0.285658,-0.455119,-0.133054
+without flagged years,weak lapse,below ERA5 surface,tas,CHELSA,36,0.11044,-0.650557,-0.413988,-0.236569,-0.788342,0.244979
+without flagged years,weak lapse,below ERA5 surface,tas,ERA5,36,0.11044,-4.8993,-4.8827,-0.0166082,-0.587059,0.468027
+without flagged years,weak lapse,below ERA5 surface,tas,correction,36,0.11044,4.24875,4.46871,-0.219961,-0.38847,-0.0710726
+without flagged years,weak lapse,below ERA5 surface,tasmax,CHELSA,36,0.11044,-0.773195,-1.44491,0.671711,0.14955,1.18961
+without flagged years,weak lapse,below ERA5 surface,tasmax,ERA5,36,0.11044,-5.00604,-5.91746,0.911422,0.348393,1.51352
+without flagged years,weak lapse,below ERA5 surface,tasmax,correction,36,0.11044,4.23284,4.47255,-0.239711,-0.403912,-0.0964943
+without flagged years,weak lapse,near ERA5 surface,tasmin,CHELSA,37,0.104869,-0.721846,-0.54328,-0.178566,-1.00502,0.378414
+without flagged years,weak lapse,near ERA5 surface,tasmin,ERA5,37,0.104869,-0.976572,-1.35708,0.38051,-0.463792,0.924034
+without flagged years,weak lapse,near ERA5 surface,tasmin,correction,37,0.104869,0.254726,0.813802,-0.559076,-0.75817,-0.384516
+without flagged years,weak lapse,near ERA5 surface,tas,CHELSA,37,0.104869,-0.130991,0.252338,-0.383329,-1.18783,0.154461
+without flagged years,weak lapse,near ERA5 surface,tas,ERA5,37,0.104869,-0.362288,-0.481041,0.118753,-0.779785,0.69514
+without flagged years,weak lapse,near ERA5 surface,tas,correction,37,0.104869,0.231298,0.73338,-0.502082,-0.696068,-0.322917
+without flagged years,weak lapse,near ERA5 surface,tasmax,CHELSA,37,0.104869,0.961543,-0.179632,1.14117,0.392821,1.73775
+without flagged years,weak lapse,near ERA5 surface,tasmax,ERA5,37,0.104869,0.733942,-0.921597,1.65554,0.790292,2.33172
+without flagged years,weak lapse,near ERA5 surface,tasmax,correction,37,0.104869,0.227601,0.741965,-0.514364,-0.716574,-0.330034
+without flagged years,weak lapse,above ERA5 surface,tasmin,CHELSA,12,0.109693,-6.68848,-2.61187,-4.07661,-5.1716,-3.08862
+without flagged years,weak lapse,above ERA5 surface,tasmin,ERA5,12,0.109693,-4.16559,1.15997,-5.32556,-6.19314,-4.543
+without flagged years,weak lapse,above ERA5 surface,tasmin,correction,12,0.109693,-2.52288,-3.77184,1.24895,0.571751,1.82645
+without flagged years,weak lapse,above ERA5 surface,tas,CHELSA,12,0.109693,-4.54599,-0.664452,-3.88154,-4.56687,-3.19621
+without flagged years,weak lapse,above ERA5 surface,tas,ERA5,12,0.109693,-2.0116,3.19029,-5.20188,-5.79162,-4.5792
+without flagged years,weak lapse,above ERA5 surface,tas,correction,12,0.109693,-2.5344,-3.85474,1.32034,0.634385,1.90848
+without flagged years,weak lapse,above ERA5 surface,tasmax,CHELSA,12,0.109693,-1.50257,-0.248476,-1.2541,-1.83383,-0.655512
+without flagged years,weak lapse,above ERA5 surface,tasmax,ERA5,12,0.109693,1.05176,3.60232,-2.55056,-3.00845,-2.07501
+without flagged years,weak lapse,above ERA5 surface,tasmax,correction,12,0.109693,-2.55433,-3.8508,1.29647,0.61649,1.90271

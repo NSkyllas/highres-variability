@@ -1,6 +1,6 @@
 # Architecture
 
-Session 15, 22 December 2026.
+Synthesis A, 22 December 2026.
 
 ## Analysis flow
 
@@ -22,6 +22,8 @@ The project runs Python modules from the repository root. Downloaders and extrac
 | Similar-average pairs, matching and pair statistics | `src/highres_variability/fifteen.py` |
 | Pairs across the two countries | `src/highres_variability/fifteen_cross.py` |
 | Repeatability, recovery and event detection by chance | `src/highres_variability/fifteen_scores.py` |
+| Checks of the CHELSA method and their explanations | `src/highres_variability/synthesis_a.py` |
+| Effect of the 2016 fault, and a check of the published files | `src/highres_variability/synthesis_a_impact.py`, `synthesis_a_remote.py` |
 
 ## Data and processes
 

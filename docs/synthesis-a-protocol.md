@@ -42,3 +42,9 @@ Intervals use 1,000 draws of three-year blocks and 50 km blocks, as before. Year
 - **Consistent, untested**: the method predicts it, but we have not tested the link.
 - **Contradicted**: a test points the other way.
 - **Not explained by the method**: the cause lies elsewhere, for example in ERA5 or in station sampling.
+
+## Changes after testing began
+
+- **2016.** The fingerprints exposed a fault in the published temperatures from 3 September to 22 December 2016. We kept the planned runs with all years and added a second run without 2016. The second run is post hoc.
+- **T1 intervals.** Inversion nights are too rare for yearly averages at each station. We pool nights over years and resample three-year blocks and 50 km blocks. We also added a looser group, nights when temperature falls by less than 2 °C per km, as an exploratory check.
+- **T3.** We did not separate stations where the gauge factor exceeds one, so that prediction remains untested.

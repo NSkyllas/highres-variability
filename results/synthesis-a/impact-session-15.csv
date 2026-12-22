@@ -1,0 +1,49 @@
+country,measure,product,label,rank,sign,skill_none,skill_averages,label_without_2016,rank_without_2016,sign_without_2016,skill_none_without_2016,skill_averages_without_2016
+NLD,temp_sd,CHELSA,mostly noise,0.644002,0.704546,0.392252,0.230677,mostly noise,0.633799,0.693182,0.378717,0.193024
+NLD,temp_sd,ERA5,mostly noise,0.635201,0.681818,0.393424,0.23216,mostly noise,0.627491,0.693182,0.380429,0.195248
+NLD,rain_sd,CHELSA,mostly noise,0.775179,0.795454,0.573716,0.542797,mostly noise,0.774116,0.806818,0.585957,0.548466
+NLD,rain_sd,ERA5,mostly noise,0.575245,0.772727,0.308317,0.258148,mostly noise,0.573418,0.75,0.324918,0.26379
+NLD,daily_change,CHELSA,"real, recovery uncertain",0.919762,0.931818,0.363295,0.34151,"real, recovery uncertain",0.918048,0.920455,0.36976,0.341269
+NLD,daily_change,ERA5,"real, recovery uncertain",0.923526,0.931818,0.402847,0.382416,"real, recovery uncertain",0.921671,0.920455,0.408142,0.381386
+NLD,frost_days,CHELSA,"real, recovery uncertain",0.833909,0.804598,0.555654,0.38638,"real, recovery uncertain",0.837477,0.795455,0.551296,0.373189
+NLD,frost_days,ERA5,"real, recovery uncertain",0.828847,0.793103,0.547216,0.374728,"real, recovery uncertain",0.831828,0.772727,0.541254,0.359161
+NLD,warm_days,CHELSA,real and recovered,0.932987,0.931818,0.909131,0.909735,real and recovered,0.933484,0.931818,0.906377,0.904808
+NLD,warm_days,ERA5,real and recovered,0.938972,0.931818,0.919429,0.919965,real and recovered,0.937564,0.931818,0.91597,0.914562
+NLD,wettest_day,CHELSA,mostly noise,0.501862,0.659091,0.282188,0.221827,mostly noise,0.491241,0.670455,0.274071,0.223153
+NLD,wettest_day,ERA5,mostly noise,0.0755382,0.556818,-0.219147,-0.321666,mostly noise,0.085208,0.590909,-0.212408,-0.297448
+NLD,dry_spell,CHELSA,too little data,0.423636,0.586207,0.235011,0.142299,too little data,0.422161,0.604651,0.233214,0.14847
+NLD,dry_spell,ERA5,too little data,0.233515,0.517241,0.042399,-0.0736559,too little data,0.229259,0.5,0.0436877,-0.0620027
+NLD,dry_persistence,CHELSA,mostly noise,0.0171297,0.511364,-0.91535,-1.0706,mostly noise,-0.0135549,0.522727,-1.02522,-1.23922
+NLD,dry_persistence,ERA5,mostly noise,-0.0703192,0.511364,-0.731644,-0.872004,mostly noise,-0.0503654,0.511364,-0.759345,-0.945249
+NLD,frost_spell,CHELSA,real but missed,0.771714,0.747126,-1.24716,-2.42322,real but missed,0.784552,0.72093,-1.41599,-2.75445
+NLD,frost_spell,ERA5,real but missed,0.765399,0.712644,-1.15319,-2.28007,real but missed,0.779795,0.697674,-1.30347,-2.57961
+NLD,late_frost,CHELSA,"real, recovery uncertain",0.593006,0.573171,0.274072,0.272955,"real, recovery uncertain",0.597066,0.573171,0.274792,0.267403
+NLD,late_frost,ERA5,"real, recovery uncertain",0.540529,0.426829,0.224759,0.223566,"real, recovery uncertain",0.538664,0.426829,0.224661,0.216762
+NLD,hot_dry,CHELSA,real and recovered,0.912257,0.886364,0.821827,0.827146,real and recovered,0.916029,0.886364,0.83064,0.832648
+NLD,hot_dry,ERA5,real and recovered,0.914373,0.897727,0.827402,0.832554,real and recovered,0.91846,0.909091,0.835341,0.837293
+NLD,window14,CHELSA,mostly noise,0.0816582,0.443038,-0.556359,-0.648957,mostly noise,0.0224522,0.448718,-0.820755,-0.93123
+NLD,window14,ERA5,mostly noise,0.288142,0.544304,-0.42787,-0.512823,mostly noise,0.294669,0.564103,-0.575815,-0.671428
+CHE,temp_sd,CHELSA,real but missed,0.0828124,0.535714,-2.79418,-2.79404,too little data,0.143482,0.535714,-0.824352,-0.824439
+CHE,temp_sd,ERA5,real but missed,0.132918,0.559524,-0.809568,-0.809503,too little data,0.141199,0.559524,-0.719474,-0.719557
+CHE,rain_sd,CHELSA,"real, recovery uncertain",0.545728,0.75,0.38834,0.423988,"real, recovery uncertain",0.555256,0.761905,0.385052,0.411726
+CHE,rain_sd,ERA5,"real, recovery uncertain",-0.0584706,0.440476,0.149239,0.198821,"real, recovery uncertain",-0.120064,0.404762,0.135018,0.172538
+CHE,daily_change,CHELSA,"real, recovery uncertain",0.196613,0.52381,0.109139,0.0744254,"real, recovery uncertain",0.20458,0.547619,0.114455,0.0801581
+CHE,daily_change,ERA5,"real, recovery uncertain",0.55146,0.690476,0.316749,0.290125,"real, recovery uncertain",0.548084,0.690476,0.31657,0.290101
+CHE,frost_days,CHELSA,real but missed,0.0621809,0.571429,-1.26919,-1.60728,real but missed,0.0693409,0.583333,-1.25283,-1.57458
+CHE,frost_days,ERA5,real but missed,0.251744,0.607143,-10.5375,-12.2565,real but missed,0.246826,0.607143,-10.5922,-12.2479
+CHE,warm_days,CHELSA,"real, recovery uncertain",0.655181,0.797619,0.337699,0.25888,"real, recovery uncertain",0.656162,0.797619,0.352472,0.273202
+CHE,warm_days,ERA5,real but missed,0.0121178,0.488095,-1.09936,-1.3492,real but missed,0.00857205,0.488095,-1.08973,-1.34555
+CHE,wettest_day,CHELSA,too little data,0.413303,0.678571,0.667424,0.6806,too little data,0.403463,0.642857,0.654256,0.66205
+CHE,wettest_day,ERA5,too little data,0.356039,0.607143,0.541616,0.559775,too little data,0.312038,0.607143,0.519903,0.530726
+CHE,dry_spell,CHELSA,"real, recovery uncertain",0.0938498,0.47561,0.0820008,0.0524411,"real, recovery uncertain",0.0681382,0.535714,0.143491,0.1171
+CHE,dry_spell,ERA5,real but missed,-0.130113,0.414634,-0.058335,-0.0924136,real but missed,-0.14374,0.392857,0.0273565,-0.00261319
+CHE,dry_persistence,CHELSA,too little data,0.320778,0.607143,-0.164211,-0.208536,too little data,0.324693,0.642857,-0.153926,-0.198127
+CHE,dry_persistence,ERA5,too little data,0.199106,0.571429,-0.136149,-0.179406,too little data,0.230962,0.607143,-0.1457,-0.189586
+CHE,frost_spell,CHELSA,real but missed,0.238984,0.60241,-1.19929,-1.53902,real but missed,0.290835,0.638554,-1.2457,-1.58554
+CHE,frost_spell,ERA5,real but missed,0.330409,0.542169,-14.6485,-17.0657,real but missed,0.344376,0.53012,-15.0587,-17.4888
+CHE,late_frost,CHELSA,mostly noise,0.201027,0.433333,-1.2338,-1.24742,mostly noise,0.183443,0.433333,-1.11466,-1.1285
+CHE,late_frost,ERA5,mostly noise,-0.010372,0.35,-0.923867,-0.935596,mostly noise,-0.0129172,0.35,-0.900218,-0.91266
+CHE,hot_dry,CHELSA,"real, recovery uncertain",0.621481,0.73494,0.336018,0.277175,"real, recovery uncertain",0.602012,0.759036,0.326637,0.263786
+CHE,hot_dry,ERA5,real but missed,0.268494,0.554217,0.0636484,-0.0193319,real but missed,0.27451,0.554217,0.0715214,-0.0151414
+CHE,window14,CHELSA,too little data,0.251886,0.513889,-0.0499838,-0.0961538,too little data,0.203365,0.506667,-0.106372,-0.156837
+CHE,window14,ERA5,too little data,0.178753,0.5,-0.0762025,-0.123525,too little data,0.133786,0.48,-0.123612,-0.174864

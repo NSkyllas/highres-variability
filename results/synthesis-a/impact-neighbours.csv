@@ -1,0 +1,5 @@
+years,product,pairs,median_skill,median_r
+all years,CHELSA,98,-0.696773,0.00652356
+all years,ERA5,98,-0.0825339,-0.0246196
+without 2016,CHELSA,94,-0.068359,0.082736
+without 2016,ERA5,94,-0.0831493,-0.0226378

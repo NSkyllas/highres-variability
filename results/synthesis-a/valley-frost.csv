@@ -1,0 +1,10 @@
+group,nights,station_nights,share,frost,missed,false
+below ERA5 surface,inversion,2587,0.0133674,1938,0.117647,0.631741
+below ERA5 surface,weak lapse,21715,0.112204,14643,0.135013,0.397342
+below ERA5 surface,other,171816,0.887796,96374,0.0724262,0.239694
+near ERA5 surface,inversion,2343,0.0119601,1837,0.0756668,0.567194
+near ERA5 surface,weak lapse,21109,0.107753,14014,0.104966,0.305285
+near ERA5 surface,other,174792,0.892247,81224,0.100549,0.150554
+above ERA5 surface,inversion,825,0.0131219,417,0,0.897059
+above ERA5 surface,weak lapse,7012,0.111528,3849,0.00779423,0.736326
+above ERA5 surface,other,55860,0.888472,42917,0.0148892,0.415205

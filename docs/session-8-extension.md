@@ -1,5 +1,7 @@
 # Session 8 extension · What does downscaling add?
 
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault).
+
 [Illustrated report](../reports/session-8-extension.pdf) · [Scores](../results/extension-8/scores.csv) · [Paired comparisons](../results/extension-8/parents.csv) · [All outputs](../results/extension-8/)
 
 **The products reproduce local averages more reliably than local differences in year-to-year temperature fluctuations.** The strongest test asks whether sites less than 25 km apart depart from their usual conditions differently in the same year. It also distinguishes adding spatial detail from adding useful local information.

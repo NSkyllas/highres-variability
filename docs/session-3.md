@@ -1,5 +1,7 @@
 # Session 3 · Can a finer grid recover nearby differences?
 
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session).
+
 [Session 3 extension](session-3-extension.md) compares both products on the same grid and documents KNMI’s historical 1 km fields.
 
 ## Feasibility before scoring

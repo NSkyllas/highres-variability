@@ -1,5 +1,7 @@
 # Session 13 · Do climate products capture individual events?
 
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault).
+
 [Six-page report](../reports/session-13.pdf) · [Distributions](../results/session-13/distributions.csv) · [Event matching](../results/session-13/scores.csv) · [Intervals](../results/session-13/intervals.csv) · [Local data checksums](../results/session-13/manifest.csv)
 
 **CHELSA has roughly the right number of dry spells but ends them too early, and it misses most heavy precipitation events.** We catalogued individual frost, ice, warm, heatwave, dry, wet and heavy precipitation events over 1990–2019. We then compared both their distributions and their dates with station observations. No climate fields were fitted or corrected.

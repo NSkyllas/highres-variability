@@ -1,5 +1,7 @@
 # Session 7 · What transfers from the Netherlands to Switzerland?
 
+Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault).
+
 [Illustrated report](../reports/session-7.pdf) · [Selection protocol](session-7-protocol.md) · [Results](../results/session-7/)
 
 **Use CHELSA for the local mean with more confidence than for the size of interannual fluctuations.** This is a station study of 1990–2019. At 19 Swiss stations between 500 and 999 m, the average absolute error in annual temperature falls from 3.03 °C with bilinear ERA5 to 0.60 °C with CHELSA. Yet the corresponding errors in interannual SD are 0.094 and 0.188 °C. Both questions matter when the biological response depends on departures from a local baseline.
