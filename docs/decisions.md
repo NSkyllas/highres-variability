@@ -146,3 +146,7 @@ The maintainer asked to compare the reanalyses, quantify the uncertainty, assign
 ## 2026-12-22 · What counts as a small error
 
 The maintainer questioned the 10% limit, which had no reason behind it. Errors in amounts are now compared with the normal variation between years at the station: small up to half of it, moderate up to once, large above. A second question asks whether the product beats the average of the region's other stations. Both answers are shown, and the change was made after seeing the results. See the end of the [Session 17 protocol](session-17-protocol.md).
+
+## 2026-12-22 · Monthly or daily data
+
+After the [fairer yearly test](session-17-protocol.md), the maintainer agreed with this guide for the report. Monthly data may be enough to map where frost or heat is common. Seasonal totals may be enough for years with many days of at least 20 mm. For years with more frost or warm days, monthly data are useful and daily data usually better. Daily data are needed for years with long dry spells, more rainy days or an extreme wettest day. The report states that both models use straight-line links, so a better monthly method might do more.
