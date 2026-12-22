@@ -1,0 +1,46 @@
+test,region,quantity,value,holds
+P1,NLD,wet-day agreement of ERA5-Land and ERA5,0.987819,True
+P1,CHE,wet-day agreement of ERA5-Land and ERA5,0.978243,True
+P1,DEC,wet-day agreement of ERA5-Land and ERA5,0.987516,True
+P1,FRM,wet-day agreement of ERA5-Land and ERA5,0.979188,True
+P2,NLD,share of measures with stations outside the ERA5-based range in at least 60% of cases,0.941176,True
+P2,CHE,share of measures with stations outside the ERA5-based range in at least 60% of cases,0.823529,True
+P2,DEC,share of measures with stations outside the ERA5-based range in at least 60% of cases,0.882353,True
+P2,FRM,share of measures with stations outside the ERA5-based range in at least 60% of cases,1,True
+P3,NLD,"error in 14-day dry spells, ERA5 over CHELSA",1.05254,True
+P3,CHE,"error in 14-day dry spells, ERA5 over CHELSA",1.14763,True
+P3,DEC,"error in 14-day dry spells, ERA5 over CHELSA",1.3377,True
+P3,FRM,"error in 14-day dry spells, ERA5 over CHELSA",1.05249,True
+P4,CHE,share of CHELSA's gain reached by a fixed height correction,0.908766,True
+P4,FRM,share of CHELSA's gain reached by a fixed height correction,1.05569,True
+P5,NLD,smallest gain in hot-day detection from own local thresholds,0.214836,True
+P5,CHE,smallest gain in hot-day detection from own local thresholds,0.153642,True
+P5,DEC,smallest gain in hot-day detection from own local thresholds,0.215807,True
+P5,FRM,smallest gain in hot-day detection from own local thresholds,0.003358,False
+P6,NLD,"explained by monthly data, frost_days",0.695633,False
+P6,CHE,"explained by monthly data, frost_days",0.597929,False
+P6,DEC,"explained by monthly data, frost_days",0.727864,False
+P6,FRM,"explained by monthly data, frost_days",0.779155,False
+P6,NLD,"explained by monthly data, warm_days",0.601233,False
+P6,CHE,"explained by monthly data, warm_days",0.549439,False
+P6,DEC,"explained by monthly data, warm_days",0.707964,False
+P6,FRM,"explained by monthly data, warm_days",0.760173,False
+P6,NLD,"explained by monthly data, wettest_day",0.0199942,True
+P6,CHE,"explained by monthly data, wettest_day",-0.0157705,True
+P6,DEC,"explained by monthly data, wettest_day",0.179062,True
+P6,FRM,"explained by monthly data, wettest_day",0.352707,True
+P6,NLD,"explained by monthly data, dry_spell",-0.198191,True
+P6,CHE,"explained by monthly data, dry_spell",-0.291473,True
+P6,DEC,"explained by monthly data, dry_spell",-0.294964,True
+P6,FRM,"explained by monthly data, dry_spell",-0.128382,True
+P6,NLD,"explained by monthly data, late_frost",0.160705,True
+P6,CHE,"explained by monthly data, late_frost",-0.0839703,True
+P6,DEC,"explained by monthly data, late_frost",-0.0677199,True
+P7,NLD,"correlation of yearly temperature with ERA5, TerraClimate",0.993936,True
+P7,CHE,"correlation of yearly temperature with ERA5, TerraClimate",0.966681,False
+P7,DEC,"correlation of yearly temperature with ERA5, TerraClimate",0.993856,True
+P7,FRM,"correlation of yearly temperature with ERA5, TerraClimate",0.988419,True
+P8,NLD,"wettest-day error, E-OBS over ERA5 family",0.302024,True
+P8,CHE,"wettest-day error, E-OBS over ERA5 family",0.785788,True
+P8,DEC,"wettest-day error, E-OBS over ERA5 family",0.232099,True
+P8,FRM,"wettest-day error, E-OBS over ERA5 family",0.403107,True

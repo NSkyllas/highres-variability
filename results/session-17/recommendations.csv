@@ -1,0 +1,273 @@
+region,measure,use,label,product,equivalent,error,alternative,skill,relative_bias,r,type
+NLD,midpoint,amount,use,ERA5,AgERA5 CHELSA,0.1868,0.328995,0.432209,0.127266,,Exposure
+NLD,midpoint,pattern,use,AgERA5,Land CHELSA ERA5,0.128214,0.309337,0.585519,,,Exposure
+NLD,midpoint,years,use,AgERA5,,0.0784486,0.51315,0.847123,,0.993037,Exposure
+NLD,midpoint,similar places,untested,,,,,,,,Exposure
+NLD,rain,amount,don't use,CHELSA,Land ERA5,50.7376,37.317,-0.359636,0.0631211,,Exposure
+NLD,rain,pattern,use,CHELSA,,16.0915,35.3013,0.544167,,,Exposure
+NLD,rain,years,use,CHELSA,,32.2343,97.6061,0.669752,,0.940724,Exposure
+NLD,rain,similar places,untested,,,,,,,,Exposure
+NLD,temp_sd,amount,use,Land,CHELSA ERA5,0.0175531,0.0263801,0.334609,0.00749357,,Exposure
+NLD,temp_sd,pattern,use with care,CHELSA,ERA5 AgERA5,0.0135647,0.0251923,0.461553,,,Exposure
+NLD,temp_sd,years,untested,,,,,,,,Exposure
+NLD,temp_sd,similar places,untested,,,,,,,,Exposure
+NLD,rain_sd,amount,use,CHELSA,,8.69699,14.9565,0.418514,0.033218,,Exposure
+NLD,rain_sd,pattern,use with care,CHELSA,ERA5 Land AgERA5,7.74283,14.0573,0.449195,,,Exposure
+NLD,rain_sd,years,untested,,,,,,,,Exposure
+NLD,rain_sd,similar places,untested,,,,,,,,Exposure
+NLD,daily_change,amount,use with care,AgERA5,CHELSA ERA5,0.0859305,0.0943928,0.0896499,0.0532993,,Daily weather
+NLD,daily_change,pattern,use,Land,AgERA5,0.0312367,0.0887027,0.64785,,,Daily weather
+NLD,daily_change,years,use,ERA5,CHELSA,0.0217193,0.0672072,0.676831,,0.948974,Daily weather
+NLD,daily_change,similar places,use,Land,,0.058208,0.152657,0.854611,,,Daily weather
+NLD,wet_days,amount,don't use,Land,AgERA5,30.7366,3.36286,-8.14003,0.235913,,Daily weather
+NLD,wet_days,pattern,use with care,CHELSA,,1.93295,3.19063,0.39418,,,Daily weather
+NLD,wet_days,years,use,CHELSA,Land ERA5 AgERA5,6.48078,12.9469,0.499434,,0.913539,Daily weather
+NLD,wet_days,similar places,untested,,,,,,,,Daily weather
+NLD,heavy_days,amount,don't use,CHELSA,,2.03261,0.446407,-3.55327,0.492325,,Daily weather
+NLD,heavy_days,pattern,don't use,CHELSA,ERA5,0.304944,0.423768,0.280399,,,Daily weather
+NLD,heavy_days,years,use with care,CHELSA,,1.40772,1.62045,0.131276,,0.522412,Daily weather
+NLD,heavy_days,similar places,untested,,,,,,,,Daily weather
+NLD,frost_days,amount,don't use,AgERA5,ERA5 CHELSA,9.38639,8.61058,-0.0900992,0.178711,,Daily weather
+NLD,frost_days,pattern,use with care,Land,AgERA5 CHELSA ERA5,4.13732,8.08376,0.488193,,,Daily weather
+NLD,frost_days,years,use,AgERA5,,4.17539,13.7409,0.696134,,0.957109,Daily weather
+NLD,frost_days,similar places,use with care,Land,,7.70251,11.0496,0.51407,,,Daily weather
+NLD,warm_days,amount,don't use,AgERA5,,8.563,6.24487,-0.371205,0.318414,,Daily weather
+NLD,warm_days,pattern,use,ERA5,CHELSA Land AgERA5,1.52464,5.87856,0.740644,,,Daily weather
+NLD,warm_days,years,use,Land,AgERA5 CHELSA ERA5,3.09374,6.9681,0.556014,,0.89586,Daily weather
+NLD,warm_days,similar places,use,ERA5,,2.58116,9.3133,0.923189,,,Daily weather
+NLD,wettest_day,amount,don't use,CHELSA,,9.75372,2.43558,-3.00468,0.270143,,Exposure
+NLD,wettest_day,pattern,use with care,CHELSA,,1.81067,2.29403,0.210703,,,Exposure
+NLD,wettest_day,years,use with care,CHELSA,,8.04045,9.59304,0.161845,,0.498709,Exposure
+NLD,wettest_day,similar places,untested,,,,,,,,Exposure
+NLD,dry_spell,amount,don't use,CHELSA,,2.85113,1.09895,-1.59442,0.131861,,Exposure
+NLD,dry_spell,pattern,use with care,AgERA5,Land CHELSA ERA5,0.775166,1.03954,0.254317,,,Exposure
+NLD,dry_spell,years,use with care,CHELSA,AgERA5 Land ERA5,3.70728,5.2616,0.295409,,0.738338,Exposure
+NLD,dry_spell,similar places,untested,,,,,,,,Exposure
+NLD,dry14,amount,don't use,CHELSA,Land AgERA5 ERA5,0.917109,0.184077,-3.98221,0.3244,,Events
+NLD,dry14,pattern,don't use,CHELSA,AgERA5 ERA5 Land,0.200518,0.171962,-0.166057,,,Events
+NLD,dry14,years,use with care,Land,CHELSA AgERA5 ERA5,0.942089,1.33585,0.294763,,0.666898,Events
+NLD,dry14,similar places,untested,,,,,,,,Events
+NLD,dry_persistence,amount,don't use,CHELSA,Land AgERA5 ERA5,0.0420634,0.0191766,-1.19348,0.15244,,Events
+NLD,dry_persistence,pattern,don't use,AgERA5,CHELSA ERA5 Land,0.0221649,0.0178851,-0.239292,,,Events
+NLD,dry_persistence,years,untested,,,,,,,,Events
+NLD,dry_persistence,similar places,untested,,,,,,,,Events
+NLD,frost_spell,amount,use with care,AgERA5,ERA5 Land CHELSA,0.579498,0.976922,0.406813,0.0267267,,Exposure
+NLD,frost_spell,pattern,use with care,AgERA5,Land,0.529827,0.91538,0.421194,,,Exposure
+NLD,frost_spell,years,use,AgERA5,,1.35437,4.07305,0.667479,,0.924649,Exposure
+NLD,frost_spell,similar places,don't use,AgERA5,,1.10692,1.07038,-0.0694315,,,Exposure
+NLD,late_frost,amount,don't use,CHELSA,AgERA5,0.133297,0.114285,-0.166357,0.789344,,Joint conditions
+NLD,late_frost,pattern,don't use,CHELSA,ERA5 AgERA5 Land,0.0936641,0.108088,0.133446,,,Joint conditions
+NLD,late_frost,years,use with care,CHELSA,AgERA5,0.21786,0.249314,0.126163,,0.458566,Joint conditions
+NLD,late_frost,similar places,use with care,CHELSA,,0.15761,0.186396,0.285026,,,Joint conditions
+NLD,hot_dry,amount,don't use,AgERA5,,7.73839,3.56818,-1.16872,0.48068,,Joint conditions
+NLD,hot_dry,pattern,use,ERA5,AgERA5,1.18554,3.36433,0.647615,,,Joint conditions
+NLD,hot_dry,years,use,CHELSA,AgERA5 Land,3.68091,7.09919,0.481504,,0.856249,Joint conditions
+NLD,hot_dry,similar places,use,ERA5,,2.13789,5.4861,0.848139,,,Joint conditions
+NLD,window14,amount,don't use,CHELSA,,0.168289,0.0827968,-1.03256,0.222881,,Joint conditions
+NLD,window14,pattern,don't use,ERA5,AgERA5 Land CHELSA,0.0856087,0.0782762,-0.093675,,,Joint conditions
+NLD,window14,years,don't use,CHELSA,Land AgERA5,0.335452,0.352714,0.0489392,,0.47119,Joint conditions
+NLD,window14,similar places,untested,,,,,,,,Joint conditions
+CHE,midpoint,amount,use with care,CHELSA,,0.970866,2.90248,0.665505,0.845899,,Exposure
+CHE,midpoint,pattern,use,CHELSA,,0.897934,2.84475,0.684354,,,Exposure
+CHE,midpoint,years,use,Land,ERA5 CHELSA AgERA5,0.224705,0.504855,0.554912,,0.891655,Exposure
+CHE,midpoint,similar places,untested,,,,,,,,Exposure
+CHE,rain,amount,use with care,CHELSA,,191.587,319.738,0.4008,0.118278,,Exposure
+CHE,rain,pattern,use,CHELSA,,152.78,311.807,0.510017,,,Exposure
+CHE,rain,years,use,CHELSA,,75.3766,165.556,0.544706,,0.902281,Exposure
+CHE,rain,similar places,untested,,,,,,,,Exposure
+CHE,temp_sd,amount,don't use,Land,,0.0527477,0.0497694,-0.0598423,0.0226105,,Exposure
+CHE,temp_sd,pattern,don't use,Land,,0.0515147,0.0488106,-0.0554008,,,Exposure
+CHE,temp_sd,years,untested,,,,,,,,Exposure
+CHE,temp_sd,similar places,untested,,,,,,,,Exposure
+CHE,rain_sd,amount,use,CHELSA,,31.137,65.071,0.521492,0.00880718,,Exposure
+CHE,rain_sd,pattern,use with care,CHELSA,,31.3633,63.2441,0.50409,,,Exposure
+CHE,rain_sd,years,untested,,,,,,,,Exposure
+CHE,rain_sd,similar places,use with care,CHELSA,,32.7066,40.3549,0.343129,,,Exposure
+CHE,daily_change,amount,don't use,CHELSA,,0.195367,0.193743,-0.00838223,0.0822851,,Daily weather
+CHE,daily_change,pattern,use with care,ERA5,AgERA5 CHELSA,0.163555,0.190887,0.143187,,,Daily weather
+CHE,daily_change,years,use with care,AgERA5,ERA5 CHELSA,0.0587339,0.0724745,0.189593,,0.65856,Daily weather
+CHE,daily_change,similar places,use with care,AgERA5,,0.155614,0.202385,0.40879,,,Daily weather
+CHE,wet_days,amount,don't use,CHELSA,,58.5039,14.9223,-2.92057,0.47296,,Daily weather
+CHE,wet_days,pattern,use with care,CHELSA,,10.212,14.5989,0.300492,,,Daily weather
+CHE,wet_days,years,use,CHELSA,,7.43539,11.1597,0.333726,,0.808994,Daily weather
+CHE,wet_days,similar places,untested,,,,,,,,Daily weather
+CHE,heavy_days,amount,use with care,CHELSA,ERA5 Land AgERA5,4.58024,6.60095,0.306124,0.227371,,Daily weather
+CHE,heavy_days,pattern,use with care,CHELSA,,2.84954,6.42334,0.556377,,,Daily weather
+CHE,heavy_days,years,use with care,CHELSA,,2.7921,3.50453,0.203289,,0.65183,Daily weather
+CHE,heavy_days,similar places,untested,,,,,,,,Daily weather
+CHE,frost_days,amount,use with care,CHELSA,,21.8208,44.1652,0.505928,0.141284,,Daily weather
+CHE,frost_days,pattern,use with care,CHELSA,,19.4763,43.1782,0.548931,,,Daily weather
+CHE,frost_days,years,use with care,CHELSA,,8.02501,11.4863,0.301338,,0.718018,Daily weather
+CHE,frost_days,similar places,don't use,CHELSA,,18.7871,11.3524,-1.73871,,,Daily weather
+CHE,warm_days,amount,don't use,CHELSA,,10.7724,22.3202,0.517371,0.322504,,Daily weather
+CHE,warm_days,pattern,use with care,CHELSA,,6.89305,22.0062,0.686768,,,Daily weather
+CHE,warm_days,years,use,CHELSA,,3.65724,6.82303,0.463986,,0.794109,Daily weather
+CHE,warm_days,similar places,use with care,CHELSA,,7.2859,8.64376,0.289505,,,Daily weather
+CHE,wettest_day,amount,use with care,Land,AgERA5 CHELSA,13.7392,16.3999,0.162237,0.202277,,Exposure
+CHE,wettest_day,pattern,use,CHELSA,,7.10996,15.8385,0.551097,,,Exposure
+CHE,wettest_day,years,use with care,CHELSA,ERA5 Land AgERA5,12.481,13.412,0.0694131,,0.468771,Exposure
+CHE,wettest_day,similar places,untested,,,,,,,,Exposure
+CHE,dry_spell,amount,don't use,CHELSA,,5.10385,3.01281,-0.694052,0.225536,,Exposure
+CHE,dry_spell,pattern,use,CHELSA,,1.78702,2.91799,0.387584,,,Exposure
+CHE,dry_spell,years,use with care,CHELSA,,4.07429,4.9864,0.18292,,0.638962,Exposure
+CHE,dry_spell,similar places,use with care,CHELSA,,2.195,2.32526,0.108905,,,Exposure
+CHE,dry14,amount,don't use,CHELSA,,1.50522,0.731872,-1.05667,0.555278,,Events
+CHE,dry14,pattern,use,CHELSA,,0.506016,0.715326,0.292608,,,Events
+CHE,dry14,years,use with care,CHELSA,,0.920268,1.07096,0.140705,,0.545334,Events
+CHE,dry14,similar places,untested,,,,,,,,Events
+CHE,dry_persistence,amount,don't use,CHELSA,,0.0565011,0.0363352,-0.554999,0.233826,,Events
+CHE,dry_persistence,pattern,use with care,CHELSA,,0.0273829,0.0355575,0.229898,,,Events
+CHE,dry_persistence,years,untested,,,,,,,,Events
+CHE,dry_persistence,similar places,untested,,,,,,,,Events
+CHE,frost_spell,amount,don't use,CHELSA,,16.4022,19.6104,0.1636,0.436347,,Exposure
+CHE,frost_spell,pattern,don't use,CHELSA,,16.4434,19.0254,0.135714,,,Exposure
+CHE,frost_spell,years,don't use,CHELSA,,9.58407,8.5856,-0.116295,,0.433301,Exposure
+CHE,frost_spell,similar places,don't use,CHELSA,,10.0776,5.87988,-1.93747,,,Exposure
+CHE,late_frost,amount,use with care,ERA5,CHELSA,0.0351578,0.0358069,0.0181273,0.125548,,Joint conditions
+CHE,late_frost,pattern,don't use,AgERA5,Land ERA5 CHELSA,0.0339444,0.0349665,0.0292326,,,Joint conditions
+CHE,late_frost,years,don't use,AgERA5,Land ERA5 CHELSA,0.0954644,0.0993592,0.0391998,,0.647845,Joint conditions
+CHE,late_frost,similar places,untested,,,,,,,,Joint conditions
+CHE,hot_dry,amount,don't use,CHELSA,,10.2534,9.85897,-0.0400023,0.752663,,Joint conditions
+CHE,hot_dry,pattern,use with care,CHELSA,,6.95985,9.67709,0.280791,,,Joint conditions
+CHE,hot_dry,years,use with care,CHELSA,,4.52861,5.4756,0.172946,,0.588366,Joint conditions
+CHE,hot_dry,similar places,use with care,CHELSA,,4.05351,4.73368,0.26673,,,Joint conditions
+CHE,window14,amount,don't use,CHELSA,,0.33618,0.194505,-0.728384,0.771949,,Joint conditions
+CHE,window14,pattern,use with care,CHELSA,,0.138695,0.189618,0.268556,,,Joint conditions
+CHE,window14,years,don't use,AgERA5,ERA5 Land CHELSA,0.391211,0.388665,-0.00655087,,0.291917,Joint conditions
+CHE,window14,similar places,don't use,ERA5,,0.14532,0.139134,-0.0909025,,,Joint conditions
+DEC,midpoint,amount,use,CHELSA,,0.245203,1.28104,0.808592,0.11311,,Exposure
+DEC,midpoint,pattern,use,CHELSA,,0.229013,1.23562,0.814657,,,Exposure
+DEC,midpoint,years,use,AgERA5,CHELSA ERA5,0.163318,0.611666,0.732995,,0.967954,Exposure
+DEC,midpoint,similar places,untested,,,,,,,,Exposure
+DEC,rain,amount,use,CHELSA,,52.4274,204.317,0.743401,0.0116786,,Exposure
+DEC,rain,pattern,use,CHELSA,,53.966,198.429,0.728033,,,Exposure
+DEC,rain,years,use,CHELSA,,35.749,106.706,0.664977,,0.946372,Exposure
+DEC,rain,similar places,untested,,,,,,,,Exposure
+DEC,temp_sd,amount,use with care,ERA5,CHELSA AgERA5,0.0403427,0.0526875,0.234302,0.0133616,,Exposure
+DEC,temp_sd,pattern,use with care,ERA5,AgERA5 Land CHELSA,0.0387883,0.0518584,0.252034,,,Exposure
+DEC,temp_sd,years,untested,,,,,,,,Exposure
+DEC,temp_sd,similar places,use with care,Land,,0.0650603,0.0693955,0.121039,,,Exposure
+DEC,rain_sd,amount,use,CHELSA,,12.6722,31.4069,0.596515,0.0670854,,Exposure
+DEC,rain_sd,pattern,use with care,CHELSA,,11.9817,30.5444,0.607728,,,Exposure
+DEC,rain_sd,years,untested,,,,,,,,Exposure
+DEC,rain_sd,similar places,untested,,,,,,,,Exposure
+DEC,daily_change,amount,don't use,CHELSA,,0.148036,0.064702,-1.28797,0.0769543,,Daily weather
+DEC,daily_change,pattern,don't use,CHELSA,AgERA5 ERA5 Land,0.0525183,0.0630738,0.167351,,,Daily weather
+DEC,daily_change,years,use with care,Land,,0.0840071,0.112847,0.255569,,0.697789,Daily weather
+DEC,daily_change,similar places,use with care,AgERA5,,0.0674181,0.0730698,0.148711,,,Daily weather
+DEC,wet_days,amount,don't use,CHELSA,,31.282,16.7673,-0.865656,0.262582,,Daily weather
+DEC,wet_days,pattern,use with care,CHELSA,,6.21114,16.2782,0.618439,,,Daily weather
+DEC,wet_days,years,use,CHELSA,Land ERA5,6.67287,11.584,0.423956,,0.879922,Daily weather
+DEC,wet_days,similar places,untested,,,,,,,,Daily weather
+DEC,heavy_days,amount,don't use,CHELSA,Land ERA5 AgERA5,2.49391,2.60337,0.0420442,0.497772,,Daily weather
+DEC,heavy_days,pattern,use with care,CHELSA,,1.18483,2.53291,0.532225,,,Daily weather
+DEC,heavy_days,years,use with care,CHELSA,,1.48877,1.93665,0.231264,,0.632356,Daily weather
+DEC,heavy_days,similar places,untested,,,,,,,,Daily weather
+DEC,frost_days,amount,use,CHELSA,AgERA5,6.53399,18.7605,0.651715,0.00952234,,Daily weather
+DEC,frost_days,pattern,use with care,CHELSA,AgERA5,6.50748,18.1298,0.641062,,,Daily weather
+DEC,frost_days,years,use,AgERA5,CHELSA,6.2338,13.6878,0.544572,,0.883676,Daily weather
+DEC,frost_days,similar places,don't use,CHELSA,,10.4177,6.95872,-1.24124,,,Daily weather
+DEC,warm_days,amount,don't use,AgERA5,CHELSA,12.7505,12.9225,0.0133081,0.312018,,Daily weather
+DEC,warm_days,pattern,use with care,CHELSA,,4.68461,12.3805,0.621613,,,Daily weather
+DEC,warm_days,years,use,CHELSA,AgERA5,3.8475,7.90152,0.513069,,0.896293,Daily weather
+DEC,warm_days,similar places,use with care,CHELSA,,4.33375,5.10164,0.278381,,,Daily weather
+DEC,wettest_day,amount,don't use,Land,CHELSA AgERA5,11.3394,5.64387,-1.00915,0.281526,,Exposure
+DEC,wettest_day,pattern,use with care,CHELSA,,2.43426,5.50907,0.558136,,,Exposure
+DEC,wettest_day,years,use with care,CHELSA,,9.32639,11.2186,0.168669,,0.541352,Exposure
+DEC,wettest_day,similar places,untested,,,,,,,,Exposure
+DEC,dry_spell,amount,don't use,CHELSA,,2.65225,1.7285,-0.534423,0.123997,,Exposure
+DEC,dry_spell,pattern,use with care,CHELSA,,0.887019,1.68333,0.473057,,,Exposure
+DEC,dry_spell,years,use,CHELSA,,3.66545,4.91154,0.253707,,0.715642,Exposure
+DEC,dry_spell,similar places,untested,,,,,,,,Exposure
+DEC,dry14,amount,don't use,CHELSA,,1.05155,0.589231,-0.784618,0.3913,,Events
+DEC,dry14,pattern,use with care,CHELSA,,0.236247,0.574577,0.588833,,,Events
+DEC,dry14,years,use with care,CHELSA,Land ERA5,0.936073,1.06255,0.119031,,0.523493,Events
+DEC,dry14,similar places,untested,,,,,,,,Events
+DEC,dry_persistence,amount,don't use,CHELSA,,0.0475722,0.0280407,-0.69654,0.199544,,Events
+DEC,dry_persistence,pattern,use with care,CHELSA,ERA5 Land AgERA5,0.017327,0.0273345,0.36611,,,Events
+DEC,dry_persistence,years,untested,,,,,,,,Events
+DEC,dry_persistence,similar places,untested,,,,,,,,Events
+DEC,frost_spell,amount,use with care,CHELSA,Land,2.77053,6.1532,0.549741,0.106873,,Exposure
+DEC,frost_spell,pattern,use with care,CHELSA,AgERA5,1.80525,5.96016,0.697114,,,Exposure
+DEC,frost_spell,years,use,CHELSA,,4.84355,7.6857,0.369796,,0.795288,Exposure
+DEC,frost_spell,similar places,use with care,CHELSA,,1.63883,2.20532,0.447769,,,Exposure
+DEC,late_frost,amount,don't use,ERA5,AgERA5 CHELSA,0.120216,0.101091,-0.189186,0.914023,,Joint conditions
+DEC,late_frost,pattern,don't use,AgERA5,ERA5 Land CHELSA,0.0980798,0.0990559,0.00985441,,,Joint conditions
+DEC,late_frost,years,don't use,AgERA5,ERA5 CHELSA Land,0.18812,0.196461,0.0424579,,0.529426,Joint conditions
+DEC,late_frost,similar places,don't use,Land,,0.191152,0.186563,-0.0497943,,,Joint conditions
+DEC,hot_dry,amount,don't use,AgERA5,,8.89982,6.60751,-0.346925,0.496818,,Joint conditions
+DEC,hot_dry,pattern,use with care,CHELSA,,3.0332,6.37712,0.524362,,,Joint conditions
+DEC,hot_dry,years,use,CHELSA,Land AgERA5,5.06576,7.35644,0.311384,,0.731415,Joint conditions
+DEC,hot_dry,similar places,use with care,CHELSA,,2.06638,2.61501,0.375587,,,Joint conditions
+DEC,window14,amount,don't use,CHELSA,,0.249235,0.138615,-0.798035,0.368453,,Joint conditions
+DEC,window14,pattern,use with care,CHELSA,Land,0.0949837,0.13443,0.293436,,,Joint conditions
+DEC,window14,years,don't use,CHELSA,Land,0.433331,0.380844,-0.137817,,0.327678,Joint conditions
+DEC,window14,similar places,untested,,,,,,,,Joint conditions
+FRM,midpoint,amount,use with care,CHELSA,,0.684726,1.5235,0.550557,0.521444,,Exposure
+FRM,midpoint,pattern,use,CHELSA,,0.572195,1.49488,0.617229,,,Exposure
+FRM,midpoint,years,use,AgERA5,,0.200332,0.487267,0.588866,,0.897647,Exposure
+FRM,midpoint,similar places,untested,,,,,,,,Exposure
+FRM,rain,amount,use,CHELSA,,79.2269,212.894,0.627858,0.0278711,,Exposure
+FRM,rain,pattern,use,CHELSA,,75.7522,207.075,0.63418,,,Exposure
+FRM,rain,years,use,CHELSA,,65.0687,194.559,0.665558,,0.937334,Exposure
+FRM,rain,similar places,untested,,,,,,,,Exposure
+FRM,temp_sd,amount,untested,,,,,,,,Exposure
+FRM,temp_sd,pattern,untested,,,,,,,,Exposure
+FRM,temp_sd,years,untested,,,,,,,,Exposure
+FRM,temp_sd,similar places,untested,,,,,,,,Exposure
+FRM,rain_sd,amount,use,CHELSA,,27.4292,60.0438,0.543181,0.0518832,,Exposure
+FRM,rain_sd,pattern,use with care,CHELSA,,24.9571,58.4538,0.573046,,,Exposure
+FRM,rain_sd,years,untested,,,,,,,,Exposure
+FRM,rain_sd,similar places,untested,,,,,,,,Exposure
+FRM,daily_change,amount,untested,,,,,,,,Daily weather
+FRM,daily_change,pattern,untested,,,,,,,,Daily weather
+FRM,daily_change,years,untested,,,,,,,,Daily weather
+FRM,daily_change,similar places,untested,,,,,,,,Daily weather
+FRM,wet_days,amount,don't use,AgERA5,Land CHELSA,32.9202,12.884,-1.55513,0.441132,,Daily weather
+FRM,wet_days,pattern,don't use,CHELSA,,9.8582,12.5626,0.215275,,,Daily weather
+FRM,wet_days,years,use,Land,ERA5 AgERA5 CHELSA,6.8075,10.3309,0.341054,,0.821377,Daily weather
+FRM,wet_days,similar places,untested,,,,,,,,Daily weather
+FRM,heavy_days,amount,use with care,CHELSA,Land,2.19569,3.45619,0.364708,0.157001,,Daily weather
+FRM,heavy_days,pattern,use with care,CHELSA,,1.31835,3.35075,0.606552,,,Daily weather
+FRM,heavy_days,years,use,CHELSA,,2.20758,3.5111,0.371258,,0.784358,Daily weather
+FRM,heavy_days,similar places,untested,,,,,,,,Daily weather
+FRM,frost_days,amount,use with care,CHELSA,Land AgERA5 ERA5,15.9673,19.083,0.16327,0.040794,,Daily weather
+FRM,frost_days,pattern,don't use,CHELSA,AgERA5 ERA5 Land,15.7467,18.6764,0.156865,,,Daily weather
+FRM,frost_days,years,use,AgERA5,CHELSA,5.89202,9.53055,0.381775,,0.802296,Daily weather
+FRM,frost_days,similar places,don't use,AgERA5,,17.875,16.27,-0.20703,,,Daily weather
+FRM,warm_days,amount,don't use,CHELSA,AgERA5,24.4897,23.7489,-0.0311948,0.247107,,Daily weather
+FRM,warm_days,pattern,use with care,CHELSA,,11.8052,23.1958,0.491064,,,Daily weather
+FRM,warm_days,years,use,AgERA5,CHELSA,6.7212,11.0366,0.39101,,0.774847,Daily weather
+FRM,warm_days,similar places,don't use,AgERA5,,18.8699,16.8502,-0.254089,,,Daily weather
+FRM,wettest_day,amount,don't use,CHELSA,,26.1079,19.3374,-0.350123,0.282231,,Exposure
+FRM,wettest_day,pattern,use with care,CHELSA,,9.77981,18.6437,0.475435,,,Exposure
+FRM,wettest_day,years,use with care,CHELSA,,24.6883,31.0986,0.206128,,0.599862,Exposure
+FRM,wettest_day,similar places,untested,,,,,,,,Exposure
+FRM,dry_spell,amount,don't use,CHELSA,,5.56787,5.2715,-0.056222,0.162932,,Exposure
+FRM,dry_spell,pattern,use,CHELSA,,2.40379,5.11848,0.53037,,,Exposure
+FRM,dry_spell,years,use with care,CHELSA,ERA5 Land AgERA5,7.56777,8.25341,0.0830733,,0.554799,Exposure
+FRM,dry_spell,similar places,use,Land,,4.19626,7.34552,0.673654,,,Exposure
+FRM,dry14,amount,don't use,AgERA5,CHELSA Land,2.17889,0.963029,-1.26254,0.364111,,Events
+FRM,dry14,pattern,use with care,CHELSA,,0.599627,0.939431,0.361712,,,Events
+FRM,dry14,years,use with care,CHELSA,ERA5,1.32013,1.4277,0.075347,,0.502618,Events
+FRM,dry14,similar places,untested,,,,,,,,Events
+FRM,dry_persistence,amount,don't use,CHELSA,,0.0975667,0.0541382,-0.802178,0.246039,,Events
+FRM,dry_persistence,pattern,use with care,CHELSA,,0.0306431,0.0526881,0.418405,,,Events
+FRM,dry_persistence,years,untested,,,,,,,,Events
+FRM,dry_persistence,similar places,use with care,CHELSA,,0.0452109,0.0596101,0.424763,,,Events
+FRM,frost_spell,amount,don't use,CHELSA,ERA5 Land AgERA5,4.12592,3.94784,-0.0451083,0.229412,,Exposure
+FRM,frost_spell,pattern,don't use,CHELSA,ERA5 Land,4.49755,3.85878,-0.165538,,,Exposure
+FRM,frost_spell,years,don't use,CHELSA,AgERA5 ERA5,3.17704,3.29511,0.0358306,,0.667539,Exposure
+FRM,frost_spell,similar places,don't use,CHELSA,,4.15371,2.55247,-1.6482,,,Exposure
+FRM,late_frost,amount,untested,,,,,,,,Joint conditions
+FRM,late_frost,pattern,untested,,,,,,,,Joint conditions
+FRM,late_frost,years,untested,,,,,,,,Joint conditions
+FRM,late_frost,similar places,untested,,,,,,,,Joint conditions
+FRM,hot_dry,amount,don't use,AgERA5,CHELSA,25.4088,19.9972,-0.270621,0.335966,,Joint conditions
+FRM,hot_dry,pattern,use with care,CHELSA,,9.28677,19.5052,0.523882,,,Joint conditions
+FRM,hot_dry,years,use with care,CHELSA,,9.32684,11.727,0.204668,,0.653599,Joint conditions
+FRM,hot_dry,similar places,use with care,CHELSA,,14.5786,14.7911,0.0285209,,,Joint conditions
+FRM,window14,amount,untested,,,,,,,,Joint conditions
+FRM,window14,pattern,untested,,,,,,,,Joint conditions
+FRM,window14,years,untested,,,,,,,,Joint conditions
+FRM,window14,similar places,untested,,,,,,,,Joint conditions
