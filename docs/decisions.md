@@ -120,3 +120,5 @@ Adopt the safeguards agreed in the arctic-geese-wind project as the [science-rev
 ## 2026-12-22 · Science skills
 
 Group the research rules in three skills without climate details: `science-session`, `science-analysis` and `science-review` (first named fresh-eyes). Project-specific rules stay in `project`. Try them on Sessions 17 and 18 before copying them to other repositories.
+
+Added a fourth skill, `science-climate-ecology`, for what the maintainer's climate and ecology projects share. It is a draft until they have corrected it. The general parts of `research-practice.md` moved there and to `science-analysis`.

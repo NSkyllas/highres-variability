@@ -150,7 +150,8 @@ See the [project references](docs/references.md) for the doctoral thesis.
 we should test whether downscaling improves estimates of exposure during
 a sensitive life stage.
 
-[Research practice](docs/research-practice.md) sets out the preferred
-variables, summaries and criteria for introducing new methods.
+[Research practice](docs/research-practice.md) sets out this project's
+choices of variables and tests. The general rules are in the `science-*`
+skills under `.agents/skills/`.
 
 [ERA5 pilot results](docs/era5-results.md) compare daily windows and the origin of the frost-day bias.

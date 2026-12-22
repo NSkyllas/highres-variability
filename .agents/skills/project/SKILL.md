@@ -22,13 +22,13 @@ Use the solo workflow in this section where it differs from the guidelines.
 
 ## Research sessions
 
-Follow the `science-session`, `science-analysis` and `science-review` skills. This project adds:
+Follow the `science-session`, `science-analysis`, `science-climate-ecology` and `science-review` skills. This project adds:
 
 - **Plan.** The official 18-session plan is `docs/roadmap.md`. Read it before a session, and follow its "Required review after every session" afterwards. Log the review in `docs/log.md` and decisions in `docs/decisions.md`. Tell the user how the session fits the plan and what the next numbered objective is.
 - **Scope.** Analysis, calculation and validation of existing climate products. Do not develop or improve downscaling methods.
 - **Protocols** are `docs/session-<n>-protocol.md`.
 - **Methods of the products.** Read `docs/chelsa-method.md` before planning. State what the method predicts before scoring, and add a short “Why?” section with evidence labels to the session guide. Cite the original papers and code.
-- **Preferences.** Read `docs/research-practice.md` before designing or interpreting an analysis. Start from the author's thesis methods. Keep physical units, timing and variation between years explicit.
+- **Preferences.** Read `docs/research-practice.md` for choices specific to this project. Start from the author's thesis methods. Keep physical units, timing and variation between years explicit.
 - **2016.** From Session 16 on, leave it out in every region and product, because of a fault in CHELSA. The original results of Sessions 7–15 stand, but use `docs/without-2016.md` for Swiss temperature.
 - **Reports.** `science-review` applies from Session 17 onward, including the independent reader before handover.
 
