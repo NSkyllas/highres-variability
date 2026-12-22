@@ -8,7 +8,7 @@ import pandas as pd
 from .reanalysis_archive import OUT as FILES
 from .seventeen import FAMILY, OUT, YM, daily, save
 from .seventeen_archive import CACHE
-from .seventeen_reanalysis import BASES, FILE, LIST
+from .seventeen_reanalysis import BASES, FILE, LIST, TAG
 from .sixteen import ALL, NAMES, raw, stations
 from .ten import DATES
 
@@ -61,7 +61,7 @@ def part_b():
     def add(test, region, what, value, holds):
         rows.append(dict(test=test, region=region, quantity=what, value=value, holds=bool(holds)))
 
-    t, sp = read("reanalysis-scores"), read("reanalysis-spread")
+    t, sp = read(f"reanalysis-scores{TAG}"), read(f"reanalysis-spread{TAG}")
     raw_ = t[t.state == "raw"].set_index(["region", "measure", "reanalysis"])
     same = t[t.state == "same height"].set_index(["region", "measure", "reanalysis"])
     for c in ALL:
@@ -79,7 +79,7 @@ def part_b():
     add("R3", "all", "regions where MERRA-2 weakens it most", big, big >= 3)
     n = (sp.range_same_height > sp.range_era5_products).mean()
     add("R4", "all", "cases where reanalyses differ more than the four ERA5-based products", n, n >= 2 / 3)
-    save("reanalysis-predictions", rows)
+    save(f"reanalysis-predictions{TAG}", rows)
     print(pd.DataFrame(rows).round(3).to_string())
 
 
@@ -160,5 +160,5 @@ def by_hand(s):
 
 
 if __name__ == "__main__":
-    for name in sys.argv[1:] or ["part_a", "by_hand", "part_b", "alignment"]:
+    for name in [a for a in sys.argv[1:] if a not in ("interim", "to-2018")] or ["part_a", "by_hand", "part_b", "alignment"]:
         globals()[name](*([stations()] if name in ("alignment", "by_hand") else []))

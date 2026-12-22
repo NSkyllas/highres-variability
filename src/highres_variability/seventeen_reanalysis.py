@@ -14,7 +14,8 @@ from .ten import DATES
 
 LIST = [m for m in MEASURES if m not in NEEDS_MEAN]
 INTERIM = "interim" in sys.argv  # Compare ERA5 and MERRA-2 before JRA-3Q is complete.
-TAG = "-interim" if INTERIM else ""
+TO_2018 = "to-2018" in sys.argv  # While December 2019 of JRA-3Q is missing, leave out 2019 everywhere.
+TAG = "-interim" if INTERIM else "-to-2018" if TO_2018 else ""
 BASES = ["ERA5", "MERRA-2"] if INTERIM else ["ERA5", "MERRA-2", "JRA-3Q"]
 FILE = {"MERRA-2": "MERRA2", "JRA-3Q": "JRA3Q"}
 STATES = ["raw", "same height"]
@@ -28,7 +29,7 @@ def column(base, state):
 
 def series(c, s):
     """Station, then the reanalyses, raw and at station height. The first input is always the midpoint."""
-    x, _ = complete_years(raw(c, s), (FAULT,))
+    x, _ = complete_years(raw(c, s), (FAULT, 29) if TO_2018 else (FAULT,))
     k = (s.country == c).to_numpy()
     out = np.full((len(x), len(COLUMNS), 4, len(DATES)), np.nan, "f4")
     out[:, 0] = x[:, 0]

@@ -35,10 +35,12 @@ def get(url, tries=8):
             r = requests.get(url, timeout=400)
             r.raise_for_status()
             return r.content
-        except requests.RequestException:
+        except requests.RequestException as e:
             if k == tries - 1:
                 raise
-            time.sleep(min(300, 5 * 2**k))
+            busy = e.response is not None and e.response.status_code == 429
+            asked = e.response.headers.get("Retry-After", "") if busy else ""
+            time.sleep(int(asked) if asked.isdigit() else 600 if busy else min(300, 5 * 2**k))
 
 
 def bilinear(a, lat, lon, sites=SITES):
@@ -115,13 +117,14 @@ def jra_month(job):
     with tmp.open("wb") as f:
         np.save(f, d.astype("f4"))
     tmp.replace(path)
+    time.sleep(3)
     print("JRA3Q", v, month.strftime("%Y-%m"), flush=True)
 
 
 def jra():
     (OUT / "jra").mkdir(exist_ok=True)
     months = [m for m in pd.date_range(DATES[0], DATES[-1], freq="MS") if m.year != 2016]
-    with ThreadPoolExecutor(4) as pool:
+    with ThreadPoolExecutor(1) as pool:  # Four at once made the server refuse requests
         list(pool.map(jra_month, [(v, m) for m in months for v in JRA]))
     base = NCAR + "minmax_surf/199501/jra3q.minmax_surf.0_0_0.tmpmax2m-hgt-fc-gauss.1995010100_1995013123.nc.dods?"
     lat = np.frombuffer(get(f"{base}lat[{ROWS[0]}:1:{ROWS[1]}]").split(b"\nData:\n", 1)[1][8:], ">f8")
@@ -132,6 +135,18 @@ def jra():
         for m in months:
             k = (DATES.year == m.year) & (DATES.month == m.month)
             out[k] = bilinear(np.load(OUT / f"jra/{v}-{m:%Y%m}.npy")[:, ::-1], lat[::-1], lon)
+        np.save(OUT / f"JRA3Q-{v}.npy", out)
+
+
+def jra_so_far():
+    """Station series from the months that have arrived. The grid is the 480-row Gaussian grid with 0.375 degree columns."""
+    lat = np.degrees(np.arcsin(np.polynomial.legendre.leggauss(480)[0]))[::-1][ROWS[0] : ROWS[1] + 1]
+    lon = 0.375 * np.arange(COLS[0], COLS[1] + 1)
+    for v in JRA:
+        out = np.full((len(DATES), len(SITES)), np.nan, "f4")
+        for path in sorted((OUT / "jra").glob(f"{v}-*.npy")):
+            m = pd.Timestamp(path.stem[-6:] + "01")
+            out[(DATES.year == m.year) & (DATES.month == m.month)] = bilinear(np.load(path)[:, ::-1], lat[::-1], lon)
         np.save(OUT / f"JRA3Q-{v}.npy", out)
 
 

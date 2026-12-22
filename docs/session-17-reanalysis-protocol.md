@@ -87,3 +87,5 @@ Part B now compares the reanalyses with each other and with the stations, at sta
 The error assignment between ERA5 and CHELSA stays, and so does ERA5's own ensemble.
 
 **ERA5's ensemble left out, 22 December 2026.** The maintainer cancelled this download before any file arrived. Part B uses ERA5, MERRA-2 and JRA-3Q only. Prediction R6 and result 5 are withdrawn and were never scored.
+
+**A first complete comparison without 2019, 22 December 2026.** Written before any Japanese score was calculated. December 2019 of JRA-3Q is late because the server limits requests. At the maintainer's request the comparison starts without it. The year 2019 is left out for the stations and all three reanalyses alike, and tables end in `-to-2018`. The range among the four ERA5-based products still comes from Part A, which includes 2019. Everything is repeated with 2019 when the files arrive. Rules and predictions R1–R4 stay the same.
