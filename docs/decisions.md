@@ -154,3 +154,7 @@ After the [fairer yearly test](session-17-protocol.md), the maintainer agreed wi
 ## 2026-12-22 · Timing and size of heat
 
 The maintainer agreed with this guide for the report. CHELSA shows well when it was unusually hot at a place, when judged against its own local limit, and which places in a region have more warm days. It should not be used without station checks to count days above a fixed temperature, or to compare two places with similar averages.
+
+## 2026-12-22 · Showing failed predictions
+
+The maintainer agreed that the Session 17 report shows all eight predictions, with failures as visible as successes. The French failure of P5 counts as a failure, although it comes mostly from a test that did not suit a hot climate. The TerraClimate result in Switzerland stays unexplained.
