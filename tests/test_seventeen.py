@@ -33,6 +33,8 @@ def test_hit_rates_perfect_product():
     assert d[0] == 1 and chance[0] == pytest.approx(0.1, abs=0.03)
 
 
+@pytest.mark.parametrize("errors, half, label", [
+    ([10, 9, 6], 1, "common"), ([10, 9, 4], 1, "mixed"), ([10, 1, -2], 1, "specific to ERA5"), ([10, -9, 9], 1, "mixed"), ([0.5, 9, 9], 1, "too small to judge")])
 def test_owner(errors, half, label):
     assert R.owner(errors, half) == label
 
