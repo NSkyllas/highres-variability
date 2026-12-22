@@ -150,3 +150,7 @@ The maintainer questioned the 10% limit, which had no reason behind it. Errors i
 ## 2026-12-22 · Monthly or daily data
 
 After the [fairer yearly test](session-17-protocol.md), the maintainer agreed with this guide for the report. Monthly data may be enough to map where frost or heat is common. Seasonal totals may be enough for years with many days of at least 20 mm. For years with more frost or warm days, monthly data are useful and daily data usually better. Daily data are needed for years with long dry spells, more rainy days or an extreme wettest day. The report states that both models use straight-line links, so a better monthly method might do more.
+
+## 2026-12-22 · Timing and size of heat
+
+The maintainer agreed with this guide for the report. CHELSA shows well when it was unusually hot at a place, when judged against its own local limit, and which places in a region have more warm days. It should not be used without station checks to count days above a fixed temperature, or to compare two places with similar averages.
