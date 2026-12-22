@@ -142,3 +142,7 @@ All countries have stations, so stations are the main reference for validation e
 ## 2026-12-22 · Keep the reanalysis comparison simple
 
 The maintainer asked to compare the reanalyses, quantify the uncertainty, assign each error to CHELSA or to ERA5 where that is fair. How each reanalysis works is not studied further. A test of CHELSA on another reanalysis was tried on MERRA-2 and then dropped at their request. A hypothetical product is only discussed. Rules are in the [Part B protocol](session-17-reanalysis-protocol.md).
+
+## 2026-12-22 · What counts as a small error
+
+The maintainer questioned the 10% limit, which had no reason behind it. Errors in amounts are now compared with the normal variation between years at the station: small up to half of it, moderate up to once, large above. A second question asks whether the product beats the average of the region's other stations. Both answers are shown, and the change was made after seeing the results. See the end of the [Session 17 protocol](session-17-protocol.md).

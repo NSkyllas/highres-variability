@@ -16,6 +16,7 @@ from .twelve_report import clay, finish, ink, teal
 sand = "#e3b778"
 SHORT = {"NLD": "NL", "CHE": "CH", "DEC": "DE", "FRM": "FR"}
 TEXT = {k: v[0] for k, v in MEASURES.items()}
+SIZE = {"small": teal, "moderate": sand, "large": clay, "percentage only": pale}
 FILL = {"use": teal, "use with care": sand, "don't use": clay, "untested": pale}
 
 
@@ -38,16 +39,24 @@ def clean(ax):
 
 def labels(pdf):
     r = read("recommendations").set_index(["measure", "use", "region"])
-    f = page(1, "Trust the years and the pattern, seldom the amount", "Best product per measure and use, judged against simple alternatives. The letter is the product.")
+    a = read("amount").query("best").set_index(["measure", "region"])
+    f = page(1, "What can each measure be used for?", "Best product per measure and use. Under How much, the number is the error divided by normal yearly variation.")
     letter = {"CHELSA": "C", "ERA5": "E", "Land": "L", "AgERA5": "A"}
     for i, (use, title) in enumerate([("amount", "How much?"), ("pattern", "Which place\nhas more?"), ("years", "Which year\nhad more?"), ("similar places", "Places with\nsimilar averages")]):
-        ax = f.add_axes([0.25 + i * 0.175, 0.13, 0.16, 0.57])
+        ax = f.add_axes([[0.25, 0.505, 0.655, 0.805][i], 0.15, [0.24, 0.135, 0.135, 0.135][i], 0.55])
         q = [[r.loc[(m, use, c)] for c in ALL] for m in TEXT]
-        table(ax, [[letter.get(x["product"], "") for x in row] for row in q], [[FILL[x.label] for x in row] for row in q], list(TEXT.values()) if i == 0 else [""] * len(TEXT), [SHORT[c] for c in ALL], 8)
+        text, colour = [[letter.get(x["product"], "") for x in row] for row in q], [[FILL[x.label] for x in row] for row in q]
+        if use == "amount":
+            cells = [[a.loc[(m, c)] if (m, c) in a.index else None for c in ALL] for m in TEXT]
+            mark = {"yes": "+", "no": "−", "unclear": ""}
+            text = [["" if x is None else f"{letter[x['product']]} " + (f"{x.percent:.0f}%" if x["size"] == "percentage only" else f"{x.ratio:.1f}") + mark[x.better] for x in row] for row in cells]
+            colour = [["white" if x is None else SIZE[x["size"]] for x in row] for row in cells]
+        table(ax, text, colour, list(TEXT.values()) if i == 0 else [""] * len(TEXT), [SHORT[c] for c in ALL], 7 if use == "amount" else 8)
         ax.set_title(title, size=9.5, weight="bold", pad=22)
         ax.tick_params(length=0)
-    f.legend(handles=[Patch(color=v, label=k.capitalize()) for k, v in FILL.items()], loc="upper left", bbox_to_anchor=(0.055, 0.105), ncol=4, frameon=False)
-    finish(pdf, f, "C = CHELSA, E = ERA5, L = ERA5-Land, A = AgERA5. E-OBS probably uses these stations.")
+    names = ["Use / small error", "Use with care / moderate", "Don't use / large", "Untested / percentage only"]
+    f.legend(handles=[Patch(color=v, label=k) for k, v in zip(names, FILL.values())], loc="upper left", bbox_to_anchor=(0.055, 0.13), ncol=4, frameon=False)
+    finish(pdf, f, "C = CHELSA, E = ERA5, L = ERA5-Land, A = AgERA5. + better, − worse than the regional station average.")
 
 
 def uncertainty(pdf):
@@ -189,7 +198,7 @@ def owner(pdf):
         ax.set_title(title, size=9.5, weight="bold", pad=22)
         ax.tick_params(length=0)
     f.legend(handles=[Patch(color=v, label=k[0].upper() + k[1:]) for k, v in fill.items()] + [Patch(color=pale, label="Untested")], loc="upper left", bbox_to_anchor=(0.055, 0.115), ncol=5, frameon=False, fontsize=9)
-    finish(pdf, f, "Small error: within 10% of the observed value, or 0.5 °C. A limit chosen by judgement.")
+    finish(pdf, f, "Small error: at most half the normal variation between years. A limit chosen by judgement.")
 
 
 def gridding(pdf):

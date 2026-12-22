@@ -7,7 +7,7 @@ from scipy.spatial import cKDTree
 from .exposure import DATA, VARIABLES, YEARS
 from .grid_check import geometry
 from .scale import xy
-from .seventeen import CI, RANK, daily, judge, measures, panel, save, subset
+from .seventeen import CI, RANK, amount_rows, daily, judge, measures, panel, save, subset
 from .seventeen_archive import CACHE
 from .sixteen import FLAGGED, draws, stations, statistic, steady, values
 
@@ -59,7 +59,7 @@ def main():
     t = p[["stations", *f]].join(q[["stations", *f]], lsuffix="_station", rsuffix="_map").reset_index()
     save("dutch-references", t)
     rows = []
-    for (name, use), d in t[t["product"] != "EOBS"].groupby(["measure", "use"], sort=False):
+    for (name, use), d in t[(t["product"] != "EOBS") & (t.use != "amount")].groupby(["measure", "use"], sort=False):
         i, j = d.loc[d.error_station.idxmin()] if d.error_station.notna().any() else None, d.loc[d.error_map.idxmin()] if d.error_map.notna().any() else None
         if i is None or j is None or "untested" in (i.label_station, j.label_map):
             continue
@@ -67,6 +67,15 @@ def main():
                          steps=RANK[j.label_map] - RANK[i.label_station]))
     r = pd.DataFrame(rows)
     save("dutch-labels", r)
+    g, rows = s[s.country == C].reset_index(drop=True), []
+    for name in measures(C):
+        u, v = [pd.DataFrame(amount_rows(z, name, g, C)).query("product!='EOBS'") for z in (a, b)]
+        u, v = u.loc[u.error.idxmin()], v.loc[v.error.idxmin()]
+        rows.append({"measure": name, **{f"{k}_{label}": q.get(k, np.nan) for label, q in (("station", u), ("map", v)) for k in ("product", "error", "ratio", "size", "guess_error", "better")}})
+    m = pd.DataFrame(rows)
+    save("dutch-amount", m)
+    print(m.round(2).to_string())
+    print("same size", (m.size_station == m.size_map).sum(), "same answer to the guess", (m.better_station == m.better_map).sum(), "of", len(m), "| pattern and years", (r.steps == 0).sum(), "of", len(r))
     print(r.to_string())
     save("dutch-gridding", gridding(a, b, s))
     print(pd.read_csv("results/session-17/dutch-gridding.csv").round(2).to_string())

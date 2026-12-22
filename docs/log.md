@@ -215,6 +215,6 @@ Session 17 is next and its scope fits. It should separate ERA5 errors from those
 
 The official KNMI archive finished downloading, with all 43,828 daily files. Checked it against the raw files and without 2016, and completed the [results](session-4.md) and [report](../reports/session-4.pdf). An independent reader checked the PDF. Its main points were unanswered titles, unexplained terms and choices, and too strong wording on gridding. These were fixed. The automatic tables and maps had been committed before this review by mistake, and passed it unchanged.
 
-The maintainer decided that stations are the main reference in every country. The Dutch labels of Session 17 therefore stand and are no longer provisional. The maps give the same label in 39 of 48 cases. The largest difference is the amount of rain.
+The maintainer decided that stations are the main reference in every country. The Dutch labels of Session 17 therefore stand and are no longer provisional. The maps give the same label in 39 of 48 cases. The largest difference is the amount of rain. (With the later rule for amounts, the size of the error gets the same label for 16 of 17 measures.)
 
 Session 17 remains in progress and its scope fits. JRA-3Q is still downloading. The maintainer cancelled the ERA5 ensemble. The effect of gridding joins the Session 17 report.

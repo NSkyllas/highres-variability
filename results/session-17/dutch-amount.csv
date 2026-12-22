@@ -1,0 +1,18 @@
+measure,product_station,error_station,ratio_station,size_station,guess_error_station,better_station,product_map,error_map,ratio_map,size_map,guess_error_map,better_map
+midpoint,ERA5,0.1868,0.259197,small,0.328995,yes,ERA5,0.166026,0.228755,small,0.298454,yes
+rain,CHELSA,50.7376,0.402338,small,37.317,unclear,CHELSA,16.3274,0.127795,small,36.3654,yes
+temp_sd,Land,0.0175531,,percentage only,0.0263801,yes,Land,0.0156027,,percentage only,0.0253634,yes
+rain_sd,CHELSA,8.69699,,percentage only,14.9565,yes,CHELSA,7.97424,,percentage only,13.5101,yes
+daily_change,AgERA5,0.0859305,0.987519,moderate,0.0943928,unclear,AgERA5,0.0676098,0.78277,moderate,0.0912569,yes
+wet_days,Land,30.7366,1.859,large,3.36286,no,Land,24.0058,1.3547,large,2.84879,no
+heavy_days,CHELSA,2.03261,1.00325,large,0.446407,no,CHELSA,2.47967,1.11622,large,0.524591,no
+frost_days,AgERA5,9.38639,0.521643,moderate,8.61058,unclear,AgERA5,9.58328,0.52275,moderate,7.99245,unclear
+warm_days,AgERA5,8.563,0.870601,moderate,6.24487,no,AgERA5,7.53267,0.769227,moderate,5.92636,unclear
+wettest_day,CHELSA,9.75372,0.73557,moderate,2.43558,no,CHELSA,9.23747,0.823065,moderate,1.90892,no
+dry_spell,CHELSA,2.85113,0.390228,small,1.09895,no,CHELSA,2.47504,0.352333,small,0.928293,no
+dry14,CHELSA,0.917109,0.563819,moderate,0.184077,no,CHELSA,0.736619,0.479854,small,0.20861,no
+dry_persistence,CHELSA,0.0420634,,percentage only,0.0191766,no,CHELSA,0.0396983,,percentage only,0.0205634,no
+frost_spell,AgERA5,0.579498,0.109848,small,0.976922,yes,AgERA5,0.695408,0.13055,small,0.864141,unclear
+late_frost,CHELSA,0.133297,,percentage only,0.114285,unclear,CHELSA,0.0972259,,percentage only,0.0872643,unclear
+hot_dry,AgERA5,7.73839,0.841724,moderate,3.56818,no,AgERA5,6.26536,0.694767,moderate,3.26878,no
+window14,CHELSA,0.168289,,percentage only,0.0827968,no,CHELSA,0.146569,,percentage only,0.0629545,no
