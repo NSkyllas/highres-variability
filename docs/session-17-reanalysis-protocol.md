@@ -47,3 +47,11 @@ For each measure and region:
 | R4 | The four ERA5-based products hide the foundation's uncertainty | They share one source | Same-height range among reanalyses larger than the range among the four products in at least two-thirds of cases |
 | R5 | CHELSA's processing removes most of the choice for averages but not for dry spells | Height and monthly totals are fixed, days are not | Range of average temperature falls by at least half from raw to replaced foundation in Switzerland and France, and that of 14-day dry spells by less than half |
 | R6 | ERA5's ensemble is far too narrow as an error estimate | It leaves out systematic error | Member SD of the regional mean below a third of ERA5's absolute error in at least 80% of cases |
+
+## Changes and deviations
+
+**Before scoring, 22 December 2026**
+
+- **13 of the 17 measures.** Temperature SD, daily temperature change, frost after warming and the 14-day window need a daily mean, which was not downloaded for JRA-3Q. They are left out for all three reanalyses.
+- **Average temperature** is the midpoint of daily minimum and maximum, for stations and products alike.
+- **Interim look at MERRA-2.** At the maintainer's request, ERA5 and MERRA-2 are compared before JRA-3Q and the ensemble have arrived. It uses the same code, and its tables end in `-interim`. No rule or prediction changes because of what it shows. With two reanalyses the range is that of a pair, and "whose error is it?" cannot be answered. Predictions R1–R6 are judged only when all data are in.

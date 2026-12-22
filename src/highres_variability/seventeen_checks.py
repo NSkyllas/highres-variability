@@ -99,6 +99,8 @@ def alignment(s):
         x = raw(c, s)
         o, e = x[:, 0], x[:, 2]
         for b, f in FILE.items():
+            if not (FILES / f"{f}-pr.npy").exists():
+                continue
             for i, v in ((2, "tasmax"), (3, "pr")):
                 p = np.load(FILES / f"{f}-{v}.npy", mmap_mode="r")[:, k].T
                 r = {}

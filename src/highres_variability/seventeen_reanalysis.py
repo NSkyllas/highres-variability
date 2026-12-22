@@ -1,5 +1,7 @@
 """How much would the answers change with another reanalysis underneath? Session 17 Part B."""
 
+import sys
+
 import numpy as np
 import pandas as pd
 
@@ -11,7 +13,9 @@ from .sixteen import ALL, NAMES, complete_years, draws, raw, stations, statistic
 from .ten import DATES
 
 LIST = [m for m in MEASURES if m not in NEEDS_MEAN]
-BASES = ["ERA5", "MERRA-2", "JRA-3Q"]
+INTERIM = "interim" in sys.argv  # Compare ERA5 and MERRA-2 before JRA-3Q is complete.
+TAG = "-interim" if INTERIM else ""
+BASES = ["ERA5", "MERRA-2"] if INTERIM else ["ERA5", "MERRA-2", "JRA-3Q"]
 FILE = {"MERRA-2": "MERRA2", "JRA-3Q": "JRA3Q"}
 STATES = ["raw", "same height", "foundation"]
 RATE = 0.0065
@@ -57,7 +61,7 @@ def series(c, s):
 
 
 def panel(c, s):
-    path = CACHE / f"reanalysis-yearly-{c}.npz"
+    path = CACHE / f"reanalysis-yearly-{c}{TAG}.npz"
     if not path.exists():
         x = series(c, s)
         z = [values(x[i : i + 40]) for i in range(0, len(x), 40)]
@@ -111,10 +115,10 @@ def compare(s):
             bias = {q: [v[k, column(b, q)].mean() - o.mean() for b in BASES] for q in STATES}
             f = u[k][:, [NAMES.index(p) for p in FAMILY]].mean(0) - u[k, 0].mean()
             spread.append(dict(region=c, measure=name, stations=k.sum(), observed=o.mean(), sampling=half, **{f"range_{q.replace(' ', '_')}": np.ptp(bias[q]) for q in STATES},
-                               range_era5_products=np.ptp(f), shared_error=f.mean(), chelsa_bias=f[0], owner=owner(bias["same height"], half)))
+                               range_era5_products=np.ptp(f), shared_error=f.mean(), chelsa_bias=f[0], owner="needs JRA-3Q" if INTERIM else owner(bias["same height"], half)))
         print(c, flush=True)
-    save("reanalysis-scores", rows)
-    save("reanalysis-spread", spread)
+    save(f"reanalysis-scores{TAG}", rows)
+    save(f"reanalysis-spread{TAG}", spread)
     print(pd.DataFrame(spread).round(2).to_string())
 
 
@@ -198,7 +202,8 @@ def ensemble(s):
 def main():
     s = stations()
     compare(s)
-    ensemble(s)
+    if not INTERIM:
+        ensemble(s)
 
 
 if __name__ == "__main__":
