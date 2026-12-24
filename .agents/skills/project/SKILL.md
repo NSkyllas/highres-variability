@@ -18,6 +18,7 @@ Use the solo workflow in this section where it differs from the guidelines.
   after the maintainer has reviewed the results.
 - Run the checks before committing. Ask before rewriting history, overwriting
   work, committing data, or changing agreed results.
+- Manuscript text (drafts, SI, reports): follow the `manuscript` skill.
 - The remote is `git@github.com:NSkyllas/highres-variability.git`.
 
 ## Setup
