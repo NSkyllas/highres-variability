@@ -31,6 +31,7 @@ Every addition costs the reader attention. Before adding a sentence, number, ana
 - **Wording follows the uncertainty,** in both directions. Keep a claim the data support; qualify one that a known artefact, such as measurement error, could produce.
 - **Report every comparison that was run,** with group sizes. For a small sample, write "could not detect" rather than "no difference".
 - **Describe sites, samples and geography from the data,** not from memory or an earlier draft.
+- **Keep a robustness ledger before writing.** List each claim and mark it **holds**, **fragile** or **moved** across every sensitivity variant and check, with the numbers. The wording follows the ledger: a fragile claim is dropped or given as a range. Every claim in the text points to a ledger row or a citation, including claims inherited from an earlier draft.
 
 ## Methods against code
 
@@ -64,6 +65,17 @@ The maintainer's reading is logged in `docs/feedback/`, one file per version rea
 Plan several rounds of slow reading and feedback. A text is final only when the maintainer says so.
 
 While the maintainer is reading a version, answer questions and log actions. Do not change that text or its analyses until they say so.
+
+## Feedback round
+
+From reading to the next version, in this order:
+
+1. **Log** the reading (above), and change nothing until the maintainer closes the round.
+2. **Plan:** one recommendation per action, triaged by the readability gate. Act only after explicit approval.
+3. **Change the pipeline in dependency order** (upstream definitions first), with a decision entry per method change. When the data show that an agreed method does not work, stop and bring the choice back.
+4. **Results checkpoint** before any text: what changed, the robustness ledger, any departure from the agreed plan, and the decisions only the maintainer can make.
+5. **Agree the message and outline** (`science-story`), then write.
+6. **Independent reader**, points applied, then the next round.
 
 ## What stays human
 
