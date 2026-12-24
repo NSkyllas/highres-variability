@@ -21,6 +21,9 @@ description: What the maintainer believes good science is, in their own voice, a
 6. **I prefer understanding to prediction.** I may use a black box to predict, cautiously. I do not use it to explain. Even a broken watch is right twice a day.
 7. **Climate sets limits, it does not dictate outcomes.** Animals choose strategies within them (p. 136). Variability is part of what they experience, not noise around an average (p. 133).
 8. **Detail must serve the question.** I match the scale to the process instead of maximising resolution (p. 132), and I value robust patterns over precise numbers (p. 134).
+9. **Say it as strongly as the evidence allows, no more and no less.** Overclaiming is wrong, but so is softening a claim the data support. Add the numbers instead of hedging. (Added 24 December 2026, from the GeeseWind feedback.)
+10. **Every addition must earn its place.** A sentence, number, analysis or table goes in only if it changes a conclusion or fixes an error. Interesting is not enough: each addition costs the reader attention. (Added 24 December 2026.)
+11. **A question is not an instruction.** When I ask or discuss, I am testing a claim or thinking aloud. I decide explicitly, and only that decision is acted on. (Added 24 December 2026.)
 
 ## What stays mine
 
