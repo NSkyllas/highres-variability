@@ -1,6 +1,6 @@
 ---
 name: science-review
-description: Rules and review for any report, guide or manuscript text the maintainer will read. Use when writing or changing such a text, and always before handing over a version. Covers the parameter register, the comparison of methods with code, the independent reader and the feedback log.
+description: Rules and review for any report, guide or manuscript text the maintainer will read. Use when writing or changing such a text, and always before handing over a version. Covers the readability gate against unnecessary additions, evidence checks, the parameter register, the comparison of methods with code, the independent reader and the feedback log.
 ---
 
 # Science review
@@ -13,6 +13,24 @@ A first reading by the maintainer often finds dense paragraphs, thresholds witho
 - The anchor is one of **source** (with citation), **our data** (with the table), or **judgement**. Do not present a judgement as anything else.
 - Mark a value chosen only to get work moving as **provisional** until it is anchored.
 - A test fails when a registered value differs from the code or a row has no anchor.
+
+## Readability gate
+
+Every addition costs the reader attention. Before adding a sentence, number, analysis, table or figure panel:
+
+1. **Does it change a conclusion or fix an error?** If not, leave it out. Interesting is not enough.
+2. **Default to the minimal fix.** Answer a comment in this order: delete, reword, add the one missing number. Propose a new analysis only when a claim would otherwise be wrong or unsupported.
+3. **A check is not text.** A quick analysis that answers the maintainer's question goes into the text only if it passes 1.
+4. **Delete a weak claim rather than prop it up.** An untested explanation that the data contradict is removed, not replaced by another guess.
+5. **Triage before running.** When a feedback round leaves many actions, keep those that fix an error or support a claim, and cut the rest before running any.
+
+## Evidence checks
+
+- **Read the citation.** Check that the source says what the sentence claims, with its own definitions, and that it does not support the opposite.
+- **Test an explanation against all the numbers,** not only those it was written for.
+- **Wording follows the uncertainty,** in both directions. Keep a claim the data support; qualify one that a known artefact, such as measurement error, could produce.
+- **Report every comparison that was run,** with group sizes. For a small sample, write "could not detect" rather than "no difference".
+- **Describe sites, samples and geography from the data,** not from memory or an earlier draft.
 
 ## Methods against code
 
@@ -34,6 +52,8 @@ Checklist, answered with page numbers:
 6. Does each conclusion follow from the numbers shown? Is anything stated more strongly than they allow?
 7. Do numbers, names and definitions agree throughout?
 8. What would a careful reader still ask?
+9. Which sentences, numbers, tables or panels could go without changing any conclusion?
+10. Is each analysis introduced in plain words before its numbers?
 
 **The maintainer trusts this reader as the first layer of feedback and always receives the version with its points applied.** Do not ask them about each point, also when it changes wording agreed earlier. Check each point against the results first. If one is wrong, or needs a new analysis or a changed result, leave it out and tell the maintainer why. Repeat with a new reader after a major rewrite. Save the findings and outcomes beside the feedback log.
 

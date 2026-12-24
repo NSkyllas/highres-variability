@@ -35,7 +35,8 @@ The evidence and its certainty stay the same for everyone. Only the order, detai
 
 - One idea per paragraph, its main point first. Short sentences and familiar words.
 - Explain a term before using it. Use one name for one thing.
-- Give a number something to compare with, such as "3 days, about half the usual difference between years".
+- Give a number something to compare with, such as "3 days, about half the usual difference between years". For a slope or ratio, give the simple reference cases (for example "no response" and "full response") or one worked example.
+- Introduce every analysis, test or check in one or two plain sentences, saying what it does and why, before its numbers. Readers do not know in advance what was done.
 - Follow one real example, such as a station or an animal, from data to meaning. Say whether it is typical.
 
 ## Page format
