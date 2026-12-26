@@ -21,6 +21,13 @@ description: Turning results into a clear story with real-life meaning, in text,
 
 Keep everything, but not everything in the story. A limit that changes the conclusion belongs in the story, never only in the record.
 
+## Sections of an article
+
+For a manuscript, follow `references/article-course.md`: the maintainer's
+writing course, as checks for the title, Methods, figures and tables,
+Results, Introduction, citing and language. Read the part for the section
+before drafting it.
+
 ## Fit the reader
 
 | Reader | Lead with |

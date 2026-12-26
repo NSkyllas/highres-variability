@@ -39,6 +39,16 @@ Every addition costs the reader attention. Before adding a sentence, number, ana
 - Read that function and compare it with the sentence: inclusive or strict limits, units, order of steps, fallbacks, missing data.
 - Record each comparison and its outcome. When the two differ, find out which is wrong before changing either. Changing an agreed result needs the maintainer.
 
+## Section structure
+
+For a manuscript, check each section against
+`.agents/skills/science-story/references/article-course.md` (the
+maintainer's writing course) before the independent reader: the first
+Results paragraph answers the main question, every Results sentence states
+a finding, the Introduction narrows to an aim that names the variables,
+Methods and Results share an order, and figures and tables are as few as
+the story needs. Fix what fails, or note why it is kept.
+
 ## Independent reader
 
 Before a version goes to the maintainer, start one subagent that gets **only the rendered PDF and the checklist below**. Give it no repository access, summary or intended message. This step is standing permission to use that one subagent.
@@ -55,6 +65,7 @@ Checklist, answered with page numbers:
 8. What would a careful reader still ask?
 9. Which sentences, numbers, tables or panels could go without changing any conclusion?
 10. Is each analysis introduced in plain words before its numbers?
+11. Does the first paragraph of each Results subsection give its main finding, and does each Results sentence state a finding rather than only describe what was compared?
 
 **The maintainer trusts this reader as the first layer of feedback and always receives the version with its points applied.** Do not ask them about each point, also when it changes wording agreed earlier. Check each point against the results first. If one is wrong, or needs a new analysis or a changed result, leave it out and tell the maintainer why. Repeat with a new reader after a major rewrite. Save the findings and outcomes beside the feedback log.
 
