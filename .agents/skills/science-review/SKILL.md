@@ -32,6 +32,9 @@ Every addition costs the reader attention. Before adding a sentence, number, ana
 - **Report every comparison that was run,** with group sizes. For a small sample, write "could not detect" rather than "no difference".
 - **Describe sites, samples and geography from the data,** not from memory or an earlier draft.
 - **Keep a robustness ledger before writing.** List each claim and mark it **holds**, **fragile** or **moved** across every sensitivity variant and check, with the numbers. The wording follows the ledger: a fragile claim is dropped or given as a range. Every claim in the text points to a ledger row or a citation, including claims inherited from an earlier draft.
+- **Never make up** a citation, DOI, or ethics, funding or consent statement. When one is missing, leave a visible placeholder and tell the maintainer.
+- **Label each analysis as planned or post hoc,** in the Methods or Results and again where the Discussion uses it.
+- **Before submission, check the declarations:** data availability, ethics, funding, conflicts of interest and use of AI, against the journal's instructions.
 
 ## Methods against code
 
