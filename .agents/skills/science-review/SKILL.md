@@ -26,7 +26,7 @@ Every addition costs the reader attention. Before adding a sentence, number, ana
 
 ## Evidence checks
 
-- **Read the citation.** Check that the source says what the sentence claims, with its own definitions, and that it does not support the opposite.
+- **Read the citation.** Check that the source says what the sentence claims, with its own definitions, and that it does not support the opposite. Cite the study that made the finding, not a review or paper that only cites it.
 - **Test an explanation against all the numbers,** not only those it was written for.
 - **Wording follows the uncertainty,** in both directions. Keep a claim the data support; qualify one that a known artefact, such as measurement error, could produce.
 - **Report every comparison that was run,** with group sizes. For a small sample, write "could not detect" rather than "no difference".
@@ -46,14 +46,15 @@ For a manuscript, check each section against
 maintainer's writing course) before the independent reader: the first
 Results paragraph answers the main question, every Results sentence states
 a finding, the Introduction narrows to an aim that names the variables,
-Methods and Results share an order, and figures and tables are as few as
-the story needs. Fix what fails, or note why it is kept.
+Methods and Results share an order, the Discussion answers that aim first
+and leads with our findings, and figures and tables are as few as the
+story needs. Fix what fails, or note why it is kept.
 
 ## Independent reader
 
 Before a version goes to the maintainer, start one subagent that gets **only the rendered PDF and the checklist below**. Give it no repository access, summary or intended message. This step is standing permission to use that one subagent.
 
-Checklist, answered with page numbers:
+Checklist, answered with page numbers, each point marked content, error or style:
 
 1. Does each paragraph hold one idea?
 2. Is every term and abbreviation explained before it is used?

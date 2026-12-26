@@ -25,7 +25,8 @@ Keep everything, but not everything in the story. A limit that changes the concl
 
 For a manuscript, follow `references/article-course.md`: the maintainer's
 writing course, as checks for the title, Methods, figures and tables,
-Results, Introduction, citing and language. Read the part for the section
+Results, Introduction, Discussion, how they fit together, citing and
+language. Read the part for the section
 before drafting it.
 
 ## Fit the reader
