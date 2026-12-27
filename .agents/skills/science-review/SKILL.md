@@ -44,14 +44,9 @@ Every addition costs the reader attention. Before adding a sentence, number, ana
 
 ## Section structure
 
-For a manuscript, check each section against
-`.agents/skills/science-story/references/article-course.md` (the
-maintainer's writing course) before the independent reader: the first
-Results paragraph answers the main question, every Results sentence states
-a finding, the Introduction narrows to an aim that names the variables,
-Methods and Results share an order, the Discussion answers that aim first
-and leads with our findings, and figures and tables are as few as the
-story needs. Fix what fails, or note why it is kept.
+For a manuscript, check each section against its part of
+`.agents/skills/science-story/references/article-course.md` before the
+independent reader. Fix what fails, or note why it is kept.
 
 ## Independent reader
 

@@ -5,7 +5,7 @@ description: Turning results into a clear story with real-life meaning, in text,
 
 # Science story
 
-**First version, frozen on 22 December 2026 to be tried in use. Not yet corrected line by line.** Start only from results the maintainer has understood. Afterwards, check the text with `science-review`.
+**First version, frozen on 22 December 2026 to be tried in use; changed since only at the maintainer's request, as logged in `docs/feedback/skills.md`.** Start only from results the maintainer has understood. Afterwards, check the text with `science-review`.
 
 ## Find the message
 
@@ -24,9 +24,9 @@ Keep everything, but not everything in the story. A limit that changes the concl
 ## Sections of an article
 
 For a manuscript, follow `references/article-course.md`: the maintainer's
-writing course, as checks for the title, Methods, figures and tables,
-Results, Introduction, Discussion, how they fit together, citing and
-language. Read the part for a section before drafting or revising it,
+writing course and a few writing-centre handouts, as checks for the title,
+Abstract, Methods, figures and tables, Results, Introduction, Discussion,
+how they fit together, citing and language. Read the part for a section before drafting or revising it,
 also for a small edit. The independent reader in `science-review` gets the
 same rules, so writer and reader judge by one standard.
 
@@ -43,7 +43,7 @@ The evidence and its certainty stay the same for everyone. Only the order, detai
 ## Write simply
 
 - One idea per paragraph, its main point first. Short sentences and familiar words.
-- Explain a term before using it. Use one name for one thing.
+- Explain a term before using it. Use one name for one thing, even when that repeats a word.
 - Give a number something to compare with, such as "3 days, about half the usual difference between years". For a slope or ratio, give the simple reference cases (for example "no response" and "full response") or one worked example.
 - Introduce every analysis, test or check in one or two plain sentences, saying what it does and why, before its numbers. Readers do not know in advance what was done.
 - Follow one real example, such as a station or an animal, from data to meaning. Say whether it is typical.
@@ -56,9 +56,11 @@ The evidence and its certainty stay the same for everyone. Only the order, detai
 
 ## Figures and maps
 
+For a manuscript, the figure and table rules of `references/article-course.md` apply as well.
+
 - One message per figure, stated in its title. A reader should understand it without the text.
 - Label directly, with units. Show the uncertainty and sample size.
-- Use the same colours for the same things throughout, and colours that colour-blind readers can tell apart.
+- Use colours that colour-blind readers can tell apart.
 - Give panels that are compared the same scale. Say so when an axis does not start at zero and that could mislead.
 - On a map, mark where data are missing, untested or unreliable. Fine detail must not suggest more accuracy than there is.
 - Look at the finished figure at its real size before using it.

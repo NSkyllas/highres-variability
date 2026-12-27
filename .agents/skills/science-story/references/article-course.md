@@ -1,9 +1,11 @@
-# Article sections: rules from the writing course
+# Article sections: writing rules
 
-The maintainer took "Write a Scientific Article" (University of Groningen,
-online, 25 Oct 2021 – 17 Jan 2022). These are its rules for each part of an
-article, written as checks, with the course's own sources in brackets. Only
-rules that `SKILL.md` and `science-review` do not already give are here. The
+Most of these rules come from the course the maintainer took, "Write a
+Scientific Article" (University of Groningen, online, 25 Oct 2021 – 17 Jan
+2022); a few come from writing-centre handouts the maintainer chose (UNC,
+UW–Madison, Purdue OWL). They are written as checks for each part of an
+article, with the source in brackets. Only rules that `SKILL.md` and
+`science-review` do not already give are here. The
 handouts we have cover the title, Methods, figures and tables, Results, the
 Introduction, the Discussion, citing, paraphrasing and peer comments; the
 Abstract session is not among them, so the Abstract rules below come from
@@ -195,8 +197,7 @@ This parallel structure is what holds an article together.
   prepositions, punctuation.
 - No judging words in Methods and Results (interesting, obviously,
   remarkable, good, bad). No contractions.
-- One term for one thing throughout: repetition is better than ambiguity.
-  No metaphors, no filler ("it should be noted that", "the fact that"),
+- No metaphors, no filler ("it should be noted that", "the fact that"),
   and the plain word over the grand one ("use", not "utilize") (UNC
   Writing Center).
 - Use linking words that state the relation between ideas (cause, contrast,
