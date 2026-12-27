@@ -66,6 +66,9 @@ This parallel structure is what holds an article together.
   vertical lines; horizontal rules and space only. Leave out redundant
   and non-significant columns, and round away false precision. Define
   abbreviations in the title or a footnote.
+  Put the values a reader compares in one column, give units in the
+  column headers, and align numbers on the decimal point (UNC Writing
+  Center).
 - Caption: a first sentence that sums up the figure, then what is shown
   (without repeating the axis labels), the statistics or method details
   needed, and the units, symbols and abbreviations.
@@ -120,7 +123,8 @@ This parallel structure is what holds an article together.
   3. explanations, supported by the literature; speculation only where it
      fits what is known, including this paper's data, or can be tested;
   4. the limits on how far the findings generalise, stated once, plainly,
-     without dwelling on them;
+     without dwelling on them; name a flaw only when you can say how it
+     affected the results (UNC Writing Center);
   5. what the results mean for the wider field;
   6. recommendations for research or practice.
   Steps 2–5 often repeat for each group of results.
