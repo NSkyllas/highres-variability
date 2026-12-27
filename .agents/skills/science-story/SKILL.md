@@ -23,7 +23,7 @@ Keep everything, but not everything in the story. A limit that changes the concl
 
 ## Sections of an article
 
-For a manuscript, follow `references/article-course.md`: the maintainer's
+For a manuscript, follow `.agents/skills/science-story/references/article-course.md`: the maintainer's
 writing course and a few writing-centre handouts, as checks for the title,
 Abstract, Methods, figures and tables, Results, Introduction, Discussion,
 how they fit together, citing and language. Read the part for a section before drafting or revising it,
@@ -56,7 +56,7 @@ The evidence and its certainty stay the same for everyone. Only the order, detai
 
 ## Figures and maps
 
-For a manuscript, the figure and table rules of `references/article-course.md` apply as well.
+For a manuscript, the figure and table rules of `.agents/skills/science-story/references/article-course.md` apply as well.
 
 - One message per figure, stated in its title. A reader should understand it without the text.
 - Label directly, with units. Show the uncertainty and sample size.
