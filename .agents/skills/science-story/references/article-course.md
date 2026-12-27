@@ -6,7 +6,8 @@ article, written as checks, with the course's own sources in brackets. Only
 rules that `SKILL.md` and `science-review` do not already give are here. The
 handouts we have cover the title, Methods, figures and tables, Results, the
 Introduction, the Discussion, citing, paraphrasing and peer comments; the
-Abstract session is not among them.
+Abstract session is not among them, so the Abstract rules below come from
+the Wisconsin Writing Center and Purdue OWL instead.
 
 ## Title (Cargill & O'Connor)
 
@@ -21,6 +22,20 @@ Abstract session is not among them.
   simple answer. A clever title must still follow these rules.
 - Redraft the title once the Discussion is written, so it names the
   points the Discussion stresses.
+
+## Abstract (UW–Madison Writing Center; Purdue OWL)
+
+- Write it last, from the finished paper. The journal's word limit and
+  format (structured or not) come first.
+- One paragraph, usually 150–250 words, that reads on its own for a wide
+  audience: no citations, no undefined abbreviations, no references to
+  figures or tables.
+- In this order: context and the gap, the aim or question, the methods,
+  the main findings with their key numbers, and the conclusion with what
+  it means.
+- Tense: present for the gap, the aim ("Here we …") and the significance;
+  past for the methods and results.
+- The title and abstract carry the words readers will search for.
 
 ## Methods (Cargill & O'Connor)
 
@@ -180,6 +195,10 @@ This parallel structure is what holds an article together.
   prepositions, punctuation.
 - No judging words in Methods and Results (interesting, obviously,
   remarkable, good, bad). No contractions.
+- One term for one thing throughout: repetition is better than ambiguity.
+  No metaphors, no filler ("it should be noted that", "the fact that"),
+  and the plain word over the grand one ("use", not "utilize") (UNC
+  Writing Center).
 - Use linking words that state the relation between ideas (cause, contrast,
   condition, sequence): "because", "whereas", "therefore", "unless".
   Punctuation: a comma before a coordinator joining two clauses; a comma
