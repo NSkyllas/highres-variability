@@ -1,0 +1,13 @@
+region,metric,band,used_stations,used_abs_error,not used_stations,not used_abs_error,ratio,eligible
+CHE,temp,below 500 m,11,1.4272,17,0.81348,0.56997,True
+CHE,temp,500-1000 m,6,2.1048,12,2.1452,1.0192,True
+CHE,temp,from 1000 m,13,2.1921,17,2.9943,1.3659,True
+CHE,rx1,below 500 m,11,6.1897,18,10.798,1.7445,True
+CHE,rx1,500-1000 m,6,6.3572,12,11.946,1.8791,True
+CHE,rx1,from 1000 m,13,11.289,18,19.188,1.6997,True
+FRM,temp,below 500 m,65,0.29038,41,0.58593,2.0178,True
+FRM,temp,500-1000 m,12,0.74833,6,1.2332,1.6479,True
+FRM,temp,from 1000 m,5,1.6383,5,2.2948,1.4007,True
+FRM,rx1,below 500 m,67,8.415,45,15.018,1.7847,True
+FRM,rx1,500-1000 m,13,13.713,8,20.489,1.4942,True
+FRM,rx1,from 1000 m,5,22.468,5,14.397,0.64078,True

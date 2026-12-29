@@ -1,0 +1,9 @@
+prediction,text,holds,detail
+C1,"Temperature means right in flat regions, wrong in Switzerland",False,NLD temp 0.29; NLD hot 1.21; NLD cold 0.56; CHE temp 1.57; CHE hot 1.14; CHE cold 1.36; DEC temp 0.30; DEC hot 0.94; DEC cold 0.35; FRM temp 1.13; FRM hot 1.42; FRM cold 1.17
+C2,Year-to-year temperature variation right outside Switzerland,True,NLD temp 0.98; NLD hot 0.99; NLD cold 0.91; DEC temp 1.03; DEC hot 0.93; DEC cold 1.11; FRM temp 1.01; FRM hot 0.91; FRM cold 1.00
+C3,"Products follow temperature trends, not rain trends",False,NLD temp 1.00; NLD rain 0.73; CHE temp 0.99; CHE rain 0.85; DEC temp 1.00; DEC rain 0.81; FRM temp 0.96; FRM rain 0.82
+C4,Half-period change right for mean temperature,True,NLD 0.05; CHE 0.19; DEC 0.18; FRM 0.18
+C5,Wettest day and longest dry spell too low (known),True,NLD rx1 -9.80; NLD dry -2.79; CHE rx1 -14.27; CHE dry -5.00; DEC rx1 -11.47; DEC dry -2.63; FRM rx1 -25.41; FRM dry -5.54
+C6,Products set the local limits too low,True,NLD hot_limit CHELSA -1.55; NLD hot_limit ERA5 -1.43; NLD heavy_limit CHELSA -3.32; NLD heavy_limit ERA5 -3.52; CHE hot_limit CHELSA -1.45; CHE hot_limit ERA5 -3.22; CHE heavy_limit CHELSA -7.18; CHE heavy_limit ERA5 -4.83; DEC hot_limit CHELSA -1.75; DEC hot_limit ERA5 -1.80; DEC heavy_limit CHELSA -4.84; DEC heavy_limit ERA5 -3.58; FRM hot_limit CHELSA -1.85; FRM hot_limit ERA5 -2.38; FRM heavy_limit CHELSA -11.68; FRM heavy_limit ERA5 -11.74
+C7,CHELSA does not improve on ERA5 for counts and spells,False,NLD frost 1.02; NLD dry 0.78; CHE frost 0.40; CHE dry 0.76; DEC frost 0.57; DEC dry 0.60; FRM frost 0.99; FRM dry 0.63
+C8,E-OBS worse away from its own stations,False,CHE rx1: 3 of 3 eligible bands ≥1.5; CHE temp: 0 of 3 eligible bands ≥1.5; FRM rx1: 1 of 3 eligible bands ≥1.5; FRM temp: 2 of 3 eligible bands ≥1.5
