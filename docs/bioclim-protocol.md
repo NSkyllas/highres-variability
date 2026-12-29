@@ -9,12 +9,25 @@ Written on 29 December 2026, before any bioclimatic variable was calculated. Res
 
 ## Definitions
 
-The 19 variables follow [O'Donnell and Ignizio (2012)](https://doi.org/10.3133/ds691), as WorldClim uses them. All are calculated from 12 monthly values of mean daily minimum and maximum temperature and of total precipitation.
+The 19 variables follow CHELSA V2.1, so that our values match what users download. The definitions were checked on 29 December 2026 against four sources, which differ in places (table below). Where CHELSA's own sources disagree, the CHELSA bioclim code decides.
 
-- Monthly mean temperature is the average of monthly minimum and maximum. All products and all four regions then use the same inputs, including French stations and the monthly products, which have no daily mean. A run with `tas` where it exists is a sensitivity check.
-- A quarter is three consecutive months, wrapping from December to January within the same 12 months.
-- BIO4 is the sample SD of the 12 monthly means in °C, without the factor of 100 some products apply. BIO15 is 100 × sample SD ÷ mean of the 12 monthly totals, without adding 1.
-- **Averages** use the 1990–2019 monthly means. **Yearly values** use the 12 months of each calendar year. For nonlinear variables, such as BIO4, BIO5 and the quarter-selected ones, the average of the yearly values differs from the value of the averages. Both are kept and never mixed.
+- **Temperature input.** BIO2, 3, 5, 6 and 7 use monthly mean daily maximum and minimum. The others use monthly mean temperature. CHELSA V2.1 takes that from `tas`. We take the average of monthly minimum and maximum, so that all products and all four regions use the same inputs: French stations and the monthly products have no daily mean. A run with `tas` where it exists, as CHELSA does, is a sensitivity check.
+- **BIO4** is the SD of the 12 monthly means in °C, with the population formula (divide by 12) and without a factor of 100.
+- **BIO15** is 100 × SD ÷ mean of the 12 monthly totals, with the population SD and without adding 1.
+- **Quarters** are three consecutive months centred on each month, wrapping from December to January within the same 12 months. BIO8–11 average the monthly temperatures of the selected quarter. BIO16–19 sum its monthly precipitation, in mm per quarter. Warmest and coldest quarters are chosen by monthly mean temperature, also for BIO18. A tie goes to the first quarter in the year.
+- **Averages** use the 1990–2019 monthly means. **Yearly values** use the 12 months of each calendar year, with quarters wrapping within that year as for the averages. For nonlinear variables, such as BIO4, BIO5 and the quarter-selected ones, the average of the yearly values differs from the value of the averages. Both are kept and never mixed.
+
+| Point | [CHELSA V2.1 page](https://www.chelsa-climate.org/datasets/chelsa_bioclim) | CHELSA bioclim code | [Karger et al. (2017)](https://doi.org/10.1038/sdata.2017.122), CHELSA V1 | [O'Donnell and Ignizio (2012)](https://doi.org/10.3133/ds691) |
+|---|---|---|---|---|
+| Monthly mean temperature | "mean monthly temperatures" | `tas` | Monthly mean of daily mean | Monthly average temperature |
+| BIO4 | SD, unit given as °C/100 | Population SD, no factor 100 | Sample SD × 100 | SD, no factor 100 |
+| BIO15 | 100 × SD ÷ mean | Population SD × 100 ÷ mean | Sample SD ÷ mean | 100 × SD ÷ (mean + 1) |
+| BIO16–19 | "Average monthly precipitation" of the quarter | Sum over the quarter | mm per quarter | Sum over the quarter |
+| Warmest quarter for BIO18 | Not stated | By monthly maximum temperature | Not stated | By monthly mean temperature |
+| Quarter in a single year | Not stated | Wraps within the 12 months | Not stated | May run into the next year |
+| Reference period | 1981–2010 (page metadata) | – | 1979–2013 | 1971–2000 |
+
+The code is `BioClim.py` in the CHELSA CMIP6 repository ([karger/chelsa_cmip6](https://gitlabext.wsl.ch/karger/chelsa_cmip6), commit `ac569bd0` of 16 December 2026). It computes the bioclimatic layers from monthly climatologies. A copy in the ISIMIP3 bioclim repository is the same. The page links no technical specification, and the old specification link returns 404, so the code is the closest record of how the published layers were made. We did not find code dated to the 1981–2010 release itself.
 
 | Group | Variables |
 |---|---|
@@ -28,7 +41,7 @@ The 19 variables follow [O'Donnell and Ignizio (2012)](https://doi.org/10.3133/d
 
 - **Stations, the reference.** Dutch, Swiss, German and French stations as in Sessions 16 and 17 ([datasets](datasets.md)). A month needs a complete daily record. A year needs 12 complete months. A station needs at least 20 complete years.
 - **Products.** CHELSA daily and ERA5, both aggregated to months, and the two monthly products TerraClimate v1.1 and WorldClim historical weather, all at the station cells used before. ERA5 separates what CHELSA inherits from what it adds.
-- **Side check, not scored.** The official CHELSA V2.1 (1981–2010) and WorldClim 2.1 (1970–2000) bioclimatic layers against our CHELSA averages for 1990–2019. Their periods differ, so the comparison is descriptive. Check their scaling of BIO4 and BIO15 before comparing.
+- **Side check, not scored.** The official CHELSA V2.1 (1981–2010) and WorldClim 2.1 (1970–2000) bioclimatic layers against our CHELSA averages for 1990–2019. Their periods differ, so the comparison is descriptive. Check the stored scaling of BIO4 against the page's °C/100 and the code's °C, and whether BIO16–19 are sums or monthly averages, before comparing.
 - Swiss temperature without 2016 ([why](without-2016.md)). Repeat without 1991, 2002 and 2007 as a check.
 
 ## Scoring

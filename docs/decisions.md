@@ -174,3 +174,7 @@ The maintainer asked for a simple core of variables, metrics and methods that co
 ## 2026-12-29 · Bioclimatic variables as a supplement
 
 The maintainer asked to add the 19 bioclimatic variables outside the core, with an evaluation. They are a supplement between Sessions 17 and 18, like Synthesis A. The [protocol](bioclim-protocol.md) fixes definitions, scoring and predictions before any calculation. Monthly mean temperature is the average of minimum and maximum, so all products and regions use the same inputs. The four variables that pick a quarter by another variable are reported but not scored.
+
+## 2026-12-29 · Bioclimatic definitions checked
+
+The definitions were checked against the CHELSA V2.1 dataset page, CHELSA's bioclim code, Karger et al. (2017) and O'Donnell and Ignizio (2012). They disagree on the SD formula and the factor 100 in BIO4 and BIO15, on quarter sums or averages, and on which temperature picks the warmest quarter. The [protocol](bioclim-protocol.md) now follows the CHELSA code, except that monthly mean temperature stays the average of minimum and maximum and the warmest quarter of BIO18 is chosen by mean temperature. Nothing had been calculated.
