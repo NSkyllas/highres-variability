@@ -1,0 +1,8 @@
+prediction,text,holds,detail
+B1,Temperature level reproduced well in flat regions (partly known),False,NLD bio1 0.29; NLD bio5 0.67; NLD bio6 0.27; NLD bio10 0.29; NLD bio11 0.09; DEC bio1 0.25; DEC bio5 0.78; DEC bio6 0.23; DEC bio10 0.30; DEC bio11 0.16
+B2,Temperature range the weakest temperature group in Switzerland,True,"range labels (BIO2, BIO7) mean rank 1.5; level (BIO1, 10, 11) 1.0; values bio2 1.90, bio7 0.71, bio1 1.00, bio10 0.48, bio11 0.82"
+B3,Monthly rain amounts fare better than daily rain measures (partly known),False,NLD worst monthly 0.43 < best daily 0.38; CHE worst monthly 0.80 < best daily 0.67; DEC worst monthly 0.31 < best daily 0.38; FRM worst monthly 0.31 < best daily 0.54
+B4,Unstable quarter selection in the Netherlands,True,bio8 0.22; bio9 0.20
+B5,CHELSA and TerraClimate agree more with each other than with stations,False,"NLD bio1 between 0.02 vs CHELSA 0.20, TerraClimate 0.22; NLD bio12 between 16.30 vs CHELSA 51.83, TerraClimate 68.42; CHE bio1 between 0.71 vs CHELSA 0.62, TerraClimate 0.77; CHE bio12 between 80.34 vs CHELSA 140.25, TerraClimate 238.39; DEC bio1 between 0.08 vs CHELSA 0.19, TerraClimate 0.26; DEC bio12 between 25.14 vs CHELSA 35.02, TerraClimate 40.67; FRM bio1 between 0.15 vs CHELSA 0.49, TerraClimate 0.61; FRM bio12 between 24.00 vs CHELSA 56.97, TerraClimate 66.22"
+B6,"A single year departs more than places differ, in flat regions",True,"NLD bio1 1.85, NLD bio12 2.91, CHE bio1 0.18"
+B7,CHELSA overstates Swiss year-to-year temperature variation (known before the 2016 fault),True,bio1 1.04; bio10 1.03
