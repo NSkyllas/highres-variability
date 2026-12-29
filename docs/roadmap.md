@@ -138,9 +138,19 @@ Say plainly which questions and rules were written before the results. Written p
 
 **Use of the CHELSA papers and code.** Base the account of CHELSA on the [method guide](chelsa-method.md) and the explanations on [Synthesis A](synthesis-a.md). Cite the papers and the code version, and keep each explanation's evidence label.
 
-### After Session 18 · Manuscript and public dataset
+### After Session 18 · Iteration 2, manuscript and analysis in three layers
 
-**Later, not numbered yet.** Starts once the maintainer has read the report. Shorten it into a manuscript around additional information, reliability and transferability. Assemble the public dataset of versioned GeoTIFFs, multidimensional series, event catalogues, definitions, quality flags, uncertainty and provenance. Review licences and attribution before release.
+**Planned on 29 December 2026, not started.** Starts once the maintainer has read the Session 18 report. Sessions 1–18 are iteration 1. Iteration 2 builds the manuscript, and the analysis behind it, in three layers with decreasing detail.
+
+1. **Core.** The [core set](core-set.md) with the full analysis: all products, regions and methods, recalculated on one common basis (stations, years, 2016 rule). Add the monthly errors of minimum and maximum temperature and precipitation as a diagnostic, since layer 2 depends on them.
+2. **Bioclim.** The [bioclim supplement](bioclim-protocol.md) in less detail. Its main point is what 30-year averages hide from year to year. Where its errors come from goes in one table.
+3. **Extensions.** Measures from Sessions 11–17, with the least detail. Only those that change a conclusion. The rest stay in their session reports.
+
+Layers 2 and 3 both build on layer 1 through the same daily inputs. Layer 3 does not follow from layer 2. Whether a layer-2 or layer-3 error is inherited or new is tested against the one core metric it matches, fixed before scoring, because 20–100 stations per region cannot support more predictors.
+
+**Kept in mind.** Session 18 stays chronological, a text to learn from. The layers are the structure of the manuscript. Iteration 2 recalculates and does not only rearrange. Every added measure must earn its place.
+
+**Also in iteration 2.** Assemble the public dataset of versioned GeoTIFFs, multidimensional series, event catalogues, definitions, quality flags, uncertainty and provenance. Review licences and attribution before release.
 
 ## Required review after every session
 

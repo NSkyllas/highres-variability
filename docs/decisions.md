@@ -178,3 +178,7 @@ The maintainer asked to add the 19 bioclimatic variables outside the core, with 
 ## 2026-12-29 · Bioclimatic definitions checked
 
 The definitions were checked against the CHELSA V2.1 dataset page, CHELSA's bioclim code, Karger et al. (2017) and O'Donnell and Ignizio (2012). They disagree on the SD formula and the factor 100 in BIO4 and BIO15, on quarter sums or averages, and on which temperature picks the warmest quarter. The [protocol](bioclim-protocol.md) now follows the CHELSA code, except that monthly mean temperature stays the average of minimum and maximum and the warmest quarter of BIO18 is chosen by mean temperature. Nothing had been calculated.
+
+## 2026-12-29 · Iteration 2 in three layers
+
+The maintainer works in iterations. Sessions 1–18 are iteration 1. Iteration 2, after the Session 18 reading, builds the manuscript and its analysis in three layers: the core set in full, the bioclimatic variables in less detail, and a selection of the earlier measures in the least. After discussion, layers 2 and 3 each build on layer 1, Session 18 stays chronological, and layer 2 centres on what 30-year averages hide. See the [roadmap](roadmap.md).
