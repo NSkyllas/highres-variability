@@ -1,0 +1,17 @@
+region,variable,nearby,none within 5 km,same site
+CHE,rr,8,48,30
+CHE,tg,8,50,28
+CHE,tn,7,49,30
+CHE,tx,7,49,30
+DEC,rr,1,0,47
+DEC,tg,1,0,47
+DEC,tn,1,0,47
+DEC,tx,1,0,47
+FRM,rr,9,62,100
+FRM,tg,9,63,99
+FRM,tn,9,63,99
+FRM,tx,9,63,99
+NLD,rr,0,0,29
+NLD,tg,0,0,29
+NLD,tn,0,0,29
+NLD,tx,0,0,29

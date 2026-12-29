@@ -231,4 +231,6 @@ Agreed a [core set](core-set.md) of four variables, seven annual metrics, two lo
 
 Sketched both iteration-2 summary figures in `results/iteration-2/`. The cascade grid, from the Session 17 tables, now has its rows grouped by variable. The distributions figure uses invented data until the daily cache is here.
 
+Matched our reference stations to the official E-OBS v33.0e station lists. E-OBS contains almost all Dutch and German reference stations, so its small errors there are circular; in Switzerland and France about 110 of ours are not in E-OBS, which allows a fair test of gridding in iteration 2. The cascade caption says so.
+
 Session 17 still waits for the maintainer's reading, and Session 18 follows it.

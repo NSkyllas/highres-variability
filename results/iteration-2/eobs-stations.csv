@@ -1,0 +1,1337 @@
+region,station,variable,km,height_difference,eobs_id,eobs_name,eobs_years,match
+CHE,ABO,tg,21.13,106.0,1436,Montana,11.0,none within 5 km
+CHE,AIG,tg,13.84,24.0,1437,Montreux-Clarens,11.0,none within 5 km
+CHE,ALT,tg,0.8,0.0,1641,Altdorf,30.0,same site
+CHE,ARO,tg,1.41,-38.0,1431,Arosa,11.0,nearby
+CHE,BAS,tg,1.26,0.0,239,Basel Binningen,30.0,same site
+CHE,BEH,tg,17.17,-548.0,1657,Samedan 1,30.0,none within 5 km
+CHE,BER,tg,1.27,-1.0,1644,Bern/Zollikofen,30.0,same site
+CHE,BEZ,tg,6.99,4.0,4730,Waldshut,1.5,none within 5 km
+CHE,BUF,tg,32.39,-259.0,1657,Samedan 1,30.0,none within 5 km
+CHE,BUS,tg,28.84,-57.0,4730,Waldshut,1.5,none within 5 km
+CHE,CDF,tg,0.67,1.0,1653,La Chaux-de-Fonds,30.0,same site
+CHE,CGI,tg,13.28,12.0,21572,DOUVAINE SA,10.8,none within 5 km
+CHE,CHA,tg,10.7,-458.0,10983,Chaumont,11.0,none within 5 km
+CHE,CHD,tg,0.74,1.0,1645,Chateau-d'Oex,30.0,same site
+CHE,CHM,tg,0.13,0.0,10983,Chaumont,11.0,same site
+CHE,CHU,tg,15.18,1284.0,1431,Arosa,11.0,none within 5 km
+CHE,CIM,tg,3.51,-1295.0,1438,Locarno-Monti,30.0,nearby
+CHE,COM,tg,18.76,1063.0,1659,S. Bernardino,30.0,none within 5 km
+CHE,COV,tg,4.15,-1490.0,1660,Segl-Maria,30.0,nearby
+CHE,DAV,tg,0.92,0.0,1647,Davos,30.0,same site
+CHE,DEM,tg,11.5,251.0,21506,LUCELLE SAPC,30.0,none within 5 km
+CHE,DIS,tg,22.54,241.0,1642,Andermatt,30.0,none within 5 km
+CHE,DOL,tg,12.85,-1163.0,20830,CESSY,17.6,none within 5 km
+CHE,EBK,tg,18.41,1879.0,243,Saentis,30.0,none within 5 km
+CHE,EIN,tg,25.67,-394.0,1434,Glarus,11.0,none within 5 km
+CHE,ELM,tg,0.54,0.0,10984,Elm,11.0,same site
+CHE,ENG,tg,0.74,-1.0,1648,Engelberg,30.0,same site
+CHE,EVO,tg,18.25,-1343.0,1662,Sion 2,30.0,none within 5 km
+CHE,FAH,tg,5.33,-43.0,21729,ST DIZIER-L EVEQUE SAPC,28.4,none within 5 km
+CHE,FRE,tg,19.14,-374.0,21101,PONTARLIER,30.0,none within 5 km
+CHE,GLA,tg,0.73,0.0,1434,Glarus,11.0,same site
+CHE,GOE,tg,25.89,-93.0,4558,Rheinfelden,30.0,none within 5 km
+CHE,GRA,tg,13.59,-161.0,2180,Payerne,30.0,none within 5 km
+CHE,GRC,tg,0.74,0.0,1650,Grachen,30.0,same site
+CHE,GRH,tg,0.31,0.0,1651,Grimsel Hospiz,30.0,same site
+CHE,GRO,tg,23.93,1314.0,1659,S. Bernardino,30.0,none within 5 km
+CHE,GSB,tg,0.11,0.0,1649,Col du Grand St-Bernard,30.0,same site
+CHE,GUE,tg,3.69,-848.0,1642,Andermatt,30.0,nearby
+CHE,GUT,tg,10.93,20.0,4397,Meersburg,30.0,none within 5 km
+CHE,GVE,tg,0.33,9.0,240,Geneve Cointrin,30.0,same site
+CHE,HAI,tg,11.13,-312.0,4538,Radolfzell-Markelfingen,7.0,none within 5 km
+CHE,HLL,tg,7.04,-21.0,4794,Wutoschingen-Ofteringen,30.0,none within 5 km
+CHE,INT,tg,15.94,3002.0,10985,Jungfraujoch,11.0,none within 5 km
+CHE,KLO,tg,11.37,129.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,KOP,tg,18.55,67.0,1644,Bern/Zollikofen,30.0,none within 5 km
+CHE,LAG,tg,25.92,-192.0,1644,Bern/Zollikofen,30.0,none within 5 km
+CHE,LEI,tg,4.63,-11.0,4730,Waldshut,1.5,nearby
+CHE,LUG,tg,0.88,0.0,242,Lugano,30.0,same site
+CHE,LUZ,tg,0.72,0.0,1655,Luzern,30.0,same site
+CHE,MAG,tg,11.89,163.0,1438,Locarno-Monti,30.0,none within 5 km
+CHE,MER,tg,0.25,-1.0,10986,Meiringen,11.0,same site
+CHE,MLS,tg,11.31,-945.0,1645,Chateau-d'Oex,30.0,none within 5 km
+CHE,MUB,tg,14.57,72.0,1644,Bern/Zollikofen,30.0,none within 5 km
+CHE,MVE,tg,1.93,4.0,1436,Montana,11.0,nearby
+CHE,NAP,tg,27.43,-950.0,1655,Luzern,30.0,none within 5 km
+CHE,NEU,tg,0.25,0.0,1656,Neuchatel,30.0,same site
+CHE,OTL,tg,0.63,-1.0,1438,Locarno-Monti,30.0,same site
+CHE,PAY,tg,1.1,0.0,2180,Payerne,30.0,same site
+CHE,PIL,tg,6.74,-1651.0,1655,Luzern,30.0,none within 5 km
+CHE,PIO,tg,15.24,448.0,1642,Andermatt,30.0,none within 5 km
+CHE,PLF,tg,25.39,-552.0,2180,Payerne,30.0,none within 5 km
+CHE,PSI,tg,9.34,-4.0,4730,Waldshut,1.5,none within 5 km
+CHE,PUY,tg,16.17,269.0,21574,EVIAN SA,17.6,none within 5 km
+CHE,RAG,tg,0.43,-1.0,1643,Bad Ragaz,30.0,same site
+CHE,REH,tg,6.59,111.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,ROB,tg,24.29,726.0,1660,Segl-Maria,30.0,none within 5 km
+CHE,ROE,tg,19.9,82.0,1651,Grimsel Hospiz,30.0,none within 5 km
+CHE,RUE,tg,15.48,-324.0,4558,Rheinfelden,30.0,none within 5 km
+CHE,SAE,tg,0.5,1.0,243,Saentis,30.0,same site
+CHE,SAM,tg,0.42,3.0,1657,Samedan 1,30.0,same site
+CHE,SBE,tg,0.81,-1.0,1659,S. Bernardino,30.0,same site
+CHE,SBO,tg,17.65,-78.0,242,Lugano,30.0,none within 5 km
+CHE,SCU,tg,33.11,290.0,1647,Davos,30.0,none within 5 km
+CHE,SHA,tg,1.33,0.0,1433,Schaffhausen,11.0,same site
+CHE,SIA,tg,0.64,0.0,1660,Segl-Maria,30.0,same site
+CHE,SIO,tg,0.16,0.0,1662,Sion 2,30.0,same site
+CHE,SMA,tg,0.24,-49.0,244,Zuerich/Fluntern,30.0,nearby
+CHE,SMM,tg,42.53,326.0,1657,Samedan 1,30.0,none within 5 km
+CHE,STG,tg,0.51,-1.0,1663,St. Gallen (ANETZ-stations),30.0,same site
+CHE,TAE,tg,27.53,16.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,ULR,tg,7.43,634.0,1651,Grimsel Hospiz,30.0,none within 5 km
+CHE,VIS,tg,11.49,966.0,1650,Grachen,30.0,none within 5 km
+CHE,WAE,tg,19.46,70.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,WFJ,tg,3.63,-1097.0,1647,Davos,30.0,nearby
+CHE,WYN,tg,33.91,-135.0,4558,Rheinfelden,30.0,none within 5 km
+CHE,ZER,tg,19.9,-33.0,1650,Grachen,30.0,none within 5 km
+NLD,210,tg,0.11,0.0,2570,Valkenburg,30.0,same site
+NLD,235,tg,0.23,0.0,161,De Kooy,30.0,same site
+NLD,240,tg,0.22,-0.0,593,Schiphol,30.0,same site
+NLD,249,tg,0.45,0.0,451,Berkhout,20.8,same site
+NLD,251,tg,0.35,0.0,594,Hoorn Terschelling,25.6,same site
+NLD,260,tg,0.0,0.0,162,De Bilt,30.0,same site
+NLD,267,tg,0.35,0.0,596,Stavoren,29.5,same site
+NLD,269,tg,0.22,0.0,597,Lelystad,29.9,same site
+NLD,270,tg,0.46,-1.0,603,Leeuwarden,30.0,same site
+NLD,273,tg,0.36,-0.0,411,Marknesse,30.0,same site
+NLD,275,tg,0.7,2.0,2563,Deelen,30.0,same site
+NLD,278,tg,0.56,0.0,453,Heino,30.0,same site
+NLD,279,tg,0.27,0.0,2565,Hoogeveen,30.0,same site
+NLD,280,tg,0.65,0.0,164,Eelde,30.0,same site
+NLD,283,tg,0.23,0.0,454,Hupsel,30.0,same site
+NLD,286,tg,0.67,0.0,500,Nieuw Beerta,29.9,same site
+NLD,290,tg,0.45,-2.0,2569,Twenthe,30.0,same site
+NLD,319,tg,0.67,0.0,2571,Westdorpe,28.6,same site
+NLD,323,tg,0.43,0.0,567,Wilhelminadorp,30.0,same site
+NLD,330,tg,0.26,0.0,602,Hoek van Holland,30.0,same site
+NLD,344,tg,0.3,0.0,598,Rotterdam,30.0,same site
+NLD,348,tg,0.27,0.0,438,Cabauw,30.0,same site
+NLD,350,tg,0.72,-4.0,599,Gilze-Rijen,30.0,same site
+NLD,356,tg,0.3,0.0,478,Herwijnen,30.0,same site
+NLD,370,tg,0.24,0.0,2566,Eindhoven,30.0,same site
+NLD,375,tg,0.23,-2.0,442,Volkel,30.0,same site
+NLD,377,tg,0.31,0.0,600,Ell,20.5,same site
+NLD,380,tg,0.47,0.0,168,Maastricht,30.0,same site
+NLD,391,tg,0.3,0.0,464,Arcen,30.0,same site
+DEC,00198,tg,0.64,0.0,4185,Artern,30.0,same site
+DEC,00222,tg,0.44,-6.0,4229,Aue,30.0,same site
+DEC,00314,tg,0.41,-2.0,4384,Kr. Bautzen Kubschutz,30.0,same site
+DEC,00445,tg,0.21,-0.0,4606,Bernburg/Saale (Nord),30.0,same site
+DEC,00722,tg,0.19,7.0,2006,Brocken,30.0,same site
+DEC,00840,tg,0.18,2.0,4950,Carlsfeld,30.0,same site
+DEC,00853,tg,0.2,2.0,4954,Chemnitz,30.0,same site
+DEC,00896,tg,0.28,0.0,4962,Dachwig,30.0,same site
+DEC,00991,tg,0.94,6.0,4979,Dippoldiswalde-Reinberg,30.0,same site
+DEC,01048,tg,0.47,-1.0,483,Dresden-Klotzsche,30.0,same site
+DEC,01050,tg,0.31,2.0,4022,Dresden-Hosterwitz,30.0,same site
+DEC,01052,tg,0.4,0.0,4024,Drewitz bei Burg,30.0,same site
+DEC,01207,tg,0.42,2.0,4051,Bad-Sohl Elster,30.0,same site
+DEC,01270,tg,0.33,0.0,487,Erfurt-Bindersleben,30.0,same site
+DEC,01358,tg,0.49,0.0,488,Fichtelberg,30.0,same site
+DEC,01411,tg,0.18,-2.0,4103,Birx/Rhon,30.0,same site
+DEC,01544,tg,0.51,0.0,4129,Gardelegen,30.0,same site
+DEC,01612,tg,0.15,0.0,3990,Gera-Leumnitz,30.0,same site
+DEC,01684,tg,0.24,-0.0,484,Gorlitz,30.0,same site
+DEC,02444,tg,0.58,0.0,49,Jena Sternwarte,30.0,same site
+DEC,02618,tg,0.47,0.0,4290,Kleiner Inselsberg,30.0,same site
+DEC,02641,tg,0.29,-5.0,4295,Klitzschen bei Torgau,30.0,same site
+DEC,02704,tg,0.13,-0.0,4306,Kothen (Anhalt),26.3,same site
+DEC,02925,tg,0.92,0.0,4343,Leinefelde,30.0,same site
+DEC,02928,tg,0.61,0.0,4344,Leipzig-Holzhausen,30.0,same site
+DEC,02932,tg,0.59,0.0,482,Leipzig-Schkeuditz,30.0,same site
+DEC,02985,tg,0.19,0.0,4352,Lichtenhain-Mittelndorf,29.0,same site
+DEC,03034,tg,0.36,4.0,4362,Bad Lobenstein,29.0,same site
+DEC,03126,tg,0.37,-3.0,477,Magdeburg,30.0,same site
+DEC,03204,tg,0.4,1.0,4392,Martinroda,30.0,same site
+DEC,03231,tg,0.24,0.0,486,Meiningen,30.0,same site
+DEC,03234,tg,0.21,-1.0,4400,Garsebach bei Meissen,30.0,same site
+DEC,03289,tg,0.48,-7.0,4415,Schmieritz-Weltwitz,30.0,same site
+DEC,03426,tg,0.45,-2.0,4439,Bad Muskau,30.0,same site
+DEC,03513,tg,0.39,0.0,4450,Neuhaus am Rennweg,30.0,same site
+DEC,03811,tg,0.49,-1.0,4498,Oschatz,30.0,same site
+DEC,04032,tg,0.54,0.0,4534,Quedlinburg,30.0,same site
+DEC,04036,tg,0.1,-2.0,4535,Querfurt-Muhle Lodersleben,24.7,same site
+DEC,04445,tg,0.51,-5.0,4605,Schierke,30.0,same site
+DEC,04501,tg,0.61,-1.0,4617,Schmucke,30.0,same site
+DEC,04605,tg,0.7,0.0,4633,Schwarzburg,30.0,same site
+DEC,04642,tg,0.12,-1.0,4637,Seehausen,30.0,same site
+DEC,04997,tg,0.35,-3.0,4675,Tegkwitz,30.0,same site
+DEC,05335,tg,0.43,1.0,4731,Waltershausen,30.0,same site
+DEC,05629,tg,0.38,1.0,4776,Wittenberg,30.0,same site
+DEC,05750,tg,2.17,-94.0,4797,Zeitz,30.0,nearby
+DEC,05779,tg,0.18,0.0,4801,Zinnwald-Georgenfeld,30.0,same site
+DEC,05797,tg,0.31,4.0,4803,Lichtentanne,30.0,same site
+FRM,06004009,tg,0.13,0.0,20872,ANTIBES,30.0,same site
+FRM,06005001,tg,0.37,0.0,20873,ASCROS,30.0,same site
+FRM,06023004,tg,0.29,0.0,20874,BREIL SUR ROYA,26.9,same site
+FRM,06029001,tg,0.39,0.0,11251,Cannes,30.0,same site
+FRM,06037002,tg,0.36,0.0,20876,CAUSSOLS,30.0,same site
+FRM,06050002,tg,0.25,0.0,20878,COURSEGOULES SAPC,30.0,same site
+FRM,06057001,tg,6.49,463.0,20896,SOSPEL,15.2,none within 5 km
+FRM,06071001,tg,6.29,996.0,20889,PEONE,17.1,none within 5 km
+FRM,06073005,tg,13.37,-782.0,20891,RIMPLAS SAPC,12.9,none within 5 km
+FRM,06077006,tg,0.28,0.0,20882,PEIRA CAVA,30.0,same site
+FRM,06079002,tg,0.43,0.0,20883,MANDELIEU LA NAPOULE,30.0,same site
+FRM,06083005,tg,0.48,0.0,20885,MENTON,30.0,same site
+FRM,06086001,tg,4.58,626.0,20882,PEIRA CAVA,30.0,nearby
+FRM,06088001,tg,0.16,0.0,757,Nice,30.0,same site
+FRM,06091003,tg,0.55,0.0,20888,PEILLE,30.0,same site
+FRM,06127001,tg,0.57,-95.0,20895,SAINT MARTIN VESUBIE SAPC,6.2,nearby
+FRM,06127003,tg,0.77,-145.0,20895,SAINT MARTIN VESUBIE SAPC,6.2,nearby
+FRM,06152002,tg,0.38,0.0,20897,VALBONNE-SOPHIA,30.0,same site
+FRM,06163007,tg,0.48,0.0,20898,TENDE SAPC,30.0,same site
+FRM,11004001,tg,0.31,0.0,20938,ALAIGNE,30.0,same site
+FRM,11012001,tg,10.01,227.0,21205,ST JEAN DE MINERVOIS,13.1,none within 5 km
+FRM,11016003,tg,0.28,0.0,20939,ARQUETTES-EN-VAL,28.7,same site
+FRM,11028001,tg,0.17,0.0,20940,BELCAIRE,30.0,same site
+FRM,11041003,tg,3.33,39.0,21205,ST JEAN DE MINERVOIS,13.1,nearby
+FRM,11069001,tg,0.64,0.0,766,CARCASSONNE,30.0,same site
+FRM,11075001,tg,8.39,-279.0,20942,CAUNES-MINERVOIS,30.0,none within 5 km
+FRM,11076001,tg,0.53,0.0,20941,CASTELNAUDARY,30.0,same site
+FRM,11081003,tg,0.48,0.0,20942,CAUNES-MINERVOIS,30.0,same site
+FRM,11124003,tg,0.37,0.0,20943,DURBAN-CORBIERES,30.0,same site
+FRM,11168001,tg,0.1,0.0,20945,GRANES,28.2,same site
+FRM,11198001,tg,7.48,291.0,20942,CAUNES-MINERVOIS,30.0,none within 5 km
+FRM,11202001,tg,0.3,0.0,11254,Leucate,24.8,same site
+FRM,11203004,tg,0.35,0.0,20947,LEZIGNAN-CORBIERES,29.4,same site
+FRM,11206003,tg,10.87,63.0,20938,ALAIGNE,30.0,none within 5 km
+FRM,11221004,tg,0.25,0.0,20948,LES MARTYS,26.3,same site
+FRM,11243001,tg,10.71,140.0,21182,ST-FELIX-LAURAGAIS,13.8,none within 5 km
+FRM,11260002,tg,0.1,0.0,20949,MOUTHOUMET,30.0,same site
+FRM,11262002,tg,5.79,105.0,20950,NARBONNE,30.0,none within 5 km
+FRM,11262005,tg,0.34,0.0,20950,NARBONNE,30.0,same site
+FRM,11352001,tg,9.92,-264.0,20945,GRANES,28.2,none within 5 km
+FRM,11367001,tg,10.27,130.0,20948,LES MARTYS,26.3,none within 5 km
+FRM,13001006,tg,5.21,67.0,20966,AIX EN PROVENCE,30.0,none within 5 km
+FRM,13001009,tg,0.37,0.0,20966,AIX EN PROVENCE,30.0,same site
+FRM,13004003,tg,0.31,0.0,20967,ARLES,30.0,same site
+FRM,13005003,tg,0.31,0.0,20968,AUBAGNE,30.0,same site
+FRM,13022003,tg,0.35,0.0,20969,CASSIS,29.3,same site
+FRM,13036003,tg,0.5,0.0,20971,EYRAGUES,26.2,same site
+FRM,13047001,tg,0.68,0.0,11258,Istres,30.0,same site
+FRM,13054001,tg,0.76,3.0,39,Marignane,30.0,same site
+FRM,13062002,tg,0.17,0.0,20973,MIMET,30.0,same site
+FRM,13103001,tg,1.56,0.0,11260,Salon de Provence,30.0,nearby
+FRM,13110003,tg,0.53,0.0,20977,TRETS,30.0,same site
+FRM,13111002,tg,0.11,0.0,20978,VAUVENARGUES,29.4,same site
+FRM,30003001,tg,0.39,0.0,21153,AIGUES-MORTES,30.0,same site
+FRM,30015002,tg,7.62,213.0,21168,MONTDARDIER,9.5,none within 5 km
+FRM,30032007,tg,0.03,0.0,20976,TARASCON,29.4,same site
+FRM,30068001,tg,0.11,0.0,21156,CARDET,30.0,same site
+FRM,30076001,tg,15.39,-101.0,21157,CHUSCLAN,29.0,none within 5 km
+FRM,30081002,tg,0.55,0.0,21157,CHUSCLAN,29.0,same site
+FRM,30087002,tg,0.45,0.0,21158,COLOGNAC,28.0,same site
+FRM,30093003,tg,0.06,0.0,21159,CONQUEYRAC,29.0,same site
+FRM,30101001,tg,0.36,0.0,21160,DEAUX,30.0,same site
+FRM,30123001,tg,0.55,0.0,21161,GALLARGUES LE MONTUEUX,30.0,same site
+FRM,30129001,tg,0.41,0.0,21162,GENERARGUES,30.0,same site
+FRM,30130001,tg,0.33,0.0,21163,GENOLHAC,30.0,same site
+FRM,30133001,tg,7.64,0.0,21153,AIGUES-MORTES,30.0,none within 5 km
+FRM,30154001,tg,8.58,155.0,21168,MONTDARDIER,9.5,none within 5 km
+FRM,30164001,tg,0.83,5.0,21166,MEJANNES-LE-CLAP,28.0,same site
+FRM,30166001,tg,9.26,-12.0,788,Nimes-Courbessac,30.0,none within 5 km
+FRM,30175001,tg,0.22,0.0,21167,MONTCLUS,30.0,same site
+FRM,30189001,tg,0.46,0.0,788,Nimes-Courbessac,30.0,same site
+FRM,30202002,tg,14.71,-49.0,21157,CHUSCLAN,29.0,none within 5 km
+FRM,30209002,tg,0.17,0.0,21169,PUJAUT,28.8,same site
+FRM,30224001,tg,14.31,-7.0,21175,UZES,18.0,none within 5 km
+FRM,30243001,tg,5.37,56.0,21160,DEAUX,30.0,none within 5 km
+FRM,30258001,tg,0.65,0.0,21170,NIMES-GARONS,30.0,same site
+FRM,30269006,tg,0.17,0.0,21171,ST JEAN DU GARD,30.0,same site
+FRM,30273001,tg,11.91,49.0,21167,MONTCLUS,30.0,none within 5 km
+FRM,30297001,tg,0.37,0.0,21173,ST SAUVEUR CAMPRIEU,21.3,same site
+FRM,30305001,tg,0.54,0.0,21174,SALINDRES,30.0,same site
+FRM,30325001,tg,7.26,285.0,21172,ST MARTIAL,21.2,none within 5 km
+FRM,30339001,tg,0.19,0.0,355,Mont-Aigoual,30.0,same site
+FRM,30347001,tg,8.27,-9.0,21161,GALLARGUES LE MONTUEUX,30.0,none within 5 km
+FRM,30349001,tg,0.2,0.0,21176,VIC LE FESQ,30.0,same site
+FRM,30350001,tg,5.11,418.0,21168,MONTDARDIER,9.5,none within 5 km
+FRM,30352002,tg,0.54,0.0,21177,VILLEVIEILLE,30.0,same site
+FRM,34008001,tg,7.05,183.0,21197,BEDARIEUX,28.3,none within 5 km
+FRM,34028003,tg,0.32,0.0,21197,BEDARIEUX,28.3,same site
+FRM,34030002,tg,13.96,67.0,21205,ST JEAN DE MINERVOIS,13.1,none within 5 km
+FRM,34032002,tg,15.85,-10.0,11288,Beziers-Vias,26.0,none within 5 km
+FRM,34086001,tg,3.3,-53.0,21626,LABASTIDE-ROUAIROUX,16.3,nearby
+FRM,34135001,tg,15.82,-8.0,11288,Beziers-Vias,26.0,none within 5 km
+FRM,34141002,tg,12.75,240.0,20942,CAUNES-MINERVOIS,30.0,none within 5 km
+FRM,34150001,tg,12.85,74.0,797,SETE,30.0,none within 5 km
+FRM,34151005,tg,0.45,0.0,21200,MARSILLARGUES,30.0,same site
+FRM,34154001,tg,0.57,1.0,2207,Montpellier-Aeroport,30.0,same site
+FRM,34174002,tg,10.15,337.0,21158,COLOGNAC,28.0,none within 5 km
+FRM,34178001,tg,0.55,0.0,21201,MURVIEL LES BEZIERS,30.0,same site
+FRM,34205001,tg,0.54,0.0,21202,LES PLANS,25.6,same site
+FRM,34209002,tg,0.31,0.0,11288,Beziers-Vias,26.0,same site
+FRM,34210001,tg,8.76,16.0,21204,ST ANDRE DE SANGONIS,15.2,none within 5 km
+FRM,34217001,tg,0.33,0.0,21203,PRADES LE LEZ,30.0,same site
+FRM,34232001,tg,10.11,-15.0,21201,MURVIEL LES BEZIERS,30.0,none within 5 km
+FRM,34249002,tg,9.96,-2.0,21203,PRADES LE LEZ,30.0,none within 5 km
+FRM,34274001,tg,0.08,0.0,21206,ST MARTIN DE LONDRES,30.0,same site
+FRM,34300001,tg,5.54,-26.0,21208,PEZENAS-TOURBES,26.6,none within 5 km
+FRM,34301002,tg,0.35,0.0,797,SETE,30.0,same site
+FRM,34306001,tg,0.39,0.0,21207,SOUMONT,28.0,same site
+FRM,34311001,tg,0.26,0.0,21208,PEZENAS-TOURBES,26.6,same site
+FRM,34322003,tg,7.85,-57.0,21203,PRADES LE LEZ,30.0,none within 5 km
+FRM,34330001,tg,6.03,-39.0,21161,GALLARGUES LE MONTUEUX,30.0,none within 5 km
+FRM,34337001,tg,9.74,-18.0,2207,Montpellier-Aeroport,30.0,none within 5 km
+FRM,34344001,tg,10.17,0.0,2207,Montpellier-Aeroport,30.0,none within 5 km
+FRM,66003001,tg,10.43,9.0,21489,VIVES,22.0,none within 5 km
+FRM,66013001,tg,9.87,185.0,21486,TAURINYA,7.5,none within 5 km
+FRM,66016001,tg,5.31,2.0,11318,Cap Bear,30.0,none within 5 km
+FRM,66038003,tg,10.14,-31.0,36,Perpignan,30.0,none within 5 km
+FRM,66052001,tg,1.98,320.0,21486,TAURINYA,7.5,nearby
+FRM,66074002,tg,6.32,449.0,21486,TAURINYA,7.5,none within 5 km
+FRM,66136001,tg,0.39,0.0,36,Perpignan,30.0,same site
+FRM,66137003,tg,0.37,0.0,21482,LE PERTHUS,30.0,same site
+FRM,66147001,tg,12.84,-20.0,21485,TARGASSONNE,2.8,none within 5 km
+FRM,66148001,tg,0.52,10.0,11318,Cap Bear,30.0,same site
+FRM,66181001,tg,7.07,280.0,21485,TARGASSONNE,2.8,none within 5 km
+FRM,66194002,tg,0.19,0.0,21484,SERRALONGUE,30.0,same site
+FRM,66198001,tg,10.96,-215.0,21483,ST PAUL DE FENOUILLET,14.5,none within 5 km
+FRM,66212001,tg,0.57,0.0,21488,TORREILLES,30.0,same site
+FRM,66214001,tg,5.49,113.0,21489,VIVES,22.0,none within 5 km
+FRM,66233001,tg,0.4,0.0,21489,VIVES,22.0,same site
+FRM,83004004,tg,0.13,0.0,21637,LES ARCS SAPC,22.5,same site
+FRM,83007004,tg,7.02,64.0,21655,REGUSSE,22.5,none within 5 km
+FRM,83019002,tg,0.54,0.0,21638,BORMES LES MIMOSAS,30.0,same site
+FRM,83031001,tg,0.47,0.0,11331,Le Luc,30.0,same site
+FRM,83035001,tg,0.45,0.0,21639,LE CASTELLET,30.0,same site
+FRM,83035002,tg,0.54,0.0,21640,LE CASTELLET SAPC,22.5,same site
+FRM,83042001,tg,0.19,0.0,21641,COGOLIN SAPC,22.5,same site
+FRM,83043005,tg,0.29,0.0,21642,COLLOBRIERES SAPC,28.8,same site
+FRM,83044001,tg,6.29,8.0,21643,COMPS-SUR-ARTUBY,22.5,none within 5 km
+FRM,83044003,tg,0.17,0.0,21643,COMPS-SUR-ARTUBY,22.5,same site
+FRM,83046001,tg,9.37,-234.0,21653,MONTFORT-SUR-ARGENS SAPC,30.0,none within 5 km
+FRM,83050007,tg,0.5,0.0,21645,DRAGUIGNAN SAPC,23.8,same site
+FRM,83061001,tg,0.42,0.0,21647,FREJUS,30.0,same site
+FRM,83069001,tg,1.19,0.0,11333,Hyeres,30.0,same site
+FRM,83069002,tg,0.23,-6.0,21649,PORQUEROLLES,30.0,same site
+FRM,83069003,tg,0.28,0.0,21650,ILE DU LEVANT,30.0,same site
+FRM,83083001,tg,0.24,0.0,21653,MONTFORT-SUR-ARGENS SAPC,30.0,same site
+FRM,83101001,tg,14.88,-76.0,21641,COGOLIN SAPC,22.5,none within 5 km
+FRM,83102005,tg,0.44,0.0,21655,REGUSSE,22.5,same site
+FRM,83124002,tg,0.18,0.0,21657,SEILLANS,22.5,same site
+FRM,83137001,tg,0.67,-1.0,21658,TOULON,30.0,same site
+FRM,83138002,tg,9.14,38.0,21657,SEILLANS,22.5,none within 5 km
+FRM,83145001,tg,14.56,213.0,21655,REGUSSE,22.5,none within 5 km
+FRM,83153001,tg,0.1,0.0,11248,Cap Cepet,30.0,same site
+FRM,84003002,tg,2.9,-20.0,21661,APT,12.8,nearby
+FRM,84007005,tg,0.25,0.0,11334,Avignon,26.2,same site
+FRM,84009002,tg,0.5,0.0,21662,LA BASTIDE DES JOURDANS,30.0,same site
+FRM,84015002,tg,15.75,-1053.0,21667,PUYMERAS,12.6,none within 5 km
+FRM,84017006,tg,17.03,-830.0,21119,ST-AUBAN,30.0,none within 5 km
+FRM,84025001,tg,0.56,0.0,21663,CABRIERES D AVIGNON,30.0,same site
+FRM,84031001,tg,0.43,1.0,11336,Carpentras,30.0,same site
+FRM,84035003,tg,10.56,72.0,21663,CABRIERES D AVIGNON,30.0,none within 5 km
+FRM,84037002,tg,7.58,-49.0,791,ORANGE,30.0,none within 5 km
+FRM,84082001,tg,11.98,-209.0,11336,Carpentras,30.0,none within 5 km
+FRM,84087001,tg,0.51,0.0,791,ORANGE,30.0,same site
+FRM,84107002,tg,0.24,0.0,21668,ST CHRISTOL,30.0,same site
+FRM,84118001,tg,4.58,-100.0,21661,APT,12.8,nearby
+FRM,84121001,tg,10.45,74.0,21662,LA BASTIDE DES JOURDANS,30.0,none within 5 km
+FRM,84125003,tg,12.56,115.0,21119,ST-AUBAN,30.0,none within 5 km
+FRM,84138001,tg,6.19,-61.0,21669,VISAN,30.0,none within 5 km
+FRM,84140001,tg,7.79,-193.0,21664,CADENET,12.5,none within 5 km
+FRM,84150001,tg,0.51,0.0,21669,VISAN,30.0,same site
+CHE,ABO,tn,21.13,106.0,1436,Montana,11.0,none within 5 km
+CHE,AIG,tn,13.84,24.0,1437,Montreux-Clarens,11.0,none within 5 km
+CHE,ALT,tn,0.8,0.0,1641,Altdorf,30.0,same site
+CHE,ARO,tn,1.41,-38.0,1431,Arosa,11.0,nearby
+CHE,BAS,tn,1.26,0.0,239,Basel Binningen,30.0,same site
+CHE,BEH,tn,17.17,-548.0,1657,Samedan 1,30.0,none within 5 km
+CHE,BER,tn,1.27,-1.0,1644,Bern/Zollikofen,30.0,same site
+CHE,BEZ,tn,6.99,4.0,4730,Waldshut,1.5,none within 5 km
+CHE,BUF,tn,32.39,-259.0,1657,Samedan 1,30.0,none within 5 km
+CHE,BUS,tn,28.84,-57.0,4730,Waldshut,1.5,none within 5 km
+CHE,CDF,tn,0.67,1.0,1653,La Chaux-de-Fonds,30.0,same site
+CHE,CGI,tn,13.28,12.0,21572,DOUVAINE SA,10.8,none within 5 km
+CHE,CHA,tn,10.7,-458.0,10983,Chaumont,11.0,none within 5 km
+CHE,CHD,tn,0.74,1.0,1645,Chateau-d'Oex,30.0,same site
+CHE,CHM,tn,0.13,0.0,10983,Chaumont,11.0,same site
+CHE,CHU,tn,1.18,0.0,1432,Chur,11.0,same site
+CHE,CIM,tn,3.51,-1295.0,1438,Locarno-Monti,30.0,nearby
+CHE,COM,tn,18.76,1063.0,1659,S. Bernardino,30.0,none within 5 km
+CHE,COV,tn,4.15,-1490.0,1660,Segl-Maria,30.0,nearby
+CHE,DAV,tn,0.92,0.0,1647,Davos,30.0,same site
+CHE,DEM,tn,11.5,251.0,21506,LUCELLE SAPC,30.0,none within 5 km
+CHE,DIS,tn,18.89,1090.0,2181,Gutsch ob Andermatt,16.1,none within 5 km
+CHE,DOL,tn,12.85,-1163.0,20830,CESSY,17.6,none within 5 km
+CHE,EBK,tn,18.41,1879.0,243,Saentis,30.0,none within 5 km
+CHE,EIN,tn,25.67,-394.0,1434,Glarus,11.0,none within 5 km
+CHE,ELM,tn,0.54,0.0,10984,Elm,11.0,same site
+CHE,ENG,tn,0.74,-1.0,1648,Engelberg,30.0,same site
+CHE,EVO,tn,18.25,-1343.0,1662,Sion 2,30.0,none within 5 km
+CHE,FAH,tn,5.33,-43.0,21729,ST DIZIER-L EVEQUE SAPC,28.4,none within 5 km
+CHE,FRE,tn,19.14,-374.0,21101,PONTARLIER,30.0,none within 5 km
+CHE,GLA,tn,0.73,0.0,1434,Glarus,11.0,same site
+CHE,GOE,tn,25.89,-93.0,4558,Rheinfelden,30.0,none within 5 km
+CHE,GRA,tn,13.59,-161.0,2180,Payerne,30.0,none within 5 km
+CHE,GRC,tn,0.74,0.0,1650,Grachen,30.0,same site
+CHE,GRH,tn,0.31,0.0,1651,Grimsel Hospiz,30.0,same site
+CHE,GRO,tn,23.93,1314.0,1659,S. Bernardino,30.0,none within 5 km
+CHE,GSB,tn,0.11,0.0,1649,Col du Grand St-Bernard,30.0,same site
+CHE,GUE,tn,0.44,1.0,2181,Gutsch ob Andermatt,16.1,same site
+CHE,GUT,tn,10.93,20.0,4397,Meersburg,30.0,none within 5 km
+CHE,GVE,tn,0.33,9.0,240,Geneve Cointrin,30.0,same site
+CHE,HAI,tn,11.13,-312.0,4538,Radolfzell-Markelfingen,7.0,none within 5 km
+CHE,HLL,tn,7.04,-21.0,4794,Wutoschingen-Ofteringen,30.0,none within 5 km
+CHE,INT,tn,15.94,3002.0,10985,Jungfraujoch,11.0,none within 5 km
+CHE,KLO,tn,11.37,129.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,KOP,tn,18.55,67.0,1644,Bern/Zollikofen,30.0,none within 5 km
+CHE,LAG,tn,25.92,-192.0,1644,Bern/Zollikofen,30.0,none within 5 km
+CHE,LEI,tn,4.63,-11.0,4730,Waldshut,1.5,nearby
+CHE,LUG,tn,0.88,0.0,242,Lugano,30.0,same site
+CHE,LUZ,tn,0.72,0.0,1655,Luzern,30.0,same site
+CHE,MAG,tn,11.89,163.0,1438,Locarno-Monti,30.0,none within 5 km
+CHE,MER,tn,0.25,-1.0,1435,Meiringen,30.0,same site
+CHE,MLS,tn,11.31,-945.0,1645,Chateau-d'Oex,30.0,none within 5 km
+CHE,MUB,tn,14.57,72.0,1644,Bern/Zollikofen,30.0,none within 5 km
+CHE,MVE,tn,1.93,4.0,1436,Montana,11.0,nearby
+CHE,NAP,tn,27.43,-950.0,1655,Luzern,30.0,none within 5 km
+CHE,NEU,tn,0.25,0.0,1656,Neuchatel,30.0,same site
+CHE,OTL,tn,0.63,-1.0,1438,Locarno-Monti,30.0,same site
+CHE,PAY,tn,1.1,0.0,2180,Payerne,30.0,same site
+CHE,PIL,tn,6.74,-1651.0,1655,Luzern,30.0,none within 5 km
+CHE,PIO,tn,15.24,448.0,1642,Andermatt,30.0,none within 5 km
+CHE,PLF,tn,25.39,-552.0,2180,Payerne,30.0,none within 5 km
+CHE,PSI,tn,9.34,-4.0,4730,Waldshut,1.5,none within 5 km
+CHE,PUY,tn,16.17,269.0,21574,EVIAN SA,17.6,none within 5 km
+CHE,RAG,tn,0.43,-1.0,1643,Bad Ragaz,30.0,same site
+CHE,REH,tn,6.59,111.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,ROB,tn,24.29,726.0,1660,Segl-Maria,30.0,none within 5 km
+CHE,ROE,tn,19.9,82.0,1651,Grimsel Hospiz,30.0,none within 5 km
+CHE,RUE,tn,15.48,-324.0,4558,Rheinfelden,30.0,none within 5 km
+CHE,SAE,tn,0.5,1.0,243,Saentis,30.0,same site
+CHE,SAM,tn,0.42,3.0,1657,Samedan 1,30.0,same site
+CHE,SBE,tn,0.81,-1.0,1659,S. Bernardino,30.0,same site
+CHE,SBO,tn,17.65,-78.0,242,Lugano,30.0,none within 5 km
+CHE,SCU,tn,33.11,290.0,1647,Davos,30.0,none within 5 km
+CHE,SHA,tn,1.33,0.0,1433,Schaffhausen,11.0,same site
+CHE,SIA,tn,0.64,0.0,1660,Segl-Maria,30.0,same site
+CHE,SIO,tn,0.16,0.0,1662,Sion 2,30.0,same site
+CHE,SMA,tn,0.24,-49.0,244,Zuerich/Fluntern,30.0,nearby
+CHE,SMM,tn,42.53,326.0,1657,Samedan 1,30.0,none within 5 km
+CHE,STG,tn,0.51,-1.0,1663,St. Gallen (ANETZ-stations),30.0,same site
+CHE,TAE,tn,27.53,16.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,ULR,tn,7.43,634.0,1651,Grimsel Hospiz,30.0,none within 5 km
+CHE,VIS,tn,11.49,966.0,1650,Grachen,30.0,none within 5 km
+CHE,WAE,tn,19.46,70.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,WFJ,tn,3.63,-1097.0,1647,Davos,30.0,nearby
+CHE,WYN,tn,33.91,-135.0,4558,Rheinfelden,30.0,none within 5 km
+CHE,ZER,tn,19.9,-33.0,1650,Grachen,30.0,none within 5 km
+NLD,210,tn,0.11,0.0,2570,Valkenburg,30.0,same site
+NLD,235,tn,0.23,0.0,161,De Kooy,30.0,same site
+NLD,240,tn,0.22,-0.0,593,Schiphol,30.0,same site
+NLD,249,tn,0.45,0.0,451,Berkhout,20.8,same site
+NLD,251,tn,0.35,0.0,594,Hoorn Terschelling,25.6,same site
+NLD,260,tn,0.0,0.0,162,De Bilt,30.0,same site
+NLD,267,tn,0.35,0.0,596,Stavoren,29.5,same site
+NLD,269,tn,0.22,0.0,597,Lelystad,29.9,same site
+NLD,270,tn,0.46,-1.0,603,Leeuwarden,30.0,same site
+NLD,273,tn,0.36,-0.0,411,Marknesse,30.0,same site
+NLD,275,tn,0.7,2.0,2563,Deelen,30.0,same site
+NLD,278,tn,0.56,0.0,453,Heino,30.0,same site
+NLD,279,tn,0.27,0.0,2565,Hoogeveen,30.0,same site
+NLD,280,tn,0.65,0.0,164,Eelde,30.0,same site
+NLD,283,tn,0.23,0.0,454,Hupsel,30.0,same site
+NLD,286,tn,0.67,0.0,500,Nieuw Beerta,29.9,same site
+NLD,290,tn,0.45,-2.0,2569,Twenthe,30.0,same site
+NLD,319,tn,0.67,0.0,2571,Westdorpe,28.6,same site
+NLD,323,tn,0.43,0.0,567,Wilhelminadorp,30.0,same site
+NLD,330,tn,0.26,0.0,602,Hoek van Holland,30.0,same site
+NLD,344,tn,0.3,0.0,598,Rotterdam,30.0,same site
+NLD,348,tn,0.27,0.0,438,Cabauw,30.0,same site
+NLD,350,tn,0.72,-4.0,599,Gilze-Rijen,30.0,same site
+NLD,356,tn,0.3,0.0,478,Herwijnen,30.0,same site
+NLD,370,tn,0.24,0.0,2566,Eindhoven,30.0,same site
+NLD,375,tn,0.23,-2.0,442,Volkel,30.0,same site
+NLD,377,tn,0.31,0.0,600,Ell,20.5,same site
+NLD,380,tn,0.47,0.0,168,Maastricht,30.0,same site
+NLD,391,tn,0.3,0.0,464,Arcen,30.0,same site
+DEC,00198,tn,0.64,0.0,4185,Artern,30.0,same site
+DEC,00222,tn,0.44,-6.0,4229,Aue,30.0,same site
+DEC,00314,tn,0.41,-2.0,4384,Kr. Bautzen Kubschutz,30.0,same site
+DEC,00445,tn,0.21,-0.0,4606,Bernburg/Saale (Nord),30.0,same site
+DEC,00722,tn,0.19,7.0,2006,Brocken,30.0,same site
+DEC,00840,tn,0.18,2.0,4950,Carlsfeld,30.0,same site
+DEC,00853,tn,0.2,2.0,4954,Chemnitz,30.0,same site
+DEC,00896,tn,0.28,0.0,4962,Dachwig,30.0,same site
+DEC,00991,tn,0.94,6.0,4979,Dippoldiswalde-Reinberg,30.0,same site
+DEC,01048,tn,0.47,-1.0,483,Dresden-Klotzsche,30.0,same site
+DEC,01050,tn,0.31,2.0,4022,Dresden-Hosterwitz,30.0,same site
+DEC,01052,tn,0.4,0.0,4024,Drewitz bei Burg,30.0,same site
+DEC,01207,tn,0.42,2.0,4051,Bad-Sohl Elster,30.0,same site
+DEC,01270,tn,0.33,0.0,487,Erfurt-Bindersleben,30.0,same site
+DEC,01358,tn,0.49,0.0,488,Fichtelberg,30.0,same site
+DEC,01411,tn,0.18,-2.0,4103,Birx/Rhon,30.0,same site
+DEC,01544,tn,0.51,0.0,4129,Gardelegen,30.0,same site
+DEC,01612,tn,0.15,0.0,3990,Gera-Leumnitz,30.0,same site
+DEC,01684,tn,0.24,-0.0,484,Gorlitz,30.0,same site
+DEC,02444,tn,0.58,0.0,49,Jena Sternwarte,30.0,same site
+DEC,02618,tn,0.47,0.0,4290,Kleiner Inselsberg,30.0,same site
+DEC,02641,tn,0.29,-5.0,4295,Klitzschen bei Torgau,30.0,same site
+DEC,02704,tn,0.13,-0.0,4306,Kothen (Anhalt),26.3,same site
+DEC,02925,tn,0.92,0.0,4343,Leinefelde,30.0,same site
+DEC,02928,tn,0.61,0.0,4344,Leipzig-Holzhausen,30.0,same site
+DEC,02932,tn,0.59,0.0,482,Leipzig-Schkeuditz,30.0,same site
+DEC,02985,tn,0.19,0.0,4352,Lichtenhain-Mittelndorf,29.0,same site
+DEC,03034,tn,0.36,4.0,4362,Bad Lobenstein,29.0,same site
+DEC,03126,tn,0.37,-3.0,477,Magdeburg,30.0,same site
+DEC,03204,tn,0.4,1.0,4392,Martinroda,30.0,same site
+DEC,03231,tn,0.24,0.0,486,Meiningen,30.0,same site
+DEC,03234,tn,0.21,-1.0,4400,Garsebach bei Meissen,30.0,same site
+DEC,03289,tn,0.48,-7.0,4415,Schmieritz-Weltwitz,30.0,same site
+DEC,03426,tn,0.45,-2.0,4439,Bad Muskau,30.0,same site
+DEC,03513,tn,0.39,0.0,4450,Neuhaus am Rennweg,30.0,same site
+DEC,03811,tn,0.49,-1.0,4498,Oschatz,30.0,same site
+DEC,04032,tn,0.54,0.0,4534,Quedlinburg,30.0,same site
+DEC,04036,tn,0.1,-2.0,4535,Querfurt-Muhle Lodersleben,24.7,same site
+DEC,04445,tn,0.51,-5.0,4605,Schierke,30.0,same site
+DEC,04501,tn,0.61,-1.0,4617,Schmucke,30.0,same site
+DEC,04605,tn,0.7,0.0,4633,Schwarzburg,30.0,same site
+DEC,04642,tn,0.12,-1.0,4637,Seehausen,30.0,same site
+DEC,04997,tn,0.35,-3.0,4675,Tegkwitz,30.0,same site
+DEC,05335,tn,0.43,1.0,4731,Waltershausen,30.0,same site
+DEC,05629,tn,0.38,1.0,4776,Wittenberg,30.0,same site
+DEC,05750,tn,2.17,-94.0,4797,Zeitz,30.0,nearby
+DEC,05779,tn,0.18,0.0,4801,Zinnwald-Georgenfeld,30.0,same site
+DEC,05797,tn,0.31,4.0,4803,Lichtentanne,30.0,same site
+FRM,06004009,tn,0.13,0.0,20872,ANTIBES,30.0,same site
+FRM,06005001,tn,0.37,0.0,20873,ASCROS,30.0,same site
+FRM,06023004,tn,0.29,0.0,20874,BREIL SUR ROYA,26.9,same site
+FRM,06029001,tn,0.39,0.0,11251,Cannes,30.0,same site
+FRM,06037002,tn,0.36,0.0,20876,CAUSSOLS,30.0,same site
+FRM,06050002,tn,0.25,0.0,20878,COURSEGOULES SAPC,30.0,same site
+FRM,06057001,tn,6.49,463.0,20896,SOSPEL,15.2,none within 5 km
+FRM,06071001,tn,6.29,996.0,20889,PEONE,17.1,none within 5 km
+FRM,06073005,tn,13.37,-782.0,20891,RIMPLAS SAPC,12.9,none within 5 km
+FRM,06077006,tn,0.28,0.0,20882,PEIRA CAVA,30.0,same site
+FRM,06079002,tn,0.43,0.0,20883,MANDELIEU LA NAPOULE,30.0,same site
+FRM,06083005,tn,0.48,0.0,20885,MENTON,30.0,same site
+FRM,06086001,tn,4.58,626.0,20882,PEIRA CAVA,30.0,nearby
+FRM,06088001,tn,0.16,0.0,757,Nice,30.0,same site
+FRM,06091003,tn,0.55,0.0,20888,PEILLE,30.0,same site
+FRM,06127001,tn,0.57,-95.0,20895,SAINT MARTIN VESUBIE SAPC,6.2,nearby
+FRM,06127003,tn,0.77,-145.0,20895,SAINT MARTIN VESUBIE SAPC,6.2,nearby
+FRM,06152002,tn,0.38,0.0,20897,VALBONNE-SOPHIA,30.0,same site
+FRM,06163007,tn,0.48,0.0,20898,TENDE SAPC,30.0,same site
+FRM,11004001,tn,0.31,0.0,20938,ALAIGNE,30.0,same site
+FRM,11012001,tn,10.01,227.0,21205,ST JEAN DE MINERVOIS,13.1,none within 5 km
+FRM,11016003,tn,0.28,0.0,20939,ARQUETTES-EN-VAL,28.7,same site
+FRM,11028001,tn,0.17,0.0,20940,BELCAIRE,30.0,same site
+FRM,11041003,tn,3.33,39.0,21205,ST JEAN DE MINERVOIS,13.1,nearby
+FRM,11069001,tn,0.64,0.0,766,CARCASSONNE,30.0,same site
+FRM,11075001,tn,8.39,-279.0,20942,CAUNES-MINERVOIS,30.0,none within 5 km
+FRM,11076001,tn,0.53,0.0,20941,CASTELNAUDARY,30.0,same site
+FRM,11081003,tn,0.48,0.0,20942,CAUNES-MINERVOIS,30.0,same site
+FRM,11124003,tn,0.37,0.0,20943,DURBAN-CORBIERES,30.0,same site
+FRM,11168001,tn,0.1,0.0,20945,GRANES,28.2,same site
+FRM,11198001,tn,7.48,291.0,20942,CAUNES-MINERVOIS,30.0,none within 5 km
+FRM,11202001,tn,0.3,0.0,11254,Leucate,24.8,same site
+FRM,11203004,tn,0.35,0.0,20947,LEZIGNAN-CORBIERES,29.4,same site
+FRM,11206003,tn,10.87,63.0,20938,ALAIGNE,30.0,none within 5 km
+FRM,11221004,tn,0.25,0.0,20948,LES MARTYS,26.3,same site
+FRM,11243001,tn,10.71,140.0,21182,ST-FELIX-LAURAGAIS,13.8,none within 5 km
+FRM,11260002,tn,0.1,0.0,20949,MOUTHOUMET,30.0,same site
+FRM,11262002,tn,5.79,105.0,20950,NARBONNE,30.0,none within 5 km
+FRM,11262005,tn,0.34,0.0,20950,NARBONNE,30.0,same site
+FRM,11352001,tn,9.92,-264.0,20945,GRANES,28.2,none within 5 km
+FRM,11367001,tn,10.27,130.0,20948,LES MARTYS,26.3,none within 5 km
+FRM,13001006,tn,5.21,67.0,20966,AIX EN PROVENCE,30.0,none within 5 km
+FRM,13001009,tn,0.37,0.0,20966,AIX EN PROVENCE,30.0,same site
+FRM,13004003,tn,0.31,0.0,20967,ARLES,30.0,same site
+FRM,13005003,tn,0.31,0.0,20968,AUBAGNE,30.0,same site
+FRM,13022003,tn,0.35,0.0,20969,CASSIS,29.3,same site
+FRM,13036003,tn,0.5,0.0,20971,EYRAGUES,26.0,same site
+FRM,13047001,tn,0.68,0.0,11258,Istres,30.0,same site
+FRM,13054001,tn,0.76,3.0,39,Marignane,30.0,same site
+FRM,13062002,tn,0.17,0.0,20973,MIMET,30.0,same site
+FRM,13103001,tn,1.56,0.0,11260,Salon de Provence,30.0,nearby
+FRM,13110003,tn,0.53,0.0,20977,TRETS,30.0,same site
+FRM,13111002,tn,0.11,0.0,20978,VAUVENARGUES,29.4,same site
+FRM,30003001,tn,0.39,0.0,21153,AIGUES-MORTES,30.0,same site
+FRM,30015002,tn,7.62,213.0,21168,MONTDARDIER,9.5,none within 5 km
+FRM,30032007,tn,0.03,0.0,20976,TARASCON,29.4,same site
+FRM,30068001,tn,0.11,0.0,21156,CARDET,30.0,same site
+FRM,30076001,tn,15.39,-101.0,21157,CHUSCLAN,29.0,none within 5 km
+FRM,30081002,tn,0.55,0.0,21157,CHUSCLAN,29.0,same site
+FRM,30087002,tn,0.45,0.0,21158,COLOGNAC,28.0,same site
+FRM,30093003,tn,0.06,0.0,21159,CONQUEYRAC,29.0,same site
+FRM,30101001,tn,0.36,0.0,21160,DEAUX,30.0,same site
+FRM,30123001,tn,0.55,0.0,21161,GALLARGUES LE MONTUEUX,30.0,same site
+FRM,30129001,tn,0.41,0.0,21162,GENERARGUES,30.0,same site
+FRM,30130001,tn,0.33,0.0,21163,GENOLHAC,30.0,same site
+FRM,30133001,tn,7.64,0.0,21153,AIGUES-MORTES,30.0,none within 5 km
+FRM,30154001,tn,8.58,155.0,21168,MONTDARDIER,9.5,none within 5 km
+FRM,30164001,tn,0.83,5.0,21166,MEJANNES-LE-CLAP,28.0,same site
+FRM,30166001,tn,9.26,-12.0,788,Nimes-Courbessac,30.0,none within 5 km
+FRM,30175001,tn,0.22,0.0,21167,MONTCLUS,30.0,same site
+FRM,30189001,tn,0.46,0.0,788,Nimes-Courbessac,30.0,same site
+FRM,30202002,tn,14.71,-49.0,21157,CHUSCLAN,29.0,none within 5 km
+FRM,30209002,tn,0.17,0.0,21169,PUJAUT,28.8,same site
+FRM,30224001,tn,14.31,-7.0,21175,UZES,18.0,none within 5 km
+FRM,30243001,tn,5.37,56.0,21160,DEAUX,30.0,none within 5 km
+FRM,30258001,tn,0.65,0.0,21170,NIMES-GARONS,30.0,same site
+FRM,30269006,tn,0.17,0.0,21171,ST JEAN DU GARD,30.0,same site
+FRM,30273001,tn,11.91,49.0,21167,MONTCLUS,30.0,none within 5 km
+FRM,30297001,tn,0.37,0.0,21173,ST SAUVEUR CAMPRIEU,21.3,same site
+FRM,30305001,tn,0.54,0.0,21174,SALINDRES,30.0,same site
+FRM,30325001,tn,7.26,285.0,21172,ST MARTIAL,21.2,none within 5 km
+FRM,30339001,tn,0.19,0.0,355,Mont-Aigoual,30.0,same site
+FRM,30347001,tn,8.27,-9.0,21161,GALLARGUES LE MONTUEUX,30.0,none within 5 km
+FRM,30349001,tn,0.2,0.0,21176,VIC LE FESQ,30.0,same site
+FRM,30350001,tn,5.11,418.0,21168,MONTDARDIER,9.5,none within 5 km
+FRM,30352002,tn,0.54,0.0,21177,VILLEVIEILLE,30.0,same site
+FRM,34008001,tn,7.05,183.0,21197,BEDARIEUX,28.3,none within 5 km
+FRM,34028003,tn,0.32,0.0,21197,BEDARIEUX,28.3,same site
+FRM,34030002,tn,13.96,67.0,21205,ST JEAN DE MINERVOIS,13.1,none within 5 km
+FRM,34032002,tn,15.85,-10.0,11288,Beziers-Vias,26.0,none within 5 km
+FRM,34086001,tn,3.3,-53.0,21626,LABASTIDE-ROUAIROUX,16.3,nearby
+FRM,34135001,tn,15.82,-8.0,11288,Beziers-Vias,26.0,none within 5 km
+FRM,34141002,tn,12.75,240.0,20942,CAUNES-MINERVOIS,30.0,none within 5 km
+FRM,34150001,tn,12.85,74.0,797,SETE,30.0,none within 5 km
+FRM,34151005,tn,0.45,0.0,21200,MARSILLARGUES,30.0,same site
+FRM,34154001,tn,0.57,1.0,2207,Montpellier-Aeroport,30.0,same site
+FRM,34174002,tn,10.15,337.0,21158,COLOGNAC,28.0,none within 5 km
+FRM,34178001,tn,0.55,0.0,21201,MURVIEL LES BEZIERS,30.0,same site
+FRM,34205001,tn,0.54,0.0,21202,LES PLANS,25.6,same site
+FRM,34209002,tn,0.31,0.0,11288,Beziers-Vias,26.0,same site
+FRM,34210001,tn,8.76,16.0,21204,ST ANDRE DE SANGONIS,15.2,none within 5 km
+FRM,34217001,tn,0.33,0.0,21203,PRADES LE LEZ,30.0,same site
+FRM,34232001,tn,10.11,-15.0,21201,MURVIEL LES BEZIERS,30.0,none within 5 km
+FRM,34249002,tn,9.96,-2.0,21203,PRADES LE LEZ,30.0,none within 5 km
+FRM,34274001,tn,0.08,0.0,21206,ST MARTIN DE LONDRES,30.0,same site
+FRM,34300001,tn,5.54,-26.0,21208,PEZENAS-TOURBES,26.6,none within 5 km
+FRM,34301002,tn,0.35,0.0,797,SETE,30.0,same site
+FRM,34306001,tn,0.39,0.0,21207,SOUMONT,28.0,same site
+FRM,34311001,tn,0.26,0.0,21208,PEZENAS-TOURBES,26.6,same site
+FRM,34322003,tn,7.85,-57.0,21203,PRADES LE LEZ,30.0,none within 5 km
+FRM,34330001,tn,6.03,-39.0,21161,GALLARGUES LE MONTUEUX,30.0,none within 5 km
+FRM,34337001,tn,9.74,-18.0,2207,Montpellier-Aeroport,30.0,none within 5 km
+FRM,34344001,tn,10.17,0.0,2207,Montpellier-Aeroport,30.0,none within 5 km
+FRM,66003001,tn,10.43,9.0,21489,VIVES,22.0,none within 5 km
+FRM,66013001,tn,9.87,185.0,21486,TAURINYA,7.5,none within 5 km
+FRM,66016001,tn,5.31,2.0,11318,Cap Bear,30.0,none within 5 km
+FRM,66038003,tn,10.14,-31.0,36,Perpignan,30.0,none within 5 km
+FRM,66052001,tn,1.98,320.0,21486,TAURINYA,7.5,nearby
+FRM,66074002,tn,6.32,449.0,21486,TAURINYA,7.5,none within 5 km
+FRM,66136001,tn,0.39,0.0,36,Perpignan,30.0,same site
+FRM,66137003,tn,0.37,0.0,21482,LE PERTHUS,30.0,same site
+FRM,66147001,tn,12.84,-20.0,21485,TARGASSONNE,2.8,none within 5 km
+FRM,66148001,tn,0.52,10.0,11318,Cap Bear,30.0,same site
+FRM,66181001,tn,7.07,280.0,21485,TARGASSONNE,2.8,none within 5 km
+FRM,66194002,tn,0.19,0.0,21484,SERRALONGUE,30.0,same site
+FRM,66198001,tn,10.96,-215.0,21483,ST PAUL DE FENOUILLET,14.5,none within 5 km
+FRM,66212001,tn,0.57,0.0,21488,TORREILLES,30.0,same site
+FRM,66214001,tn,5.49,113.0,21489,VIVES,22.0,none within 5 km
+FRM,66233001,tn,0.4,0.0,21489,VIVES,22.0,same site
+FRM,83004004,tn,0.13,0.0,21637,LES ARCS SAPC,22.5,same site
+FRM,83007004,tn,7.02,64.0,21655,REGUSSE,22.5,none within 5 km
+FRM,83019002,tn,0.54,0.0,21638,BORMES LES MIMOSAS,30.0,same site
+FRM,83031001,tn,0.47,0.0,11331,Le Luc,30.0,same site
+FRM,83035001,tn,0.45,0.0,21639,LE CASTELLET,30.0,same site
+FRM,83035002,tn,0.54,0.0,21640,LE CASTELLET SAPC,22.5,same site
+FRM,83042001,tn,0.19,0.0,21641,COGOLIN SAPC,22.5,same site
+FRM,83043005,tn,0.29,0.0,21642,COLLOBRIERES SAPC,28.8,same site
+FRM,83044001,tn,6.29,8.0,21643,COMPS-SUR-ARTUBY,22.5,none within 5 km
+FRM,83044003,tn,0.17,0.0,21643,COMPS-SUR-ARTUBY,22.5,same site
+FRM,83046001,tn,9.37,-234.0,21653,MONTFORT-SUR-ARGENS SAPC,30.0,none within 5 km
+FRM,83050007,tn,0.5,0.0,21645,DRAGUIGNAN SAPC,23.8,same site
+FRM,83061001,tn,0.42,0.0,21647,FREJUS,30.0,same site
+FRM,83069001,tn,1.19,0.0,11333,Hyeres,30.0,same site
+FRM,83069002,tn,0.23,-6.0,21649,PORQUEROLLES,30.0,same site
+FRM,83069003,tn,0.28,0.0,21650,ILE DU LEVANT,30.0,same site
+FRM,83083001,tn,0.24,0.0,21653,MONTFORT-SUR-ARGENS SAPC,30.0,same site
+FRM,83101001,tn,14.88,-76.0,21641,COGOLIN SAPC,22.5,none within 5 km
+FRM,83102005,tn,0.44,0.0,21655,REGUSSE,22.5,same site
+FRM,83124002,tn,0.18,0.0,21657,SEILLANS,22.5,same site
+FRM,83137001,tn,0.67,-1.0,21658,TOULON,30.0,same site
+FRM,83138002,tn,9.14,38.0,21657,SEILLANS,22.5,none within 5 km
+FRM,83145001,tn,14.56,213.0,21655,REGUSSE,22.5,none within 5 km
+FRM,83153001,tn,0.1,0.0,11248,Cap Cepet,30.0,same site
+FRM,84003002,tn,2.9,-20.0,21661,APT,12.8,nearby
+FRM,84007005,tn,0.25,0.0,11334,Avignon,26.0,same site
+FRM,84009002,tn,0.5,0.0,21662,LA BASTIDE DES JOURDANS,30.0,same site
+FRM,84015002,tn,15.75,-1053.0,21667,PUYMERAS,12.6,none within 5 km
+FRM,84017006,tn,17.03,-830.0,21119,ST-AUBAN,30.0,none within 5 km
+FRM,84025001,tn,0.56,0.0,21663,CABRIERES D AVIGNON,30.0,same site
+FRM,84031001,tn,0.43,1.0,11336,Carpentras,30.0,same site
+FRM,84035003,tn,10.56,72.0,21663,CABRIERES D AVIGNON,30.0,none within 5 km
+FRM,84037002,tn,7.58,-49.0,791,ORANGE,30.0,none within 5 km
+FRM,84082001,tn,11.98,-209.0,11336,Carpentras,30.0,none within 5 km
+FRM,84087001,tn,0.51,0.0,791,ORANGE,30.0,same site
+FRM,84107002,tn,0.24,0.0,21668,ST CHRISTOL,30.0,same site
+FRM,84118001,tn,4.58,-100.0,21661,APT,12.8,nearby
+FRM,84121001,tn,10.45,74.0,21662,LA BASTIDE DES JOURDANS,30.0,none within 5 km
+FRM,84125003,tn,12.56,115.0,21119,ST-AUBAN,30.0,none within 5 km
+FRM,84138001,tn,6.19,-61.0,21669,VISAN,30.0,none within 5 km
+FRM,84140001,tn,7.79,-193.0,21664,CADENET,12.5,none within 5 km
+FRM,84150001,tn,0.51,0.0,21669,VISAN,30.0,same site
+CHE,ABO,tx,21.13,106.0,1436,Montana,11.0,none within 5 km
+CHE,AIG,tx,13.84,24.0,1437,Montreux-Clarens,11.0,none within 5 km
+CHE,ALT,tx,0.8,0.0,1641,Altdorf,30.0,same site
+CHE,ARO,tx,1.41,-38.0,1431,Arosa,11.0,nearby
+CHE,BAS,tx,1.26,0.0,239,Basel Binningen,30.0,same site
+CHE,BEH,tx,17.17,-548.0,1657,Samedan 1,30.0,none within 5 km
+CHE,BER,tx,1.27,-1.0,1644,Bern/Zollikofen,30.0,same site
+CHE,BEZ,tx,6.99,4.0,4730,Waldshut,1.5,none within 5 km
+CHE,BUF,tx,32.39,-259.0,1657,Samedan 1,30.0,none within 5 km
+CHE,BUS,tx,28.84,-57.0,4730,Waldshut,1.5,none within 5 km
+CHE,CDF,tx,0.67,1.0,1653,La Chaux-de-Fonds,30.0,same site
+CHE,CGI,tx,13.28,12.0,21572,DOUVAINE SA,10.8,none within 5 km
+CHE,CHA,tx,10.7,-458.0,10983,Chaumont,11.0,none within 5 km
+CHE,CHD,tx,0.74,1.0,1645,Chateau-d'Oex,30.0,same site
+CHE,CHM,tx,0.13,0.0,10983,Chaumont,11.0,same site
+CHE,CHU,tx,1.18,0.0,1432,Chur,11.0,same site
+CHE,CIM,tx,3.51,-1295.0,1438,Locarno-Monti,30.0,nearby
+CHE,COM,tx,18.76,1063.0,1659,S. Bernardino,30.0,none within 5 km
+CHE,COV,tx,4.15,-1490.0,1660,Segl-Maria,30.0,nearby
+CHE,DAV,tx,0.92,0.0,1647,Davos,30.0,same site
+CHE,DEM,tx,11.5,251.0,21506,LUCELLE SAPC,30.0,none within 5 km
+CHE,DIS,tx,18.89,1090.0,2181,Gutsch ob Andermatt,16.1,none within 5 km
+CHE,DOL,tx,12.85,-1163.0,20830,CESSY,17.6,none within 5 km
+CHE,EBK,tx,18.41,1879.0,243,Saentis,30.0,none within 5 km
+CHE,EIN,tx,25.67,-394.0,1434,Glarus,11.0,none within 5 km
+CHE,ELM,tx,0.54,0.0,10984,Elm,11.0,same site
+CHE,ENG,tx,0.74,-1.0,1648,Engelberg,30.0,same site
+CHE,EVO,tx,18.25,-1343.0,1662,Sion 2,30.0,none within 5 km
+CHE,FAH,tx,5.33,-43.0,21729,ST DIZIER-L EVEQUE SAPC,28.4,none within 5 km
+CHE,FRE,tx,19.14,-374.0,21101,PONTARLIER,30.0,none within 5 km
+CHE,GLA,tx,0.73,0.0,1434,Glarus,11.0,same site
+CHE,GOE,tx,25.89,-93.0,4558,Rheinfelden,30.0,none within 5 km
+CHE,GRA,tx,13.59,-161.0,2180,Payerne,30.0,none within 5 km
+CHE,GRC,tx,0.74,0.0,1650,Grachen,30.0,same site
+CHE,GRH,tx,0.31,0.0,1651,Grimsel Hospiz,30.0,same site
+CHE,GRO,tx,23.93,1314.0,1659,S. Bernardino,30.0,none within 5 km
+CHE,GSB,tx,0.11,0.0,1649,Col du Grand St-Bernard,30.0,same site
+CHE,GUE,tx,0.44,1.0,2181,Gutsch ob Andermatt,16.1,same site
+CHE,GUT,tx,10.93,20.0,4397,Meersburg,30.0,none within 5 km
+CHE,GVE,tx,0.33,9.0,240,Geneve Cointrin,30.0,same site
+CHE,HAI,tx,11.13,-312.0,4538,Radolfzell-Markelfingen,7.0,none within 5 km
+CHE,HLL,tx,7.04,-21.0,4794,Wutoschingen-Ofteringen,30.0,none within 5 km
+CHE,INT,tx,15.94,3002.0,10985,Jungfraujoch,11.0,none within 5 km
+CHE,KLO,tx,11.37,129.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,KOP,tx,18.55,67.0,1644,Bern/Zollikofen,30.0,none within 5 km
+CHE,LAG,tx,25.92,-192.0,1644,Bern/Zollikofen,30.0,none within 5 km
+CHE,LEI,tx,4.63,-11.0,4730,Waldshut,1.5,nearby
+CHE,LUG,tx,0.88,0.0,242,Lugano,30.0,same site
+CHE,LUZ,tx,0.72,0.0,1655,Luzern,30.0,same site
+CHE,MAG,tx,11.89,163.0,1438,Locarno-Monti,30.0,none within 5 km
+CHE,MER,tx,0.25,-1.0,1435,Meiringen,30.0,same site
+CHE,MLS,tx,11.31,-945.0,1645,Chateau-d'Oex,30.0,none within 5 km
+CHE,MUB,tx,14.57,72.0,1644,Bern/Zollikofen,30.0,none within 5 km
+CHE,MVE,tx,1.93,4.0,1436,Montana,11.0,nearby
+CHE,NAP,tx,27.43,-950.0,1655,Luzern,30.0,none within 5 km
+CHE,NEU,tx,0.25,0.0,1656,Neuchatel,30.0,same site
+CHE,OTL,tx,0.63,-1.0,1438,Locarno-Monti,30.0,same site
+CHE,PAY,tx,1.1,0.0,2180,Payerne,30.0,same site
+CHE,PIL,tx,6.74,-1651.0,1655,Luzern,30.0,none within 5 km
+CHE,PIO,tx,15.24,448.0,1642,Andermatt,27.0,none within 5 km
+CHE,PLF,tx,25.39,-552.0,2180,Payerne,30.0,none within 5 km
+CHE,PSI,tx,9.34,-4.0,4730,Waldshut,1.5,none within 5 km
+CHE,PUY,tx,16.17,269.0,21574,EVIAN SA,17.6,none within 5 km
+CHE,RAG,tx,0.43,-1.0,1643,Bad Ragaz,30.0,same site
+CHE,REH,tx,6.59,111.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,ROB,tx,24.29,726.0,1660,Segl-Maria,30.0,none within 5 km
+CHE,ROE,tx,19.9,82.0,1651,Grimsel Hospiz,30.0,none within 5 km
+CHE,RUE,tx,15.48,-324.0,4558,Rheinfelden,30.0,none within 5 km
+CHE,SAE,tx,0.5,1.0,243,Saentis,30.0,same site
+CHE,SAM,tx,0.42,3.0,1657,Samedan 1,30.0,same site
+CHE,SBE,tx,0.81,-1.0,1659,S. Bernardino,30.0,same site
+CHE,SBO,tx,17.65,-78.0,242,Lugano,30.0,none within 5 km
+CHE,SCU,tx,33.11,290.0,1647,Davos,30.0,none within 5 km
+CHE,SHA,tx,1.33,0.0,1433,Schaffhausen,11.0,same site
+CHE,SIA,tx,0.64,0.0,1660,Segl-Maria,30.0,same site
+CHE,SIO,tx,0.16,0.0,1662,Sion 2,30.0,same site
+CHE,SMA,tx,0.24,-49.0,244,Zuerich/Fluntern,30.0,nearby
+CHE,SMM,tx,42.53,326.0,1657,Samedan 1,30.0,none within 5 km
+CHE,STG,tx,0.51,-1.0,1663,St. Gallen (ANETZ-stations),30.0,same site
+CHE,TAE,tx,27.53,16.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,ULR,tx,7.43,634.0,1651,Grimsel Hospiz,30.0,none within 5 km
+CHE,VIS,tx,11.49,966.0,1650,Grachen,30.0,none within 5 km
+CHE,WAE,tx,19.46,70.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,WFJ,tx,3.63,-1097.0,1647,Davos,30.0,nearby
+CHE,WYN,tx,33.91,-135.0,4558,Rheinfelden,30.0,none within 5 km
+CHE,ZER,tx,19.9,-33.0,1650,Grachen,30.0,none within 5 km
+NLD,210,tx,0.11,0.0,2570,Valkenburg,30.0,same site
+NLD,235,tx,0.23,0.0,161,De Kooy,30.0,same site
+NLD,240,tx,0.22,-0.0,593,Schiphol,30.0,same site
+NLD,249,tx,0.45,0.0,451,Berkhout,20.8,same site
+NLD,251,tx,0.35,0.0,594,Hoorn Terschelling,25.6,same site
+NLD,260,tx,0.0,0.0,162,De Bilt,30.0,same site
+NLD,267,tx,0.35,0.0,596,Stavoren,29.5,same site
+NLD,269,tx,0.22,0.0,597,Lelystad,29.9,same site
+NLD,270,tx,0.46,-1.0,603,Leeuwarden,30.0,same site
+NLD,273,tx,0.36,-0.0,411,Marknesse,30.0,same site
+NLD,275,tx,0.7,2.0,2563,Deelen,30.0,same site
+NLD,278,tx,0.56,0.0,453,Heino,30.0,same site
+NLD,279,tx,0.27,0.0,2565,Hoogeveen,30.0,same site
+NLD,280,tx,0.65,0.0,164,Eelde,30.0,same site
+NLD,283,tx,0.23,0.0,454,Hupsel,30.0,same site
+NLD,286,tx,0.67,0.0,500,Nieuw Beerta,29.9,same site
+NLD,290,tx,0.45,-2.0,2569,Twenthe,30.0,same site
+NLD,319,tx,0.67,0.0,2571,Westdorpe,28.6,same site
+NLD,323,tx,0.43,0.0,567,Wilhelminadorp,30.0,same site
+NLD,330,tx,0.26,0.0,602,Hoek van Holland,30.0,same site
+NLD,344,tx,0.3,0.0,598,Rotterdam,30.0,same site
+NLD,348,tx,0.27,0.0,438,Cabauw,30.0,same site
+NLD,350,tx,0.72,-4.0,599,Gilze-Rijen,30.0,same site
+NLD,356,tx,0.3,0.0,478,Herwijnen,30.0,same site
+NLD,370,tx,0.24,0.0,2566,Eindhoven,30.0,same site
+NLD,375,tx,0.23,-2.0,442,Volkel,30.0,same site
+NLD,377,tx,0.31,0.0,600,Ell,20.5,same site
+NLD,380,tx,0.47,0.0,168,Maastricht,30.0,same site
+NLD,391,tx,0.3,0.0,464,Arcen,30.0,same site
+DEC,00198,tx,0.64,0.0,4185,Artern,30.0,same site
+DEC,00222,tx,0.44,-6.0,4229,Aue,30.0,same site
+DEC,00314,tx,0.41,-2.0,4384,Kr. Bautzen Kubschutz,30.0,same site
+DEC,00445,tx,0.21,-0.0,4606,Bernburg/Saale (Nord),30.0,same site
+DEC,00722,tx,0.19,7.0,2006,Brocken,30.0,same site
+DEC,00840,tx,0.18,2.0,4950,Carlsfeld,30.0,same site
+DEC,00853,tx,0.2,2.0,4954,Chemnitz,30.0,same site
+DEC,00896,tx,0.28,0.0,4962,Dachwig,30.0,same site
+DEC,00991,tx,0.94,6.0,4979,Dippoldiswalde-Reinberg,30.0,same site
+DEC,01048,tx,0.47,-1.0,483,Dresden-Klotzsche,30.0,same site
+DEC,01050,tx,0.31,2.0,4022,Dresden-Hosterwitz,30.0,same site
+DEC,01052,tx,0.4,0.0,4024,Drewitz bei Burg,30.0,same site
+DEC,01207,tx,0.42,2.0,4051,Bad-Sohl Elster,30.0,same site
+DEC,01270,tx,0.33,0.0,487,Erfurt-Bindersleben,30.0,same site
+DEC,01358,tx,0.49,0.0,488,Fichtelberg,30.0,same site
+DEC,01411,tx,0.18,-2.0,4103,Birx/Rhon,30.0,same site
+DEC,01544,tx,0.51,0.0,4129,Gardelegen,30.0,same site
+DEC,01612,tx,0.15,0.0,3990,Gera-Leumnitz,30.0,same site
+DEC,01684,tx,0.24,-0.0,484,Gorlitz,30.0,same site
+DEC,02444,tx,0.58,0.0,49,Jena Sternwarte,30.0,same site
+DEC,02618,tx,0.47,0.0,4290,Kleiner Inselsberg,30.0,same site
+DEC,02641,tx,0.29,-5.0,4295,Klitzschen bei Torgau,30.0,same site
+DEC,02704,tx,0.13,-0.0,4306,Kothen (Anhalt),26.3,same site
+DEC,02925,tx,0.92,0.0,4343,Leinefelde,30.0,same site
+DEC,02928,tx,0.61,0.0,4344,Leipzig-Holzhausen,30.0,same site
+DEC,02932,tx,0.59,0.0,482,Leipzig-Schkeuditz,30.0,same site
+DEC,02985,tx,0.19,0.0,4352,Lichtenhain-Mittelndorf,29.0,same site
+DEC,03034,tx,0.36,4.0,4362,Bad Lobenstein,29.0,same site
+DEC,03126,tx,0.37,-3.0,477,Magdeburg,30.0,same site
+DEC,03204,tx,0.4,1.0,4392,Martinroda,30.0,same site
+DEC,03231,tx,0.24,0.0,486,Meiningen,30.0,same site
+DEC,03234,tx,0.21,-1.0,4400,Garsebach bei Meissen,30.0,same site
+DEC,03289,tx,0.48,-7.0,4415,Schmieritz-Weltwitz,30.0,same site
+DEC,03426,tx,0.45,-2.0,4439,Bad Muskau,30.0,same site
+DEC,03513,tx,0.39,0.0,4450,Neuhaus am Rennweg,30.0,same site
+DEC,03811,tx,0.49,-1.0,4498,Oschatz,30.0,same site
+DEC,04032,tx,0.54,0.0,4534,Quedlinburg,30.0,same site
+DEC,04036,tx,0.1,-2.0,4535,Querfurt-Muhle Lodersleben,24.7,same site
+DEC,04445,tx,0.51,-5.0,4605,Schierke,30.0,same site
+DEC,04501,tx,0.61,-1.0,4617,Schmucke,30.0,same site
+DEC,04605,tx,0.7,0.0,4633,Schwarzburg,30.0,same site
+DEC,04642,tx,0.12,-1.0,4637,Seehausen,30.0,same site
+DEC,04997,tx,0.35,-3.0,4675,Tegkwitz,30.0,same site
+DEC,05335,tx,0.43,1.0,4731,Waltershausen,30.0,same site
+DEC,05629,tx,0.38,1.0,4776,Wittenberg,30.0,same site
+DEC,05750,tx,2.17,-94.0,4797,Zeitz,30.0,nearby
+DEC,05779,tx,0.18,0.0,4801,Zinnwald-Georgenfeld,30.0,same site
+DEC,05797,tx,0.31,4.0,4803,Lichtentanne,30.0,same site
+FRM,06004009,tx,0.13,0.0,20872,ANTIBES,30.0,same site
+FRM,06005001,tx,0.37,0.0,20873,ASCROS,30.0,same site
+FRM,06023004,tx,0.29,0.0,20874,BREIL SUR ROYA,26.9,same site
+FRM,06029001,tx,0.39,0.0,11251,Cannes,30.0,same site
+FRM,06037002,tx,0.36,0.0,20876,CAUSSOLS,30.0,same site
+FRM,06050002,tx,0.25,0.0,20878,COURSEGOULES SAPC,30.0,same site
+FRM,06057001,tx,6.49,463.0,20896,SOSPEL,15.2,none within 5 km
+FRM,06071001,tx,6.29,996.0,20889,PEONE,17.1,none within 5 km
+FRM,06073005,tx,13.37,-782.0,20891,RIMPLAS SAPC,12.9,none within 5 km
+FRM,06077006,tx,0.28,0.0,20882,PEIRA CAVA,30.0,same site
+FRM,06079002,tx,0.43,0.0,20883,MANDELIEU LA NAPOULE,30.0,same site
+FRM,06083005,tx,0.48,0.0,20885,MENTON,30.0,same site
+FRM,06086001,tx,4.58,626.0,20882,PEIRA CAVA,30.0,nearby
+FRM,06088001,tx,0.16,0.0,757,Nice,30.0,same site
+FRM,06091003,tx,0.55,0.0,20888,PEILLE,30.0,same site
+FRM,06127001,tx,0.57,-95.0,20895,SAINT MARTIN VESUBIE SAPC,6.2,nearby
+FRM,06127003,tx,0.77,-145.0,20895,SAINT MARTIN VESUBIE SAPC,6.2,nearby
+FRM,06152002,tx,0.38,0.0,20897,VALBONNE-SOPHIA,30.0,same site
+FRM,06163007,tx,0.48,0.0,20898,TENDE SAPC,30.0,same site
+FRM,11004001,tx,0.31,0.0,20938,ALAIGNE,30.0,same site
+FRM,11012001,tx,10.01,227.0,21205,ST JEAN DE MINERVOIS,13.1,none within 5 km
+FRM,11016003,tx,0.28,0.0,20939,ARQUETTES-EN-VAL,28.7,same site
+FRM,11028001,tx,0.17,0.0,20940,BELCAIRE,30.0,same site
+FRM,11041003,tx,3.33,39.0,21205,ST JEAN DE MINERVOIS,13.1,nearby
+FRM,11069001,tx,0.64,0.0,766,CARCASSONNE,30.0,same site
+FRM,11075001,tx,8.39,-279.0,20942,CAUNES-MINERVOIS,30.0,none within 5 km
+FRM,11076001,tx,0.53,0.0,20941,CASTELNAUDARY,30.0,same site
+FRM,11081003,tx,0.48,0.0,20942,CAUNES-MINERVOIS,30.0,same site
+FRM,11124003,tx,0.37,0.0,20943,DURBAN-CORBIERES,30.0,same site
+FRM,11168001,tx,0.1,0.0,20945,GRANES,28.2,same site
+FRM,11198001,tx,7.48,291.0,20942,CAUNES-MINERVOIS,30.0,none within 5 km
+FRM,11202001,tx,0.3,0.0,11254,Leucate,24.8,same site
+FRM,11203004,tx,0.35,0.0,20947,LEZIGNAN-CORBIERES,29.4,same site
+FRM,11206003,tx,10.87,63.0,20938,ALAIGNE,30.0,none within 5 km
+FRM,11221004,tx,0.25,0.0,20948,LES MARTYS,26.3,same site
+FRM,11243001,tx,10.71,140.0,21182,ST-FELIX-LAURAGAIS,13.8,none within 5 km
+FRM,11260002,tx,0.1,0.0,20949,MOUTHOUMET,30.0,same site
+FRM,11262002,tx,5.79,105.0,20950,NARBONNE,30.0,none within 5 km
+FRM,11262005,tx,0.34,0.0,20950,NARBONNE,30.0,same site
+FRM,11352001,tx,9.92,-264.0,20945,GRANES,28.2,none within 5 km
+FRM,11367001,tx,10.27,130.0,20948,LES MARTYS,26.3,none within 5 km
+FRM,13001006,tx,5.21,67.0,20966,AIX EN PROVENCE,30.0,none within 5 km
+FRM,13001009,tx,0.37,0.0,20966,AIX EN PROVENCE,30.0,same site
+FRM,13004003,tx,0.31,0.0,20967,ARLES,30.0,same site
+FRM,13005003,tx,0.31,0.0,20968,AUBAGNE,30.0,same site
+FRM,13022003,tx,0.35,0.0,20969,CASSIS,29.3,same site
+FRM,13036003,tx,0.5,0.0,20971,EYRAGUES,26.0,same site
+FRM,13047001,tx,0.68,0.0,11258,Istres,30.0,same site
+FRM,13054001,tx,0.76,3.0,39,Marignane,30.0,same site
+FRM,13062002,tx,0.17,0.0,20973,MIMET,30.0,same site
+FRM,13103001,tx,1.56,0.0,11260,Salon de Provence,30.0,nearby
+FRM,13110003,tx,0.53,0.0,20977,TRETS,30.0,same site
+FRM,13111002,tx,0.11,0.0,20978,VAUVENARGUES,29.4,same site
+FRM,30003001,tx,0.39,0.0,21153,AIGUES-MORTES,30.0,same site
+FRM,30015002,tx,7.62,213.0,21168,MONTDARDIER,9.5,none within 5 km
+FRM,30032007,tx,0.03,0.0,20976,TARASCON,29.4,same site
+FRM,30068001,tx,0.11,0.0,21156,CARDET,30.0,same site
+FRM,30076001,tx,15.39,-101.0,21157,CHUSCLAN,29.0,none within 5 km
+FRM,30081002,tx,0.55,0.0,21157,CHUSCLAN,29.0,same site
+FRM,30087002,tx,0.45,0.0,21158,COLOGNAC,28.0,same site
+FRM,30093003,tx,0.06,0.0,21159,CONQUEYRAC,29.0,same site
+FRM,30101001,tx,0.36,0.0,21160,DEAUX,30.0,same site
+FRM,30123001,tx,0.55,0.0,21161,GALLARGUES LE MONTUEUX,30.0,same site
+FRM,30129001,tx,0.41,0.0,21162,GENERARGUES,30.0,same site
+FRM,30130001,tx,0.33,0.0,21163,GENOLHAC,30.0,same site
+FRM,30133001,tx,7.64,0.0,21153,AIGUES-MORTES,30.0,none within 5 km
+FRM,30154001,tx,8.58,155.0,21168,MONTDARDIER,9.5,none within 5 km
+FRM,30164001,tx,0.83,5.0,21166,MEJANNES-LE-CLAP,28.0,same site
+FRM,30166001,tx,9.26,-12.0,788,Nimes-Courbessac,30.0,none within 5 km
+FRM,30175001,tx,0.22,0.0,21167,MONTCLUS,30.0,same site
+FRM,30189001,tx,0.46,0.0,788,Nimes-Courbessac,30.0,same site
+FRM,30202002,tx,14.71,-49.0,21157,CHUSCLAN,29.0,none within 5 km
+FRM,30209002,tx,0.17,0.0,21169,PUJAUT,28.8,same site
+FRM,30224001,tx,14.31,-7.0,21175,UZES,18.0,none within 5 km
+FRM,30243001,tx,5.37,56.0,21160,DEAUX,30.0,none within 5 km
+FRM,30258001,tx,0.65,0.0,21170,NIMES-GARONS,30.0,same site
+FRM,30269006,tx,0.17,0.0,21171,ST JEAN DU GARD,30.0,same site
+FRM,30273001,tx,11.91,49.0,21167,MONTCLUS,30.0,none within 5 km
+FRM,30297001,tx,0.37,0.0,21173,ST SAUVEUR CAMPRIEU,21.3,same site
+FRM,30305001,tx,0.54,0.0,21174,SALINDRES,30.0,same site
+FRM,30325001,tx,7.26,285.0,21172,ST MARTIAL,21.2,none within 5 km
+FRM,30339001,tx,0.19,0.0,355,Mont-Aigoual,30.0,same site
+FRM,30347001,tx,8.27,-9.0,21161,GALLARGUES LE MONTUEUX,30.0,none within 5 km
+FRM,30349001,tx,0.2,0.0,21176,VIC LE FESQ,30.0,same site
+FRM,30350001,tx,5.11,418.0,21168,MONTDARDIER,9.5,none within 5 km
+FRM,30352002,tx,0.54,0.0,21177,VILLEVIEILLE,30.0,same site
+FRM,34008001,tx,7.05,183.0,21197,BEDARIEUX,28.3,none within 5 km
+FRM,34028003,tx,0.32,0.0,21197,BEDARIEUX,28.3,same site
+FRM,34030002,tx,13.96,67.0,21205,ST JEAN DE MINERVOIS,13.1,none within 5 km
+FRM,34032002,tx,15.85,-10.0,11288,Beziers-Vias,26.0,none within 5 km
+FRM,34086001,tx,3.3,-53.0,21626,LABASTIDE-ROUAIROUX,16.3,nearby
+FRM,34135001,tx,15.82,-8.0,11288,Beziers-Vias,26.0,none within 5 km
+FRM,34141002,tx,12.75,240.0,20942,CAUNES-MINERVOIS,30.0,none within 5 km
+FRM,34150001,tx,12.85,74.0,797,SETE,30.0,none within 5 km
+FRM,34151005,tx,0.45,0.0,21200,MARSILLARGUES,30.0,same site
+FRM,34154001,tx,0.57,1.0,2207,Montpellier-Aeroport,30.0,same site
+FRM,34174002,tx,10.15,337.0,21158,COLOGNAC,28.0,none within 5 km
+FRM,34178001,tx,0.55,0.0,21201,MURVIEL LES BEZIERS,30.0,same site
+FRM,34205001,tx,0.54,0.0,21202,LES PLANS,25.6,same site
+FRM,34209002,tx,0.31,0.0,11288,Beziers-Vias,26.0,same site
+FRM,34210001,tx,8.76,16.0,21204,ST ANDRE DE SANGONIS,15.2,none within 5 km
+FRM,34217001,tx,0.33,0.0,21203,PRADES LE LEZ,30.0,same site
+FRM,34232001,tx,10.11,-15.0,21201,MURVIEL LES BEZIERS,30.0,none within 5 km
+FRM,34249002,tx,9.96,-2.0,21203,PRADES LE LEZ,30.0,none within 5 km
+FRM,34274001,tx,0.08,0.0,21206,ST MARTIN DE LONDRES,30.0,same site
+FRM,34300001,tx,5.54,-26.0,21208,PEZENAS-TOURBES,26.6,none within 5 km
+FRM,34301002,tx,0.35,0.0,797,SETE,30.0,same site
+FRM,34306001,tx,0.39,0.0,21207,SOUMONT,28.0,same site
+FRM,34311001,tx,0.26,0.0,21208,PEZENAS-TOURBES,26.6,same site
+FRM,34322003,tx,7.85,-57.0,21203,PRADES LE LEZ,30.0,none within 5 km
+FRM,34330001,tx,6.03,-39.0,21161,GALLARGUES LE MONTUEUX,30.0,none within 5 km
+FRM,34337001,tx,9.74,-18.0,2207,Montpellier-Aeroport,30.0,none within 5 km
+FRM,34344001,tx,10.17,0.0,2207,Montpellier-Aeroport,30.0,none within 5 km
+FRM,66003001,tx,10.43,9.0,21489,VIVES,22.0,none within 5 km
+FRM,66013001,tx,9.87,185.0,21486,TAURINYA,7.5,none within 5 km
+FRM,66016001,tx,5.31,2.0,11318,Cap Bear,30.0,none within 5 km
+FRM,66038003,tx,10.14,-31.0,36,Perpignan,30.0,none within 5 km
+FRM,66052001,tx,1.98,320.0,21486,TAURINYA,7.5,nearby
+FRM,66074002,tx,6.32,449.0,21486,TAURINYA,7.5,none within 5 km
+FRM,66136001,tx,0.39,0.0,36,Perpignan,30.0,same site
+FRM,66137003,tx,0.37,0.0,21482,LE PERTHUS,30.0,same site
+FRM,66147001,tx,12.84,-20.0,21485,TARGASSONNE,2.8,none within 5 km
+FRM,66148001,tx,0.52,10.0,11318,Cap Bear,30.0,same site
+FRM,66181001,tx,7.07,280.0,21485,TARGASSONNE,2.8,none within 5 km
+FRM,66194002,tx,0.19,0.0,21484,SERRALONGUE,30.0,same site
+FRM,66198001,tx,10.96,-215.0,21483,ST PAUL DE FENOUILLET,14.5,none within 5 km
+FRM,66212001,tx,0.57,0.0,21488,TORREILLES,30.0,same site
+FRM,66214001,tx,5.49,113.0,21489,VIVES,22.0,none within 5 km
+FRM,66233001,tx,0.4,0.0,21489,VIVES,22.0,same site
+FRM,83004004,tx,0.13,0.0,21637,LES ARCS SAPC,22.5,same site
+FRM,83007004,tx,7.02,64.0,21655,REGUSSE,22.5,none within 5 km
+FRM,83019002,tx,0.54,0.0,21638,BORMES LES MIMOSAS,30.0,same site
+FRM,83031001,tx,0.47,0.0,11331,Le Luc,30.0,same site
+FRM,83035001,tx,0.45,0.0,21639,LE CASTELLET,30.0,same site
+FRM,83035002,tx,0.54,0.0,21640,LE CASTELLET SAPC,22.5,same site
+FRM,83042001,tx,0.19,0.0,21641,COGOLIN SAPC,22.5,same site
+FRM,83043005,tx,0.29,0.0,21642,COLLOBRIERES SAPC,28.8,same site
+FRM,83044001,tx,6.29,8.0,21643,COMPS-SUR-ARTUBY,22.5,none within 5 km
+FRM,83044003,tx,0.17,0.0,21643,COMPS-SUR-ARTUBY,22.5,same site
+FRM,83046001,tx,9.37,-234.0,21653,MONTFORT-SUR-ARGENS SAPC,30.0,none within 5 km
+FRM,83050007,tx,0.5,0.0,21645,DRAGUIGNAN SAPC,23.8,same site
+FRM,83061001,tx,0.42,0.0,21647,FREJUS,30.0,same site
+FRM,83069001,tx,1.19,0.0,11333,Hyeres,30.0,same site
+FRM,83069002,tx,0.23,-6.0,21649,PORQUEROLLES,30.0,same site
+FRM,83069003,tx,0.28,0.0,21650,ILE DU LEVANT,30.0,same site
+FRM,83083001,tx,0.24,0.0,21653,MONTFORT-SUR-ARGENS SAPC,30.0,same site
+FRM,83101001,tx,14.88,-76.0,21641,COGOLIN SAPC,22.5,none within 5 km
+FRM,83102005,tx,0.44,0.0,21655,REGUSSE,22.5,same site
+FRM,83124002,tx,0.18,0.0,21657,SEILLANS,22.5,same site
+FRM,83137001,tx,0.67,-1.0,21658,TOULON,30.0,same site
+FRM,83138002,tx,9.14,38.0,21657,SEILLANS,22.5,none within 5 km
+FRM,83145001,tx,14.56,213.0,21655,REGUSSE,22.5,none within 5 km
+FRM,83153001,tx,0.1,0.0,11248,Cap Cepet,30.0,same site
+FRM,84003002,tx,2.9,-20.0,21661,APT,12.8,nearby
+FRM,84007005,tx,0.25,0.0,11334,Avignon,26.0,same site
+FRM,84009002,tx,0.5,0.0,21662,LA BASTIDE DES JOURDANS,30.0,same site
+FRM,84015002,tx,15.75,-1053.0,21667,PUYMERAS,12.6,none within 5 km
+FRM,84017006,tx,17.03,-830.0,21119,ST-AUBAN,30.0,none within 5 km
+FRM,84025001,tx,0.56,0.0,21663,CABRIERES D AVIGNON,30.0,same site
+FRM,84031001,tx,0.43,1.0,11336,Carpentras,30.0,same site
+FRM,84035003,tx,10.56,72.0,21663,CABRIERES D AVIGNON,30.0,none within 5 km
+FRM,84037002,tx,7.58,-49.0,791,ORANGE,30.0,none within 5 km
+FRM,84082001,tx,11.98,-209.0,11336,Carpentras,30.0,none within 5 km
+FRM,84087001,tx,0.51,0.0,791,ORANGE,30.0,same site
+FRM,84107002,tx,0.24,0.0,21668,ST CHRISTOL,30.0,same site
+FRM,84118001,tx,4.58,-100.0,21661,APT,12.8,nearby
+FRM,84121001,tx,10.45,74.0,21662,LA BASTIDE DES JOURDANS,30.0,none within 5 km
+FRM,84125003,tx,12.56,115.0,21119,ST-AUBAN,30.0,none within 5 km
+FRM,84138001,tx,6.19,-61.0,21669,VISAN,30.0,none within 5 km
+FRM,84140001,tx,7.79,-193.0,21664,CADENET,12.5,none within 5 km
+FRM,84150001,tx,0.51,0.0,21669,VISAN,30.0,same site
+CHE,ABO,rr,21.13,106.0,1436,Montana,11.0,none within 5 km
+CHE,AIG,rr,13.84,24.0,1437,Montreux-Clarens,11.0,none within 5 km
+CHE,ALT,rr,0.8,0.0,1641,Altdorf,30.0,same site
+CHE,ARO,rr,1.41,-38.0,1431,Arosa,11.0,nearby
+CHE,BAS,rr,1.26,0.0,239,Basel Binningen,30.0,same site
+CHE,BEH,rr,17.17,-548.0,1657,Samedan 1,30.0,none within 5 km
+CHE,BER,rr,1.27,-1.0,1644,Bern/Zollikofen,30.0,same site
+CHE,BEZ,rr,6.99,4.0,4730,Waldshut,1.5,none within 5 km
+CHE,BUF,rr,32.39,-259.0,1657,Samedan 1,30.0,none within 5 km
+CHE,BUS,rr,20.65,-92.0,14962,Saeckingen Bad (Bergseestr.),30.0,none within 5 km
+CHE,CDF,rr,0.67,1.0,1653,La Chaux-de-Fonds,30.0,same site
+CHE,CGI,rr,13.28,12.0,21572,DOUVAINE SA,10.8,none within 5 km
+CHE,CHA,rr,10.7,-458.0,10983,Chaumont,11.0,none within 5 km
+CHE,CHD,rr,0.74,1.0,1645,Chateau-d'Oex,30.0,same site
+CHE,CHM,rr,0.13,0.0,10983,Chaumont,11.0,same site
+CHE,CHU,rr,1.18,0.0,1432,Chur,11.0,same site
+CHE,CIM,rr,3.51,-1295.0,1438,Locarno-Monti,30.0,nearby
+CHE,COM,rr,18.76,1063.0,1659,S. Bernardino,30.0,none within 5 km
+CHE,COV,rr,4.15,-1490.0,1660,Segl-Maria,30.0,nearby
+CHE,DAV,rr,0.92,0.0,1647,Davos,30.0,same site
+CHE,DEM,rr,11.5,251.0,21506,LUCELLE SAPC,30.0,none within 5 km
+CHE,DIS,rr,18.89,1090.0,2181,Gutsch ob Andermatt,16.1,none within 5 km
+CHE,DOL,rr,12.85,-1163.0,20830,CESSY,17.7,none within 5 km
+CHE,EBK,rr,18.41,1879.0,243,Saentis,30.0,none within 5 km
+CHE,EIN,rr,25.67,-394.0,1434,Glarus,11.0,none within 5 km
+CHE,ELM,rr,0.54,0.0,10984,Elm,11.0,same site
+CHE,ENG,rr,0.74,-1.0,1648,Engelberg,30.0,same site
+CHE,EVO,rr,18.25,-1343.0,1662,Sion 2,30.0,none within 5 km
+CHE,FAH,rr,5.33,-43.0,21729,ST DIZIER-L EVEQUE SAPC,28.4,none within 5 km
+CHE,FRE,rr,19.14,-374.0,21101,PONTARLIER,30.0,none within 5 km
+CHE,GLA,rr,0.73,0.0,1434,Glarus,11.0,same site
+CHE,GOE,rr,21.93,-85.0,14962,Saeckingen Bad (Bergseestr.),30.0,none within 5 km
+CHE,GRA,rr,13.59,-161.0,2180,Payerne,30.0,none within 5 km
+CHE,GRC,rr,0.74,0.0,1650,Grachen,30.0,same site
+CHE,GRH,rr,0.31,0.0,1651,Grimsel Hospiz,30.0,same site
+CHE,GRO,rr,23.93,1314.0,1659,S. Bernardino,30.0,none within 5 km
+CHE,GSB,rr,0.11,0.0,1649,Col du Grand St-Bernard,30.0,same site
+CHE,GUE,rr,0.44,1.0,2181,Gutsch ob Andermatt,16.1,same site
+CHE,GUT,rr,8.86,-36.0,13522,Immenstaad,1.3,none within 5 km
+CHE,GVE,rr,0.33,9.0,240,Geneve Cointrin,30.0,same site
+CHE,HAI,rr,11.13,-312.0,4538,Radolfzell-Markelfingen,30.0,none within 5 km
+CHE,HLL,rr,4.54,46.0,15406,Stuehlingen-Eberfingen,13.0,nearby
+CHE,INT,rr,23.74,10.0,1435,Meiringen,30.0,none within 5 km
+CHE,KLO,rr,11.37,129.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,KOP,rr,18.55,67.0,1644,Bern/Zollikofen,30.0,none within 5 km
+CHE,LAG,rr,25.92,-192.0,1644,Bern/Zollikofen,30.0,none within 5 km
+CHE,LEI,rr,4.63,-11.0,4730,Waldshut,1.5,nearby
+CHE,LUG,rr,0.88,0.0,242,Lugano,30.0,same site
+CHE,LUZ,rr,0.72,0.0,1655,Luzern,30.0,same site
+CHE,MAG,rr,11.89,163.0,1438,Locarno-Monti,30.0,none within 5 km
+CHE,MER,rr,0.25,-1.0,1435,Meiringen,30.0,same site
+CHE,MLS,rr,11.31,-945.0,1645,Chateau-d'Oex,30.0,none within 5 km
+CHE,MUB,rr,14.57,72.0,1644,Bern/Zollikofen,30.0,none within 5 km
+CHE,MVE,rr,1.93,4.0,1436,Montana,11.0,nearby
+CHE,NAP,rr,27.43,-950.0,1655,Luzern,30.0,none within 5 km
+CHE,NEU,rr,0.25,0.0,1656,Neuchatel,30.0,same site
+CHE,OTL,rr,0.63,-1.0,1438,Locarno-Monti,30.0,same site
+CHE,PAY,rr,1.1,0.0,2180,Payerne,30.0,same site
+CHE,PIL,rr,6.74,-1651.0,1655,Luzern,30.0,none within 5 km
+CHE,PIO,rr,15.24,448.0,1642,Andermatt,30.0,none within 5 km
+CHE,PLF,rr,25.39,-552.0,2180,Payerne,30.0,none within 5 km
+CHE,PSI,rr,9.34,-4.0,4730,Waldshut,1.5,none within 5 km
+CHE,PUY,rr,16.17,269.0,21574,EVIAN SA,17.7,none within 5 km
+CHE,RAG,rr,0.43,-1.0,1643,Bad Ragaz,30.0,same site
+CHE,REH,rr,6.59,111.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,ROB,rr,24.29,726.0,1660,Segl-Maria,30.0,none within 5 km
+CHE,ROE,rr,19.9,82.0,1651,Grimsel Hospiz,30.0,none within 5 km
+CHE,RUE,rr,15.48,-324.0,4558,Rheinfelden,30.0,none within 5 km
+CHE,SAE,rr,0.5,1.0,243,Saentis,30.0,same site
+CHE,SAM,rr,0.42,3.0,1657,Samedan 1,30.0,same site
+CHE,SBE,rr,0.81,-1.0,1659,S. Bernardino,30.0,same site
+CHE,SBO,rr,17.65,-78.0,242,Lugano,30.0,none within 5 km
+CHE,SCU,rr,33.11,290.0,1647,Davos,30.0,none within 5 km
+CHE,SHA,rr,1.33,0.0,1433,Schaffhausen,11.0,same site
+CHE,SIA,rr,0.64,0.0,1660,Segl-Maria,30.0,same site
+CHE,SIO,rr,0.16,0.0,1662,Sion 2,30.0,same site
+CHE,SMA,rr,0.24,-49.0,244,Zuerich/Fluntern,30.0,nearby
+CHE,SMM,rr,42.53,326.0,1657,Samedan 1,30.0,none within 5 km
+CHE,STG,rr,0.51,-1.0,1663,St. Gallen (ANETZ-stations),30.0,same site
+CHE,TAE,rr,27.53,16.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,ULR,rr,7.43,634.0,1651,Grimsel Hospiz,30.0,none within 5 km
+CHE,VIS,rr,11.49,966.0,1650,Grachen,30.0,none within 5 km
+CHE,WAE,rr,19.46,70.0,244,Zuerich/Fluntern,30.0,none within 5 km
+CHE,WFJ,rr,3.63,-1097.0,1647,Davos,30.0,nearby
+CHE,WYN,rr,33.91,-135.0,4558,Rheinfelden,30.0,none within 5 km
+CHE,ZER,rr,19.9,-33.0,1650,Grachen,30.0,none within 5 km
+NLD,210,rr,0.11,0.0,2570,Valkenburg,30.0,same site
+NLD,235,rr,0.23,0.0,161,De Kooy,30.0,same site
+NLD,240,rr,0.22,-0.0,593,Schiphol,30.0,same site
+NLD,249,rr,0.45,0.0,451,Berkhout,30.0,same site
+NLD,251,rr,0.35,0.0,594,Hoorn Terschelling,30.0,same site
+NLD,260,rr,0.0,0.0,152,De Bilt-1,30.0,same site
+NLD,267,rr,0.35,0.0,596,Stavoren,30.0,same site
+NLD,269,rr,0.22,0.0,597,Lelystad,30.0,same site
+NLD,270,rr,0.46,-1.0,603,Leeuwarden,30.0,same site
+NLD,273,rr,0.36,-0.0,411,Marknesse,30.0,same site
+NLD,275,rr,0.7,2.0,2563,Deelen,30.0,same site
+NLD,278,rr,0.56,1.0,10969,HEINO_1,30.0,same site
+NLD,279,rr,0.27,0.0,2565,Hoogeveen,30.0,same site
+NLD,280,rr,0.65,0.0,164,Eelde,30.0,same site
+NLD,283,rr,0.23,0.0,454,Hupsel,30.0,same site
+NLD,286,rr,0.67,0.0,500,Nieuw Beerta,30.0,same site
+NLD,290,rr,0.45,-2.0,2569,Twenthe,30.0,same site
+NLD,319,rr,0.67,0.0,2571,Westdorpe,30.0,same site
+NLD,323,rr,0.43,0.0,567,Wilhelminadorp,30.0,same site
+NLD,330,rr,0.26,0.0,602,Hoek van Holland,30.0,same site
+NLD,344,rr,0.3,0.0,598,Rotterdam,30.0,same site
+NLD,348,rr,0.27,0.0,438,Cabauw,30.0,same site
+NLD,350,rr,0.61,-1.0,10976,GILZE-RIJEN_1,30.0,same site
+NLD,356,rr,0.3,0.0,478,Herwijnen,30.0,same site
+NLD,370,rr,0.24,0.0,2566,Eindhoven,30.0,same site
+NLD,375,rr,0.23,-2.0,442,Volkel,30.0,same site
+NLD,377,rr,0.31,0.0,600,Ell,30.0,same site
+NLD,380,rr,0.47,0.0,168,Maastricht,30.0,same site
+NLD,391,rr,0.3,0.0,464,Arcen,30.0,same site
+DEC,00198,rr,0.64,0.0,4185,Artern,30.0,same site
+DEC,00222,rr,0.44,-6.0,4229,Aue,30.0,same site
+DEC,00314,rr,0.41,-2.0,4384,Kr. Bautzen Kubschutz,30.0,same site
+DEC,00445,rr,0.21,-0.0,4606,Bernburg/Saale (Nord),30.0,same site
+DEC,00722,rr,0.19,7.0,2006,Brocken,30.0,same site
+DEC,00840,rr,0.18,2.0,4950,Carlsfeld,30.0,same site
+DEC,00853,rr,0.2,2.0,4954,Chemnitz,30.0,same site
+DEC,00896,rr,0.28,0.0,4962,Dachwig,30.0,same site
+DEC,00991,rr,0.94,6.0,4979,Dippoldiswalde-Reinberg,30.0,same site
+DEC,01048,rr,0.47,-1.0,483,Dresden-Klotzsche,30.0,same site
+DEC,01050,rr,0.31,2.0,4022,Dresden-Hosterwitz,30.0,same site
+DEC,01052,rr,0.4,0.0,4024,Drewitz bei Burg,30.0,same site
+DEC,01207,rr,0.42,2.0,4051,Bad-Sohl Elster,30.0,same site
+DEC,01270,rr,0.33,0.0,487,Erfurt-Bindersleben,30.0,same site
+DEC,01358,rr,0.49,0.0,488,Fichtelberg,30.0,same site
+DEC,01411,rr,0.18,-2.0,4103,Birx/Rhon,30.0,same site
+DEC,01544,rr,0.51,0.0,4129,Gardelegen,30.0,same site
+DEC,01612,rr,0.15,0.0,3990,Gera-Leumnitz,30.0,same site
+DEC,01684,rr,0.24,-0.0,484,Gorlitz,30.0,same site
+DEC,02444,rr,0.58,0.0,49,Jena Sternwarte,30.0,same site
+DEC,02618,rr,0.47,0.0,4290,Kleiner Inselsberg,30.0,same site
+DEC,02641,rr,0.29,-5.0,4295,Klitzschen bei Torgau,30.0,same site
+DEC,02704,rr,0.13,-0.0,4306,Kothen (Anhalt),30.0,same site
+DEC,02925,rr,0.92,0.0,4343,Leinefelde,30.0,same site
+DEC,02928,rr,0.61,0.0,4344,Leipzig-Holzhausen,30.0,same site
+DEC,02932,rr,0.59,0.0,482,Leipzig-Schkeuditz,30.0,same site
+DEC,02985,rr,0.19,0.0,4352,Lichtenhain-Mittelndorf,30.0,same site
+DEC,03034,rr,0.36,4.0,4362,Bad Lobenstein,30.0,same site
+DEC,03126,rr,0.37,-3.0,477,Magdeburg,30.0,same site
+DEC,03204,rr,0.4,1.0,4392,Martinroda,30.0,same site
+DEC,03231,rr,0.24,0.0,486,Meiningen,30.0,same site
+DEC,03234,rr,0.21,-1.0,4400,Garsebach bei Meissen,30.0,same site
+DEC,03289,rr,0.48,-7.0,4415,Schmieritz-Weltwitz,30.0,same site
+DEC,03426,rr,0.45,-2.0,4439,Bad Muskau,30.0,same site
+DEC,03513,rr,0.39,0.0,4450,Neuhaus am Rennweg,30.0,same site
+DEC,03811,rr,0.49,-1.0,4498,Oschatz,30.0,same site
+DEC,04032,rr,0.54,0.0,4534,Quedlinburg,30.0,same site
+DEC,04036,rr,0.1,-2.0,4535,Querfurt-Muhle Lodersleben,30.0,same site
+DEC,04445,rr,0.51,-5.0,4605,Schierke,30.0,same site
+DEC,04501,rr,0.61,-1.0,4617,Schmucke,30.0,same site
+DEC,04605,rr,0.7,0.0,4633,Schwarzburg,30.0,same site
+DEC,04642,rr,0.12,-1.0,4637,Seehausen,30.0,same site
+DEC,04997,rr,0.35,-3.0,4675,Tegkwitz,30.0,same site
+DEC,05335,rr,0.43,1.0,4731,Waltershausen,30.0,same site
+DEC,05629,rr,0.38,1.0,4776,Wittenberg,30.0,same site
+DEC,05750,rr,2.17,-94.0,4797,Zeitz,30.0,nearby
+DEC,05779,rr,0.18,0.0,4801,Zinnwald-Georgenfeld,30.0,same site
+DEC,05797,rr,0.31,4.0,4803,Lichtentanne,30.0,same site
+FRM,06004009,rr,0.13,0.0,20872,ANTIBES,30.0,same site
+FRM,06005001,rr,0.37,0.0,20873,ASCROS,30.0,same site
+FRM,06023004,rr,0.29,0.0,20874,BREIL SUR ROYA,30.0,same site
+FRM,06029001,rr,0.39,0.0,11251,Cannes,30.0,same site
+FRM,06037002,rr,0.36,0.0,20876,CAUSSOLS,30.0,same site
+FRM,06050002,rr,0.25,0.0,20878,COURSEGOULES SAPC,30.0,same site
+FRM,06057001,rr,6.49,463.0,20896,SOSPEL,15.2,none within 5 km
+FRM,06071001,rr,6.29,996.0,20889,PEONE,17.2,none within 5 km
+FRM,06073005,rr,13.37,-782.0,20891,RIMPLAS SAPC,12.9,none within 5 km
+FRM,06077006,rr,0.28,0.0,20882,PEIRA CAVA,30.0,same site
+FRM,06079002,rr,0.43,0.0,20883,MANDELIEU LA NAPOULE,30.0,same site
+FRM,06083005,rr,0.48,0.0,20885,MENTON,30.0,same site
+FRM,06086001,rr,4.58,626.0,20882,PEIRA CAVA,30.0,nearby
+FRM,06088001,rr,0.16,0.0,757,Nice,30.0,same site
+FRM,06091003,rr,0.55,0.0,20888,PEILLE,30.0,same site
+FRM,06127001,rr,0.57,-95.0,20895,SAINT MARTIN VESUBIE SAPC,6.2,nearby
+FRM,06127003,rr,0.77,-145.0,20895,SAINT MARTIN VESUBIE SAPC,6.2,nearby
+FRM,06152002,rr,0.38,0.0,20897,VALBONNE-SOPHIA,30.0,same site
+FRM,06163007,rr,0.48,0.0,20898,TENDE SAPC,30.0,same site
+FRM,11004001,rr,0.31,0.0,20938,ALAIGNE,30.0,same site
+FRM,11012001,rr,10.01,227.0,21205,ST JEAN DE MINERVOIS,13.2,none within 5 km
+FRM,11016003,rr,0.28,0.0,20939,ARQUETTES-EN-VAL,28.7,same site
+FRM,11028001,rr,0.17,0.0,20940,BELCAIRE,30.0,same site
+FRM,11041003,rr,3.33,39.0,21205,ST JEAN DE MINERVOIS,13.2,nearby
+FRM,11069001,rr,0.64,0.0,766,CARCASSONNE,30.0,same site
+FRM,11075001,rr,8.39,-279.0,20942,CAUNES-MINERVOIS,30.0,none within 5 km
+FRM,11076001,rr,0.53,0.0,20941,CASTELNAUDARY,30.0,same site
+FRM,11081003,rr,0.48,0.0,20942,CAUNES-MINERVOIS,30.0,same site
+FRM,11124003,rr,0.37,0.0,20943,DURBAN-CORBIERES,30.0,same site
+FRM,11168001,rr,0.1,0.0,20945,GRANES,28.2,same site
+FRM,11198001,rr,7.48,291.0,20942,CAUNES-MINERVOIS,30.0,none within 5 km
+FRM,11202001,rr,0.3,0.0,11254,Leucate,24.8,same site
+FRM,11203004,rr,0.35,0.0,20947,LEZIGNAN-CORBIERES,29.4,same site
+FRM,11206003,rr,10.87,63.0,20938,ALAIGNE,30.0,none within 5 km
+FRM,11221004,rr,0.25,0.0,20948,LES MARTYS,26.3,same site
+FRM,11243001,rr,10.71,140.0,21182,ST-FELIX-LAURAGAIS,13.8,none within 5 km
+FRM,11260002,rr,0.1,0.0,20949,MOUTHOUMET,30.0,same site
+FRM,11262002,rr,5.79,105.0,20950,NARBONNE,30.0,none within 5 km
+FRM,11262005,rr,0.34,0.0,20950,NARBONNE,30.0,same site
+FRM,11352001,rr,9.92,-264.0,20945,GRANES,28.2,none within 5 km
+FRM,11367001,rr,10.27,130.0,20948,LES MARTYS,26.3,none within 5 km
+FRM,13001006,rr,5.21,67.0,20966,AIX EN PROVENCE,30.0,none within 5 km
+FRM,13001009,rr,0.37,0.0,20966,AIX EN PROVENCE,30.0,same site
+FRM,13004003,rr,0.31,0.0,20967,ARLES,30.0,same site
+FRM,13005003,rr,0.31,0.0,20968,AUBAGNE,30.0,same site
+FRM,13022003,rr,0.35,0.0,20969,CASSIS,28.8,same site
+FRM,13036003,rr,0.5,0.0,20971,EYRAGUES,26.0,same site
+FRM,13047001,rr,0.68,0.0,11258,Istres,30.0,same site
+FRM,13054001,rr,0.76,3.0,39,Marignane,30.0,same site
+FRM,13062002,rr,0.17,0.0,20973,MIMET,30.0,same site
+FRM,13103001,rr,1.56,0.0,11260,Salon de Provence,30.0,nearby
+FRM,13110003,rr,0.53,0.0,20977,TRETS,30.0,same site
+FRM,13111002,rr,0.11,0.0,20978,VAUVENARGUES,29.0,same site
+FRM,30003001,rr,0.39,0.0,21153,AIGUES-MORTES,30.0,same site
+FRM,30015002,rr,7.62,213.0,21168,MONTDARDIER,28.7,none within 5 km
+FRM,30032007,rr,0.03,0.0,20976,TARASCON,29.0,same site
+FRM,30068001,rr,0.11,0.0,21156,CARDET,30.0,same site
+FRM,30076001,rr,15.39,-101.0,21157,CHUSCLAN,29.0,none within 5 km
+FRM,30081002,rr,0.55,0.0,21157,CHUSCLAN,29.0,same site
+FRM,30087002,rr,0.45,0.0,21158,COLOGNAC,28.0,same site
+FRM,30093003,rr,0.06,0.0,21159,CONQUEYRAC,30.0,same site
+FRM,30101001,rr,0.36,0.0,21160,DEAUX,30.0,same site
+FRM,30123001,rr,0.55,0.0,21161,GALLARGUES LE MONTUEUX,30.0,same site
+FRM,30129001,rr,0.41,0.0,21162,GENERARGUES,30.0,same site
+FRM,30130001,rr,0.33,0.0,21163,GENOLHAC,30.0,same site
+FRM,30133001,rr,0.71,0.0,21165,L ESPIGUETTE,30.0,same site
+FRM,30154001,rr,8.58,155.0,21168,MONTDARDIER,28.7,none within 5 km
+FRM,30164001,rr,0.83,5.0,21166,MEJANNES-LE-CLAP,28.0,same site
+FRM,30166001,rr,9.26,-12.0,788,Nimes-Courbessac,30.0,none within 5 km
+FRM,30175001,rr,0.22,0.0,21167,MONTCLUS,30.0,same site
+FRM,30189001,rr,0.46,0.0,788,Nimes-Courbessac,30.0,same site
+FRM,30202002,rr,14.71,-49.0,21157,CHUSCLAN,29.0,none within 5 km
+FRM,30209002,rr,0.17,0.0,21169,PUJAUT,28.8,same site
+FRM,30224001,rr,14.31,-7.0,21175,UZES,18.0,none within 5 km
+FRM,30243001,rr,5.37,56.0,21160,DEAUX,30.0,none within 5 km
+FRM,30258001,rr,0.65,0.0,21170,NIMES-GARONS,30.0,same site
+FRM,30269006,rr,0.17,0.0,21171,ST JEAN DU GARD,30.0,same site
+FRM,30273001,rr,11.91,49.0,21167,MONTCLUS,30.0,none within 5 km
+FRM,30297001,rr,0.37,0.0,21173,ST SAUVEUR CAMPRIEU,30.0,same site
+FRM,30305001,rr,0.54,0.0,21174,SALINDRES,30.0,same site
+FRM,30325001,rr,7.26,285.0,21172,ST MARTIAL,21.3,none within 5 km
+FRM,30339001,rr,0.19,0.0,355,Mont-Aigoual,30.0,same site
+FRM,30347001,rr,8.27,-9.0,21161,GALLARGUES LE MONTUEUX,30.0,none within 5 km
+FRM,30349001,rr,0.2,0.0,21176,VIC LE FESQ,30.0,same site
+FRM,30350001,rr,5.11,418.0,21168,MONTDARDIER,28.7,none within 5 km
+FRM,30352002,rr,0.54,0.0,21177,VILLEVIEILLE,30.0,same site
+FRM,34008001,rr,7.05,183.0,21197,BEDARIEUX,28.3,none within 5 km
+FRM,34028003,rr,0.32,0.0,21197,BEDARIEUX,28.3,same site
+FRM,34030002,rr,13.96,67.0,21205,ST JEAN DE MINERVOIS,13.2,none within 5 km
+FRM,34032002,rr,15.85,-10.0,11288,Beziers-Vias,26.0,none within 5 km
+FRM,34086001,rr,3.3,-53.0,21626,LABASTIDE-ROUAIROUX,16.3,nearby
+FRM,34135001,rr,15.82,-8.0,11288,Beziers-Vias,26.0,none within 5 km
+FRM,34141002,rr,12.75,240.0,20942,CAUNES-MINERVOIS,30.0,none within 5 km
+FRM,34150001,rr,12.85,74.0,797,SETE,30.0,none within 5 km
+FRM,34151005,rr,0.45,0.0,21200,MARSILLARGUES,30.0,same site
+FRM,34154001,rr,0.57,1.0,2207,Montpellier-Aeroport,30.0,same site
+FRM,34174002,rr,10.15,337.0,21158,COLOGNAC,28.0,none within 5 km
+FRM,34178001,rr,0.55,0.0,21201,MURVIEL LES BEZIERS,30.0,same site
+FRM,34205001,rr,0.54,0.0,21202,LES PLANS,25.6,same site
+FRM,34209002,rr,0.31,0.0,11288,Beziers-Vias,26.0,same site
+FRM,34210001,rr,8.76,16.0,21204,ST ANDRE DE SANGONIS,15.2,none within 5 km
+FRM,34217001,rr,0.33,0.0,21203,PRADES LE LEZ,30.0,same site
+FRM,34232001,rr,10.11,-15.0,21201,MURVIEL LES BEZIERS,30.0,none within 5 km
+FRM,34249002,rr,9.96,-2.0,21203,PRADES LE LEZ,30.0,none within 5 km
+FRM,34274001,rr,0.08,0.0,21206,ST MARTIN DE LONDRES,30.0,same site
+FRM,34300001,rr,5.54,-26.0,21208,PEZENAS-TOURBES,26.6,none within 5 km
+FRM,34301002,rr,0.35,0.0,797,SETE,30.0,same site
+FRM,34306001,rr,0.39,0.0,21207,SOUMONT,28.0,same site
+FRM,34311001,rr,0.26,0.0,21208,PEZENAS-TOURBES,26.6,same site
+FRM,34322003,rr,7.85,-57.0,21203,PRADES LE LEZ,30.0,none within 5 km
+FRM,34330001,rr,6.03,-39.0,21161,GALLARGUES LE MONTUEUX,30.0,none within 5 km
+FRM,34337001,rr,9.74,-18.0,2207,Montpellier-Aeroport,30.0,none within 5 km
+FRM,34344001,rr,8.75,-1.0,21165,L ESPIGUETTE,30.0,none within 5 km
+FRM,66003001,rr,10.43,9.0,21489,VIVES,22.0,none within 5 km
+FRM,66013001,rr,9.87,185.0,21486,TAURINYA,7.5,none within 5 km
+FRM,66016001,rr,5.31,2.0,11318,Cap Bear,30.0,none within 5 km
+FRM,66038003,rr,10.14,-31.0,36,Perpignan,30.0,none within 5 km
+FRM,66052001,rr,1.98,320.0,21486,TAURINYA,7.5,nearby
+FRM,66074002,rr,6.32,449.0,21486,TAURINYA,7.5,none within 5 km
+FRM,66136001,rr,0.39,0.0,36,Perpignan,30.0,same site
+FRM,66137003,rr,0.37,0.0,21482,LE PERTHUS,30.0,same site
+FRM,66147001,rr,12.84,-20.0,21485,TARGASSONNE,2.8,none within 5 km
+FRM,66148001,rr,0.52,10.0,11318,Cap Bear,30.0,same site
+FRM,66181001,rr,7.07,280.0,21485,TARGASSONNE,2.8,none within 5 km
+FRM,66194002,rr,0.19,0.0,21484,SERRALONGUE,30.0,same site
+FRM,66198001,rr,10.96,-215.0,21483,ST PAUL DE FENOUILLET,14.5,none within 5 km
+FRM,66212001,rr,0.57,0.0,21488,TORREILLES,30.0,same site
+FRM,66214001,rr,5.49,113.0,21489,VIVES,22.0,none within 5 km
+FRM,66233001,rr,0.4,0.0,21489,VIVES,22.0,same site
+FRM,83004004,rr,0.13,0.0,21637,LES ARCS SAPC,22.5,same site
+FRM,83007004,rr,7.02,64.0,21655,REGUSSE,22.5,none within 5 km
+FRM,83019002,rr,0.54,0.0,21638,BORMES LES MIMOSAS,30.0,same site
+FRM,83031001,rr,0.47,0.0,11331,Le Luc,30.0,same site
+FRM,83035001,rr,0.45,0.0,21639,LE CASTELLET,30.0,same site
+FRM,83035002,rr,0.54,0.0,21640,LE CASTELLET SAPC,22.5,same site
+FRM,83042001,rr,0.19,0.0,21641,COGOLIN SAPC,22.5,same site
+FRM,83043005,rr,0.29,0.0,21642,COLLOBRIERES SAPC,28.8,same site
+FRM,83044001,rr,6.29,8.0,21643,COMPS-SUR-ARTUBY,22.5,none within 5 km
+FRM,83044003,rr,0.17,0.0,21643,COMPS-SUR-ARTUBY,22.5,same site
+FRM,83046001,rr,9.37,-234.0,21653,MONTFORT-SUR-ARGENS SAPC,30.0,none within 5 km
+FRM,83050007,rr,0.5,0.0,21645,DRAGUIGNAN SAPC,23.8,same site
+FRM,83061001,rr,0.42,0.0,21647,FREJUS,30.0,same site
+FRM,83069001,rr,1.19,0.0,11333,Hyeres,30.0,same site
+FRM,83069002,rr,0.23,-6.0,21649,PORQUEROLLES,30.0,same site
+FRM,83069003,rr,0.28,0.0,21650,ILE DU LEVANT,30.0,same site
+FRM,83083001,rr,0.24,0.0,21653,MONTFORT-SUR-ARGENS SAPC,30.0,same site
+FRM,83101001,rr,14.88,-76.0,21641,COGOLIN SAPC,22.5,none within 5 km
+FRM,83102005,rr,0.44,0.0,21655,REGUSSE,22.5,same site
+FRM,83124002,rr,0.18,0.0,21657,SEILLANS,22.5,same site
+FRM,83137001,rr,0.67,-1.0,21658,TOULON,30.0,same site
+FRM,83138002,rr,9.14,38.0,21657,SEILLANS,22.5,none within 5 km
+FRM,83145001,rr,14.56,213.0,21655,REGUSSE,22.5,none within 5 km
+FRM,83153001,rr,0.1,0.0,11248,Cap Cepet,30.0,same site
+FRM,84003002,rr,2.9,-20.0,21661,APT,12.8,nearby
+FRM,84007005,rr,0.25,0.0,11334,Avignon,26.0,same site
+FRM,84009002,rr,0.5,0.0,21662,LA BASTIDE DES JOURDANS,30.0,same site
+FRM,84015002,rr,15.75,-1053.0,21667,PUYMERAS,12.6,none within 5 km
+FRM,84017006,rr,17.03,-830.0,21119,ST-AUBAN,30.0,none within 5 km
+FRM,84025001,rr,0.56,0.0,21663,CABRIERES D AVIGNON,30.0,same site
+FRM,84031001,rr,0.43,1.0,11336,Carpentras,30.0,same site
+FRM,84035003,rr,10.56,72.0,21663,CABRIERES D AVIGNON,30.0,none within 5 km
+FRM,84037002,rr,7.58,-49.0,791,ORANGE,30.0,none within 5 km
+FRM,84082001,rr,11.98,-209.0,11336,Carpentras,30.0,none within 5 km
+FRM,84087001,rr,0.51,0.0,791,ORANGE,30.0,same site
+FRM,84107002,rr,0.24,0.0,21668,ST CHRISTOL,30.0,same site
+FRM,84118001,rr,4.58,-100.0,21661,APT,12.8,nearby
+FRM,84121001,rr,10.45,74.0,21662,LA BASTIDE DES JOURDANS,30.0,none within 5 km
+FRM,84125003,rr,12.56,115.0,21119,ST-AUBAN,30.0,none within 5 km
+FRM,84138001,rr,6.19,-61.0,21669,VISAN,30.0,none within 5 km
+FRM,84140001,rr,7.79,-193.0,21664,CADENET,12.5,none within 5 km
+FRM,84150001,rr,0.51,0.0,21669,VISAN,30.0,same site

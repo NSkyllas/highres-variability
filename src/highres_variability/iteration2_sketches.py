@@ -105,8 +105,9 @@ def cascade():
                title="Error at stations as a multiple of normal variation between years", title_fontsize=8)
     fig.suptitle("Sketch · Where errors appear: products along the chain, measures by variable", x=0.01, ha="left",
                  fontsize=11, fontweight="bold", color=INK)
-    fig.text(0.01, 0.955, "From the Session 17 tables, no new calculation. *E-OBS is gridded from stations, probably including many of the reference stations here, so its error is "
-             "a lower limit of gridding error,\nmixed with height and area effects (a point against a 0.1° cell). MERRA-2 and JRA-3Q without height correction. Monthly products: averages only. "
+    fig.text(0.01, 0.955, "From the Session 17 tables, no new calculation. *E-OBS v33.0e is gridded from stations, including 29 of our 29 Dutch and 47 of 48 German reference stations, "
+             "so there its error is circular and says nothing about gridding.\nIn Switzerland and France about 30 and 100 of ours are in E-OBS, so its error is a lower limit of gridding error, "
+             "mixed with height and area effects (a point against a 0.1° cell). MERRA-2 and JRA-3Q without height correction. Monthly products: averages only. "
              "\nNot shown: station uncertainty (needs its own measure), Dutch KNMI maps (only a mean difference is stored), SD between years, "
              "frost after warming and 14-day windows (no yearly value). France has no daily mean.", fontsize=6.5, color="#4a4a4a", va="top")
     fig.subplots_adjust(left=0.13, right=0.93, top=0.86, bottom=0.08, wspace=0.06, hspace=0.42)
