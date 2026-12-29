@@ -1,6 +1,6 @@
 """Offline tests of the reference check: Crossref is replaced by a fixed record."""
 
-from highres_variability import check_references as cr
+from src.highres_variability import check_references as cr
 
 RECORD = {
     "author": [{"family": "Karger"}, {"family": "Conrad"}],

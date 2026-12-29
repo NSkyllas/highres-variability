@@ -48,7 +48,7 @@ Run from the repository root.
 - `sh .agents/skills/housekeeping/check-skill-refs.sh --references` checks links
   between skill documents.
 - Before handing over a report or guide:
-  `python -m highres_variability.check_references docs/*.md` (network
+  `python -m src.highres_variability.check_references docs/*.md` (network
   needed) checks that every DOI link resolves and matches the author and
   year cited next to it. A formatted reference list (one reference per
   line, `doi:` at the end) gets the full check of authors, volume, pages

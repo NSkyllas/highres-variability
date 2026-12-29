@@ -1,6 +1,6 @@
 """Check references against Crossref before a text is handed over.
 
-Usage: python -m highres_variability.check_references FILE [FILE ...]
+Usage: python -m src.highres_variability.check_references FILE [FILE ...]
 
 A .md file is read for DOI links (https://doi.org/10...). Each link must
 resolve, and an author-year citation just before it ("Karger et al. (2017),
