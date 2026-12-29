@@ -249,3 +249,4 @@ Layer 1 of iteration 2 calculated at stations (`core`): seven metrics, two limit
 
 - Calculations of iteration 2 complete. [Report for discussion](iteration-2.md) ([PDF](../reports/iteration-2.pdf)): 19 of 39 predictions held. An independent reader checked the rendered pages; its points (wrong BIO2 summary, undefined summaries, unlabelled numbers, the KNMI maps' circularity, captions) are applied in this version.
 - Full VPS data cache backed up to the ThinkPad (`~/data/highres-vps-2026-12-30/`) before deleting WorldClim and daily files from the VPS.
+- Stopped for the night. Open: discuss the report; the duplicate check of the ThinkPad backup folder (running; deletes only byte-identical copies of `~/data/highres`); papers to download by hand (roadmap list, now including Fortini 2023 and Shin 2025 from Springer); the note to the CHELSA authors, unsent; checking the list of other products that publish bioclim variables (about ten), offered.
