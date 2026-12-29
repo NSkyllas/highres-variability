@@ -1,0 +1,266 @@
+"""The two iteration-2 summary figures (docs/roadmap.md, "Two summary figures"), from real data.
+
+figure1: how the metrics are made, at the Dutch station fixed in docs/weather-protocol.md.
+figure2: where errors appear, from the layer-1 and layer-2 results (and Session 17 for wet days).
+
+Run from the repository root: python -m src.highres_variability.iteration2_figures [figure1] [figure2]
+"""
+import sys
+import warnings
+from pathlib import Path
+
+import matplotlib.pyplot as plt
+import numpy as np
+import pandas as pd
+from matplotlib.patches import Patch, Rectangle
+
+from . import core
+from .sixteen import YEAR, draws, stations
+from .ten import DATES
+
+OUT = Path("results/iteration-2")
+INK, TEAL, SAND, CLAY, EMPTY, GREY = "#17364a", "#007f77", "#e3b778", "#c3582f", "#f1f1ef", "#6b6b6b"
+SIZE = [(0.5, TEAL, "small (≤ 0.5)"), (1.0, SAND, "moderate (≤ 1)"), (np.inf, CLAY, "large (> 1)")]
+REGIONS = [("NLD", "Netherlands"), ("CHE", "Switzerland"), ("DEC", "Central-eastern Germany"), ("FRM", "Mediterranean France")]
+COLOUR = {"Station": INK, "ERA5": CLAY, "CHELSA": TEAL}
+
+
+def style():
+    plt.rcParams.update({"font.family": ["Noto Sans", "DejaVu Sans"], "font.size": 7, "svg.fonttype": "path"})
+
+
+# ---------------------------------------------------------------- Figure 1
+
+def chosen_station(s):
+    """The Dutch station whose CHELSA error in mean frost days is the median (the lower middle one)."""
+    with np.load(core.KEEP / "core-NLD.npz") as f:
+        frost = f["yearly_frost"]
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", RuntimeWarning)
+        e = np.nanmean(frost[:, core.SOURCES.index("CHELSA")], -1) - np.nanmean(frost[:, 0], -1)
+    ok = np.flatnonzero(np.isfinite(e))
+    order = ok[np.argsort(e[ok])]
+    return order[(len(order) - 1) // 2], e
+
+
+def density(x, grid):
+    x = x[np.isfinite(x)][::2]
+    bw = 1.06 * x.std() * len(x) ** -0.2
+    return np.exp(-0.5 * ((grid[:, None] - x[None, :]) / bw) ** 2).sum(1) / (len(x) * bw * np.sqrt(2 * np.pi))
+
+
+def figure1():
+    s = stations()
+    i, err = chosen_station(s)
+    g = s[s.country == "NLD"].reset_index(drop=True)
+    names = pd.read_csv("results/1990-2019/stations.csv", dtype={"station": str}).drop_duplicates("station").set_index("station")["name"]
+    name = names.get(g.station[i], g.station[i]).title()
+    x = core.daily("NLD", s, core.faulty("NLD"))[i]
+    src = {n: core.SOURCES.index(n) for n in COLOUR}
+    tmin = {n: x[j, 1].astype(float) for n, j in src.items()}
+    tmax = {n: x[j, 2].astype(float) for n, j in src.items()}
+    with np.load(core.KEEP / "core-NLD.npz") as f:
+        frost = {n: f["yearly_frost"][i, j] for n, j in src.items()}
+        cold = {n: np.nanmean(f["yearly_cold"][i, j]) for n, j in src.items()}
+        hot_limit = {n: f["hot_limit"][i, j] for n, j in src.items()}
+
+    fig = plt.figure(figsize=(11.7, 7.8))
+    grid = fig.add_gridspec(2, 3, width_ratios=[1.35, 1, 1], wspace=0.32, hspace=0.45)
+
+    ax = fig.add_subplot(grid[0, :2])
+    t = np.linspace(-20, 22, 420)
+    top = 0
+    for n, c in COLOUR.items():
+        y = density(tmin[n], t)
+        top = max(top, y.max())
+        share = np.nanmean(tmin[n] < 0) * 100
+        ax.plot(t, y, color=c, lw=1.6, label=f"{n}: {share:.1f}% of days below 0 °C")
+    ys = density(tmin["Station"], t)
+    ax.fill_between(t[t <= 0], ys[t <= 0], color=INK, alpha=0.15, lw=0)
+    ax.axvline(0, color=INK, lw=0.9, ls="--")
+    ax.text(0.3, top * 1.02, "0 °C: a frost day if the minimum is below", fontsize=6.5, color=INK, va="bottom")
+    for k, (n, c) in enumerate(COLOUR.items()):
+        ax.plot([cold[n]], [top * (0.05 + 0.05 * k)], marker="v", color=c, ms=6)
+    ax.text(-19.8, top * 0.24, "mean coldest night\nof the year (▼)", fontsize=6.5, color=GREY)
+    q5, q95 = np.nanpercentile(tmin["Station"], [5, 95])
+    ax.annotate("", (q5, top * 1.12), (q95, top * 1.12), arrowprops=dict(arrowstyle="<->", color=GREY, lw=0.8))
+    ax.text((q5 + q95) / 2, top * 1.14, f"width at the station: 5th–95th percentile, {q5:.1f} to {q95:.1f} °C", fontsize=6.5, color=GREY, ha="center", va="bottom")
+    ax.set(ylim=(0, top * 1.28), xlim=(t[0], t[-1]), yticks=[])
+    ax.set_xlabel("Daily minimum temperature (°C), all days of the years used")
+    ax.legend(frameon=False, loc="upper left", fontsize=7)
+    ax.set_title("A  Daily distribution and where the limits sit", loc="left", fontsize=8.5, fontweight="bold", color=INK)
+
+    ax = fig.add_subplot(grid[0, 2])
+    summer = np.isin(DATES.month, range(4, 10))
+    t = np.linspace(0, 36, 300)
+    for n, c in COLOUR.items():
+        ax.plot(t, density(tmax[n][summer], t), color=c, lw=1.4)
+        ax.axvline(hot_limit[n], color=c, lw=0.9, ls="--" if n == "Station" else ":")
+    ax.text(hot_limit["Station"] + 0.4, ax.get_ylim()[1] * 0.95,
+            "hot-day limit:\n90th percentile\n" + "\n".join(f"{n} {hot_limit[n]:.1f} °C" for n in COLOUR), fontsize=6.5, color=INK, va="top")
+    ax.set(yticks=[])
+    ax.set_xlabel("Daily maximum (°C), April–September")
+    ax.set_title("B  The hot-day limit", loc="left", fontsize=8.5, fontweight="bold", color=INK)
+
+    ax = fig.add_subplot(grid[1, :2])
+    f = frost["Station"]
+    yrs = np.arange(1990, 2020)
+    ok = np.isfinite(f)
+    sm = core.summaries(f[None])
+    m, sd, trend, rsd, shift = (sm[k][0] for k in ("mean", "sd", "trend", "detrended_sd", "shift"))
+    tt = yrs[ok] - yrs[ok].mean()
+    ax.axhspan(m - sd, m + sd, color=INK, alpha=0.07, lw=0)
+    ax.axhline(m, color=INK, lw=0.8)
+    ax.plot(yrs, f, "o-", color=INK, ms=3, lw=0.8)
+    ax.plot(yrs[ok], m + trend / 10 * tt, color=CLAY, lw=1.2)
+    for a, b in ((1990, 2004), (2005, 2019)):
+        ax.plot([a, b], [np.nanmean(f[(yrs >= a) & (yrs <= b)])] * 2, color=TEAL, lw=2.2, solid_capstyle="butt")
+    ax.text(1990, m + sd + 1, f"mean {m:.0f} ± SD {sd:.0f} days between years", fontsize=6.5, color=INK, va="bottom")
+    ax.text(2019.4, m + trend / 10 * (2019 - yrs[ok].mean()), f"trend {trend:+.1f} days\nper decade\n(SD around it {rsd:.0f})", fontsize=6.5, color=CLAY, va="center")
+    ax.text(2012, np.nanmax(f), f"change between halves\n{shift:+.2f} SD", fontsize=6.5, color=TEAL, va="top", ha="center")
+    ax.set_xlim(1989, 2024.5)
+    ax.set_ylabel("Frost days per year")
+    ax.set_title("C  From days to years: the four summaries (station)", loc="left", fontsize=8.5, fontweight="bold", color=INK)
+
+    ax = fig.add_subplot(grid[1, 2])
+    for k, (n, c) in enumerate(COLOUR.items()):
+        v = frost[n][np.isfinite(frost[n])]
+        ax.scatter(k + np.linspace(-0.18, 0.18, len(v)), v, s=7, color=c, alpha=0.55, lw=0)
+        ax.errorbar(k + 0.32, v.mean(), yerr=v.std(ddof=1), fmt="o", color=c, ms=4, capsize=2, lw=1)
+    ax.set_xticks(range(len(COLOUR)), list(COLOUR))
+    ax.set_ylabel("Frost days per year")
+    ax.set_title("D  Yearly counts by source", loc="left", fontsize=8.5, fontweight="bold", color=INK)
+
+    for a in fig.axes:
+        for side in ("top", "right"):
+            a.spines[side].set_visible(False)
+    fig.suptitle(f"How the metrics are made: {name}, from daily values to yearly summaries", x=0.01, ha="left", fontsize=11, fontweight="bold", color=INK)
+    fig.text(0.01, 0.945, f"Station chosen by a rule fixed in advance: the Dutch station with the median CHELSA error in frost days ({err[i]:+.1f} days a year). "
+             "ERA5 and CHELSA at the station's cell. 1990–2019 without 2007 (published CHELSA fault).\n"
+             "A pooled distribution cannot show variation between years, so C and D count frost days year by year.", fontsize=6.5, color="#4a4a4a", va="top")
+    fig.subplots_adjust(left=0.06, right=0.97, top=0.86, bottom=0.08)
+    fig.savefig(OUT / "figure-1-metrics.png", dpi=170)
+    fig.savefig(OUT / "figure-1-metrics.pdf")
+
+
+# ---------------------------------------------------------------- Figure 2
+
+ROWS = [  # (group, label, layer, key)
+    ("Temperature", "Average temperature", 1, "temp"),
+    ("Temperature", "Hottest day", 1, "hot"),
+    ("Temperature", "Coldest night", 1, "cold"),
+    ("Temperature", "Frost days", 1, "frost"),
+    ("Temperature", "Hot-day limit", 1, "hot_limit"),
+    ("Temperature", "Daily range (BIO2)", 2, "bio2"),
+    ("Temperature", "Seasonality (BIO4)", 2, "bio4"),
+    ("Rain amount", "Annual rain", 1, "rain"),
+    ("Rain amount", "Wettest day", 1, "rx1"),
+    ("Rain amount", "Heavy-rain limit", 1, "heavy_limit"),
+    ("Rain amount", "Driest quarter (BIO17)", 2, "bio17"),
+    ("Rain frequency", "Wet days", 17, "wet_days"),
+    ("Rain frequency", "Longest dry spell", 1, "dry"),
+]
+COLS = [("E-OBS*", "EOBS"), ("E-OBS\naway†", "EOBS away"), ("MERRA-2", "MERRA-2"), ("JRA-3Q", "JRA-3Q"), ("ERA5", "ERA5"),
+        ("ERA5-\nLand", "Land"), ("AgERA5", "AgERA5"), ("CHELSA", "CHELSA"), ("Terra-\nClimate", "TerraClimate"), ("World-\nClim", "WorldClim")]
+STAGE = [("Gridded stations", 0, 1), ("Reanalyses", 2, 4), ("Built on ERA5", 5, 7), ("Monthly", 8, 9)]
+
+
+def away(c, s, key):
+    """E-OBS's scaled error at stations more than 5 km from any E-OBS station (Switzerland and France only)."""
+    if c not in ("CHE", "FRM"):
+        return np.nan
+    g = s[s.country == c].reset_index(drop=True)
+    match = pd.read_csv(OUT / "eobs-stations.csv", dtype={"station": str})
+    var = "rr" if key in ("rain", "rx1", "heavy_limit", "dry") else "tn"
+    kind = g.station.map(match[(match.region == c) & (match.variable == var)].set_index("station")["match"]).to_numpy()
+    with np.load(core.KEEP / f"core-{c}.npz") as f, warnings.catch_warnings():
+        warnings.simplefilter("ignore", RuntimeWarning)
+        scale = {"hot_limit": "hot", "heavy_limit": "rx1"}.get(key, key)
+        sd = np.nanstd(f[f"yearly_{scale}"][:, 0], -1, ddof=1)
+        if key.endswith("_limit"):
+            v = f[key]
+        else:
+            v = np.nanmean(f[f"yearly_{key}"], -1)
+    j = core.SOURCES.index("EOBS")
+    e = (v[:, j] - v[:, 0]) / sd
+    ok = (kind == "none within 5 km") & np.isfinite(e)
+    a = core.aggregate(e, g.block.to_numpy(), ok)
+    return a["mae"]
+
+
+def cell(c, s, layer, key, source, t1, t2, s17):
+    if source == "EOBS away":
+        return away(c, s, key) if layer == 1 else np.nan
+    if layer == 1:
+        q = t1[(t1.region == c) & (t1.metric == key) & (t1.source == source) & t1.summary.isin(["mean", "limit"])]
+        return q.mae.iloc[0] if len(q) else np.nan
+    if layer == 2:
+        q = t2[(t2.region == c) & (t2.variable == key) & (t2.source == source)]
+        return q.mae_scaled.iloc[0] if len(q) else np.nan
+    amount, rean = s17
+    a = amount[(amount.region == c) & (amount.measure == key)]
+    if source in ("MERRA-2", "JRA-3Q"):
+        q = rean[(rean.region == c) & (rean.measure == key) & (rean.state == "raw") & (rean.reanalysis == source)].error
+        return q.iloc[0] / a.yearly_sd.dropna().iloc[0] if len(q) and len(a.yearly_sd.dropna()) else np.nan
+    q = a[a["product"] == source].ratio
+    return q.iloc[0] if len(q) else np.nan
+
+
+def figure2():
+    s = stations()
+    t1, t2 = pd.read_csv(OUT / "core-scores.csv"), pd.read_csv(OUT / "bioclim-scores.csv")
+    s17 = pd.read_csv("results/session-17/amount.csv"), pd.read_csv("results/session-17/reanalysis-scores.csv")
+    fig, axes = plt.subplots(2, 2, figsize=(11.7, 10))
+    values = []
+    for ax, (code, name) in zip(axes.flat, REGIONS):
+        for i, (_, label, layer, key) in enumerate(ROWS):
+            for j, (_, source) in enumerate(COLS):
+                v = cell(code, s, layer, key, source, t1, t2, s17)
+                values.append(dict(region=code, row=label, layer=layer, source=source, value=v))
+                face = EMPTY if not np.isfinite(v) else next(c for limit, c, _ in SIZE if v <= limit)
+                circular = source == "EOBS" and code in ("NLD", "DEC") and np.isfinite(v)
+                ax.add_patch(Rectangle((j + 0.04, i + 0.04), 0.92, 0.92, facecolor=face, edgecolor="white", linewidth=1.5, alpha=0.3 if circular else 1))
+                text = "–" if not np.isfinite(v) else f"{v:.1f}" if v < 10 else f"{v:.0f}"
+                colour = "#9a9a9a" if face == EMPTY else INK if circular else "white" if face in (TEAL, CLAY) else INK
+                ax.text(j + 0.5, i + 0.5, text, ha="center", va="center", color=colour, fontsize=6.5)
+        ax.set_xlim(0, len(COLS))
+        ax.set_ylim(len(ROWS), -1.25)
+        ax.set_xticks(np.arange(len(COLS)) + 0.5, [c for c, _ in COLS], fontsize=6.3)
+        ax.xaxis.tick_top()
+        ax.tick_params(axis="x", pad=2)
+        ax.set_yticks(np.arange(len(ROWS)) + 0.5, [label for _, label, _, _ in ROWS] if ax in axes[:, 0] else [])
+        ax.tick_params(length=0, colors=INK)
+        for side in ax.spines.values():
+            side.set_visible(False)
+        prev = None
+        for i, (group, _, _, _) in enumerate(ROWS):
+            if group != prev:
+                if ax in axes[:, 1]:
+                    ax.text(len(COLS) + 0.15, i + 0.1, group.upper().replace(" ", "\n"), ha="left", va="top", fontsize=5.5, color=GREY, fontweight="bold")
+                if prev is not None:
+                    ax.axhline(i, color="white", linewidth=3)
+                prev = group
+        for label, a, b in STAGE:
+            ax.annotate("", (a + 0.08, -0.25), (b + 0.92, -0.25), arrowprops=dict(arrowstyle="-", color="#9a9a9a", lw=0.8))
+            ax.text((a + b + 1) / 2, -0.32, label, ha="center", va="bottom", fontsize=6, color=GREY)
+        ax.set_title(name, loc="left", fontsize=9, fontweight="bold", color=INK, pad=4)
+    handles = [Patch(facecolor=c, label=l) for _, c, l in SIZE] + [Patch(facecolor=EMPTY, label="not available")]
+    fig.legend(handles=handles, loc="lower center", ncol=4, frameon=False, fontsize=7.5,
+               title="Error in the 30-year average at stations, as a multiple of normal variation between years", title_fontsize=8)
+    fig.suptitle("Where errors appear: products along the chain, measures by variable", x=0.01, ha="left", fontsize=11, fontweight="bold", color=INK)
+    fig.text(0.01, 0.958,
+             "Iteration 2, layers 1 and 2 (BIO rows), 1990–2019; temperature without years of known CHELSA faults (2007; 2002 and 2016 in Switzerland). Wet days from Session 17. "
+             "Mean absolute error over stations ÷ each station's SD between years.\n"
+             "*E-OBS is gridded from stations, including 29 of our 29 Dutch and 47 of 48 German ones (faded: circular there). †E-OBS at stations more than 5 km from any E-OBS station "
+             "(Switzerland and France): a fairer gridding error.\nMERRA-2 and JRA-3Q without height correction. Not shown: station uncertainty, the Dutch KNMI maps, year-to-year variation "
+             "(right for temperature outside Switzerland, layer 1), and order of days (layer 3).", fontsize=6.3, color="#4a4a4a", va="top")
+    fig.subplots_adjust(left=0.13, right=0.93, top=0.85, bottom=0.08, wspace=0.06, hspace=0.36)
+    fig.savefig(OUT / "figure-2-cascade.png", dpi=170)
+    fig.savefig(OUT / "figure-2-cascade.pdf")
+    pd.DataFrame(values).to_csv(OUT / "figure-2-cascade.csv", index=False, float_format="%.4g")
+
+
+if __name__ == "__main__":
+    style()
+    for name in sys.argv[1:] or ["figure1", "figure2"]:
+        globals()[name]()
