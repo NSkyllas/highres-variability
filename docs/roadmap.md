@@ -103,7 +103,7 @@ Compare all supported distribution types across products, regions, terrain and t
 
 **Protocol written, nothing calculated.** [Protocol](bioclim-protocol.md). A supplement between Sessions 17 and 18, outside the numbering and outside the [core set](core-set.md).
 
-Calculate the 19 bioclimatic variables from stations, CHELSA, ERA5, TerraClimate and WorldClim historical weather in all four regions. Score the 1990–2019 averages against stations, and use yearly values to show what the averages hide. Calculation waits for the maintainer's approval of the protocol and for access to the data cache, which is not on this machine.
+Calculate the 19 bioclimatic variables from stations, CHELSA, ERA5, TerraClimate and WorldClim historical weather in all four regions. Score the 1990–2019 averages against stations, and use yearly values to show what the averages hide. **Paused on 29 December 2026.** The maintainer finishes GeeseWind first. The data cache is on their ThinkPad; space is made on this machine afterwards. Calculation then waits only for their approval of the protocol.
 
 ### 18. Comprehensive reading report
 
