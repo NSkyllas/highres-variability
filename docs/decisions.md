@@ -170,3 +170,7 @@ The maintainer trusts the independent reader as the first layer of feedback, and
 ## 2026-12-29 · A core set
 
 The maintainer asked for a simple core of variables, metrics and methods that connects to their earlier papers, while keeping all work done so far. They agreed the [core set](core-set.md): four CHELSA variables, seven annual metrics, two local limits (hottest 10% of April–September days, wettest 5% of wet days) and four summaries across years. The growing season stays outside the core. Earlier results are unchanged and become extensions.
+
+## 2026-12-29 · Bioclimatic variables as a supplement
+
+The maintainer asked to add the 19 bioclimatic variables outside the core, with an evaluation. They are a supplement between Sessions 17 and 18, like Synthesis A. The [protocol](bioclim-protocol.md) fixes definitions, scoring and predictions before any calculation. Monthly mean temperature is the average of minimum and maximum, so all products and regions use the same inputs. The four variables that pick a quarter by another variable are reported but not scored.

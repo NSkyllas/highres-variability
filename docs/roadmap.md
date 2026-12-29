@@ -99,6 +99,12 @@ Compare all supported distribution types across products, regions, terrain and t
 
 **Discuss before concluding.** From 22 December 2026, results are explained to the maintainer first. Conclusions are written as settled only after they have understood and agreed. This includes the comparison of reanalyses.
 
+### Bioclim supplement · The 19 bioclimatic variables
+
+**Protocol written, nothing calculated.** [Protocol](bioclim-protocol.md). A supplement between Sessions 17 and 18, outside the numbering and outside the [core set](core-set.md).
+
+Calculate the 19 bioclimatic variables from stations, CHELSA, ERA5, TerraClimate and WorldClim historical weather in all four regions. Score the 1990–2019 averages against stations, and use yearly values to show what the averages hide. Calculation waits for the maintainer's approval of the protocol and for access to the data cache, which is not on this machine.
+
 ### 18. Comprehensive reading report
 
 **Planned. Scope changed by the maintainer on 22 December 2026.** Write one long report that lets the maintainer take their time, follow the whole project and understand exactly what was done, what was found and why. It is a text to learn from and not a manuscript, so completeness and clarity come before brevity.
