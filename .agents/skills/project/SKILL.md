@@ -24,7 +24,8 @@ Use the solo workflow in this section where it differs from the guidelines.
 
 Start with the `science-session` skill. It says when to load the other `science-*` skills. The field skill here is `science-climate-ecology`. This project adds:
 
-- **Science skills are frozen** since 22 December 2026, while we try them here. Do not edit them. Note what helps, gets in the way or is missing in `docs/feedback/skills.md`, one line each. The maintainer decides when to revise them.
+- **Science skills come from the maintainer's fork** (`NSkyllas/agent-baseline`) since 29 December 2026, synced by a daily PR to `main`; merge `main` into `pilot` to get them. Do not edit them here. Note what helps, gets in the way or is missing in `docs/feedback/skills.md`, one line each; a change goes to the fork.
+- **Core set.** Start from `docs/core-set.md`. Other measures are extensions of it.
 - **Plan.** The official 18-session plan is `docs/roadmap.md`. Read it before a session, and follow its "Required review after every session" afterwards. Log the review in `docs/log.md` and decisions in `docs/decisions.md`. Tell the user how the session fits the plan and what the next numbered objective is.
 - **Scope.** Analysis, calculation and validation of existing climate products. Do not develop or improve downscaling methods.
 - **Protocols** are `docs/session-<n>-protocol.md`.
