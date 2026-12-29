@@ -1,6 +1,7 @@
 """The two iteration-2 summary figures (docs/roadmap.md, "Two summary figures"), from real data.
 
 figure1: how the metrics are made, at the Dutch station fixed in docs/weather-protocol.md.
+figure1b: the same daily distributions at three stations in three environments (rule in the same protocol).
 figure2: where errors appear, from the layer-1 and layer-2 results (and Session 17 for wet days).
 
 Run from the repository root: python -m src.highres_variability.iteration2_figures [figure1] [figure2]
@@ -141,6 +142,95 @@ def figure1():
     fig.subplots_adjust(left=0.06, right=0.97, top=0.86, bottom=0.08)
     fig.savefig(OUT / "figure-1-metrics.png", dpi=170)
     fig.savefig(OUT / "figure-1-metrics.pdf")
+
+
+# ---------------------------------------------------------------- Figure 1b
+
+ENVIRONMENTS = [("NLD", "Lowland by the sea"), ("CHE", "High mountains"), ("FRM", "Mediterranean coast")]
+
+
+def station_names():
+    out = pd.read_csv("results/1990-2019/stations.csv", dtype={"station": str}).drop_duplicates("station").set_index("station")["name"].str.title()
+    swiss = pd.read_csv(core.ROOT / "session6/smn-stations.csv", sep=";", encoding="latin-1").set_index("station_abbr")["station_name"]
+    french = pd.read_csv("results/session-16/station-metadata.csv", dtype={"station": str}).set_index("station")["name"].str.title()
+    return pd.concat([out, swiss, french])
+
+
+def environment_station(c, s):
+    """The station of one environment by the rule in docs/weather-protocol.md (Figure 1b)."""
+    g = s[s.country == c].reset_index(drop=True)
+    group = {"NLD": np.ones(len(g), bool), "CHE": (g.height >= 1500).to_numpy(), "FRM": (g.coast_km <= 20).to_numpy()}[c]
+    with np.load(core.KEEP / f"core-{c}.npz") as f:
+        years = np.min([np.isfinite(f[f"yearly_{m}"][:, 0]).sum(-1) for m in ("cold", "hot", "rain")], 0)
+        with warnings.catch_warnings():
+            warnings.simplefilter("ignore", RuntimeWarning)
+            e = np.nanmean(f["yearly_temp"][:, core.SOURCES.index("CHELSA")] - f["yearly_temp"][:, 0], -1)
+    ok = np.flatnonzero(group & (years >= 20) & np.isfinite(e))
+    order = ok[np.argsort(e[ok])]
+    return order[(len(order) - 1) // 2], e, len(ok), g
+
+
+def figure1b():
+    s = stations()
+    names = station_names()
+    src = {n: core.SOURCES.index(n) for n in COLOUR}
+    fig, axes = plt.subplots(3, 3, figsize=(11.7, 8.6), gridspec_kw=dict(wspace=0.18, hspace=0.55))
+    for r, (c, label) in enumerate(ENVIRONMENTS):
+        i, err, n_ok, g = environment_station(c, s)
+        temp = core.daily(c, s, core.faulty(c))[i]
+        rain = core.daily(c, s)[i]
+        with np.load(core.KEEP / f"core-{c}.npz") as f:
+            hot = {n: f["hot_limit"][i, j] for n, j in src.items()}
+            heavy = {n: f["heavy_limit"][i, j] for n, j in src.items()}
+        name = str(names.get(g.station[i], g.station[i])).replace("_", " ")
+        where = f"{label}: {name}, {max(g.height[i], 0):.0f} m"
+
+        ax = axes[r, 0]
+        t = np.linspace(-35, 27, 400)
+        for n, col in COLOUR.items():
+            v = temp[src[n], 1].astype(float)
+            ax.plot(t, density(v, t), color=col, lw=1.4, label=f"{n}: {np.nanmean(v[np.isfinite(v)] < 0) * 100:.0f}% below 0 °C")
+        ax.axvline(0, color=INK, lw=0.8, ls="--")
+        ax.set_xlabel("Daily minimum (°C), all days")
+        ax.legend(frameon=False, loc="upper left", fontsize=6.5, handlelength=1.2)
+        ax.set_title(f"{where}\nCHELSA error in mean temperature {err[i]:+.2f} °C (median of {n_ok})", loc="left", fontsize=7.5, color=INK)
+
+        ax = axes[r, 1]
+        t = np.linspace(-15, 42, 400)
+        for n, col in COLOUR.items():
+            ax.plot(t, density(temp[src[n], 2].astype(float)[core.SUMMER], t), color=col, lw=1.4, label=f"{n}: limit {hot[n]:.1f} °C")
+            ax.axvline(hot[n], color=col, lw=0.9, ls="--" if n == "Station" else ":")
+        ax.set_xlabel("Daily maximum (°C), April–September")
+        ax.legend(frameon=False, loc="upper left", fontsize=6.5, handlelength=1.2)
+
+        ax = axes[r, 2]
+        t = np.linspace(0, np.log10(200), 400)
+        for n, col in COLOUR.items():
+            v = rain[src[n], 3].astype(float)
+            v = v[np.isfinite(v)]
+            ax.plot(10 ** t, density(np.log10(v[v >= 1]), t), color=col, lw=1.4, label=f"{n}: {np.mean(v >= 1) * 100:.0f}% wet, limit {heavy[n]:.0f} mm")
+            ax.axvline(heavy[n], color=col, lw=0.9, ls="--" if n == "Station" else ":")
+        ax.set_xscale("log")
+        for a in axes[r]:
+            a.set_ylim(0, a.get_ylim()[1] * 1.45)
+        ax.set_xticks([1, 3, 10, 30, 100], ["1", "3", "10", "30", "100"])
+        ax.set_xlabel("Rain on wet days (mm, log scale)")
+        ax.legend(frameon=False, loc="upper left", fontsize=6.5, handlelength=1.2)
+
+    for col, title in enumerate(["Frost: the 0 °C line", "Heat: the hot-day limit (90th percentile)", "Rain: the heavy-rain limit (95th percentile)"]):
+        axes[0, col].annotate(title, (0, 1.36), xycoords="axes fraction", fontsize=8.5, fontweight="bold", color=INK)
+    for a in axes.flat:
+        a.set_yticks([])
+        for side in ("top", "right", "left"):
+            a.spines[side].set_visible(False)
+    fig.suptitle("The same daily distributions in three environments", x=0.01, ha="left", fontsize=11, fontweight="bold", color=INK)
+    fig.text(0.01, 0.962, "One station per environment, chosen by a rule fixed in advance: the median CHELSA error in mean temperature within the group "
+             "(all Dutch stations; Swiss stations at 1,500 m or higher; French stations within 20 km of the coast).\n"
+             "ERA5 and CHELSA at the station's cell; dashed lines: station limits, dotted: product limits. "
+             "Temperature 1990–2019 without 2007 (and 2002 and 2016 in Switzerland); rain all years.", fontsize=6.5, color="#4a4a4a", va="top")
+    fig.subplots_adjust(left=0.03, right=0.99, top=0.83, bottom=0.06)
+    fig.savefig(OUT / "figure-1b-environments.png", dpi=170)
+    fig.savefig(OUT / "figure-1b-environments.pdf")
 
 
 # ---------------------------------------------------------------- Figure 2
