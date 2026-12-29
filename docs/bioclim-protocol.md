@@ -79,4 +79,8 @@ A failed prediction is shown as prominently as a confirmed one.
 
 - **Post hoc, 29 December 2026. Years with known CHELSA faults.** As in [layer 1](core-protocol.md), 2007 is left out everywhere, and 2002 and 2016 in Switzerland. Several variables mix temperature and rain, so the rule applies to all 19 variables, not only to temperature. This replaces the planned Swiss-only exclusion of 2016 and the check without 1991, 2002 and 2007.
 - **Choices the protocol left open, made before reading results.** "Median error label" in B2 is the label of the median absolute scaled error at stations, averaged as ranks (small 0, moderate 1, large 2) over the variables of each group. In B3 the daily rain measures are layer 1's median scaled errors of the wettest day and the longest dry spell for CHELSA, and a region holds when even the worst of the five monthly amounts is better than the better of the two. Intervals resample three-year blocks of years and 50 km blocks of stations together.
-- **Side check not yet done.** The official CHELSA and WorldClim layers are compared separately.
+- **Side check done (30 December 2026), descriptive** ([table](../results/iteration-2/bioclim-side-check.csv), `bioclim_side.py`).
+  - **Scaling.** Both official products store BIO4 as 100 × the SD of monthly means in °C. After dividing by 100 it matches ours: 5.34 against 5.38 at the Dutch median, 6.70 against 6.70 in Switzerland. CHELSA stores BIO3 as a fraction (0.31), where ours and WorldClim's are percentages (31–36).
+  - **BIO16–19 are sums,** like ours: official CHELSA over ours is 0.98–1.10.
+  - **Remaining differences** reflect the different periods and inputs. Official CHELSA rain for 1981–2010 is 3–10% above ours in Switzerland, while WorldClim is 6–15% below ours.
+  - **WorldClim** used the 2.5-minute layers (about 4.6 km), because the 30-second set is a 10 GB download.
