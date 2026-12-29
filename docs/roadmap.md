@@ -103,7 +103,7 @@ Compare all supported distribution types across products, regions, terrain and t
 
 **Protocol written, nothing calculated.** [Protocol](bioclim-protocol.md). A supplement between Sessions 17 and 18, outside the numbering and outside the [core set](core-set.md).
 
-Calculate the 19 bioclimatic variables from stations, CHELSA, ERA5, TerraClimate and WorldClim historical weather in all four regions. Score the 1990–2019 averages against stations, and use yearly values to show what the averages hide. **Paused on 29 December 2026.** The maintainer finishes GeeseWind first. The data cache is on their ThinkPad; space is made on this machine afterwards. Calculation then waits only for their approval of the protocol.
+Calculate the 19 bioclimatic variables from stations, CHELSA, ERA5, TerraClimate and WorldClim historical weather in all four regions. Score the 1990–2019 averages against stations, and use yearly values to show what the averages hide. **Resumed on 29 December 2026.** The maintainer moved the iteration-2 calculations ahead of GeeseWind and of Session 18, and asked for all of them, which approves this protocol. It is calculated as layer 2 of iteration 2.
 
 ### 18. Comprehensive reading report
 
@@ -140,7 +140,7 @@ Say plainly which questions and rules were written before the results. Written p
 
 ### After Session 18 · Iteration 2, manuscript and analysis in three layers
 
-**Planned on 29 December 2026, not started.** Starts once the maintainer has read the Session 18 report. Sessions 1–18 are iteration 1. Iteration 2 builds the manuscript, and the analysis behind it, in three layers with decreasing detail.
+**Planned on 29 December 2026. Calculations started the same day,** before Session 18, at the maintainer's request. Protocols: [layer 1](core-protocol.md), [layer 2](bioclim-protocol.md), [layer 3](weather-protocol.md). Station data are copied here from the ThinkPad in batches; maps are calculated on the ThinkPad, where the grids are. Sessions 1–18 are iteration 1. Iteration 2 builds the manuscript, and the analysis behind it, in three layers with decreasing detail.
 
 1. **Core.** The [core set](core-set.md) with the full analysis: all products, regions and methods, recalculated on one common basis (stations, years, 2016 rule). Add the monthly errors of minimum and maximum temperature and precipitation as a diagnostic, since layer 2 depends on them.
 2. **Bioclim.** The [bioclim supplement](bioclim-protocol.md) in less detail. Its main point is what 30-year averages hide from year to year. Where its errors come from goes in one table.

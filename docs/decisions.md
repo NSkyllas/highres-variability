@@ -194,3 +194,7 @@ The maintainer asked for a figure that shows how the metrics are derived from on
 ## 2026-12-29 · Cascade rows by variable
 
 A first sketch of the cascade grid, from the Session 17 tables, showed that errors do not grow with the complexity of a measure. They depend on the region and on whether a measure counts rainy days: wet days, a simple count, was the worst row almost everywhere. The maintainer agreed to order the rows by variable instead: temperature, rain amount, rain frequency, then joint conditions. This order follows from the physics, not from the result. See the [roadmap](roadmap.md).
+
+## 2026-12-29 · Iteration-2 calculations first
+
+The maintainer changed priorities: complete all planned calculations of iteration 2 (the core set, the bioclimatic variables, the daily distributions and the two summary figures) before GeeseWind and before Session 18. Agreed after discussion: station data, about 2–7 GB, are copied to this server; the large gridded inputs stay on the ThinkPad and the map calculations run there. Layers 1 and 3 get their own protocols before scoring ([core](core-protocol.md), [weather](weather-protocol.md)); the request for all calculations approves the [bioclim protocol](bioclim-protocol.md). The ThinkPad's key may only upload into the data cache on this server.

@@ -233,4 +233,5 @@ Sketched both iteration-2 summary figures in `results/iteration-2/`. The cascade
 
 Matched our reference stations to the official E-OBS v33.0e station lists. E-OBS contains almost all Dutch and German reference stations, so its small errors there are circular; in Switzerland and France about 110 of ours are not in E-OBS, which allows a fair test of gridding in iteration 2. The cascade caption says so.
 
-Session 17 still waits for the maintainer's reading, and Session 18 follows it.
+Found the 150 GB data cache on the ThinkPad. The maintainer moved the iteration-2 calculations ahead of GeeseWind and Session 18. Wrote the protocols for layers 1 and 3, and started copying the station data here.
+
