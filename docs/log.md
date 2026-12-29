@@ -243,3 +243,9 @@ Layer 1 of iteration 2 calculated at stations (`core`): seven metrics, two limit
 - `core_maps.py` now works one variable at a time, so that Swiss daily files can be copied, processed and deleted in batches; its percentile limits are computed by blocks of cells. Re-run for the Netherlands: all 76 layers match the first run (largest change: BIO8 median 16.40 → 16.38 °C). Dutch maps in `results/iteration-2/maps-NLD/`. Swiss tasmin and tasmax are processed; rain and mean temperature follow.
 - Swiss maps done (`results/iteration-2/maps-CHE/`, 76 layers, `summary.csv`, two atlases), from the Session 10 land-pixel files copied from the ThinkPad in two batches of about 3 GB; each batch was deleted from the VPS after processing. Temperature and bioclim leave out 2002, 2007 and 2016. No maps for Germany or France: there are no CHELSA grids for them in the cache.
 - Checked iteration 2 against every iteration-1 method. The maintainer chose thirteen to repeat as explanations of CHELSA, without new variables; merged into five analyses with a [protocol](explaining-protocol.md) committed before calculating.
+- Explaining analyses calculated (`explaining.py`, `results/iteration-2/explaining-*.csv`): 8 of 17 predictions hold. Side check of our bioclim definitions against the official CHELSA V2.1 and WorldClim 2.1 layers (`bioclim_side.py`): they agree once CHELSA's BIO4 is divided by 100.
+
+## 30 December 2026 · Iteration 2 report
+
+- Calculations of iteration 2 complete. [Report for discussion](iteration-2.md) ([PDF](../reports/iteration-2.pdf)): 19 of 39 predictions held. An independent reader checked the rendered pages; its points (wrong BIO2 summary, undefined summaries, unlabelled numbers, the KNMI maps' circularity, captions) are applied in this version.
+- Full VPS data cache backed up to the ThinkPad (`~/data/highres-vps-2026-12-30/`) before deleting WorldClim and daily files from the VPS.
