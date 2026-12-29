@@ -57,11 +57,30 @@ A failed prediction is shown as prominently as a confirmed one.
 
 Figure 1 shows one station, chosen now: the Dutch station whose CHELSA error in mean frost days is the median of the Dutch stations (the lower of the two middle ones if the number is even). Its ERA5 and CHELSA cells are drawn beside it.
 
+## Figure 1b stations: three environments
+
+Figure 1b (added 29 December 2026, before any station-level look at it) puts Figure 1's daily distributions side by side for three very different places. Each environment gets one station, chosen by this rule.
+
+1. **Groups.**
+   - **Lowland by the sea:** all Dutch stations.
+   - **High mountains:** Swiss stations at 1,500 m or higher.
+   - **Mediterranean coast:** French stations within 20 km of the coast.
+2. **Eligible stations.** A station must have at least 20 complete years of daily minimum, daily maximum and rain.
+3. **Choice.** Within each group, take the station whose CHELSA error in mean temperature (the midpoint, as scored in layer 1) is the group's median, the lower of the two middle ones if the number is even. Mean temperature is not drawn in the figure, so the choice does not depend on what the figure shows.
+4. **Content.**
+   - **Three columns:**
+     - daily minimum on all days, with the 0 °C frost line and the share of days below it;
+     - daily maximum from April to September, with each source's hot-day limit;
+     - rain on wet days (≥ 1 mm) on a log axis, with each source's heavy-rain limit and the share of wet days.
+   - **Sources and their cells:** Station, ERA5 and CHELSA, as in Figure 1.
+   - **Years left out:** the same faulty years for temperature as everywhere else.
+
 ## Outputs
 
 - One table per region of the percentiles, ratios and order measures by product.
 - The table of links between core errors and distribution errors.
 - Figure 1 with real data.
+- Figure 1b: three stations in three environments.
 
 ## Changes after scoring
 
