@@ -1,0 +1,5 @@
+region,a4_stations,a4_slope_per_km,a4_r2,a4_median_abs_correction,a3_stations,a3_median_excess,a5_below_stations,a5_below_median,a5_above_stations,a5_above_median,a5_below_era5,a5_below_step,a5_above_era5,a5_above_step,a6_stations,a6_median_abs,a6_station_wet,a6_era5_wet,a6_chelsa_wet
+NLD,25,3.973,0.7594,0.03952,0,,0,,0,,,,,,26,0.007162,0.3558,0.4393,0.4464
+CHE,82,5.907,0.9884,2,32,0.003865,36,-3.535,13,-1.683,-8.569,-3.532,1.464,-3.192,86,0.02113,0.3415,0.5155,0.4937
+DEC,48,4.968,0.9917,0.171,2,-0.08062,0,,6,-1.613,,,-0.5055,-3.156,48,0.02918,0.307,0.4302,0.4045
+FRM,142,5.824,0.9729,0.7197,6,0.02247,7,-0.2776,10,-0.7452,-1.317,0.4998,2.833,-0.755,152,0.01034,0.1917,0.2797,0.284

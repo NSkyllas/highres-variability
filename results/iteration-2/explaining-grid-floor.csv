@@ -1,0 +1,22 @@
+metric,product,stations,mae,median,sd_ratio
+temp,map,25,0.03988,0.01181,0.996
+temp,CHELSA,25,0.2319,0.2249,0.9759
+temp,CHELSA against map,25,0.2061,0.2001,0.9794
+rain,map,25,0.425,0.4324,0.995
+rain,CHELSA,25,0.3994,0.354,0.9458
+rain,CHELSA against map,25,0.1294,-0.01432,0.9441
+frost,map,25,0.07521,0.0198,0.9983
+frost,CHELSA,25,0.5859,-0.5618,1.063
+frost,CHELSA against map,25,0.5931,-0.5551,1.034
+rx1,map,25,0.1207,-0.01548,0.7973
+rx1,CHELSA,25,0.7804,-0.7757,0.5945
+rx1,CHELSA against map,25,0.77,-0.7891,0.7576
+dry,map,25,0.09984,-0.06926,0.9903
+dry,CHELSA,25,0.3891,-0.3685,0.88
+dry,CHELSA against map,25,0.3379,-0.3709,0.9353
+hot,map,25,0.07092,-0.05018,0.9825
+hot,CHELSA,25,1.205,-1.004,0.9943
+hot,CHELSA against map,25,1.149,-0.8946,1.02
+cold,map,25,0.06554,0.05619,0.9822
+cold,CHELSA,25,0.564,0.5165,0.9093
+cold,CHELSA against map,25,0.5217,0.5029,0.9177

@@ -1,0 +1,18 @@
+prediction,text,holds,detail
+A1,Most remaining error is ERA5's,True,43 of 45 cells not small (0.96); added by CHELSA: CHE temp trend; CHE rx1 mean
+A2,The height step explains CHELSA's temperature gain,True,CHE temp 0.91; CHE hot 1.02; CHE cold 0.93; DEC temp 0.87; FRM temp 1.03; FRM hot 0.81
+A3,Daily lapse rates add year-to-year variation where the gap is large (CHE),False,NLD +nan (0 stations); CHE +0.004 (32 stations); DEC -0.081 (2 stations); FRM +0.022 (6 stations)
+A4,The correction follows the height gap,True,NLD slope 3.97 °C/km R² 0.76 median |corr| 0.04; CHE slope 5.91 °C/km R² 0.99 median |corr| 2.00; DEC slope 4.97 °C/km R² 0.99 median |corr| 0.17; FRM slope 5.82 °C/km R² 0.97 median |corr| 0.72
+A5,"Valley cold air missed: coldest night too warm below the ERA5 surface, too cold above (CHE)",False,"NLD below +nan °C (n 0), above +nan °C (n 0); CHE below -3.54 °C (n 36), above -1.68 °C (n 13); DEC below +nan °C (n 0), above -1.61 °C (n 6); FRM below -0.28 °C (n 7), above -0.75 °C (n 10)"
+A6,Rain frequency is passed on,True,NLD 0.007; CHE 0.021; DEC 0.029; FRM 0.010
+B1,The grid floor is small for averages,True,temp 0.04; rain 0.42
+B2,"The floor shares CHELSA's direction, at most a third of its size",False,frost map +0.02 CHELSA -0.56; rx1 map -0.02 CHELSA -0.78; dry map -0.07 CHELSA -0.37
+B3,Gridding narrows the spread of the wettest day,True,map SD ratio 0.80
+B4,E-OBS worse away from its stations,False,CHE rx1 1.83 (38/48); CHE dry 0.98 (38/48); CHE cold 1.31 (36/46); FRM rx1 1.55 (94/58); FRM dry 1.51 (94/58); FRM cold 1.99 (90/52)
+C1,"CHELSA recovers local differences in temperature averages (CHE, FRM)",False,CHE temp 0.74 vs ERA5 0.21; CHE hot 0.80 vs ERA5 0.20; CHE cold 0.45 vs ERA5 0.23; FRM temp 0.59 vs ERA5 0.41; FRM hot 0.52 vs ERA5 0.32; FRM cold 0.36 vs ERA5 0.34
+C2,CHELSA does not recover local differences in variability,True,CHE hot 0.38 (n 87); CHE cold 0.12 (n 96); CHE rx1 0.45 (n 89); CHE frost 0.33 (n 63); CHE dry 0.32 (n 72); DEC hot 0.00 (n 20); DEC cold 0.32 (n 22); DEC rx1 0.41 (n 17); DEC frost 0.23 (n 13); DEC dry 0.24 (n 21); FRM hot 0.18 (n 131); FRM cold 0.37 (n 268); FRM rx1 0.15 (n 241); FRM frost 0.42 (n 313); FRM dry 0.32 (n 255)
+C3,CHELSA's years too much alike between nearby places,True,NLD rx1 +0.44; CHE rx1 +0.39; DEC rx1 +0.39; FRM rx1 +0.30; NLD dry +0.07; CHE dry +0.08; DEC dry +0.08; FRM dry +0.18; NLD frost +0.02; CHE frost +0.10; DEC frost +0.07; FRM frost +0.08; NLD temp +0.01; CHE temp +0.09; DEC temp +0.02; FRM temp +0.06
+C4,"Local signal real for averages, absent for variability",False,temp mean NLD 0.10; CHE 0.95; DEC 0.97; FRM 0.85 | highest SD/trend r: DEC rain trend 0.70; NLD rain trend 0.70; DEC rx1 sd 0.73; FRM rain sd 0.75; DEC rain sd 0.93
+D1,"Same average, different variability, on the maps",False,NLD frost 0.13; NLD rx1 0.46; NLD dry 0.30; NLD temp 0.06; NLD rain 0.16; CHE frost 0.25; CHE rx1 0.55; CHE dry 0.38; CHE temp 0.24; CHE rain 0.79
+D2,Same holds at stations,False,NLD frost 0.20; CHE frost 0.36; DEC frost 0.25; FRM frost 0.48; NLD rx1 0.78; CHE rx1 0.65; DEC rx1 0.49; FRM rx1 0.94; NLD dry 0.29; CHE dry 0.41; DEC dry 0.33; FRM dry 0.71
+D3,CHELSA makes variability more predictable from averages,False,NLD rx1 0.60→0.67; CHE rx1 0.75→0.91; DEC rx1 0.49→0.61; FRM rx1 0.54→0.63; NLD dry 0.46→0.70; CHE dry 0.63→0.76; DEC dry 0.42→0.40; FRM dry 0.67→0.75; NLD frost 0.62→0.77; CHE frost 0.34→0.38; DEC frost 0.61→0.58; FRM frost 0.42→0.34

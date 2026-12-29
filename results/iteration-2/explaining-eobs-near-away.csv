@@ -1,0 +1,7 @@
+region,metric,near_stations,away_stations,near_mae,away_mae,ratio
+CHE,rx1,38,48,0.4233,0.7757,1.833
+CHE,dry,38,48,0.2642,0.2581,0.9771
+CHE,cold,36,46,0.802,1.048,1.307
+FRM,rx1,94,58,0.2396,0.3721,1.553
+FRM,dry,94,58,0.1429,0.2154,1.507
+FRM,cold,90,52,0.3171,0.6315,1.991

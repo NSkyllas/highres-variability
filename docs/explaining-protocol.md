@@ -99,4 +99,12 @@ Reported as how much the layer-1 labels change; nothing is interpreted from it.
 
 ## Changes after calculating began
 
-None yet.
+All are interpretations needed to write the code, made before looking at the results they affect, except where marked.
+
+- **"Small" for the SD.** The protocol's small, moderate and large labels are for error ÷ SD. For the SD ratio, small means within 25% of the station (|ratio − 1| ≤ 0.25), which is layer 1's "good" band.
+- **"Not small" gain (A2).** CHELSA's gain over ERA5 counts when it is at least 0.25 SD.
+- **The height step borrows CHELSA's average lapse rates.** Session 17's monthly slopes were fitted to CHELSA − ERA5. A2 therefore shows that a fixed monthly correction is enough, not that ERA5 alone is.
+- **The rain step equals CHELSA's monthly totals by construction,** so its share of CHELSA's gain is 1 for rain. A2 is about temperature only.
+- **Near E-OBS (B4)** means E-OBS has the same site or a station within 5 km.
+- **The KNMI floor (B)** for mean temperature, rain, frost days, wettest day and longest dry spell comes from Session 17's yearly values. These lack 2016, and their mean temperature is the daily mean rather than the midpoint. The hottest day and coldest night were extracted on the ThinkPad from the Session 4 daily maps at each station's nearest cell (at most 0.5 km away), on all years.
+- **D1** takes the median, over bands with at least 100 cells, of each band's spread. **D2** takes the median over the three terciles.

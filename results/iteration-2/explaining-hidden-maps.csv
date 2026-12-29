@@ -1,0 +1,11 @@
+region,metric,bands,median_spread
+NLD,frost,47,0.135
+NLD,rx1,7,0.4646
+NLD,dry,5,0.3048
+NLD,temp,14,0.0613
+NLD,rain,23,0.1612
+CHE,frost,260,0.2503
+CHE,rx1,84,0.5461
+CHE,dry,15,0.3761
+CHE,temp,169,0.2434
+CHE,rain,167,0.7872
