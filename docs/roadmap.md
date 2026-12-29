@@ -160,8 +160,9 @@ Layers 2 and 3 both build on the same daily inputs as layer 1. Layer 1 says what
 
 **Papers to download by hand.** No open copy could be fetched by script. The maintainer downloads them on the Mac for the library (`~/library`, theme 07).
 
-- Bioclimatic supplement: Booth et al. 2014 (bioclim history); Hijmans et al. 2005 (WorldClim); Fick & Hijmans 2017 (WorldClim 2).
+- Bioclimatic supplement: Booth et al. 2014 (bioclim history); Hijmans et al. 2005 (WorldClim). Fick & Hijmans 2017 is now in the library.
 - E-OBS and gridding: Hofstra et al. 2009, JGR 114, D21101, doi:10.1029/2009JD011799 (the most relevant: E-OBS's own uncertainty underestimates the error at withheld stations); Hofstra, New & McSweeney 2010, Clim Dyn 35, doi:10.1007/s00382-009-0698-1 (station density and distributions); Bandhauer et al. 2022, IJC 42:727, doi:10.1002/joc.7269 (open access, but blocked for scripts); Klein Tank et al. 2002, IJC 22:1441, doi:10.1002/joc.773 (ECA&D).
+- Cited by the two AI reports on how CHELSA and WorldClim are used (in the library, theme 07; 18 of their papers were fetched on 29 December 2026). Open access but blocked for scripts: Fortini et al. 2023, Climatic Change 176:169, doi:10.1007/s10584-023-03623-z (bias of global downscaled products, Hawaiʻi); Shin et al. 2025, BMC Ecol Evol 25:105, doi:10.1186/s12862-025-02442-3 (PMC12522742); Merkenschlager et al. 2023, Ecol Evol, doi:10.1002/ece3.10553 (PMC10534195; bioclim from ERA5-Land vs WorldClim, the closest study to layer 2); Booth 2022, Austral Ecol 47:1506, doi:10.1111/aec.13234 (checking bioclim variables that mix temperature and rain); Kriticos et al. 2012, MEE, doi:10.1111/j.2041-210X.2011.00134.x (CliMond). Paywalled: Bobrowski & Schickhoff 2017, Ecol Model 359:92, doi:10.1016/j.ecolmodel.2017.05.021; Abdulwahab et al. 2022, Ecol Model 471:110042, doi:10.1016/j.ecolmodel.2022.110042; Jara & Lampe-Huenul 2025, QSR, doi:10.1016/j.quascirev.2025.109414 (least relevant).
 
 ## Required review after every session
 
