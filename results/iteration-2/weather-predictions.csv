@@ -1,0 +1,8 @@
+prediction,text,holds,detail
+W1,Products rain too often and too little on a wet day,True,NLD ERA5 frequency 1.24 amount 0.90; NLD CHELSA frequency 1.25 amount 0.87; CHE ERA5 frequency 1.48 amount 0.95; CHE CHELSA frequency 1.45 amount 0.80; DEC ERA5 frequency 1.37 amount 0.96; DEC CHELSA frequency 1.26 amount 0.83; FRM ERA5 frequency 1.43 amount 0.79; FRM CHELSA frequency 1.42 amount 0.73
+W2,CHELSA's frequency and amount errors offset each other,True,NLD 1.00; CHE 0.98; DEC 0.98; FRM 1.00
+W3,"Winter minimum temperatures too narrow, most in Switzerland",False,"NLD -1.61 °C, ratio 0.89; CHE +0.37 °C, ratio 1.03; DEC -1.03 °C, ratio 0.94; FRM -2.05 °C, ratio 0.84 (CHELSA minus station spread P95-P5, median station)"
+W4,Temperature more persistent in products,False,NLD +0.056; CHE -0.000; DEC +0.046; FRM +0.127
+W5,Wet days follow each other too often,True,NLD ERA5 +0.090; NLD CHELSA +0.102; CHE ERA5 +0.141; CHE CHELSA +0.137; DEC ERA5 +0.116; DEC CHELSA +0.097; FRM ERA5 +0.096; FRM CHELSA +0.103
+W6,The tails explain the extremes (CHELSA),False,NLD cold 0.70; NLD hot 0.84; NLD rx1 0.54; CHE cold 0.78; CHE hot 0.63; CHE rx1 0.87; DEC cold 0.88; DEC hot 0.49; DEC rx1 0.58; FRM cold 0.59; FRM hot 0.74; FRM rx1 0.67
+W7,Wet-day persistence explains the longest dry spell (CHELSA),False,NLD 0.19; CHE -0.53; DEC -0.23; FRM -0.23
