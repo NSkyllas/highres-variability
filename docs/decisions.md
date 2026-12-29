@@ -190,3 +190,7 @@ The maintainer proposed replacing the selection of earlier measures in layer 3 w
 ## 2026-12-29 · Two summary figures for iteration 2
 
 The maintainer asked for a figure that shows how the metrics are derived from one distribution, and one that shows the cascade of uncertainty from stations to complex products. Agreed after discussion: the first gets a second panel for variation between years and a station chosen by rule; the second is a grid of products against metric complexity rather than a chain, since CHELSA repairs some errors as well as adding others. See the [roadmap](roadmap.md).
+
+## 2026-12-29 · Cascade rows by variable
+
+A first sketch of the cascade grid, from the Session 17 tables, showed that errors do not grow with the complexity of a measure. They depend on the region and on whether a measure counts rainy days: wet days, a simple count, was the worst row almost everywhere. The maintainer agreed to order the rows by variable instead: temperature, rain amount, rain frequency, then joint conditions. This order follows from the physics, not from the result. See the [roadmap](roadmap.md).

@@ -229,4 +229,6 @@ The maintainer found the report too much like slides. The same text is now an A4
 
 Agreed a [core set](core-set.md) of four variables, seven annual metrics, two local limits and four summaries, linked to the maintainer's earlier papers. Wrote and checked the [bioclim protocol](bioclim-protocol.md) against CHELSA's page, code and papers; it is paused until GeeseWind is finished and the data cache moves here from the maintainer's ThinkPad. Planned iteration 2 in the [roadmap](roadmap.md): the core in full, bioclim in less detail, and daily distributions with their order beneath the core. The science skills now come from the maintainer's fork through a daily update PR. All 131 tests pass on this machine.
 
+Sketched both iteration-2 summary figures in `results/iteration-2/`. The cascade grid, from the Session 17 tables, now has its rows grouped by variable. The distributions figure uses invented data until the daily cache is here.
+
 Session 17 still waits for the maintainer's reading, and Session 18 follows it.
