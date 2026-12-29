@@ -158,6 +158,11 @@ Layers 2 and 3 both build on the same daily inputs as layer 1. Layer 1 says what
 
 **Also in iteration 2.** Assemble the public dataset of versioned GeoTIFFs, multidimensional series, event catalogues, definitions, quality flags, uncertainty and provenance. Review licences and attribution before release.
 
+**Papers to download by hand.** No open copy could be fetched by script. The maintainer downloads them on the Mac for the library (`~/library`, theme 07).
+
+- Bioclimatic supplement: Booth et al. 2014 (bioclim history); Hijmans et al. 2005 (WorldClim); Fick & Hijmans 2017 (WorldClim 2).
+- E-OBS and gridding: Hofstra et al. 2009, JGR 114, D21101, doi:10.1029/2009JD011799 (the most relevant: E-OBS's own uncertainty underestimates the error at withheld stations); Hofstra, New & McSweeney 2010, Clim Dyn 35, doi:10.1007/s00382-009-0698-1 (station density and distributions); Bandhauer et al. 2022, IJC 42:727, doi:10.1002/joc.7269 (open access, but blocked for scripts); Klein Tank et al. 2002, IJC 22:1441, doi:10.1002/joc.773 (ECA&D).
+
 ## Required review after every session
 
 Before marking a session complete, reopen this roadmap and compare its promised outputs with the files, tests and evidence delivered. Record the following in the [session log](log.md) and update this roadmap in the same closeout commit.
