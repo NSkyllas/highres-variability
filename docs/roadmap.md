@@ -114,6 +114,8 @@ Compare all supported distribution types across products, regions, terrain and t
 - **Choices for the maintainer to judge.** Thresholds, labels and explanations that the agent chose during Sessions 1–17 and that were approved only as part of a plan. They are open, not settled.
 - Appendices: parameter register, glossary, data inventory with licences, and an index from each claim to its table and code.
 
+**Core set.** Build the report around the [core set](core-set.md). Earlier measures appear as extensions of it.
+
 **Order of work.** Follow the [science-review rules](../.agents/skills/science-review/SKILL.md).
 
 1. Build the parameter register and compare the methods with the code, before writing.

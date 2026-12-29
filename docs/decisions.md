@@ -166,3 +166,7 @@ After the first [three-way comparison](session-17-reanalysis-protocol.md), witho
 ## 2026-12-22 · The independent reader comes first
 
 The maintainer trusts the independent reader as the first layer of feedback, and always wants the version with its points applied. The main message of Session 17 therefore changed from "where and when conditions were unusual" to which years and days were unusual, and which places in a region are warmer or wetter.
+
+## 2026-12-29 · A core set
+
+The maintainer asked for a simple core of variables, metrics and methods that connects to their earlier papers, while keeping all work done so far. They agreed the [core set](core-set.md): four CHELSA variables, seven annual metrics, two local limits (hottest 10% of April–September days, wettest 5% of wet days) and four summaries across years. The growing season stays outside the core. Earlier results are unchanged and become extensions.

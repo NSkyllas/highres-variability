@@ -1,0 +1,57 @@
+# Core set of variables, metrics and methods
+
+A small, fixed set that every report and the manuscript start from. It connects to the maintainer's earlier work: Skyllas et al. (2026, Int. J. Biometeorol.), the nutrient-peak study (J. Biogeogr. 2026) and the time-of-emergence study (Sci. Rep. 2025). Their findings are in `~/GIT/research-knowledge/findings/`. Agreed with the maintainer on 29 December 2026.
+
+Earlier work stays as it is. Distributions, event catalogues, joint conditions, `rx5`, summer days, seasonal maps, monthly-versus-daily tests and the growing season are extensions outside the core. Each points back to a core metric where it can.
+
+## Variables
+
+The four CHELSA daily inputs: `tas`, `tasmin`, `tasmax` and `pr` (see [variables](variables.md)). Precipitation includes snow. Rain and snow are not separated, because that would mean building a product of our own. This limits interpretation in Switzerland more than in the Netherlands.
+
+## Annual metrics
+
+One value per pixel or station and calendar year.
+
+| Question | Metric | Variable | Unit | Existing file |
+|---|---|---|---|---|
+| Typical | Mean temperature | `tas` | °C | `temp` |
+| Typical | Total precipitation | `pr` | mm | `rain` |
+| Extreme | Hottest day (TXx) | `tasmax` | °C | `hot` |
+| Extreme | Coldest night (TNn) | `tasmin` | °C | `cold` |
+| Extreme | Wettest day (Rx1day) | `pr` | mm | `rx1` |
+| Exposure | Frost days, minimum below 0 °C | `tasmin` | days | `frost` |
+| Exposure | Longest dry spell, below 1 mm per day | `pr` | days | `dry` |
+
+## Local limits
+
+Where no physical limit exists, thresholds are relative to the local climate. One value per pixel or station over the period.
+
+| Limit | Definition | Unit |
+|---|---|---|
+| Hot-day limit | 90th percentile of daily maximum temperature, April–September, as in [Session 17](parameters.md) | °C |
+| Heavy-rain limit | 95th percentile of precipitation on wet days (at least 1 mm) | mm |
+
+Map the limit itself. A count of days above a limit taken from the same period averages about the same everywhere, so counts are reported only to compare products, or the two half-periods against a limit from the whole period. Physical limits stay fixed: 0 °C for frost and 1 mm for a dry day.
+
+## Summaries across years
+
+The same four for every annual metric.
+
+1. Mean.
+2. Sample SD across years, in physical units. Precipitation CV only for annual totals.
+3. Linear trend per decade, with the detrended SD as a sensitivity check.
+4. Change relative to normal variation: the mean of 2005–2019 minus the mean of 1990–2004, divided by the SD across years. This matches the signal-to-noise of the nutrient-peak study and the scale of the Session 17 error labels.
+
+## Methods
+
+- Period 1990–2019. Swiss temperature without 2016 ([why](without-2016.md)).
+- Complete years only, with the number of valid years kept.
+- Variability is calculated locally, then averaged. Never from a regional mean, which smooths it away (Sci. Rep. 2025).
+- No 99th percentiles and no empirical return periods. Thirty years cannot support them; annual maxima are the 30-year form.
+
+## Reporting
+
+- Absolute values beside relative ones.
+- Regions and stations beside overall means.
+- Mean ± SD across years, with the number of valid years.
+- Validation against stations in physical units and as a fraction of the SD across years.
