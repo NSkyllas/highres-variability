@@ -148,6 +148,11 @@ Say plainly which questions and rules were written before the results. Written p
 
 Layers 2 and 3 both build on the same daily inputs as layer 1. Layer 1 says what is wrong, layer 3 why: the core's annual metrics are built from the daily distributions and their order. Whether a layer-2 error is inherited or new is tested against the one core metric it matches, fixed before scoring, because 20–100 stations per region cannot support more predictors. A grid cell has narrower distributions than a station, most of all for rain, so part of a tail difference is expected ([Session 4](session-4.md)).
 
+**Two summary figures.**
+
+- **How the metrics are made.** Daily minimum temperature at one station, chosen by a rule fixed in advance (for example the median error), with the station, ERA5 and CHELSA distributions overlaid. Mark the 0 °C line with the frost share shaded, the coldest night and the width. A second panel shows the 30 yearly frost-day counts per source with mean ± SD, since a pooled distribution cannot show variation between years. The hot-day limit comes from daily maximum, April–September, so it needs a mirror panel or a note.
+- **Where they go wrong.** A grid rather than a chain, because errors do not simply grow along it: CHELSA repairs some ERA5 errors and adds others. Columns: station (with its own sampling and exposure uncertainty, not zero), KNMI map, ERA5 (with the spread of MERRA-2 and JRA-3Q), CHELSA, monthly products. Rows by complexity: mean and total, SD across years, annual extremes, counts, spells, joint conditions and order, with the bioclimatic variables placed in these rows. Cells: error as a fraction of normal year-to-year variation, coloured by the Session 17 labels. This is the thesis's cascade of uncertainty, shown so that an ecologist sees which uses are safe. Much of it can come from the Session 17 result tables.
+
 **Kept in mind.** Session 18 stays chronological, a text to learn from. The layers are the structure of the manuscript. Iteration 2 recalculates and does not only rearrange. Every added measure must earn its place.
 
 **Also in iteration 2.** Assemble the public dataset of versioned GeoTIFFs, multidimensional series, event catalogues, definitions, quality flags, uncertainty and provenance. Review licences and attribution before release.

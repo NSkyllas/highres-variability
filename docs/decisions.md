@@ -186,3 +186,7 @@ The maintainer works in iterations. Sessions 1–18 are iteration 1. Iteration 2
 ## 2026-12-29 · Layer 3 as daily distributions and order
 
 The maintainer proposed replacing the selection of earlier measures in layer 3 with distributions of the daily variables, compared with stations. Agreed, with three changes after discussion: daily minimum and maximum rather than only the daily mean, since extremes sit there and French stations have no mean; departures from the seasonal cycle, so that width measures weather and not the seasons; and rain split into frequency and wet-day amount. Distributions cannot show the order of days, so two persistence numbers and frost after warming are added. Layer 3 now explains layer 1 rather than following from it. See the [roadmap](roadmap.md).
+
+## 2026-12-29 · Two summary figures for iteration 2
+
+The maintainer asked for a figure that shows how the metrics are derived from one distribution, and one that shows the cascade of uncertainty from stations to complex products. Agreed after discussion: the first gets a second panel for variation between years and a station chosen by rule; the second is a grid of products against metric complexity rather than a chain, since CHELSA repairs some errors as well as adding others. See the [roadmap](roadmap.md).
