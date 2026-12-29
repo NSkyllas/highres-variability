@@ -1,0 +1,24 @@
+name: Shared skills
+
+on:
+  # The skills come from the maintainer's own fork (NSkyllas/agent-baseline)
+  # at its main branch, so look for changes daily as well as when this file
+  # or the settings change.
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/shared-skills.yml
+      - .agents/settings.yml
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+concurrency: shared-skills
+
+jobs:
+  sync:
+    uses: NSkyllas/agent-baseline/.github/workflows/sync-skills.yml@main
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write

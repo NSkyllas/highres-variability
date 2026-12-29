@@ -5,10 +5,10 @@
 # settings in effect, run:
 # sh .agents/skills/guidelines/settings.sh
 
-# skills:
-#   baseline: ArjanCodes/agent-baseline   # where the shared skills come from, or your fork
+skills:
+  baseline: NSkyllas/agent-baseline     # the maintainer's fork, with the science skills
 #   ref: main                             # its branch, or a tag or commit to pin
-#   use: all                              # or a list: [guidelines, housekeeping, release]
+  use: [guidelines, housekeeping, architecture, science-philosophy, science-session, science-data, science-analysis, science-climate-ecology, science-story, science-review]
 #   ignore: []                            # the ones this project doesn't use: [site-audit, ui-consistency]
 #   updates: review                       # review | merge: whether the daily update PR waits for you or merges itself
 
