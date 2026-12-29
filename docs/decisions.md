@@ -182,3 +182,7 @@ The definitions were checked against the CHELSA V2.1 dataset page, CHELSA's bioc
 ## 2026-12-29 · Iteration 2 in three layers
 
 The maintainer works in iterations. Sessions 1–18 are iteration 1. Iteration 2, after the Session 18 reading, builds the manuscript and its analysis in three layers: the core set in full, the bioclimatic variables in less detail, and a selection of the earlier measures in the least. After discussion, layers 2 and 3 each build on layer 1, Session 18 stays chronological, and layer 2 centres on what 30-year averages hide. See the [roadmap](roadmap.md).
+
+## 2026-12-29 · Layer 3 as daily distributions and order
+
+The maintainer proposed replacing the selection of earlier measures in layer 3 with distributions of the daily variables, compared with stations. Agreed, with three changes after discussion: daily minimum and maximum rather than only the daily mean, since extremes sit there and French stations have no mean; departures from the seasonal cycle, so that width measures weather and not the seasons; and rain split into frequency and wet-day amount. Distributions cannot show the order of days, so two persistence numbers and frost after warming are added. Layer 3 now explains layer 1 rather than following from it. See the [roadmap](roadmap.md).
