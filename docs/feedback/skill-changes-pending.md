@@ -11,3 +11,8 @@ Feedback that changes a skill is collected here during a feedback round and appl
    > - **Explain a measure where it first appears.** Assume a reader with little statistical background. Where a report first uses a statistical measure (an error, a ratio, a correlation, an interval, a test), say in plain words what it measures, give its formula when that helps, and say why it was chosen over the usual alternative. For example: "the mean absolute error, the average of |product − station| over stations, is the error at a typical station; RMSE would let a few stations set the score". Later mentions use the name only.
 
    Drafted on branch `science-review-explain-measures` (PR #12, closed to be batched).
+
+2. **Open each section with what the findings mean** (feedback point 10, proposed). Into the same "Writing a report" list:
+
+   > - **Open each section with what the findings mean.** After a section title, before the first table, write a paragraph that interprets: the finding in one sentence, then what it means for someone using the data, which explanation the report tests (and where) and which is only a possibility, labelled so. More words, not more numbers: the numbers stay in the tables. One such paragraph per section and per analysis.
+
