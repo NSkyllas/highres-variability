@@ -28,7 +28,7 @@ Round closed on 30 December 2026 by the maintainer: points 1–19 agreed. In ord
 
 ## Interaction check, after the round closed
 
-How the 19 agreed points affect each other, checked on 30 December 2026 before any change. Agreed on 30 December 2026: the maintainer chose the recommended option in I1, I5 and I6, and the other adjustments stand.
+How the 19 agreed points affect each other and whether each still applies, checked on 30 December 2026 before any calculation. I8–I10 were added the same evening. Agreed on 30 December 2026: the maintainer chose the recommended option in I1, I5 and I6, and the other adjustments stand.
 
 | # | Points | Interaction | Proposed adjustment |
 |---|---|---|---|
@@ -39,6 +39,9 @@ How the 19 agreed points affect each other, checked on 30 December 2026 before a
 | I5 | 4 × 2 × 6 | The new limits would make the limit maps for the Netherlands and Switzerland out of date; recalculating them needs the ThinkPad. No analysis uses those maps (X-D uses the SD maps), so by the readability gate they change no conclusion. | Decide: leave the limit maps out of version 2 (recommended), or recalculate them on the ThinkPad. |
 | I6 | 5, 11, 12, 13, 7 | "What iteration 2 is" and the new "How to read this report" would both introduce products, regions and measures. | Decide: one opening section, "What iteration 2 is and how to read it": layers, regions with their reasons, product table with motivation, measures with formulas. Recommended. |
 | I7 | 1 × 8 | The labels small, moderate and large could read as verdicts; Session 17 also had "use / use with care" labels from the correlation. | The labels stay as a scale, explained once (point 13); no Held/Failed in layers 1–3; no labels for the correlation. |
+| I8 | 10 × 16 | The agreed layer 1 draft says "CHELSA smooths heavy rain". Point 16 found that CHELSA's daily precipitation is ERA5's days scaled to its monthly totals, so the flattened wettest day is ERA5's, passed on. | The draft's last paragraph says the wettest day's year-to-year variation is too small because CHELSA keeps ERA5's days and only rescales months. |
+| I9 | 4 × 19 | X-E's threshold check (hot-day limit 95th against 90th, heavy-rain 99th against 95th of wet days) is superseded by point 4's sensitivity rows (90th, 99th and whole year against the new 95th of all days). | Drop X-E's limit check; point 4's sensitivity rows replace it. The wet-day threshold (0.1 against 1 mm) and the dates of extremes stay. |
+| I10 | 8, 18, I1 (code) | Decisions made while coding, agreed by the maintainer on 30 December 2026: a precipitation limit below 1 mm is missing; the point 18 check compares product total ÷ station total − 1 in winter (DJF), summer (JJA) and the year, in three height bands, with ERA5 as the control (no gauge-loss allowance); the layer 1 predictions are not recalculated, so core-predictions.csv stays the record of version 1. Checked: detrending changes the median correlation by at most 0.03, so plain annual values are kept. The spread scale disagrees strongly with the year scale (Dutch wettest day: spread 3 mm against year SD 12 mm; Swiss mean temperature: 3.6 against 0.64 °C). | Correlation of plain annual values; the spread scale for the mean only, with physical units, and the opening explains why the two scales differ. |
 
 ## Draft for point 10: the layer 1 opening, agreed depth
 
