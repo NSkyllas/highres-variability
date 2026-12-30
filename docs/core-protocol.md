@@ -60,6 +60,8 @@ A failed prediction is shown as prominently as a confirmed one.
 
 ## Changes after scoring
 
+- **After the feedback round, 30 December 2026. Interaction check.** The explaining verdicts stay as scored over the original measures and summaries (I3); the winter and height check of the precipitation bias is exploratory (I4); the labels small, moderate and large stay as a scale without verdicts, and the correlation gets no labels (I7). Limit maps are left out of version 2 (I5). [Feedback log](feedback/highres_report_iteration2_v1.md).
+
 - **After reading the report, 30 December 2026. How the error is measured and what it adds.** The error stays product minus station ÷ the station's SD between years, summarised as the mean absolute value over stations beside the signed median; its reasons are now written down (decisions of 30 December). Three additions: physical units beside every scaled error; for the mean, the error also ÷ the SD of station averages across the region; and the Pearson correlation of annual values, product with station, as a scored summary (median over stations, same block intervals), as Session 17 had under "Years". No RMSE. Needs calculation after the round ([feedback point 8](feedback/highres_report_iteration2_v1.md)).
 
 - **After reading the report, 30 December 2026. Three summaries.** The change between halves is the measure of change; the trend per decade becomes a sensitivity check. Both measured the same change, and their errors moved together. Nothing is recalculated ([feedback point 3](feedback/highres_report_iteration2_v1.md)).

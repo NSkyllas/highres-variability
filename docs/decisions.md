@@ -240,3 +240,7 @@ Agreed additions: physical units beside every scaled error, because the scale mi
 
 The decision of 29 December placed the explaining analyses inside layer 1; the report never did, and after point 2 they draw on all three layers. Agreed: they stay a separate section after the layers, "Why CHELSA's errors look as they do", with forward links from each layer's opening. Robustness (X-E) moves to the limits or a supplement. Placement in the manuscript is decided at its outline. [feedback point 19](feedback/highres_report_iteration2_v1.md).
 
+## 2026-12-30 · Interaction check of the agreed points
+
+After closing the round, the maintainer asked whether the agreed changes interact. Seven interactions were found and written in the [feedback log](feedback/highres_report_iteration2_v1.md). Decided by the maintainer: both limits are the 95th percentile of all days, April–September, so the products' extra light-rain days cannot lower the precipitation limit by themselves (I1); the limit maps are left out of version 2, since no analysis uses them and recalculating needs the ThinkPad (I5); one opening section, "What iteration 2 is and how to read it" (I6). Adjustments: layer 3's links keep only the six core measures (I2); explaining verdicts stay as scored (I3); the precipitation-bias check is exploratory (I4); labels stay a scale, without verdicts (I7).
+

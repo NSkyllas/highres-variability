@@ -32,9 +32,9 @@ Where no physical limit exists, thresholds are relative to the local climate. On
 | Limit | Definition | Unit |
 |---|---|---|
 | Hot-day limit | 95th percentile of daily maximum temperature, April–September | °C |
-| Heavy-rain limit | 95th percentile of precipitation on wet days (at least 1 mm), April–September | mm |
+| Heavy-precipitation limit | 95th percentile of daily precipitation on all days, April–September | mm |
 
-One rule for both since 30 December 2026 ([feedback point 4](feedback/highres_report_iteration2_v1.md)): the 95th percentile within April–September. Sensitivity: the 90th and 99th percentiles, and the whole year. Until then the hot-day limit was the 90th percentile (Session 17) and the heavy-rain limit used the whole year; the iteration 2 report, version 1, shows those.
+One rule for both since 30 December 2026 ([feedback point 4](feedback/highres_report_iteration2_v1.md)): the 95th percentile within April–September. Sensitivity: the 90th and 99th percentiles, and the whole year. Both use all days, not wet days only (interaction I1, 30 December 2026): products have 25–45% more wet days, mostly light, which would lower a wet-day percentile for that reason alone. Where fewer than 5% of April–September days are wet, the limit is below 1 mm and is reported as missing. Until then the hot-day limit was the 90th percentile (Session 17) and the heavy-rain limit used the whole year; the iteration 2 report, version 1, shows those.
 
 Map the limit itself. A count of days above a limit taken from the same period averages about the same everywhere, so counts are reported only to compare products, or the two half-periods against a limit from the whole period. Physical limits stay fixed: 0 °C for frost and 1 mm for a dry day.
 
