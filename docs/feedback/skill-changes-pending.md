@@ -16,3 +16,7 @@ Feedback that changes a skill is collected here during a feedback round and appl
 
    > - **Open each section with what the findings mean.** After a section title, before the first table, write a paragraph that interprets: the finding in one sentence, then what it means for someone using the data, which explanation the report tests (and where) and which is only a possibility, labelled so. More words, not more numbers: the numbers stay in the tables. One such paragraph per section and per analysis.
 
+3. **Motivate each kind of main product where it is introduced** (feedback point 12, agreed). Into the same "Writing a report" list:
+
+   > - **Motivate each kind of main product where it is introduced.** Before a new kind of dataset is used (a 30-year climatology, a monthly or daily series, a reanalysis, a grid built from stations), say how ecologists use it and why it is in this study. One or two sentences with a source.
+
