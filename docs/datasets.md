@@ -21,7 +21,7 @@ One row per dataset, for 1990–2019 without 2016. Nothing here is in Git. Paths
 | AgERA5 | [Copernicus](https://cds.climate.copernicus.eu/datasets/sis-agrometeorological-indicators) | 0.1° | Same | To check | `sixteen_archive` |
 | E-OBS | [ECA&D](https://surfobs.climate.copernicus.eu/dataaccess/access_eobs.php) | 0.1° | Same | To check | `sixteen_archive` |
 | WorldClim 2.1 with CRU TS 4.09 | [WorldClim](https://www.worldclim.org/data/monthlywth.html) | 2.5′ | Monthly minimum, maximum, rain | To check | `seventeen_archive` |
-| TerraClimate v1.1 | [Climatology Lab](https://www.climatologylab.org/terraclimate.html) | About 4 km | Same | To check | `seventeen_archive` |
+| TerraClimate v1.1 (CHELSA V2.1 normals + ERA5 anomalies) | [Climatology Lab](https://www.climatologylab.org/terraclimate.html) | 1/30°, about 4 km | Same | To check | `seventeen_archive` |
 | MERRA-2 | [NASA POWER](https://power.larc.nasa.gov/) | 0.5° × 0.625° | Daily minimum, maximum, rain | To check | `reanalysis_archive merra` |
 | JRA-3Q | Japan Meteorological Agency, through [NCAR](https://gdex.ucar.edu/datasets/d640000/) | 0.375° | Same, from hourly values | To check | `reanalysis_archive jra` |
 | KNMI maps Tg1 v5, Tn1 v2, Tx1 v2, Rd1 v5 | [KNMI](https://dataplatform.knmi.nl/dataset/rd1-5) | 1 km | Daily mean, minimum, maximum, rain | CC BY 4.0 | [Session 4](session-4.md) |
