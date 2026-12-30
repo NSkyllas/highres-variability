@@ -40,7 +40,7 @@ def build(source="idw"):
     annual = data.query("period=='annual' and km==0 and not omit2007").set_index(
         ["metric", "model"]
     )
-    path = "reports/session-4" + ("-interim" if source == "idw" else "") + ".pdf"
+    path = "reports/highres_report_session4-interim_v1_2026-12-20.pdf" if source == "idw" else "reports/highres_report_session4_v1_2026-12-22.pdf"
     with PdfPages(path) as pdf:
         f = page(
             1,

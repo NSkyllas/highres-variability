@@ -1,6 +1,6 @@
 # Session 6 · Can an Alpine network support the same tests?
 
-[Illustrated report](../reports/session-6.pdf) · [Coverage summary](../results/session-6/summary.csv) · [Annual support](../results/session-6/annual.csv) · [Elevation bands](../results/session-6/elevation.csv) · [Terrain sensitivity](../results/session-6/terrain.csv) · [Station-year availability](../results/session-6/sites.csv)
+[Illustrated report](../reports/highres_report_session6_v1_2026-12-20.pdf) · [Coverage summary](../results/session-6/summary.csv) · [Annual support](../results/session-6/annual.csv) · [Elevation bands](../results/session-6/elevation.csv) · [Terrain sensitivity](../results/session-6/terrain.csv) · [Station-year availability](../results/session-6/sites.csv)
 
 ## Decision
 

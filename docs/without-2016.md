@@ -1,6 +1,6 @@
 # Swiss temperature without 2016 · Sessions 7–15
 
-[Illustrated comparison](../reports/without-2016.pdf) · [All recalculated tables](../results/without-2016/) · [The fault](synthesis-a.md#1-the-2016-fault) · [Draft note to the CHELSA authors](note-to-chelsa-authors.md)
+[Illustrated comparison](../reports/highres_report_without-2016_v1_2026-12-22.pdf) · [All recalculated tables](../results/without-2016/) · [The fault](synthesis-a.md#1-the-2016-fault) · [Draft note to the CHELSA authors](note-to-chelsa-authors.md)
 
 **Three conclusions change. CHELSA is no longer clearly worse than ERA5 for year-to-year temperature variability, it no longer loses to a fixed monthly correction, and the bright pattern along Swiss valleys in its autumn variability map disappears. Averages, frost, heat, events and joint conditions stay almost the same.**
 

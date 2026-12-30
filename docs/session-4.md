@@ -2,7 +2,7 @@
 
 Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session).
 
-[Report](../reports/session-4.pdf) · [Interim report](../reports/session-4-interim.pdf) · [Results and maps](../results/session-4/) · [Balanced scale tests](../results/session-4/balanced.csv) · [Official KNMI sample](../results/session-4/knmi-panel-1990-1994.csv)
+[Report](../reports/highres_report_session4_v1_2026-12-22.pdf) · [Interim report](../reports/highres_report_session4-interim_v1_2026-12-20.pdf) · [Results and maps](../results/session-4/) · [Balanced scale tests](../results/session-4/balanced.csv) · [Official KNMI sample](../results/session-4/knmi-panel-1990-1994.csv)
 
 **Complete since 22 December 2026.** Stations are the main reference. The official KNMI maps, with 43,828 daily files, are a second check. No protocol was written before this session, so its results are exploratory. Interpretations are proposed until the maintainer has discussed them.
 

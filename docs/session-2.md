@@ -2,7 +2,7 @@
 
 Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session).
 
-[Illustrated report](../reports/session-2.pdf) · [Results and diagnostics](../results/session-2) · [Session 1 baseline](results.md)
+[Illustrated report](../reports/highres_report_session2_v1_2026-12-20.pdf) · [Results and diagnostics](../results/session-2) · [Session 1 baseline](results.md)
 
 **One date changes the apparent skill of CHELSA for the coldest night of the year.** In the Dutch 1990–2019 baseline, excluding 9 March 2007 from all three records raises the median CHELSA correlation with KNMI from 0.51 to 0.88. We retain the original data and present the exclusion as a sensitivity check. Treat cold extremes and any threshold derived from the flagged dates as provisional.
 

@@ -1,6 +1,6 @@
 # Iteration 2 · Results report, for discussion
 
-[Report as PDF](../reports/iteration-2.pdf) · Protocols: [layer 1](core-protocol.md), [layer 2](bioclim-protocol.md), [layer 3](weather-protocol.md), [explaining analyses](explaining-protocol.md) · [Parameters](parameters.md) · [All tables](../results/iteration-2/)
+[Report as PDF](../reports/highres_report_iteration2_v1_2026-12-30.pdf) · Protocols: [layer 1](core-protocol.md), [layer 2](bioclim-protocol.md), [layer 3](weather-protocol.md), [explaining analyses](explaining-protocol.md) · [Parameters](parameters.md) · [All tables](../results/iteration-2/)
 
 **Draft of 30 December 2026, for the maintainer's reading.** It shows what iteration 2 calculated and found, without settled conclusions: since 22 December, results are explained and discussed with the maintainer before anything is written as concluded. Each protocol wrote its predictions down before scoring, and every prediction is listed here, held or failed. **19 of 39 held:** 4 of 8 in layer 1, 4 of 7 in layer 2, 3 of 7 in layer 3 and 8 of 17 in the explaining analyses.
 

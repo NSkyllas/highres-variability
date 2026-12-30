@@ -37,7 +37,7 @@ def build():
         for path in files:
             archive.write(path, "weather/" + path.name)
         for path in [
-            Path("reports/session-11.pdf"),
+            Path("reports/highres_report_session11_v1_2026-12-21.pdf"),
             Path("docs/session-11.md"),
             *sorted(OUT.glob("*.csv")),
         ]:

@@ -83,14 +83,14 @@ temperature and precipitation covers 2017–2019. No values were imputed.
 
 ERA5 retrieval stopped at 668 of 2,523 files, including the preceding
 December boundary files. January 2007 is cached but contributes no complete
-year or spring. The [illustrated report](../reports/session-1.pdf) uses the
+year or spring. The [illustrated report](../reports/highres_report_session1_v1_2026-12-20.pdf) uses the
 verified periods above. Rebuild it with
 `python -m src.highres_variability.session_one` using the committed figures.
 [Faster ERA5 access](session-2.md) is the next priority.
 
 ## 20 December 2026 · Session 2 close
 
-Published the [four-page report](../reports/session-2.pdf) and [full station comparison](session-2.md).
+Published the [four-page report](../reports/highres_report_session2_v1_2026-12-20.pdf) and [full station comparison](session-2.md).
 Earth Data Hub supplied all forecast extrema and Copernicus supplied hourly
 temperature and precipitation totals throughout the baseline. The project’s
 NCAR user service was disabled after verification. Its cache remains available.
@@ -102,7 +102,7 @@ temperature dates. No flagged day has been silently corrected.
 The [network inventory](session-3.md) established support before scoring.
 Manual KNMI precipitation observations provided 375 pairs within 81
 ERA5 cells. Temperature pairs covered different cells only. The
-[report](../reports/session-3.pdf) shows results by measure and distance.
+[report](../reports/highres_report_session3_v1_2026-12-20.pdf) shows results by measure and distance.
 All ten tables reproduced byte-for-byte from cached data. The
 [12-site selection](../results/session-3/pilot.csv) precedes distribution
 modelling. Check station histories before interpreting local trends.
@@ -131,7 +131,7 @@ Session 11 starts with daily weather distributions and should check the status o
 
 ## 2026-12-21 · Session 11 closeout and alignment review
 
-Reviewed the [official plan](roadmap.md) against the [Type I results](session-11.md). The four local NetCDF files preserve 365-day curves at three widths with support counts and separate wet-day intensity. Eight GeoTIFFs cover four example dates. The [manifest](../results/session-11/manifest.csv), paired year intervals, held-out tests, flag audit, station contrasts and [illustrated report](../reports/session-11.pdf) cover the planned outputs. All 76 tests passed. Every station export matched its calculation cache and the ZIP passed verification.
+Reviewed the [official plan](roadmap.md) against the [Type I results](session-11.md). The four local NetCDF files preserve 365-day curves at three widths with support counts and separate wet-day intensity. Eight GeoTIFFs cover four example dates. The [manifest](../results/session-11/manifest.csv), paired year intervals, held-out tests, flag audit, station contrasts and [illustrated report](../reports/highres_report_session11_v1_2026-12-21.pdf) cover the planned outputs. All 76 tests passed. Every station export matched its calculation cache and the ZIP passed verification.
 
 The work calculates and validates existing products. Only four Swiss and five Dutch sites qualified for the separate reserved-site test. Broader observational contrasts remain for Session 15. The official KNMI grid comparison from Session 4 stays open because continuous coverage reached only 1 April 2001 at the archive check. Recheck coverage during Session 12 closeout. No dependency on that archive prevents the next step.
 
@@ -139,7 +139,7 @@ Next is Session 12, Type II exposure distributions. Retain the original dates an
 
 ## 2026-12-21 · Session 12 closeout and alignment review
 
-Reviewed the [official plan](roadmap.md) against the [Type II results](session-12.md) and [report](../reports/session-12.pdf). Preserved all 207 indicators for 135,917 native CHELSA cells and six series at 115 station locations. Read back the three NetCDF files, reconciled 1,212 baseline bands per country and verified coverage of 1,899 additional bands per country. The [manifest](../results/session-12/manifest.csv) identifies 79 data files. The local ZIP passed integrity checks and all 80 tests passed.
+Reviewed the [official plan](roadmap.md) against the [Type II results](session-12.md) and [report](../reports/highres_report_session12_v1_2026-12-21.pdf). Preserved all 207 indicators for 135,917 native CHELSA cells and six series at 115 station locations. Read back the three NetCDF files, reconciled 1,212 baseline bands per country and verified coverage of 1,899 additional bands per country. The [manifest](../results/session-12/manifest.csv) identifies 79 data files. The local ZIP passed integrity checks and all 80 tests passed.
 
 The project still analyses existing products and keeps exposure separate from biological effects. The common-year comparisons distinguish errors in magnitude from agreement on severe years. Product comparisons are limited to station locations. Session 15 retains the paired spatial validation. Continuous coverage across all four KNMI grids reached 18 May 2001 at the check. The download remains active. Recheck during Session 13 and finish the outstanding Session 4 comparison when coverage permits.
 
@@ -147,7 +147,7 @@ Session 13 remains the next objective. The relatively weak agreement on years wi
 
 ## 2026-12-22 · Session 13 closeout and alignment review
 
-Reviewed the [official plan](roadmap.md) against the [Type III results](session-13.md) and [report](../reports/session-13.pdf). The catalogues retain onset, end, duration, severity, waiting time, interruptions, cross-year spells and open boundaries for 586 million native CHELSA events and 3.1 million station-series events. Missing records are separate from event absence. Distributions, date agreement and seasonal summaries are all covered. Frost, warm, dry and wet runs reconcile with Session 12. The [manifest](../results/session-13/manifest.csv) lists checksums and all 86 tests passed.
+Reviewed the [official plan](roadmap.md) against the [Type III results](session-13.md) and [report](../reports/highres_report_session13_v1_2026-12-22.pdf). The catalogues retain onset, end, duration, severity, waiting time, interruptions, cross-year spells and open boundaries for 586 million native CHELSA events and 3.1 million station-series events. Missing records are separate from event absence. Distributions, date agreement and seasonal summaries are all covered. Frost, warm, dry and wet runs reconcile with Session 12. The [manifest](../results/session-13/manifest.csv) lists checksums and all 86 tests passed.
 
 The work remains within analysis and validation of existing products. Two limits stay visible. Product comparisons other than CHELSA are at station locations only, and detection has no chance baseline. Session 15 should add one before event types are ranked. The mapped contrasts between cells with similar climates are smaller than station errors and also await Session 15.
 
@@ -157,7 +157,7 @@ Session 14 remains the next objective and its plan still fits. CHELSA places the
 
 ## 2026-12-22 · Session 14 closeout and alignment review
 
-Reviewed the [official plan](roadmap.md) against the [Type IV results](session-14.md) and [report](../reports/session-14.pdf). Paired dates and daily order are preserved throughout. Frost after warming, rain after drought, hot and dry conditions, and uninterrupted 7-, 14- and 21-day windows are covered, with fixed and moving starts, interruptions, overlapping starts, distinct spells and threshold sensitivity. Native CHELSA fields cover both countries. Session 5 window counts reproduced exactly and all 90 tests passed.
+Reviewed the [official plan](roadmap.md) against the [Type IV results](session-14.md) and [report](../reports/highres_report_session14_v1_2026-12-22.pdf). Paired dates and daily order are preserved throughout. Frost after warming, rain after drought, hot and dry conditions, and uninterrupted 7-, 14- and 21-day windows are covered, with fixed and moving starts, interruptions, overlapping starts, distinct spells and threshold sensitivity. Native CHELSA fields cover both countries. Session 5 window counts reproduced exactly and all 90 tests passed.
 
 The work stays within analysis and validation of existing products. Input swaps and shuffled years diagnose errors without correcting any product. Limits remain visible. Other products are at station locations only, thresholds have no species calibration, Swiss cue results cover mainly lower elevations, and E-OBS is not independent of the stations.
 
@@ -167,7 +167,7 @@ Sessions 11–14 complete the distribution framework. Session 15 remains the nex
 
 ## 2026-12-22 · Session 15 closeout and alignment review
 
-Reviewed the [official plan](roadmap.md) against the [results](session-15.md) and [report](../reports/session-15.pdf). Stations were matched on observed means over common years. Differences in variability, extremes, persistence and sequence were quantified, and products were tested on size, sign, rank and timing. Uncertainty, matching sensitivity and the limits of station density are reported. The [protocol](session-15-protocol.md) was committed before scoring and lists later additions. All 96 tests passed.
+Reviewed the [official plan](roadmap.md) against the [results](session-15.md) and [report](../reports/highres_report_session15_v1_2026-12-22.pdf). Stations were matched on observed means over common years. Differences in variability, extremes, persistence and sequence were quantified, and products were tested on size, sign, rank and timing. Uncertainty, matching sensitivity and the limits of station density are reported. The [protocol](session-15-protocol.md) was committed before scoring and lists later additions. All 96 tests passed.
 
 The central claim needs narrower wording. Similar averages hide lasting differences in both countries. CHELSA convincingly recovers two of six in the Netherlands, where ERA5 does equally well, and none of eight in Switzerland. The Session 13 chance baseline is now complete.
 
@@ -185,7 +185,7 @@ For Session 16, screen regions by how many stations match existing ones on annua
 
 ## 2026-12-22 · Synthesis A closeout and alignment review
 
-Reviewed the [official plan](roadmap.md) against the [results](synthesis-a.md), [method guide](chelsa-method.md) and [report](../reports/synthesis-a.pdf). The papers and code were read and saved outside Git. Predictions were committed before testing. Three of five checks missed a limit set in advance, two narrowly, so explanations that need them are labelled consistent and not confirmed. Every session has an explanation and a label. One planned split in the rain test was not done.
+Reviewed the [official plan](roadmap.md) against the [results](synthesis-a.md), [method guide](chelsa-method.md) and [report](../reports/highres_report_synthesis-a_v1_2026-12-22.pdf). The papers and code were read and saved outside Git. Predictions were committed before testing. Three of five checks missed a limit set in advance, two narrowly, so explanations that need them are labelled consistent and not confirmed. Every session has an explanation and a label. One planned split in the rain test was not done.
 
 The work found a fault in the published CHELSA temperatures from 3 September to 22 December 2016. It affects Swiss temperature variability in Sessions 7–15 and little else we checked. Earlier numbers are unchanged and carry a warning. Whether to exclude 2016 and recalculate them awaits the maintainer's decision.
 
@@ -203,7 +203,7 @@ The maps of Sessions 11, 13 and 14 were not rebuilt. Session 16 remains next, an
 
 ## 2026-12-22 · Session 16 closeout and alignment review
 
-Reviewed the [official plan](roadmap.md) against the [results](session-16.md) and [report](../reports/session-16.pdf). Eligibility was fixed before the audit and predictions before scoring. Germany qualified with four variables. France failed that standard and entered only through minimum, maximum and rain, a test agreed beforehand. Variability, extremes, spells, joint conditions, events and similar-average pairs were repeated where the data allow.
+Reviewed the [official plan](roadmap.md) against the [results](session-16.md) and [report](../reports/highres_report_session16_v1_2026-12-22.pdf). Eligibility was fixed before the audit and predictions before scoring. Germany qualified with four variables. France failed that standard and entered only through minimum, maximum and rain, a test agreed beforehand. Variability, extremes, spells, joint conditions, events and similar-average pairs were repeated where the data allow.
 
 Of 17 method predictions in the new regions, 15 held. The two failures, both in France, mostly disappear with ERA5's own surface height, a check added after scoring. The expectation that German pairs behave like Dutch ones was wrong. Rules from averages failed in 18 of 20 cases.
 
@@ -213,7 +213,7 @@ Session 17 is next and its scope fits. It should separate ERA5 errors from those
 
 ## 2026-12-22 · Session 4 closeout and alignment review
 
-The official KNMI archive finished downloading, with all 43,828 daily files. Checked it against the raw files and without 2016, and completed the [results](session-4.md) and [report](../reports/session-4.pdf). An independent reader checked the PDF. Its main points were unanswered titles, unexplained terms and choices, and too strong wording on gridding. These were fixed. The automatic tables and maps had been committed before this review by mistake, and passed it unchanged.
+The official KNMI archive finished downloading, with all 43,828 daily files. Checked it against the raw files and without 2016, and completed the [results](session-4.md) and [report](../reports/highres_report_session4_v1_2026-12-22.pdf). An independent reader checked the PDF. Its main points were unanswered titles, unexplained terms and choices, and too strong wording on gridding. These were fixed. The automatic tables and maps had been committed before this review by mistake, and passed it unchanged.
 
 The maintainer decided that stations are the main reference in every country. The Dutch labels of Session 17 therefore stand and are no longer provisional. The maps give the same label in 39 of 48 cases. The largest difference is the amount of rain. (With the later rule for amounts, the size of the error gets the same label for 16 of 17 measures.)
 
@@ -221,7 +221,7 @@ Session 17 remains in progress and its scope fits. JRA-3Q is still downloading. 
 
 ## 2026-12-22 · Session 17 draft
 
-The three-way comparison of reanalyses was completed with 2019. The maintainer discussed the results on monthly data, heat, failed predictions and reanalyses, agreed with the main message and outline, and asked for the full draft. The [report](../reports/session-17.pdf) has 13 pages, with a [guide](session-17.md), a [parameter register](parameters.md) and a [dataset list](datasets.md). An independent reader checked the PDF, and [its points](feedback/session-17-reader.md) were handled. Other readings are marked as proposed. The session stays open until the maintainer has read the report. Eleven licences still need checking before anything derived from those datasets is shared.
+The three-way comparison of reanalyses was completed with 2019. The maintainer discussed the results on monthly data, heat, failed predictions and reanalyses, agreed with the main message and outline, and asked for the full draft. The [report](../reports/highres_report_session17_v1_2026-12-22.pdf) has 13 pages, with a [guide](session-17.md), a [parameter register](parameters.md) and a [dataset list](datasets.md). An independent reader checked the PDF, and [its points](feedback/session-17-reader.md) were handled. Other readings are marked as proposed. The session stays open until the maintainer has read the report. Eleven licences still need checking before anything derived from those datasets is shared.
 
 The maintainer found the report too much like slides. The same text is now an A4 report of 10 pages, and the guide is an A4 PDF too. No result or sentence changed; references to pages became references to sections.
 
@@ -247,7 +247,7 @@ Layer 1 of iteration 2 calculated at stations (`core`): seven metrics, two limit
 
 ## 30 December 2026 · Iteration 2 report
 
-- Calculations of iteration 2 complete. [Report for discussion](iteration-2.md) ([PDF](../reports/iteration-2.pdf)): 19 of 39 predictions held. An independent reader checked the rendered pages; its points (wrong BIO2 summary, undefined summaries, unlabelled numbers, the KNMI maps' circularity, captions) are applied in this version.
+- Calculations of iteration 2 complete. [Report for discussion](iteration-2.md) ([PDF](../reports/highres_report_iteration2_v1_2026-12-30.pdf)): 19 of 39 predictions held. An independent reader checked the rendered pages; its points (wrong BIO2 summary, undefined summaries, unlabelled numbers, the KNMI maps' circularity, captions) are applied in this version.
 - Full VPS data cache backed up to the ThinkPad (`~/data/highres-vps-2026-12-30/`) before deleting WorldClim and daily files from the VPS.
 - Stopped for the night. Open: discuss the report; the duplicate check of the ThinkPad backup folder (running; deletes only byte-identical copies of `~/data/highres`); papers to download by hand (roadmap list, now including Fortini 2023 and Shin 2025 from Springer); the note to the CHELSA authors, unsent; checking the list of other products that publish bioclim variables (about ten), offered.
 - Report figures: six result figures, one per results section (`iteration2_results.py`, `results/iteration-2/figure-r*.png`), and Figures 1, 1b and 2 now sit in the Markdown itself, so GitHub and the PDF show the same pages. The PDF renderer takes figures and captions from the Markdown. The new figures have not yet been through the independent reader.

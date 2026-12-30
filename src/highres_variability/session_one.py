@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 from matplotlib.backends.backend_pdf import PdfPages
 from matplotlib.patches import Rectangle
 
-OUT = Path("reports/session-1.pdf")
+OUT = Path("reports/highres_report_session1_v1_2026-12-20.pdf")
 INK, TEAL, PAPER = "#163341", "#08695f", "#faf9f5"
 BASE = "https://github.com/NSkyllas/highres-variability/blob/pilot/docs/"
 

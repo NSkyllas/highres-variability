@@ -108,7 +108,7 @@ Please separate established findings from hypotheses, identify the most serious 
 ## Project material
 
 - [Repository and README](https://github.com/NSkyllas/highres-variability/tree/pilot)
-- [Three-page illustrated report](https://github.com/NSkyllas/highres-variability/blob/pilot/reports/session-1.pdf)
+- [Three-page illustrated report](https://github.com/NSkyllas/highres-variability/blob/pilot/reports/highres_report_session1_v1_2026-12-20.pdf)
 - [Dutch baseline and validation](https://github.com/NSkyllas/highres-variability/blob/pilot/docs/results.md)
 - [ERA5 comparison](https://github.com/NSkyllas/highres-variability/blob/pilot/docs/era5-results.md)
 - [Thesis notes](https://github.com/NSkyllas/highres-variability/blob/pilot/docs/thesis-notes.md)

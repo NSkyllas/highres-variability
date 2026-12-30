@@ -2,49 +2,49 @@
 
 [**Official 18-session plan and current status**](docs/roadmap.md) · [Analysis architecture](docs/architecture.md)
 
-[**Session 17 what CHELSA can be trusted for (PDF, draft)**](reports/session-17.pdf) · [Technical guide (PDF)](reports/session-17-guide.pdf) · [Guide with links](docs/session-17.md) · [Parameters](docs/parameters.md) · [Datasets](docs/datasets.md)
+[**Session 17 what CHELSA can be trusted for (PDF, draft)**](reports/highres_report_session17_v1_2026-12-22.pdf) · [Technical guide (PDF)](reports/highres_guide_session17_v1_2026-12-22.pdf) · [Guide with links](docs/session-17.md) · [Parameters](docs/parameters.md) · [Datasets](docs/datasets.md)
 
-[**Session 16 beyond two countries (PDF)**](reports/session-16.pdf) · [Results](docs/session-16.md) · [Tests](results/session-16/transfer-tests.csv)
+[**Session 16 beyond two countries (PDF)**](reports/highres_report_session16_v1_2026-12-22.pdf) · [Results](docs/session-16.md) · [Tests](results/session-16/transfer-tests.csv)
 
-[**Synthesis A why CHELSA behaves as it does (PDF)**](reports/synthesis-a.pdf) · [Results by session](docs/synthesis-a.md) · [Method guide](docs/chelsa-method.md) · [**Swiss temperature without 2016**](docs/without-2016.md)
+[**Synthesis A why CHELSA behaves as it does (PDF)**](reports/highres_report_synthesis-a_v1_2026-12-22.pdf) · [Results by session](docs/synthesis-a.md) · [Method guide](docs/chelsa-method.md) · [**Swiss temperature without 2016**](docs/without-2016.md)
 
-[**Session 15 what averages hide (PDF)**](reports/session-15.pdf) · [Results and map guidance](docs/session-15.md) · [Scores](results/session-15/scores.csv)
+[**Session 15 what averages hide (PDF)**](reports/highres_report_session15_v1_2026-12-22.pdf) · [Results and map guidance](docs/session-15.md) · [Scores](results/session-15/scores.csv)
 
-[**Session 14 joint conditions and opportunities (PDF)**](reports/session-14.pdf) · [Results and data guide](docs/session-14.md) · [Validation](results/session-14/scores.csv)
+[**Session 14 joint conditions and opportunities (PDF)**](reports/highres_report_session14_v1_2026-12-22.pdf) · [Results and data guide](docs/session-14.md) · [Validation](results/session-14/scores.csv)
 
-[**Session 13 event distributions (PDF)**](reports/session-13.pdf) · [Results and data guide](docs/session-13.md) · [Event matching](results/session-13/scores.csv)
+[**Session 13 event distributions (PDF)**](reports/highres_report_session13_v1_2026-12-22.pdf) · [Results and data guide](docs/session-13.md) · [Event matching](results/session-13/scores.csv)
 
-[**Session 12 exposure distributions (PDF)**](reports/session-12.pdf) · [Results and data guide](docs/session-12.md) · [Map catalogue](results/session-12/catalogue.csv)
+[**Session 12 exposure distributions (PDF)**](reports/highres_report_session12_v1_2026-12-21.pdf) · [Results and data guide](docs/session-12.md) · [Map catalogue](results/session-12/catalogue.csv)
 
-[**Session 11 weather distributions (PDF)**](reports/session-11.pdf) · [Results and data guide](docs/session-11.md) · [Catalogue](results/session-11/catalogue.csv)
+[**Session 11 weather distributions (PDF)**](reports/highres_report_session11_v1_2026-12-21.pdf) · [Results and data guide](docs/session-11.md) · [Catalogue](results/session-11/catalogue.csv)
 
-[**Session 10 ecological climate atlas (PDF)**](reports/session-10.pdf) · [Results and GIS guide](docs/session-10.md) · [Layer catalogue](results/session-10/catalogue.csv)
+[**Session 10 ecological climate atlas (PDF)**](reports/highres_report_session10_v1_2026-12-21.pdf) · [Results and GIS guide](docs/session-10.md) · [Layer catalogue](results/session-10/catalogue.csv)
 
-[**Session 9 illustrated report (PDF)**](reports/session-9.pdf) · [What does daily downscaling add?](docs/session-9.md)
+[**Session 9 illustrated report (PDF)**](reports/highres_report_session9_v1_2026-12-21.pdf) · [What does daily downscaling add?](docs/session-9.md)
 
-[**Session 8 extension (PDF)**](reports/session-8-extension.pdf) · [What does downscaling add?](docs/session-8-extension.md)
+[**Session 8 extension (PDF)**](reports/highres_report_session8-extension_v1_2026-12-21.pdf) · [What does downscaling add?](docs/session-8-extension.md)
 
-[**Session 8 illustrated report (PDF)**](reports/session-8.pdf) · [Climate product sensitivity and uncertainty](docs/session-8.md)
+[**Session 8 illustrated report (PDF)**](reports/highres_report_session8_v1_2026-12-21.pdf) · [Climate product sensitivity and uncertainty](docs/session-8.md)
 
-[**Session 7 illustrated report (PDF)**](reports/session-7.pdf) · [Swiss terrain, variability and ecological exposure](docs/session-7.md)
+[**Session 7 illustrated report (PDF)**](reports/highres_report_session7_v1_2026-12-20.pdf) · [Swiss terrain, variability and ecological exposure](docs/session-7.md)
 
-[**Session 6 illustrated report (PDF)**](reports/session-6.pdf) · [Dutch, Swiss and Austrian station coverage](docs/session-6.md)
+[**Session 6 illustrated report (PDF)**](reports/highres_report_session6_v1_2026-12-20.pdf) · [Dutch, Swiss and Austrian station coverage](docs/session-6.md)
 
-[**Session 5 illustrated report (PDF)**](reports/session-5.pdf) · [Daily variability, persistence and ecological timing](docs/session-5.md)
+[**Session 5 illustrated report (PDF)**](reports/highres_report_session5_v1_2026-12-20.pdf) · [Daily variability, persistence and ecological timing](docs/session-5.md)
 
-[**Session 4 report (PDF)**](reports/session-4.pdf) · [Seasonal exposure, spatial scale and the official KNMI maps](docs/session-4.md)
+[**Session 4 report (PDF)**](reports/highres_report_session4_v1_2026-12-22.pdf) · [Seasonal exposure, spatial scale and the official KNMI maps](docs/session-4.md)
 
-[**Session 3 extension (PDF)**](reports/session-3-extension.pdf) · [Daily ERA5 on the CHELSA grid and KNMI gridded observations](docs/session-3-extension.md)
+[**Session 3 extension (PDF)**](reports/highres_report_session3-extension_v1_2026-12-20.pdf) · [Daily ERA5 on the CHELSA grid and KNMI gridded observations](docs/session-3-extension.md)
 
-[**Session 3 illustrated report (PDF)**](reports/session-3.pdf) · [Spatial validation and station network](docs/session-3.md)
+[**Session 3 illustrated report (PDF)**](reports/highres_report_session3_v1_2026-12-20.pdf) · [Spatial validation and station network](docs/session-3.md)
 
-[**Session 2 illustrated report (PDF)**](reports/session-2.pdf) · [Matched station results and methods](docs/session-2.md)
+[**Session 2 illustrated report (PDF)**](reports/highres_report_session2_v1_2026-12-20.pdf) · [Matched station results and methods](docs/session-2.md)
 
 **Temperature quality warning.** The [Session 2 audit](docs/session-2.md) identified suspect CHELSA grids in 2007 and minimum–maximum inversions in 1991 and 2002. [Synthesis A](docs/synthesis-a.md#1-the-2016-fault) found a larger fault in mountains from 3 September to 22 December 2016. The original maps remain unchanged. Check the flagged dates before using cold extremes or Swiss temperature variability.
 
 [Session 2 · ERA5 temperature extremes and validation, 1990–2019](docs/earthhub.md)
 
-[**Session 1 illustrated report (PDF)**](reports/session-1.pdf) · [Roadmap](docs/roadmap.md)
+[**Session 1 illustrated report (PDF)**](reports/highres_report_session1_v1_2026-12-20.pdf) · [Roadmap](docs/roadmap.md)
 
 **How reliably can we estimate the conditions, exposures and opportunities that matter to organisms?**
 

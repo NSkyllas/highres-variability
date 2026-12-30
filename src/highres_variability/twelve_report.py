@@ -59,7 +59,7 @@ def main():
         "Longest dry spell",
         "Wettest day",
     ]
-    with PdfPages("reports/session-12.pdf") as pdf:
+    with PdfPages("reports/highres_report_session12_v1_2026-12-21.pdf") as pdf:
         f = page(
             1,
             "Which years stand out?",

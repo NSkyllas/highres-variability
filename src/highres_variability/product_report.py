@@ -229,7 +229,7 @@ def build(label="pilot"):
         if label == "pilot"
         else "ERA5 extrema use hourly forecast intervals in both countries."
     )
-    with PdfPages("reports/session-8.pdf") as pdf:
+    with PdfPages("reports/highres_report_session8_v1_2026-12-21.pdf") as pdf:
         f = page(
             1,
             "Does the product change the answer?",

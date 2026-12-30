@@ -2,7 +2,7 @@
 
 Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault). Use the [version without 2016](without-2016.md) for those.
 
-[Six-page report](../reports/session-11.pdf) · [Variable catalogue](../results/session-11/catalogue.csv) · [Historical errors](../results/session-11/historical.csv) · [Held-out scores](../results/session-11/heldout.csv) · [File checksums](../results/session-11/manifest.csv)
+[Six-page report](../reports/highres_report_session11_v1_2026-12-21.pdf) · [Variable catalogue](../results/session-11/catalogue.csv) · [Historical errors](../results/session-11/historical.csv) · [Held-out scores](../results/session-11/heldout.csv) · [File checksums](../results/session-11/manifest.csv)
 
 **Frost probability can differ substantially between sites with almost identical average minimum temperatures. Even a product that estimates the regional seasonal cycle well can miss those local contrasts.** This is a climate diagnostic. We evaluated existing products without adjusting them or developing a downscaling method.
 

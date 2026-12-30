@@ -25,7 +25,7 @@ def main():
     scores=pd.read_csv(OUT/'scores.csv').query('product=="CHELSA"')
     keys=['dry','wet','ice','frost','warm','heatwave','heavy']
     labels=['Dry','Wet','Ice','Frost','Warm','Heatwave','Heavy precip.']
-    with PdfPages('reports/session-13.pdf') as pdf:
+    with PdfPages('reports/highres_report_session13_v1_2026-12-22.pdf') as pdf:
         f=page(1,'How many observed spells did CHELSA detect?','An event must overlap an observed spell by at least one day. Each event can match only once.')
         a=f.add_axes([.205,.245,.71,.44])
         for i,(c,name) in enumerate(countries.items()):

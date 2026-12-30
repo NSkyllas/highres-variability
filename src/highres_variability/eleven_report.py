@@ -220,7 +220,7 @@ def build():
             "font.size": 10,
         }
     )
-    with PdfPages("reports/session-11.pdf") as pdf:
+    with PdfPages("reports/highres_report_session11_v1_2026-12-21.pdf") as pdf:
         curves(pdf, False)
         curves(pdf, True)
         cdf(pdf)

@@ -27,13 +27,13 @@ Keep dates, locations, product identifiers, sampling units, coverage and quality
 
 ### 11. Type I · Weather distributions
 
-**Complete.** [Results and methods](session-11.md) · [Illustrated report](../reports/session-11.pdf) · [Catalogue](../results/session-11/catalogue.csv) · [Held-out checks](../results/session-11/heldout.csv)
+**Complete.** [Results and methods](session-11.md) · [Illustrated report](../reports/highres_report_session11_v1_2026-12-21.pdf) · [Catalogue](../results/session-11/catalogue.csv) · [Held-out checks](../results/session-11/heldout.csv)
 
 Estimate daily temperature and precipitation distributions by calendar day. Compare centred 15-, 31- and 61-day windows. Separate precipitation occurrence from wet-day intensity. Deliver seasonal curves, empirical quantiles, threshold probabilities, sample and year counts, uncertainty and held-out station checks. Document calendar boundaries, leap days and flagged dates.
 
 ### 12. Type II · Exposure distributions
 
-**Complete.** [Results and methods](session-12.md) · [Illustrated report](../reports/session-12.pdf) · [Map catalogue](../results/session-12/catalogue.csv) · [Common-year validation](../results/session-12/validation.csv)
+**Complete.** [Results and methods](session-12.md) · [Illustrated report](../reports/highres_report_session12_v1_2026-12-21.pdf) · [Map catalogue](../results/session-12/catalogue.csv) · [Common-year validation](../results/session-12/validation.csv)
 
 Native CHELSA grids cover both countries. Other products are represented at station locations. All existing summary bands passed reconciliation.
 
@@ -41,7 +41,7 @@ Reuse the Session 10 atlas. Preserve one value per year or season, pixel and pro
 
 ### 13. Type III · Event distributions
 
-**Complete.** [Results and methods](session-13.md) · [Illustrated report](../reports/session-13.pdf) · [Event matching](../results/session-13/scores.csv) · [Distributions](../results/session-13/distributions.csv)
+**Complete.** [Results and methods](session-13.md) · [Illustrated report](../reports/highres_report_session13_v1_2026-12-22.pdf) · [Event matching](../results/session-13/scores.csv) · [Distributions](../results/session-13/distributions.csv)
 
 Native CHELSA catalogues cover both countries. Other products are represented at station locations. [Session 15](session-15.md#6-how-often-are-events-detected-by-chance) adds the detection expected by chance.
 
@@ -49,7 +49,7 @@ Catalogue individual frost, heat, precipitation and dry-spell events. Retain ons
 
 ### 14. Type IV · Joint distributions and climatic opportunities
 
-**Complete.** [Results and methods](session-14.md) · [Illustrated report](../reports/session-14.pdf) · [Validation](../results/session-14/scores.csv) · [Input swaps](../results/session-14/swaps.csv)
+**Complete.** [Results and methods](session-14.md) · [Illustrated report](../reports/highres_report_session14_v1_2026-12-22.pdf) · [Validation](../results/session-14/scores.csv) · [Input swaps](../results/session-14/swaps.csv)
 
 Native CHELSA fields cover both countries. Other products are represented at station locations. Thresholds are general diagnostics without a species calibration.
 
@@ -59,7 +59,7 @@ Preserve paired dates across variables and the sequence of days. Evaluate compou
 
 ### 15. Observational validation of information beyond averages
 
-**Complete.** [Results and methods](session-15.md) · [Illustrated report](../reports/session-15.pdf) · [Protocol](session-15-protocol.md) · [Map guidance](../results/session-15/map-guidance.csv)
+**Complete.** [Results and methods](session-15.md) · [Illustrated report](../reports/highres_report_session15_v1_2026-12-22.pdf) · [Protocol](session-15-protocol.md) · [Map guidance](../results/session-15/map-guidance.csv)
 
 Few pairs share no station (12 Dutch, 23 Swiss) or lie within 50 km (22 and 27), which limits local conclusions. An [extension](session-15.md#8-extension--pairs-across-the-two-countries) compares Dutch with Swiss stations, where only 17 pairs qualify.
 
@@ -67,7 +67,7 @@ Match stations using observed temperature and precipitation means over common ye
 
 ### Synthesis A · Why CHELSA behaves as it does
 
-**Complete. A supplement between Sessions 15 and 16, outside the numbering.** [Results by session](synthesis-a.md) · [Illustrated report](../reports/synthesis-a.pdf) · [Method guide](chelsa-method.md) · [Protocol](synthesis-a-protocol.md)
+**Complete. A supplement between Sessions 15 and 16, outside the numbering.** [Results by session](synthesis-a.md) · [Illustrated report](../reports/highres_report_synthesis-a_v1_2026-12-22.pdf) · [Method guide](chelsa-method.md) · [Protocol](synthesis-a-protocol.md)
 
 Most errors were already in ERA5. The work also found a fault in CHELSA mountain temperatures from 3 September to 22 December 2016. The original results of Sessions 7–15 stay as published. **For Swiss temperature, use the [version without 2016](without-2016.md)**, also in the paper.
 
@@ -75,7 +75,7 @@ Read Sessions 1–15 through the published CHELSA method and code. Write a metho
 
 ### 16. Geographical expansion
 
-**Complete.** [Results and methods](session-16.md) · [Illustrated report](../reports/session-16.pdf) · [Protocol](session-16-protocol.md)
+**Complete.** [Results and methods](session-16.md) · [Illustrated report](../reports/highres_report_session16_v1_2026-12-22.pdf) · [Protocol](session-16-protocol.md)
 
 Central-eastern Germany qualifies with four variables. Mediterranean France qualifies only with minimum, maximum and rain. **Gaps.** Dense-gauge analyses were not repeated, because neither region has enough gauges. Four measures that need daily means are untested in a Mediterranean climate. Sweden, Norway, Spain and Austria were not assessed further. Results are at stations only, without new maps.
 
@@ -85,7 +85,7 @@ Screen additional climatic and terrain gradients. Require observational networks
 
 ### 17. Multi-product uncertainty and synthesis
 
-**Draft ready for the maintainer's reading.** [Report](../reports/session-17.pdf) · [Technical guide](../reports/session-17-guide.pdf), both A4. The session closes after their feedback.
+**Draft ready for the maintainer's reading.** [Report](../reports/highres_report_session17_v1_2026-12-22.pdf) · [Technical guide](../reports/highres_guide_session17_v1_2026-12-22.pdf), both A4. The session closes after their feedback.
 
 Compare all supported distribution types across products, regions, terrain and time windows. Separate sampling uncertainty, observational limitations, product disagreement and shared forcing. Deliver metric-specific recommendations with explicit limits on interpretation.
 

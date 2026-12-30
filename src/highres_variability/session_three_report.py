@@ -47,7 +47,7 @@ def build():
     gauges = scores[scores.network == "gauge"]
     Path("reports").mkdir(exist_ok=True)
     with PdfPages(
-        "reports/session-3.pdf", metadata={"Title": "What can a finer grid resolve? | Session 3"}
+        "reports/highres_report_session3_v1_2026-12-20.pdf", metadata={"Title": "What can a finer grid resolve? | Session 3"}
     ) as pdf:
         fig = page(
             1,

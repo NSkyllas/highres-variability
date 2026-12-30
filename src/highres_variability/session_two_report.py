@@ -50,7 +50,7 @@ def build():
     plt.rcParams.update({"pdf.fonttype": 42, "text.color": INK})
     s = pd.read_csv(OUT/"summary.csv").set_index("metric").loc[list(NAMES)]
     Path("reports").mkdir(exist_ok=True)
-    with PdfPages("reports/session-2.pdf", metadata={"Title": "Which climate exposures can we trust? | Session 2"}) as pdf:
+    with PdfPages("reports/highres_report_session2_v1_2026-12-20.pdf", metadata={"Title": "Which climate exposures can we trust? | Session 2"}) as pdf:
         fig = page(1, "Which exposures do the grids capture?",
                    "Annual means tracked Dutch stations closely. The wettest day varied much less in both grids\n"
                    "than at stations. For the coldest night, a handful of suspect values changed the conclusion.")

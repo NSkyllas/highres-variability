@@ -50,7 +50,7 @@ def main():
     def swap(c, metric, given):
         return sw[(sw.group == c) & (sw.metric == metric) & (sw.station_input == given)].predicted.iloc[0]
 
-    with PdfPages("reports/session-14.pdf") as pdf:
+    with PdfPages("reports/highres_report_session14_v1_2026-12-22.pdf") as pdf:
         f = page(1, "Which input breaks the two-week window?", "Years with 14 favourable days in a row, April–September. Favourable means above 5 °C, no frost and under 1 mm.")
         for i, (a, (c, name)) in enumerate(zip([f.add_axes([0.235, 0.27, 0.29, 0.42]), f.add_axes([0.62, 0.27, 0.29, 0.42])], countries.items())):
             m = "apr_sep_fits14"

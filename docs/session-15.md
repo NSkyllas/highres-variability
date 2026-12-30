@@ -2,7 +2,7 @@
 
 Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault). Use the [version without 2016](without-2016.md) for those.
 
-[Seven-page report](../reports/session-15.pdf) · [Protocol, written before scoring](session-15-protocol.md) · [Product scores](../results/session-15/scores.csv) · [Observed differences](../results/session-15/real.csv) · [Map guidance](../results/session-15/map-guidance.csv)
+[Seven-page report](../reports/highres_report_session15_v1_2026-12-22.pdf) · [Protocol, written before scoring](session-15-protocol.md) · [Product scores](../results/session-15/scores.csv) · [Observed differences](../results/session-15/real.csv) · [Map guidance](../results/session-15/map-guidance.csv)
 
 **Places with nearly the same average temperature and rainfall do differ in lasting ways. We could show this for 6 of 12 measures in the Netherlands and 8 of 12 in Switzerland. CHELSA convincingly recovers two of those six Dutch differences, warm days and hot, dry days, and none of the eight Swiss ones.** Results describe climate exposure. No product was corrected.
 

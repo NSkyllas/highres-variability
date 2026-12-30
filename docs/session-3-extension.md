@@ -2,7 +2,7 @@
 
 Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session).
 
-[Illustrated report](../reports/session-3-extension.pdf) · [Pixel summaries](../results/session-3/grid/summary.csv) · [GeoTIFFs](../results/session-3/grid/layers) · [Station results](../results/session-3/grid/station_summary.csv) · [Pair results](../results/session-3/grid/pair_summary.csv)
+[Illustrated report](../reports/highres_report_session3-extension_v1_2026-12-20.pdf) · [Pixel summaries](../results/session-3/grid/summary.csv) · [GeoTIFFs](../results/session-3/grid/layers) · [Station results](../results/session-3/grid/station_summary.csv) · [Pair results](../results/session-3/grid/pair_summary.csv)
 
 ## What changes at the same locations?
 

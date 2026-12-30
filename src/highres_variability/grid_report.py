@@ -59,7 +59,7 @@ def maps(f, items):
 
 def build():
     plt.rcParams.update({"pdf.fonttype": 42, "text.color": INK, "axes.titlecolor": INK})
-    with PdfPages("reports/session-3-extension.pdf") as pdf:
+    with PdfPages("reports/highres_report_session3-extension_v1_2026-12-20.pdf") as pdf:
         f = page(
             1,
             "How much changes on the same grid?",

@@ -59,7 +59,7 @@ def package():
                 )
             for p in [
                 Path("docs/session-10.md"),
-                Path("reports/session-10.pdf"),
+                Path("reports/highres_report_session10_v1_2026-12-21.pdf"),
                 *sorted(OUT.glob("*.csv")),
             ]:
                 archive.write(p, p.as_posix(), compress_type=zipfile.ZIP_DEFLATED)

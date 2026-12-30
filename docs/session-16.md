@@ -1,6 +1,6 @@
 # Session 16 · Do the findings hold beyond two countries?
 
-[Six-page report](../reports/session-16.pdf) · [Protocol, written before scoring](session-16-protocol.md) · [Method tests](../results/session-16/method-tests.csv) · [Transfer tests](../results/session-16/transfer-tests.csv) · [All tables](../results/session-16/)
+[Six-page report](../reports/highres_report_session16_v1_2026-12-22.pdf) · [Protocol, written before scoring](session-16-protocol.md) · [Method tests](../results/session-16/method-tests.csv) · [Transfer tests](../results/session-16/transfer-tests.csv) · [All tables](../results/session-16/)
 
 **Mostly yes. In central-eastern Germany and Mediterranean France, CHELSA shows the same strengths and weaknesses as before, and its published method predicts 15 of 17 of them. Similar averages again hide lasting differences. What does not carry over is success at recovering those differences, and any rule that predicts extremes from averages.**
 

@@ -72,7 +72,7 @@ def build():
             "font.size": 10,
         }
     )
-    with PdfPages("reports/session-10.pdf") as pdf:
+    with PdfPages("reports/highres_report_session10_v1_2026-12-21.pdf") as pdf:
         maps(
             pdf,
             1,

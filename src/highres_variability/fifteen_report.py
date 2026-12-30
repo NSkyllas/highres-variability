@@ -56,7 +56,7 @@ def main():
     lasting = {c: [m for m in ORDER if s[(s.country == c) & (s.measure == m)].label.str.startswith("real").all()] for c in countries}
     y = np.arange(len(ORDER))
 
-    with PdfPages("reports/session-15.pdf") as pdf:
+    with PdfPages("reports/highres_report_session15_v1_2026-12-22.pdf") as pdf:
         f = page(1, "Same averages, different conditions", "De Kooy on the coast and Gilze-Rijen inland, 152 km apart. Annual temperature differs by 0.1 °C and rainfall by 2.5%.")
         q = d[(d.a == "235") & (d.b == "350")].set_index("measure")
         st = read("stations").astype({"station": str}).set_index(["station", "measure"])

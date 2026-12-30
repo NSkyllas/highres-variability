@@ -54,7 +54,7 @@ def build():
         }
     )
     scores = pd.read_csv(OUT / "scores.csv")
-    with PdfPages("reports/session-8-extension.pdf") as pdf:
+    with PdfPages("reports/highres_report_session8-extension_v1_2026-12-21.pdf") as pdf:
         for i, metric, unit, title, subtitle, caption in [
             (
                 1,

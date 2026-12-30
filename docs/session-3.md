@@ -20,7 +20,7 @@ Primary comparisons use annual differences at the same sites and dates, nearest 
 
 ## What the station pairs show
 
-[Four-page illustrated report](../reports/session-3.pdf) · [All scores](../results/session-3/scores.csv) · [Pair statistics](../results/session-3/pair_scores.csv) · [Annual differences](../results/session-3/contrasts.csv)
+[Four-page illustrated report](../reports/highres_report_session3_v1_2026-12-20.pdf) · [All scores](../results/session-3/scores.csv) · [Pair statistics](../results/session-3/pair_scores.csv) · [Annual differences](../results/session-3/contrasts.csv)
 
 **CHELSA recovered some local variation in annual precipitation. For the longest dry spell, assigning both gauges the same value was more accurate.** This result concerns station contrasts, which are harder to estimate than weather at one station. It provides no basis for treating adjacent 1 km pixels as independently validated climates.
 

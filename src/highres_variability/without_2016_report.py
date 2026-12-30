@@ -32,7 +32,7 @@ def page(n, title, deck):
 
 
 def main():
-    with PdfPages("reports/without-2016.pdf") as pdf:
+    with PdfPages("reports/highres_report_without-2016_v1_2026-12-22.pdf") as pdf:
         f = page(1, "One faulty autumn changed three conclusions", "Swiss stations. CHELSA before and after removing 2016, beside ERA5 and simpler alternatives.")
         a, b = table("session-8", "exact-scores", 'metric=="annual_temp" and band=="middle"', "product", "sd_error")
         c, d = table("extension-8", "local", 'metric=="mid" and country=="CHE"', "product", "median_skill")

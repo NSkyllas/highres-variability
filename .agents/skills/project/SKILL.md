@@ -33,7 +33,7 @@ Start with the `science-session` skill. It says when to load the other `science-
 - **Preferences.** Read `docs/research-practice.md` for choices specific to this project. Start from the author's thesis methods. Keep physical units, timing and variation between years explicit.
 - **2016.** From Session 16 on, leave it out in every region and product, because of a fault in CHELSA. The original results of Sessions 7–15 stand, but use `docs/without-2016.md` for Swiss temperature.
 - **Reports.** `science-review` applies from Session 17 onward, including the independent reader before handover.
-- **Documents** are built as `science-story` says ("How a document is built"). Here: the source is `docs/<name>.md`, the PDF goes to `reports/<name>.pdf`, printed through `src/highres_variability/a4.py` (`from_markdown`, `write`) by a module per document, for example `python -m src.highres_variability.iteration2_report`; the result figures come from `iteration2_results.py`.
+- **Documents** are built as `science-story` says ("How a document is built"). Here: the source is `docs/<name>.md`, the PDF goes to `reports/`, named as `science-story` says with the project name `highres` (for example `highres_report_iteration2_v1_2026-12-30.pdf`), printed through `src/highres_variability/a4.py` (`from_markdown`, `write`) by a module per document, for example `python -m src.highres_variability.iteration2_report`; the result figures come from `iteration2_results.py`.
 - **Printing on the VPS** needs Chrome: put a `chromium` link to the headless shell (`~/.t3/tools/chrome-headless-shell/linux64/*/chrome-headless-shell`) first on `PATH`.
 
 ## Setup

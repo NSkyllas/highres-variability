@@ -2,7 +2,7 @@
 
 Why? Read the [explanation from the CHELSA method](synthesis-a.md#4-session-by-session). Swiss temperature results here include a [2016 fault in CHELSA](synthesis-a.md#1-the-2016-fault). Use the [version without 2016](without-2016.md) for those.
 
-[Illustrated report](../reports/session-8.pdf) · [Protocol](session-8-protocol.md) · [Scores](../results/session-8/exact-scores.csv) · [Station maps and values](../results/session-8/exact-sites.csv) · [Events](../results/session-8/exact-events.csv)
+[Illustrated report](../reports/highres_report_session8_v1_2026-12-21.pdf) · [Protocol](session-8-protocol.md) · [Scores](../results/session-8/exact-scores.csv) · [Station maps and values](../results/session-8/exact-sites.csv) · [Events](../results/session-8/exact-events.csv)
 
 **The choice changes both the estimated timing of spring and the ranking of products.** Across 19 Swiss stations at 500–999 m, the median difference between the earliest and latest product's long-term mean GDD250 date is 24.5 days. Across the matched Dutch sites it is 3.6 days. GDD250 is the first day that warmth accumulated above 5 °C since 1 January reaches 250 degree days. This is a climate diagnostic. Whether a bird, plant or insect responds to these dates requires separate observations.
 

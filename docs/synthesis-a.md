@@ -1,6 +1,6 @@
 # Synthesis A · Why CHELSA behaves as it does
 
-[Illustrated report](../reports/synthesis-a.pdf) · [Method guide](chelsa-method.md) · [Protocol, written before testing](synthesis-a-protocol.md) · [All tables](../results/synthesis-a/)
+[Illustrated report](../reports/highres_report_synthesis-a_v1_2026-12-22.pdf) · [Method guide](chelsa-method.md) · [Protocol, written before testing](synthesis-a-protocol.md) · [All tables](../results/synthesis-a/)
 
 **Most CHELSA errors we found were already in ERA5. CHELSA shifts temperature with height and corrects monthly rain, and it changes little else. While testing this we also found a serious fault in the published CHELSA temperatures for mountains, from 3 September to 22 December 2016. It explains about half of the excess Swiss temperature variability we reported earlier.**
 

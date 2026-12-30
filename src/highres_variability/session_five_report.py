@@ -47,7 +47,7 @@ def build():
         .set_index(["period", "metric", "model"])
         .sort_index()
     )
-    with PdfPages("reports/session-5.pdf") as pdf:
+    with PdfPages("reports/highres_report_session5_v1_2026-12-20.pdf") as pdf:
         f = page(
             1,
             "Would a two-week window escape frost?",

@@ -129,7 +129,7 @@ def answer(n, folder):
     ]
     f.grid(cells, ["Your question", "Use CHELSA?", "Why"], (40, 17, 43))
     f.text("For amounts, simply taking the average of other stations in the region is more often better than CHELSA than worse (section 4). Long averages are a different matter. CHELSA clearly improves average temperature and yearly rain over ERA5 in the three regions with hills or mountains (section 6). All results are for 1990–2019 in four European regions.")
-    f.small("This is a draft. Boxes called “What it means” are marked as agreed or proposed. Agreed means by the maintainer, the researcher who leads this project. The technical guide, session-17-guide.pdf, links every number to its table.")
+    f.small("This is a draft. Boxes called “What it means” are marked as agreed or proposed. Agreed means by the maintainer, the researcher who leads this project. The technical guide, highres_guide_session17_v1_2026-12-22.pdf, links every number to its table.")
     return f
 
 
@@ -481,7 +481,7 @@ def limits(n, folder):
         "Do not take agreement between CHELSA, ERA5, ERA5-Land and AgERA5 as confirmation. They share the same weather.",
         "Leave out 2016 when using CHELSA temperature in hilly land.",
     )
-    f.small("Technical guide: session-17-guide.pdf. Rules written before scoring: docs/session-17-protocol.md and docs/session-17-reanalysis-protocol.md. Choices: docs/parameters.md. Data: docs/datasets.md.")
+    f.small("Technical guide: highres_guide_session17_v1_2026-12-22.pdf. Rules written before scoring: docs/session-17-protocol.md and docs/session-17-reanalysis-protocol.md. Choices: docs/parameters.md. Data: docs/datasets.md.")
     return f
 
 
@@ -489,9 +489,9 @@ def main():
     sections = (answer, compared, measured, counts, order, owner, foundation, uncertainty, gridding, heat, monthly, predictions, limits)
     with tempfile.TemporaryDirectory() as folder:
         body = "".join("".join(draw(n, folder).parts) for n, draw in enumerate(sections, 1))
-        write("<h1>What can CHELSA be trusted for?</h1>" + body, "reports/session-17.pdf", "What can CHELSA be trusted for? · Session 17 · Draft", folder)
+        write("<h1>What can CHELSA be trusted for?</h1>" + body, "reports/highres_report_session17_v1_2026-12-22.pdf", "What can CHELSA be trusted for? · Session 17 · Draft", folder)
     with tempfile.TemporaryDirectory() as folder:
-        write(from_markdown("docs/session-17.md"), "reports/session-17-guide.pdf", "Technical guide · Session 17 · Draft", folder)
+        write(from_markdown("docs/session-17.md"), "reports/highres_guide_session17_v1_2026-12-22.pdf", "Technical guide · Session 17 · Draft", folder)
 
 
 if __name__ == "__main__":

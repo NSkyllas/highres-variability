@@ -63,7 +63,7 @@ def build():
         .query("km==25 and metres==250 and network=='auto' and band=='all'")
         .set_index("country")
     )
-    with PdfPages("reports/session-6.pdf") as pdf:
+    with PdfPages("reports/highres_report_session6_v1_2026-12-20.pdf") as pdf:
         f = page(
             1,
             "How far away is a working station?",

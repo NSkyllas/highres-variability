@@ -48,7 +48,7 @@ def bars(ax, labels, values, colours, fmt="{:.2f}"):
 
 
 def main():
-    with PdfPages("reports/synthesis-a.pdf") as pdf:
+    with PdfPages("reports/highres_report_synthesis-a_v1_2026-12-22.pdf") as pdf:
         f = page(1, "How CHELSA makes a fine map", "ERA5 supplies the weather. CHELSA adds height for temperature, and wind, terrain and monthly gauges for rain.")
         ax = f.add_axes([0.065, 0.16, 0.87, 0.57])
         ax.axis("off")

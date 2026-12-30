@@ -79,7 +79,7 @@ def finish(pdf, f):
 def build():
     s = read("scores").query("test=='all'")
     d = read("spread")
-    with PdfPages("reports/session-7.pdf") as pdf:
+    with PdfPages("reports/highres_report_session7_v1_2026-12-20.pdf") as pdf:
         f = page(
             1,
             "Where does 1 km detail help?",

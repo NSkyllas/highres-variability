@@ -27,7 +27,7 @@ def main():
     save("manifest", rows)
     for p in [
         *OUT.glob("*.csv"),
-        Path("reports/session-12.pdf"),
+        Path("reports/highres_report_session12_v1_2026-12-21.pdf"),
         Path("docs/session-12.md"),
         *[
             Path(f"results/session-10/{f}.csv")

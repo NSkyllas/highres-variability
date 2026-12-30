@@ -226,7 +226,7 @@ def pairs(pdf):
 
 
 def main():
-    with PdfPages("reports/session-16.pdf") as pdf:
+    with PdfPages("reports/highres_report_session16_v1_2026-12-22.pdf") as pdf:
         for p in (regions, method, height, errors, transfer, pairs):
             p(pdf)
 
