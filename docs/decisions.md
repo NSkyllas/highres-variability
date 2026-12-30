@@ -248,3 +248,7 @@ After closing the round, the maintainer asked whether the agreed changes interac
 
 The protocol scaled a limit's error by the SD of the annual extreme it bounds. Once the precipitation limit became the 95th percentile of all April–September days, that yardstick no longer fitted (a 3 mm, 16% Swiss shortfall scored 0.2). The maintainer chose to scale each limit by its own year-to-year SD at the station, of three options (also: precipitation as a ratio; physical units only). [Feedback log](feedback/highres_report_iteration2_v1.md), I18.
 
+
+## 2026-12-31 · An upload-only key for the ThinkPad
+
+The 2026-12-23 decision said the ThinkPad's key may only upload into the data cache. A check found that the ThinkPad uploaded with the maintainer's own login key, the only key this server accepts, so it had full access. Restricting that key would have locked the maintainer out. Agreed with the maintainer: the ThinkPad gets a second key, `~/.ssh/highres_upload`, that this server accepts only for `rrsync -wo -no-del` into `~/data/highres`. It can write there, but it cannot open a shell, download, delete or write outside the cache (all four tested). Uploads from the ThinkPad use `rsync -e "ssh -o IdentitiesOnly=yes -i ~/.ssh/highres_upload" <files> nomikos@169.58.38.244:<path inside the cache>`. To keep agents from using the login key, the maintainer puts a passphrase on it and does not let a keyring remember it.
