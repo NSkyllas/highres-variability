@@ -52,6 +52,10 @@ All are taken at the stations' cells. CHELSA's values in Germany and France were
 - wettest day: 10–25 mm too low (36 → 26 mm in the Netherlands, 92 → 66 mm in France);
 - longest dry spell: 2.6–5.5 days too short.
 
+![Error in the 30-year mean of each layer-1 measure: CHELSA, with its 95% interval, and ERA5](../results/iteration-2/figure-r1-core.png)
+
+*Figure R1 · Error in the 30-year mean of each layer-1 measure: CHELSA, with its 95% interval, and ERA5. Log scale; dashed lines at 0.5 and 1.*
+
 **Variation between years.** The SD ratio, CHELSA over station, is 0.91–1.11 for every temperature measure, frost days and annual rain in every region, but 0.55–0.69 for the wettest day.
 
 **Trends and the change between halves.** Trend errors are 0.16–0.79 and half-period errors 0.07–0.41. CHELSA and ERA5 differ by at most 0.2 in these cells.
@@ -76,6 +80,10 @@ All are taken at the stations' cells. CHELSA's values in Germany and France were
 - **BIO2 errors** are 2.5–4.3 SD (mean over stations) or 1.9–3.9 (median). In the Netherlands the range is 6.6 °C in CHELSA against 8.2 °C at the stations. ERA5 and TerraClimate have similar errors.
 - **Averages against years.** The SD between years, divided by the spread of station averages across the region, is 1.85 for annual mean temperature (BIO1) and 2.91 for annual rain (BIO12) in the Netherlands, against 0.18 for BIO1 in Switzerland.
 
+![CHELSA's error in the 1990–2019 average of each bioclimatic variable, coloured by label](../results/iteration-2/figure-r2-bioclim.png)
+
+*Figure R2 · CHELSA's error in the 1990–2019 average of each bioclimatic variable, coloured by label.*
+
 | # | Prediction | Result | Numbers |
 |---|---|---|---|
 | B1 | Temperature levels (BIO1, 5, 6, 10, 11) small in flat regions | **Failed** | Maximum temperature of the warmest month (BIO5) 0.67 in the Netherlands, 0.78 in Germany |
@@ -94,7 +102,11 @@ C2 and B7 use different questions on the same scale. C2 asks whether the ratio l
 
 **Products rain on too many days with too little on each, and the two errors offset each other in the annual total.**
 
-[Scores](../results/iteration-2/weather-scores.csv) · [Links to layer 1](../results/iteration-2/weather-links.csv). CHELSA has 1.25–1.45 times the stations' wet days and 0.73–0.87 of their rain per wet day. The two errors have opposite signs at 98–100% of stations. This is consistent with annual rain being close while the wettest day and dry spells are not.
+[Scores](../results/iteration-2/weather-scores.csv) · [Links to layer 1](../results/iteration-2/weather-links.csv). CHELSA has 1.25–1.45 times the stations' wet days and 0.73–0.87 of their median rain on a wet day (Figure R3). The two errors have opposite signs at 98–100% of stations. This is consistent with annual rain being close while the wettest day and dry spells are not.
+
+![Wet days and the median rain on a wet day, product ÷ station: median over stations, with 95% intervals](../results/iteration-2/figure-r3-rain.png)
+
+*Figure R3 · Wet days and the median rain on a wet day, product ÷ station: median over stations, with 95% intervals.*
 
 | # | Prediction | Result | Numbers |
 |---|---|---|---|
@@ -116,6 +128,10 @@ C2 and B7 use different questions on the same scale. C2 asks whether the ratio l
 
 CHELSA's error was split into three parts. ERA5's error comes first. Then a height step: ERA5 moved to the station's height with one lapse rate per month (Session 17's, which were fitted to CHELSA), and rain scaled to CHELSA's monthly totals. The rest is what CHELSA does beyond that. A cell is "added by CHELSA" when CHELSA's error is larger than ERA5's and the interval of the difference excludes zero.
 
+![Error in the 30-year mean of ERA5, of ERA5 moved to the station's height, and of CHELSA](../results/iteration-2/figure-r4-height.png)
+
+*Figure R4 · Error in the 30-year mean of ERA5, of ERA5 moved to the station's height, and of CHELSA.*
+
 | # | Prediction | Result | Numbers |
 |---|---|---|---|
 | X-A1 | ≥ two thirds of errors that are not small are ERA5's (passed on or partly repaired) | Held | 43 of 45 (of 112 region × measure × summary cells, 67 are small). Added by CHELSA: Swiss temperature trend (0.51 → 0.53) and Swiss wettest day (0.75 → 0.92) |
@@ -129,12 +145,16 @@ CHELSA's error was split into three parts. ERA5's error comes first. Then a heig
 
 **The official KNMI 1 km maps are close to the Dutch stations for every measure except annual rain.** CHELSA's errors in extremes are therefore not an unavoidable cost of gridding. The KNMI maps are interpolated from many of these same stations, so they give a lower bound, as E-OBS does.
 
+![Error at the 25 Dutch stations: the official KNMI 1 km maps against CHELSA](../results/iteration-2/figure-r5-knmi.png)
+
+*Figure R5 · Error at the 25 Dutch stations: the official KNMI 1 km maps against CHELSA.*
+
 Error in the mean ÷ station SD, on the years both share (2016 is missing for five measures).
 
 | Measure | KNMI map | CHELSA |
 |---|---:|---:|
 | Mean temperature | 0.04 | 0.23 |
-| Annual rain | 0.43 | 0.40 |
+| Annual rain | 0.42 | 0.40 |
 | Hottest day | 0.07 | 1.21 |
 | Coldest night | 0.07 | 0.56 |
 | Wettest day | 0.12 | 0.78 |
@@ -143,7 +163,7 @@ Error in the mean ÷ station SD, on the years both share (2016 is missing for fi
 
 | # | Prediction | Result | Numbers |
 |---|---|---|---|
-| X-B1 | KNMI map error small for mean temperature and annual rain | Held | 0.04 and 0.43 |
+| X-B1 | KNMI map error small for mean temperature and annual rain | Held | 0.04 and 0.42 |
 | X-B2 | KNMI map bias has CHELSA's sign and at most a third of its size, for frost days, wettest day and dry spells | **Failed** | Map +0.02, −0.02, −0.07 against CHELSA −0.56, −0.78, −0.37 (signed medians) |
 | X-B3 | KNMI map SD ratio for the wettest day below 0.9 | Held | 0.80 (CHELSA 0.59) |
 | X-B4 | E-OBS ≥ 1.5 times worse at stations > 5 km from its own (than within 5 km), for the wettest day, dry spells and coldest night in Switzerland and France | **Failed** | 1.31–1.99 in five cases, 0.98 for Swiss dry spells |
@@ -155,6 +175,10 @@ X-B4 compares near against away. Figure 2's E-OBS columns compare all stations a
 **CHELSA recovers real differences between nearby stations in mean temperature and the hottest day much better than ERA5, but rarely differences in variability, and it makes nearby places' years too alike.**
 
 All station pairs within 50 km were used. A difference is real when its interval, from resampling three-year blocks, excludes zero. A product recovers it when its own difference has the same sign and is between half and twice the size.
+
+![Share of real differences between nearby stations that each product recovers](../results/iteration-2/figure-r6-local.png)
+
+*Figure R6 · Share of real differences between nearby stations that each product recovers. Grey numbers: real differences.*
 
 Real differences recovered, CHELSA (ERA5):
 
@@ -197,10 +221,21 @@ The spread is the 5th–95th percentile range of the SD, divided by its median. 
 
 ## Figures and maps
 
-- **Figure 1** shows how the measures are made, at Rotterdam Airport, the Dutch station with the median CHELSA error in frost days.
-- **Figure 1b** puts the same daily distributions side by side at three stations chosen by rule: Valkenburg, Piz Corvatsch (3,294 m) and Mandelieu-La Napoule.
-- **Figure 2** shows where the errors appear, from gridded stations to reanalyses to CHELSA to monthly products.
-- **Maps** of all layer-1 measures and the 19 bioclimatic variables come as 76 GeoTIFFs per country with two atlases: [Netherlands](../results/iteration-2/maps-NLD/), [Switzerland](../results/iteration-2/maps-CHE/).
+Two summary figures, drawn for readers who use these products, and maps.
+
+![How the measures are made](../results/iteration-2/figure-1-metrics.png)
+
+*Figure 1 · How the measures are made, at Rotterdam Airport, the Dutch station with the median CHELSA error in frost days. A: daily minima and the 0 °C line. B: the hot-day limit. C: yearly frost days at the station, with the 30-year mean ± SD, the trend and the two half-periods. D: the yearly counts from the station, ERA5 and CHELSA.*
+
+![The same daily distributions in three environments](../results/iteration-2/figure-1b-environments.png)
+
+*Figure 1b · The same daily distributions at three stations chosen by rule: Valkenburg (coast, Netherlands), Piz Corvatsch (3,294 m, Switzerland) and Mandelieu-La Napoule (coast, France). Columns: daily minima on all days, April–September maxima, rain on wet days (log scale).*
+
+![Where the errors appear](../results/iteration-2/figure-2-cascade.png)
+
+*Figure 2 · Where the errors appear: error ÷ station SD for each product, from gridded stations (E-OBS, at all stations and at those it does not use) to reanalyses, CHELSA and monthly products.*
+
+**Maps** of all layer-1 measures and the 19 bioclimatic variables come as 76 GeoTIFFs per country, with two atlases each: [Netherlands](../results/iteration-2/maps-NLD/), [Switzerland](../results/iteration-2/maps-CHE/). There are no CHELSA grids for Germany or France in the cache.
 
 ## Changes after scoring, and limits
 
