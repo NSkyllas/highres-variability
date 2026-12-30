@@ -49,6 +49,7 @@ How the 19 agreed points affect each other and whether each still applies, check
 | I15 | 1, 2 | Layer 3 gains the exposure metrics and loses the W verdicts, so its single "daily weather" section no longer fits. | Layer 3 in two parts: the daily distributions, then the exposure metrics (frost days, the two limits); one opening (point 10) for both. |
 | I16 | 14, 15 | The text gives wet days in days per year; Figure R3 keeps ratios on a log axis. | Figure R3 unchanged; its caption gives the stations' wet days per year so text and figure connect. |
 | I17 | 18, 19, 1 | The point 18 check is an explanation but has no prediction. | It goes in the explanation section under X-A, labelled exploratory, without a verdict. |
+| R18 | 18, result | Calculated 30 December 2026 ([table](../../results/iteration-2/core-precipitation-check.csv)). CHELSA's surplus is larger in winter and at height (Switzerland +16% winter against +8% summer; from 1,000 m +17–18%), as expected, but ERA5 shows the same pattern with a larger surplus (Switzerland about +30%), and CHELSA's surplus is smaller than ERA5's everywhere. No sign of an allowance added on top of ERA5. | Agreed with the maintainer: reported as inconclusive, more consistent with gauges missing snow (which makes any product look wet in winter and at height) than with a correction added by CHELSA. |
 
 ## Draft for point 10: the layer 1 opening, agreed depth
 
