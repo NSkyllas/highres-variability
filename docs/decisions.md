@@ -214,3 +214,7 @@ After reading the iteration 2 report, the maintainer asked what a strict core sh
 ## 2026-12-30 · Change between halves; trend as a sensitivity check
 
 The trend per decade and the change between halves both measured change over 1990–2019 and gave the same picture: CHELSA's change is ERA5's (mean-temperature errors within 0.02 of ERA5's in every region). Agreed: the core keeps the change between halves, in physical units and ÷ SD (the maintainer's signal-to-noise); the trend per decade is reported as a sensitivity check. The message for change becomes that CHELSA's change is ERA5's. Decided after seeing results; nothing is recalculated. [feedback point 3](feedback/highres_report_iteration2_v1.md).
+
+## 2026-12-30 · One rule for the local limits
+
+The hot-day limit (90th percentile, April–September) and the heavy-rain limit (95th percentile of wet days, whole year) followed two different index conventions. The maintainer's Arctic paper (IJB 2026) used the 99th percentile of daily rainfall per month and region, possible with 400 model years but not with 30 station years. Agreed: the 95th percentile for both, within April–September; the 90th and 99th percentiles and the whole year as sensitivity tests. Decided after seeing results. It needs recalculation, which follows the feedback round. [feedback point 4](feedback/highres_report_iteration2_v1.md).

@@ -23,7 +23,7 @@ One value per pixel or station and calendar year. Six measures: the typical valu
 
 ## Exposure metrics, in layer 3
 
-Moved out of the core on 30 December 2026 ([feedback point 2](feedback/highres_report_iteration2_v1.md)): frost days (minimum below 0 °C, `frost`) and the two local limits below. They are points on the daily distributions, so they belong to layer 3, the daily weather beneath the core; they are calculated as before.
+Moved out of the core on 30 December 2026 ([feedback point 2](feedback/highres_report_iteration2_v1.md)): frost days (minimum below 0 °C, `frost`) and the two local limits below. They are points on the daily distributions, so they belong to layer 3, the daily weather beneath the core; they are calculated as before, except for the change of percentile and season below.
 
 ### Local limits
 
@@ -31,8 +31,10 @@ Where no physical limit exists, thresholds are relative to the local climate. On
 
 | Limit | Definition | Unit |
 |---|---|---|
-| Hot-day limit | 90th percentile of daily maximum temperature, April–September, as in [Session 17](parameters.md) | °C |
-| Heavy-rain limit | 95th percentile of precipitation on wet days (at least 1 mm) | mm |
+| Hot-day limit | 95th percentile of daily maximum temperature, April–September | °C |
+| Heavy-rain limit | 95th percentile of precipitation on wet days (at least 1 mm), April–September | mm |
+
+One rule for both since 30 December 2026 ([feedback point 4](feedback/highres_report_iteration2_v1.md)): the 95th percentile within April–September. Sensitivity: the 90th and 99th percentiles, and the whole year. Until then the hot-day limit was the 90th percentile (Session 17) and the heavy-rain limit used the whole year; the iteration 2 report, version 1, shows those.
 
 Map the limit itself. A count of days above a limit taken from the same period averages about the same everywhere, so counts are reported only to compare products, or the two half-periods against a limit from the whole period. Physical limits stay fixed: 0 °C for frost and 1 mm for a dry day.
 

@@ -16,6 +16,7 @@ Counts of changed answers come from [`limits.csv`](../results/session-17/limits.
 | Small and moderate error | 0.5 and 1 times the normal variation between years | `seventeen.py` | `SMALL, LARGE = 0.5, 1.0` | Scale from the thesis (pp. 84–91), limits are a judgement agreed with the maintainer | 0.4 or 0.6 changes 2–3 of 47. 0.8 or 1.2 changes 6–8 |
 | Good match between years | Correlation of at least 0.7 | `seventeen.py` | `cor >= 0.7` | Judgement: about half of the variation shared | 0.6 or 0.8 changes 24–28 of 212 |
 | Hot-day limit of a place | Hottest 1 in 10 days, April–September | `seventeen.py` | `np.nanquantile(x[..., warm], 0.9, axis=-1)` | Judgement | Not tested |
+| Hot-day and heavy-rain limits, iteration 2 | 95th percentile of daily maximum, and of rain on wet days, both April–September (from 30 December 2026) | `core.py` (to be changed) | to be set | Judgement agreed with the maintainer: one rule for both; 30 years cannot support a monthly 99th | 90th and 99th percentiles, and the whole year, as sensitivity |
 | Fixed hot day | 25 °C | `seventeen.py` | `np.full(q.shape, 25.0)` | Convention: a “summer day” in climate statistics | Compared with the local limit |
 | Hot spell | 5 days | `seventeen.py` | `at least five days` | Judgement | Not tested |
 | Strength of the monthly model's penalty | 0.1 | `seventeen_monthly.py` | `penalty=0.1` | Judgement | Not tested. A model with 8 values instead of 36 was tested |
