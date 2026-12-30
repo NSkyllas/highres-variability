@@ -80,14 +80,29 @@ While the maintainer is reading a version, answer questions and log actions. Do 
 
 ## Feedback round
 
-From reading to the next version, in this order:
+A report and a manuscript (`science-story`, "Reports and manuscripts") get different rounds. Sort every point by what it is about, not by where it came from: the document sets only the default.
+
+### Report round
+
+Feedback on a report goes to the methods and the results behind it, not to the writing style. From reading to the next version, in this order:
 
 1. **Log** the reading (above), and change nothing until the maintainer closes the round.
+2. **Sort** each point: a method change (data, definition, threshold, comparison, test), an interpretation, or clarity. Clarity alone does not justify a rewrite; the independent reader covers it.
+3. **Plan:** one recommendation per action, triaged by the readability gate. Act only after explicit approval.
+4. **Change the pipeline in dependency order** (upstream definitions first). Each method change gets a decision entry and a line in the protocol's changes after scoring, saying whether it fixes an error or is a new choice made after seeing results. When the data show that an agreed method does not work, stop and bring the choice back.
+5. **Recalculate** what the changes touch, and checkpoint before any text: what changed, the robustness ledger, any departure from the agreed plan, and the decisions only the maintainer can make.
+6. **Write the next version** with a short section on what changed since the last one and why. Polish only as far as the methods can be judged.
+7. **Independent reader**, points applied, then the next round.
+
+### Manuscript round
+
+Feedback on a manuscript changes the manuscript itself, unless the maintainer asks for more. From reading to the next version:
+
+1. **Log** the reading, and change nothing until the maintainer closes the round.
 2. **Plan:** one recommendation per action, triaged by the readability gate. Act only after explicit approval.
-3. **Change the pipeline in dependency order** (upstream definitions first), with a decision entry per method change. When the data show that an agreed method does not work, stop and bring the choice back.
-4. **Results checkpoint** before any text: what changed, the robustness ledger, any departure from the agreed plan, and the decisions only the maintainer can make.
-5. **Agree the message and outline** (`science-story`), then write.
-6. **Independent reader**, points applied, then the next round.
+3. **Apply** the agreed points to the text, following `science-story` and its article course.
+4. **A point about the methods** goes back to the analysis only with the maintainer's agreement, and then follows the report round's steps 4–5 before the text changes.
+5. **Independent reader**, points applied, then the next round.
 
 ## What stays human
 
