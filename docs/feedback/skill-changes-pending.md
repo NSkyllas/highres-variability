@@ -26,3 +26,9 @@ Feedback that changes a skill is collected here during a feedback round and appl
 
    > - **Name what was measured.** Products and gauges give total precipitation, rain and snow together; call it precipitation, defined once, and use "rain" only where liquid water is meant. When a study needs rain alone, say where the snow split comes from.
 
+6. **Check how the agreed points interact before changing anything** (raised by the maintainer after the round closed). Into science-review, "Report round", a step between Sort and Plan:
+
+   > 3. **Check interactions.** Before planning, go through the agreed points in pairs: does one change the meaning, the data or the result of another (a new threshold on a measure that another point redefines, a recount that would change a scored prediction, two sections that now say the same)? Write each interaction and its proposed adjustment in the feedback log, and let the maintainer decide those that are choices.
+
+   (Renumber the later steps.) This concerns the feedback process, so it goes to science-review, not to the report-writing list.
+

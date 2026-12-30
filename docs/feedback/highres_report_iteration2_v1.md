@@ -26,6 +26,20 @@ Version read: `reports/highres_report_iteration2_v1_2026-12-30.pdf` (source `doc
 
 Round closed on 30 December 2026 by the maintainer: points 1–19 agreed. In order: apply the held skill changes ([list](skill-changes-pending.md)), recalculate the local limits (point 4), the correlation of annual values and the error against the spread between places (point 8), the winter and height check of the precipitation bias (point 18), then rewrite the report with points 1–19 and the product table.
 
+## Interaction check, after the round closed
+
+How the 19 agreed points affect each other, checked on 30 December 2026 before any change. Status: proposed; the maintainer decides I1, I5 and I6.
+
+| # | Points | Interaction | Proposed adjustment |
+|---|---|---|---|
+| I1 | 4 × 15, 16 | The heavy-precipitation limit is a percentile of wet days. Products have 25–45% more wet days, mostly light ones, so their percentile falls for that reason alone: the limit's error mixes the drizzle error with the intensity error. The hot-day limit is a percentile of all days and has no such problem. | Decide: (a) the 95th percentile of all days, April–September, for both limits (one rule, as point 4 asked; no wet-day filter); or (b) keep wet days and say that the error includes the drizzle. Recommended: (a). |
+| I2 | 2 × 4 × layer 3 | Layer 3 already had its own matched measures, including the 95th percentile of summer maximum departures and of wet-day amounts, next to the limits that now move in. Two nearly equal hot-day limits in one layer; the heavy-rain link was 1.00 by construction. | The link table keeps only the six core measures; the rows for frost days and the two limits go, since those are now layer-3 measures themselves. |
+| I3 | 1 × 2 × 3 | The explaining verdicts (e.g. X-A1, 43 of 45 cells) were scored over seven measures and four summaries. Recounting them over six measures and three summaries would change predictions after seeing results. | Keep the verdicts as scored under the protocol, and say so; give the count on the new set only as a note. |
+| I4 | 1 × 18 | The winter and height check of the wet bias was proposed after seeing the bias. | Reported as exploratory, with the expectation written down beforehand (point 18), not as a prediction. |
+| I5 | 4 × 2 × 6 | The new limits would make the limit maps for the Netherlands and Switzerland out of date; recalculating them needs the ThinkPad. No analysis uses those maps (X-D uses the SD maps), so by the readability gate they change no conclusion. | Decide: leave the limit maps out of version 2 (recommended), or recalculate them on the ThinkPad. |
+| I6 | 5, 11, 12, 13, 7 | "What iteration 2 is" and the new "How to read this report" would both introduce products, regions and measures. | Decide: one opening section, "What iteration 2 is and how to read it": layers, regions with their reasons, product table with motivation, measures with formulas. Recommended. |
+| I7 | 1 × 8 | The labels small, moderate and large could read as verdicts; Session 17 also had "use / use with care" labels from the correlation. | The labels stay as a scale, explained once (point 13); no Held/Failed in layers 1–3; no labels for the correlation. |
+
 ## Draft for point 10: the layer 1 opening, agreed depth
 
 Draft for version 2, six-measure core; numbers to be checked against the recalculated tables.
