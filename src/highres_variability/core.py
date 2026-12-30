@@ -35,7 +35,8 @@ METRICS = {  # name: (input index, metrics.annual variable, key, temperature?)
     "frost": (1, "tasmin", "frost", True),
     "dry": (3, "pr", "dry", False),
 }
-LIMITS = {"hot_limit": ("hot", True), "heavy_limit": ("rx1", False)}  # limit: (metric whose SD scales it, temperature?)
+LIMITS = {"hot_limit": ("hot", True), "heavy_limit": ("rx1", False)}  # limit: (related annual metric, temperature?)
+# Each limit's error is scaled by its own year-to-year SD at the station (decision of 30 December 2026).
 # Both limits: a percentile of all days, April-September (feedback point 4, interaction I1).
 LIMIT_RULES = {"": (95, "summer"), "_p90": (90, "summer"), "_p99": (99, "summer"), "_year": (95, "year")}
 RATE = 0.0065
@@ -85,6 +86,24 @@ def limits(x):
             out[f"hot_limit{tag}"] = np.nanpercentile(x[:, :, 2][..., sel], q, axis=-1)
             heavy = np.nanpercentile(x[:, :, 3][..., sel], q, axis=-1)
             out[f"heavy_limit{tag}"] = np.where(heavy >= 1, heavy, np.nan)
+    return out
+
+
+def limit_sd(x, xt, minimum=20):
+    """Year-to-year SD at the station (source 0) of each limit computed within each year (its own scale)."""
+    out = {}
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", RuntimeWarning)
+        for tag, (q, season) in LIMIT_RULES.items():
+            for name, data, i in (("hot_limit", xt, 2), ("heavy_limit", x, 3)):
+                per_year = np.full((len(x), 30), np.nan)
+                for y in range(30):
+                    sel = (YEAR == y) & (SUMMER if season == "summer" else True)
+                    v = data[:, 0, i][:, sel]
+                    full = np.isfinite(v).all(-1)
+                    per_year[:, y] = np.where(full, np.nanpercentile(v, q, axis=-1), np.nan)
+                sd = np.nanstd(per_year, -1, ddof=1)
+                out[name + tag] = np.where(np.isfinite(per_year).sum(-1) >= minimum, sd, np.nan)
     return out
 
 
@@ -146,7 +165,7 @@ def region(c, s):
         z[m] = np.concatenate([z[m], add], 1)
     for m in lim:
         lim[m] = np.concatenate([lim[m], np.full((len(x), 2), np.nan)], 1)
-    return z, lim
+    return z, lim, limit_sd(x, xt)
 
 
 def correlation(a, b, minimum=20):
@@ -192,7 +211,7 @@ def aggregate(e, block, ok):
                 median=np.median(e), label=labelled(mae))
 
 
-def score(c, s, z, lim):
+def score(c, s, z, lim, lsd):
     g = s[s.country == c].reset_index(drop=True)
     block = g.block.to_numpy()
     rows = []
@@ -232,10 +251,10 @@ def score(c, s, z, lim):
                                     sign_agreement=(np.sign(pr["trend"]) == np.sign(st["trend"]))[ok].mean(), **a))
             a = aggregate(pr["shift"] - st["shift"], block, ok)
             rows.append(base | dict(summary="shift", observed=st["shift"][ok].mean(), median_abs=np.median(np.abs(pr["shift"] - st["shift"])[ok]) if ok.any() else np.nan, **a))
-    for base_name, (scale, _) in LIMITS.items():
-        sd = sm[scale]["sd"][:, 0]
+    for base_name in LIMITS:
         for tag, (q, season) in LIMIT_RULES.items():
             m = base_name + tag
+            sd = lsd[m]  # the limit's own year-to-year SD at the station
             for j, p in enumerate(SOURCES[1:DAILY], 1):
                 raw_err = lim[m][:, j] - lim[m][:, 0]
                 ok = np.isfinite(raw_err) & np.isfinite(sd) & (sd > 0)
@@ -363,13 +382,14 @@ def main():
     KEEP.mkdir(parents=True, exist_ok=True)
     rows, months, grid, check = [], [], [], []
     for c in ALL:
-        z, lim = region(c, s)
-        r, sm = score(c, s, z, lim)
+        z, lim, lsd = region(c, s)
+        r, sm = score(c, s, z, lim, lsd)
         rows += r
         months += monthly_diagnostic(c, s)
         grid += gridding(c, s, sm)
         check += precipitation_check(c, s)
-        np.savez_compressed(KEEP / f"core-{c}.npz", sources=SOURCES, **{f"yearly_{m}": v for m, v in z.items()}, **lim)
+        np.savez_compressed(KEEP / f"core-{c}.npz", sources=SOURCES, **{f"yearly_{m}": v for m, v in z.items()}, **lim,
+                            **{f"sd_{m}": v for m, v in lsd.items()})
         print(c, "done", flush=True)
     t = pd.DataFrame(rows)
     t.to_csv(f"{OUT}/core-scores.csv", index=False, float_format="%.5g")

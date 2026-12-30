@@ -98,7 +98,7 @@ def figure1():
         ax.plot(t, density(tmax[n][summer], t), color=c, lw=1.4)
         ax.axvline(hot_limit[n], color=c, lw=0.9, ls="--" if n == "Station" else ":")
     ax.text(hot_limit["Station"] + 0.4, ax.get_ylim()[1] * 0.95,
-            "hot-day limit:\n90th percentile\n" + "\n".join(f"{n} {hot_limit[n]:.1f} °C" for n in COLOUR), fontsize=6.5, color=INK, va="top")
+            "hot-day limit:\n95th percentile\n" + "\n".join(f"{n} {hot_limit[n]:.1f} °C" for n in COLOUR), fontsize=6.5, color=INK, va="top")
     ax.set(yticks=[])
     ax.set_xlabel("Daily maximum (°C), April–September")
     ax.set_title("B  The hot-day limit", loc="left", fontsize=8.5, fontweight="bold", color=INK)
@@ -117,11 +117,11 @@ def figure1():
     for a, b in ((1990, 2004), (2005, 2019)):
         ax.plot([a, b], [np.nanmean(f[(yrs >= a) & (yrs <= b)])] * 2, color="#9b7a3c", lw=2.2, solid_capstyle="butt")
     ax.text(1990, m + sd + 1, f"mean {m:.0f} ± SD {sd:.0f} days between years", fontsize=6.5, color=INK, va="bottom")
-    ax.text(2019.4, m + trend / 10 * (2019 - yrs[ok].mean()), f"trend {trend:+.1f} days\nper decade\n(SD around it {rsd:.0f})", fontsize=6.5, color=GREY, va="center")
+    ax.text(2019.4, m + trend / 10 * (2019 - yrs[ok].mean()), f"sensitivity check:\ntrend {trend:+.1f} days\nper decade", fontsize=6.5, color=GREY, va="center")
     ax.text(2012, np.nanmax(f), f"change between halves\n{shift:+.2f} SD", fontsize=6.5, color="#9b7a3c", va="top", ha="center")
     ax.set_xlim(1989, 2024.5)
     ax.set_ylabel("Frost days per year")
-    ax.set_title("C  From days to years: the four summaries (station)", loc="left", fontsize=8.5, fontweight="bold", color=INK)
+    ax.set_title("C  From days to years: mean, SD and change between halves (station)", loc="left", fontsize=8.5, fontweight="bold", color=INK)
 
     ax = fig.add_subplot(grid[1, 2])
     for k, (n, c) in enumerate(COLOUR.items()):
@@ -208,16 +208,16 @@ def figure1b():
         for n, col in COLOUR.items():
             v = rain[src[n], 3].astype(float)
             v = v[np.isfinite(v)]
-            ax.plot(10 ** t, density(np.log10(v[v >= 1]), t), color=col, lw=1.4, label=f"{n}: {np.mean(v >= 1) * 100:.0f}% wet, limit {heavy[n]:.0f} mm")
+            ax.plot(10 ** t, density(np.log10(v[v >= 1]), t), color=col, lw=1.4, label=f"{n}: {np.mean(v >= 1) * 100:.0f}% wet, limit " + (f"{heavy[n]:.0f} mm" if np.isfinite(heavy[n]) else "below 1 mm"))
             ax.axvline(heavy[n], color=col, lw=0.9, ls="--" if n == "Station" else ":")
         ax.set_xscale("log")
         for a in axes[r]:
             a.set_ylim(0, a.get_ylim()[1] * 1.45)
         ax.set_xticks([1, 3, 10, 30, 100], ["1", "3", "10", "30", "100"])
-        ax.set_xlabel("Rain on wet days (mm, log scale)")
+        ax.set_xlabel("Precipitation on wet days (mm, log scale)")
         ax.legend(frameon=False, loc="upper left", fontsize=6.5, handlelength=1.2)
 
-    for col, title in enumerate(["Frost: the 0 °C line", "Heat: the hot-day limit (90th percentile)", "Rain: the heavy-rain limit (95th percentile)"]):
+    for col, title in enumerate(["Frost: the 0 °C line", "Heat: the hot-day limit (95th percentile)", "Precipitation: the heavy-precipitation limit\n(95th percentile of all April–September days)"]):
         axes[0, col].annotate(title, (0, 1.36), xycoords="axes fraction", fontsize=8.5, fontweight="bold", color=INK)
     for a in axes.flat:
         a.set_yticks([])
@@ -227,7 +227,7 @@ def figure1b():
     fig.text(0.01, 0.962, "One station per environment, chosen by a rule fixed in advance: the median CHELSA error in mean temperature within the group "
              "(all Dutch stations; Swiss stations at 1,500 m or higher; French stations within 20 km of the coast).\n"
              "ERA5 and CHELSA at the station's cell; dashed lines: station limits, dotted: product limits. "
-             "Temperature 1990–2019 without 2007 (and 2002 and 2016 in Switzerland); rain all years.", fontsize=6.5, color="#4a4a4a", va="top")
+             "Temperature 1990–2019 without 2007 (and 2002 and 2016 in Switzerland); precipitation all years.", fontsize=6.5, color="#4a4a4a", va="top")
     fig.subplots_adjust(left=0.03, right=0.99, top=0.83, bottom=0.06)
     fig.savefig(OUT / "figure-1b-environments.png", dpi=170)
     fig.savefig(OUT / "figure-1b-environments.pdf")
@@ -235,20 +235,20 @@ def figure1b():
 
 # ---------------------------------------------------------------- Figure 2
 
-ROWS = [  # (group, label, layer, key)
-    ("Temperature", "Average temperature", 1, "temp"),
-    ("Temperature", "Hottest day", 1, "hot"),
-    ("Temperature", "Coldest night", 1, "cold"),
-    ("Temperature", "Frost days", 1, "frost"),
-    ("Temperature", "Hot-day limit", 1, "hot_limit"),
-    ("Temperature", "Daily range (BIO2)", 2, "bio2"),
-    ("Temperature", "Seasonality (BIO4)", 2, "bio4"),
-    ("Rain amount", "Annual rain", 1, "rain"),
-    ("Rain amount", "Wettest day", 1, "rx1"),
-    ("Rain amount", "Heavy-rain limit", 1, "heavy_limit"),
-    ("Rain amount", "Driest quarter (BIO17)", 2, "bio17"),
-    ("Rain frequency", "Wet days", 17, "wet_days"),
-    ("Rain frequency", "Longest dry spell", 1, "dry"),
+ROWS = [  # (group, label, source table, key); grouped by layer (feedback interaction I12)
+    ("Layer 1 · temperature", "Mean temperature", 1, "temp"),
+    ("Layer 1 · temperature", "Hottest day", 1, "hot"),
+    ("Layer 1 · temperature", "Coldest night", 1, "cold"),
+    ("Layer 1 · precipitation", "Annual precipitation", 1, "rain"),
+    ("Layer 1 · precipitation", "Wettest day", 1, "rx1"),
+    ("Layer 1 · precipitation", "Longest dry spell", 1, "dry"),
+    ("Layer 2 · bioclimatic", "Daily range (BIO2)", 2, "bio2"),
+    ("Layer 2 · bioclimatic", "Seasonality (BIO4)", 2, "bio4"),
+    ("Layer 2 · bioclimatic", "Driest quarter (BIO17)", 2, "bio17"),
+    ("Layer 3 · exposure", "Frost days", 1, "frost"),
+    ("Layer 3 · exposure", "Hot-day limit", 1, "hot_limit"),
+    ("Layer 3 · exposure", "Heavy-precipitation limit", 1, "heavy_limit"),
+    ("Layer 3 · exposure", "Wet days", 17, "wet_days"),
 ]
 COLS = [("E-OBS*", "EOBS"), ("E-OBS\naway†", "EOBS away"), ("MERRA-2", "MERRA-2"), ("JRA-3Q", "JRA-3Q"), ("ERA5", "ERA5"),
         ("ERA5-\nLand", "Land"), ("AgERA5", "AgERA5"), ("CHELSA", "CHELSA"), ("Terra-\nClimate", "TerraClimate"), ("World-\nClim", "WorldClim")]
@@ -265,11 +265,10 @@ def away(c, s, key):
     kind = g.station.map(match[(match.region == c) & (match.variable == var)].set_index("station")["match"]).to_numpy()
     with np.load(core.KEEP / f"core-{c}.npz") as f, warnings.catch_warnings():
         warnings.simplefilter("ignore", RuntimeWarning)
-        scale = {"hot_limit": "hot", "heavy_limit": "rx1"}.get(key, key)
-        sd = np.nanstd(f[f"yearly_{scale}"][:, 0], -1, ddof=1)
         if key.endswith("_limit"):
-            v = f[key]
+            v, sd = f[key], f[f"sd_{key}"]
         else:
+            sd = np.nanstd(f[f"yearly_{key}"][:, 0], -1, ddof=1)
             v = np.nanmean(f[f"yearly_{key}"], -1)
     j = core.SOURCES.index("EOBS")
     e = (v[:, j] - v[:, 0]) / sd
@@ -326,7 +325,7 @@ def figure2():
         for i, (group, _, _, _) in enumerate(ROWS):
             if group != prev:
                 if ax in axes[:, 1]:
-                    ax.text(len(COLS) + 0.15, i + 0.1, group.upper().replace(" ", "\n"), ha="left", va="top", fontsize=5.5, color=GREY, fontweight="bold")
+                    ax.text(len(COLS) + 0.15, i + 0.1, group.upper().replace(" · ", "\n"), ha="left", va="top", fontsize=5.5, color=GREY, fontweight="bold")
                 if prev is not None:
                     ax.axhline(i, color="white", linewidth=3)
                 prev = group
@@ -339,7 +338,7 @@ def figure2():
                title="Error in the 30-year average at stations, as a multiple of normal variation between years", title_fontsize=8)
     fig.suptitle("Where errors appear: products along the chain, measures by variable", x=0.01, ha="left", fontsize=11, fontweight="bold", color=INK)
     fig.text(0.01, 0.958,
-             "Iteration 2, layers 1 and 2 (BIO rows), 1990–2019; temperature without years of known CHELSA faults (2007; 2002 and 2016 in Switzerland). Wet days from Session 17. "
+             "Iteration 2, layers 1–3, 1990–2019; temperature without years of known CHELSA faults (2007; 2002 and 2016 in Switzerland). Wet days from Session 17. "
              "Mean absolute error over stations ÷ each station's SD between years.\n"
              "*E-OBS is gridded from stations, including 29 of our 29 Dutch and 47 of 48 German ones (faded: circular there). †E-OBS at stations more than 5 km from any E-OBS station "
              "(Switzerland and France): a fairer gridding error.\nMERRA-2 and JRA-3Q without height correction. Not shown: station uncertainty, the Dutch KNMI maps, year-to-year variation "

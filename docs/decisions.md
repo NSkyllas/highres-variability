@@ -244,3 +244,7 @@ The decision of 29 December placed the explaining analyses inside layer 1; the r
 
 After closing the round, the maintainer asked whether the agreed changes interact. Seven interactions were found and written in the [feedback log](feedback/highres_report_iteration2_v1.md). Decided by the maintainer: both limits are the 95th percentile of all days, April–September, so the products' extra light-rain days cannot lower the precipitation limit by themselves (I1); the limit maps are left out of version 2, since no analysis uses them and recalculating needs the ThinkPad (I5); one opening section, "What iteration 2 is and how to read it" (I6). Adjustments: layer 3's links keep only the six core measures (I2); explaining verdicts stay as scored (I3); the precipitation-bias check is exploratory (I4); labels stay a scale, without verdicts (I7).
 
+## 2026-12-30 · Each limit scaled by its own SD between years
+
+The protocol scaled a limit's error by the SD of the annual extreme it bounds. Once the precipitation limit became the 95th percentile of all April–September days, that yardstick no longer fitted (a 3 mm, 16% Swiss shortfall scored 0.2). The maintainer chose to scale each limit by its own year-to-year SD at the station, of three options (also: precipitation as a ratio; physical units only). [Feedback log](feedback/highres_report_iteration2_v1.md), I18.
+

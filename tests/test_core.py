@@ -64,3 +64,13 @@ def test_yearly_counts_frost_and_dry_spell():
     assert z["frost"][0, 0, 0] == 10 and z["frost"][0, 0, 1] == 0
     assert z["dry"][0, 0, 0] == 7
     assert z["cold"][0, 0, 0] == -1
+
+
+def test_limit_sd_is_the_spread_of_yearly_limits():
+    n = len(DATES)
+    x = np.zeros((1, 1, 4, n), "f4")
+    x[0, 0, 2] = core.YEAR.astype("f4")  # each year's maxima all equal to the year index
+    x[0, 0, 3] = 5.0
+    sd = core.limit_sd(x, x)
+    assert np.isclose(sd["hot_limit"][0], np.std(np.arange(30), ddof=1))
+    assert np.isclose(sd["heavy_limit"][0], 0)

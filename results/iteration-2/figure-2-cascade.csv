@@ -1,14 +1,14 @@
 region,row,layer,source,value
-NLD,Average temperature,1,EOBS,0.04851
-NLD,Average temperature,1,EOBS away,
-NLD,Average temperature,1,MERRA-2,0.3055
-NLD,Average temperature,1,JRA-3Q,0.8005
-NLD,Average temperature,1,ERA5,0.2618
-NLD,Average temperature,1,Land,0.2977
-NLD,Average temperature,1,AgERA5,0.2594
-NLD,Average temperature,1,CHELSA,0.2887
-NLD,Average temperature,1,TerraClimate,0.2586
-NLD,Average temperature,1,WorldClim,0.2225
+NLD,Mean temperature,1,EOBS,0.04851
+NLD,Mean temperature,1,EOBS away,
+NLD,Mean temperature,1,MERRA-2,0.3055
+NLD,Mean temperature,1,JRA-3Q,0.8005
+NLD,Mean temperature,1,ERA5,0.2618
+NLD,Mean temperature,1,Land,0.2977
+NLD,Mean temperature,1,AgERA5,0.2594
+NLD,Mean temperature,1,CHELSA,0.2887
+NLD,Mean temperature,1,TerraClimate,0.2586
+NLD,Mean temperature,1,WorldClim,0.2225
 NLD,Hottest day,1,EOBS,0.05924
 NLD,Hottest day,1,EOBS away,
 NLD,Hottest day,1,MERRA-2,1.82
@@ -29,26 +29,36 @@ NLD,Coldest night,1,AgERA5,0.4633
 NLD,Coldest night,1,CHELSA,0.564
 NLD,Coldest night,1,TerraClimate,
 NLD,Coldest night,1,WorldClim,
-NLD,Frost days,1,EOBS,0.04712
-NLD,Frost days,1,EOBS away,
-NLD,Frost days,1,MERRA-2,0.4237
-NLD,Frost days,1,JRA-3Q,1.074
-NLD,Frost days,1,ERA5,0.6101
-NLD,Frost days,1,Land,0.6397
-NLD,Frost days,1,AgERA5,0.5405
-NLD,Frost days,1,CHELSA,0.6237
-NLD,Frost days,1,TerraClimate,
-NLD,Frost days,1,WorldClim,
-NLD,Hot-day limit,1,EOBS,0.05629
-NLD,Hot-day limit,1,EOBS away,
-NLD,Hot-day limit,1,MERRA-2,0.8946
-NLD,Hot-day limit,1,JRA-3Q,0.8043
-NLD,Hot-day limit,1,ERA5,0.8686
-NLD,Hot-day limit,1,Land,0.8232
-NLD,Hot-day limit,1,AgERA5,0.7154
-NLD,Hot-day limit,1,CHELSA,0.8491
-NLD,Hot-day limit,1,TerraClimate,
-NLD,Hot-day limit,1,WorldClim,
+NLD,Annual precipitation,1,EOBS,0.1586
+NLD,Annual precipitation,1,EOBS away,
+NLD,Annual precipitation,1,MERRA-2,0.2446
+NLD,Annual precipitation,1,JRA-3Q,0.9379
+NLD,Annual precipitation,1,ERA5,0.5683
+NLD,Annual precipitation,1,Land,0.5206
+NLD,Annual precipitation,1,AgERA5,0.5709
+NLD,Annual precipitation,1,CHELSA,0.4501
+NLD,Annual precipitation,1,TerraClimate,0.596
+NLD,Annual precipitation,1,WorldClim,0.1826
+NLD,Wettest day,1,EOBS,0.2433
+NLD,Wettest day,1,EOBS away,
+NLD,Wettest day,1,MERRA-2,0.9714
+NLD,Wettest day,1,JRA-3Q,0.6394
+NLD,Wettest day,1,ERA5,0.8549
+NLD,Wettest day,1,Land,0.8418
+NLD,Wettest day,1,AgERA5,0.835
+NLD,Wettest day,1,CHELSA,0.7752
+NLD,Wettest day,1,TerraClimate,
+NLD,Wettest day,1,WorldClim,
+NLD,Longest dry spell,1,EOBS,0.1048
+NLD,Longest dry spell,1,EOBS away,
+NLD,Longest dry spell,1,MERRA-2,0.3676
+NLD,Longest dry spell,1,JRA-3Q,0.3614
+NLD,Longest dry spell,1,ERA5,0.4869
+NLD,Longest dry spell,1,Land,0.4757
+NLD,Longest dry spell,1,AgERA5,0.4792
+NLD,Longest dry spell,1,CHELSA,0.3803
+NLD,Longest dry spell,1,TerraClimate,
+NLD,Longest dry spell,1,WorldClim,
 NLD,Daily range (BIO2),2,EOBS,
 NLD,Daily range (BIO2),2,EOBS away,
 NLD,Daily range (BIO2),2,MERRA-2,
@@ -69,36 +79,6 @@ NLD,Seasonality (BIO4),2,AgERA5,
 NLD,Seasonality (BIO4),2,CHELSA,0.1614
 NLD,Seasonality (BIO4),2,TerraClimate,0.16
 NLD,Seasonality (BIO4),2,WorldClim,0.1027
-NLD,Annual rain,1,EOBS,0.1586
-NLD,Annual rain,1,EOBS away,
-NLD,Annual rain,1,MERRA-2,0.2446
-NLD,Annual rain,1,JRA-3Q,0.9379
-NLD,Annual rain,1,ERA5,0.5683
-NLD,Annual rain,1,Land,0.5206
-NLD,Annual rain,1,AgERA5,0.5709
-NLD,Annual rain,1,CHELSA,0.4501
-NLD,Annual rain,1,TerraClimate,0.596
-NLD,Annual rain,1,WorldClim,0.1826
-NLD,Wettest day,1,EOBS,0.2433
-NLD,Wettest day,1,EOBS away,
-NLD,Wettest day,1,MERRA-2,0.9714
-NLD,Wettest day,1,JRA-3Q,0.6394
-NLD,Wettest day,1,ERA5,0.8549
-NLD,Wettest day,1,Land,0.8418
-NLD,Wettest day,1,AgERA5,0.835
-NLD,Wettest day,1,CHELSA,0.7752
-NLD,Wettest day,1,TerraClimate,
-NLD,Wettest day,1,WorldClim,
-NLD,Heavy-rain limit,1,EOBS,0.1114
-NLD,Heavy-rain limit,1,EOBS away,
-NLD,Heavy-rain limit,1,MERRA-2,0.3558
-NLD,Heavy-rain limit,1,JRA-3Q,0.161
-NLD,Heavy-rain limit,1,ERA5,0.2885
-NLD,Heavy-rain limit,1,Land,0.2876
-NLD,Heavy-rain limit,1,AgERA5,0.2813
-NLD,Heavy-rain limit,1,CHELSA,0.2727
-NLD,Heavy-rain limit,1,TerraClimate,
-NLD,Heavy-rain limit,1,WorldClim,
 NLD,Driest quarter (BIO17),2,EOBS,
 NLD,Driest quarter (BIO17),2,EOBS away,
 NLD,Driest quarter (BIO17),2,MERRA-2,
@@ -109,6 +89,36 @@ NLD,Driest quarter (BIO17),2,AgERA5,
 NLD,Driest quarter (BIO17),2,CHELSA,0.2648
 NLD,Driest quarter (BIO17),2,TerraClimate,0.4037
 NLD,Driest quarter (BIO17),2,WorldClim,0.1308
+NLD,Frost days,1,EOBS,0.04712
+NLD,Frost days,1,EOBS away,
+NLD,Frost days,1,MERRA-2,0.4237
+NLD,Frost days,1,JRA-3Q,1.074
+NLD,Frost days,1,ERA5,0.6101
+NLD,Frost days,1,Land,0.6397
+NLD,Frost days,1,AgERA5,0.5405
+NLD,Frost days,1,CHELSA,0.6237
+NLD,Frost days,1,TerraClimate,
+NLD,Frost days,1,WorldClim,
+NLD,Hot-day limit,1,EOBS,0.08674
+NLD,Hot-day limit,1,EOBS away,
+NLD,Hot-day limit,1,MERRA-2,1.586
+NLD,Hot-day limit,1,JRA-3Q,1.206
+NLD,Hot-day limit,1,ERA5,1.394
+NLD,Hot-day limit,1,Land,1.302
+NLD,Hot-day limit,1,AgERA5,1.126
+NLD,Hot-day limit,1,CHELSA,1.356
+NLD,Hot-day limit,1,TerraClimate,
+NLD,Hot-day limit,1,WorldClim,
+NLD,Heavy-precipitation limit,1,EOBS,0.1865
+NLD,Heavy-precipitation limit,1,EOBS away,
+NLD,Heavy-precipitation limit,1,MERRA-2,1.124
+NLD,Heavy-precipitation limit,1,JRA-3Q,0.3117
+NLD,Heavy-precipitation limit,1,ERA5,0.5084
+NLD,Heavy-precipitation limit,1,Land,0.5093
+NLD,Heavy-precipitation limit,1,AgERA5,0.4845
+NLD,Heavy-precipitation limit,1,CHELSA,0.6352
+NLD,Heavy-precipitation limit,1,TerraClimate,
+NLD,Heavy-precipitation limit,1,WorldClim,
 NLD,Wet days,17,EOBS,0.9191
 NLD,Wet days,17,EOBS away,
 NLD,Wet days,17,MERRA-2,1.87
@@ -119,26 +129,16 @@ NLD,Wet days,17,AgERA5,1.89
 NLD,Wet days,17,CHELSA,1.979
 NLD,Wet days,17,TerraClimate,
 NLD,Wet days,17,WorldClim,
-NLD,Longest dry spell,1,EOBS,0.1048
-NLD,Longest dry spell,1,EOBS away,
-NLD,Longest dry spell,1,MERRA-2,0.3676
-NLD,Longest dry spell,1,JRA-3Q,0.3614
-NLD,Longest dry spell,1,ERA5,0.4869
-NLD,Longest dry spell,1,Land,0.4757
-NLD,Longest dry spell,1,AgERA5,0.4792
-NLD,Longest dry spell,1,CHELSA,0.3803
-NLD,Longest dry spell,1,TerraClimate,
-NLD,Longest dry spell,1,WorldClim,
-CHE,Average temperature,1,EOBS,3.163
-CHE,Average temperature,1,EOBS away,3.142
-CHE,Average temperature,1,MERRA-2,4.986
-CHE,Average temperature,1,JRA-3Q,4.912
-CHE,Average temperature,1,ERA5,5.714
-CHE,Average temperature,1,Land,5.584
-CHE,Average temperature,1,AgERA5,5.435
-CHE,Average temperature,1,CHELSA,1.573
-CHE,Average temperature,1,TerraClimate,2.507
-CHE,Average temperature,1,WorldClim,2.091
+CHE,Mean temperature,1,EOBS,3.163
+CHE,Mean temperature,1,EOBS away,3.142
+CHE,Mean temperature,1,MERRA-2,4.986
+CHE,Mean temperature,1,JRA-3Q,4.912
+CHE,Mean temperature,1,ERA5,5.714
+CHE,Mean temperature,1,Land,5.584
+CHE,Mean temperature,1,AgERA5,5.435
+CHE,Mean temperature,1,CHELSA,1.573
+CHE,Mean temperature,1,TerraClimate,2.507
+CHE,Mean temperature,1,WorldClim,2.091
 CHE,Hottest day,1,EOBS,1.922
 CHE,Hottest day,1,EOBS away,1.934
 CHE,Hottest day,1,MERRA-2,2.798
@@ -159,26 +159,36 @@ CHE,Coldest night,1,AgERA5,1.344
 CHE,Coldest night,1,CHELSA,1.355
 CHE,Coldest night,1,TerraClimate,
 CHE,Coldest night,1,WorldClim,
-CHE,Frost days,1,EOBS,2.158
-CHE,Frost days,1,EOBS away,2.18
-CHE,Frost days,1,MERRA-2,3.309
-CHE,Frost days,1,JRA-3Q,3.314
-CHE,Frost days,1,ERA5,4.123
-CHE,Frost days,1,Land,3.945
-CHE,Frost days,1,AgERA5,3.822
-CHE,Frost days,1,CHELSA,1.65
-CHE,Frost days,1,TerraClimate,
-CHE,Frost days,1,WorldClim,
-CHE,Hot-day limit,1,EOBS,1.91
-CHE,Hot-day limit,1,EOBS away,1.922
-CHE,Hot-day limit,1,MERRA-2,2.672
-CHE,Hot-day limit,1,JRA-3Q,2.814
-CHE,Hot-day limit,1,ERA5,2.793
-CHE,Hot-day limit,1,Land,2.845
-CHE,Hot-day limit,1,AgERA5,2.997
-CHE,Hot-day limit,1,CHELSA,0.957
-CHE,Hot-day limit,1,TerraClimate,
-CHE,Hot-day limit,1,WorldClim,
+CHE,Annual precipitation,1,EOBS,1.001
+CHE,Annual precipitation,1,EOBS away,1.106
+CHE,Annual precipitation,1,MERRA-2,1.296
+CHE,Annual precipitation,1,JRA-3Q,1.401
+CHE,Annual precipitation,1,ERA5,2.403
+CHE,Annual precipitation,1,Land,2.348
+CHE,Annual precipitation,1,AgERA5,2.323
+CHE,Annual precipitation,1,CHELSA,0.9604
+CHE,Annual precipitation,1,TerraClimate,1.36
+CHE,Annual precipitation,1,WorldClim,0.8166
+CHE,Wettest day,1,EOBS,0.62
+CHE,Wettest day,1,EOBS away,0.7757
+CHE,Wettest day,1,MERRA-2,1.124
+CHE,Wettest day,1,JRA-3Q,0.9096
+CHE,Wettest day,1,ERA5,0.7492
+CHE,Wettest day,1,Land,0.7255
+CHE,Wettest day,1,AgERA5,0.7659
+CHE,Wettest day,1,CHELSA,0.9174
+CHE,Wettest day,1,TerraClimate,
+CHE,Wettest day,1,WorldClim,
+CHE,Longest dry spell,1,EOBS,0.2608
+CHE,Longest dry spell,1,EOBS away,0.2581
+CHE,Longest dry spell,1,MERRA-2,0.6797
+CHE,Longest dry spell,1,JRA-3Q,0.788
+CHE,Longest dry spell,1,ERA5,0.9291
+CHE,Longest dry spell,1,Land,0.9061
+CHE,Longest dry spell,1,AgERA5,0.9085
+CHE,Longest dry spell,1,CHELSA,0.7189
+CHE,Longest dry spell,1,TerraClimate,
+CHE,Longest dry spell,1,WorldClim,
 CHE,Daily range (BIO2),2,EOBS,
 CHE,Daily range (BIO2),2,EOBS away,
 CHE,Daily range (BIO2),2,MERRA-2,
@@ -199,36 +209,6 @@ CHE,Seasonality (BIO4),2,AgERA5,
 CHE,Seasonality (BIO4),2,CHELSA,0.8986
 CHE,Seasonality (BIO4),2,TerraClimate,0.899
 CHE,Seasonality (BIO4),2,WorldClim,0.5022
-CHE,Annual rain,1,EOBS,1.001
-CHE,Annual rain,1,EOBS away,1.106
-CHE,Annual rain,1,MERRA-2,1.296
-CHE,Annual rain,1,JRA-3Q,1.401
-CHE,Annual rain,1,ERA5,2.403
-CHE,Annual rain,1,Land,2.348
-CHE,Annual rain,1,AgERA5,2.323
-CHE,Annual rain,1,CHELSA,0.9604
-CHE,Annual rain,1,TerraClimate,1.36
-CHE,Annual rain,1,WorldClim,0.8166
-CHE,Wettest day,1,EOBS,0.62
-CHE,Wettest day,1,EOBS away,0.7757
-CHE,Wettest day,1,MERRA-2,1.124
-CHE,Wettest day,1,JRA-3Q,0.9096
-CHE,Wettest day,1,ERA5,0.7492
-CHE,Wettest day,1,Land,0.7255
-CHE,Wettest day,1,AgERA5,0.7659
-CHE,Wettest day,1,CHELSA,0.9174
-CHE,Wettest day,1,TerraClimate,
-CHE,Wettest day,1,WorldClim,
-CHE,Heavy-rain limit,1,EOBS,0.2882
-CHE,Heavy-rain limit,1,EOBS away,0.3731
-CHE,Heavy-rain limit,1,MERRA-2,0.5778
-CHE,Heavy-rain limit,1,JRA-3Q,0.5149
-CHE,Heavy-rain limit,1,ERA5,0.3628
-CHE,Heavy-rain limit,1,Land,0.3529
-CHE,Heavy-rain limit,1,AgERA5,0.3616
-CHE,Heavy-rain limit,1,CHELSA,0.5113
-CHE,Heavy-rain limit,1,TerraClimate,
-CHE,Heavy-rain limit,1,WorldClim,
 CHE,Driest quarter (BIO17),2,EOBS,
 CHE,Driest quarter (BIO17),2,EOBS away,
 CHE,Driest quarter (BIO17),2,MERRA-2,
@@ -239,6 +219,36 @@ CHE,Driest quarter (BIO17),2,AgERA5,
 CHE,Driest quarter (BIO17),2,CHELSA,0.9779
 CHE,Driest quarter (BIO17),2,TerraClimate,1.325
 CHE,Driest quarter (BIO17),2,WorldClim,0.9216
+CHE,Frost days,1,EOBS,2.158
+CHE,Frost days,1,EOBS away,2.18
+CHE,Frost days,1,MERRA-2,3.309
+CHE,Frost days,1,JRA-3Q,3.314
+CHE,Frost days,1,ERA5,4.123
+CHE,Frost days,1,Land,3.945
+CHE,Frost days,1,AgERA5,3.822
+CHE,Frost days,1,CHELSA,1.65
+CHE,Frost days,1,TerraClimate,
+CHE,Frost days,1,WorldClim,
+CHE,Hot-day limit,1,EOBS,2.3
+CHE,Hot-day limit,1,EOBS away,2.29
+CHE,Hot-day limit,1,MERRA-2,3.214
+CHE,Hot-day limit,1,JRA-3Q,3.357
+CHE,Hot-day limit,1,ERA5,3.311
+CHE,Hot-day limit,1,Land,3.383
+CHE,Hot-day limit,1,AgERA5,3.618
+CHE,Hot-day limit,1,CHELSA,1.165
+CHE,Hot-day limit,1,TerraClimate,
+CHE,Hot-day limit,1,WorldClim,
+CHE,Heavy-precipitation limit,1,EOBS,0.7528
+CHE,Heavy-precipitation limit,1,EOBS away,0.8592
+CHE,Heavy-precipitation limit,1,MERRA-2,1.017
+CHE,Heavy-precipitation limit,1,JRA-3Q,1.163
+CHE,Heavy-precipitation limit,1,ERA5,0.8113
+CHE,Heavy-precipitation limit,1,Land,0.844
+CHE,Heavy-precipitation limit,1,AgERA5,0.9038
+CHE,Heavy-precipitation limit,1,CHELSA,0.9155
+CHE,Heavy-precipitation limit,1,TerraClimate,
+CHE,Heavy-precipitation limit,1,WorldClim,
 CHE,Wet days,17,EOBS,1.192
 CHE,Wet days,17,EOBS away,
 CHE,Wet days,17,MERRA-2,3.976
@@ -249,26 +259,16 @@ CHE,Wet days,17,AgERA5,4.441
 CHE,Wet days,17,CHELSA,4.169
 CHE,Wet days,17,TerraClimate,
 CHE,Wet days,17,WorldClim,
-CHE,Longest dry spell,1,EOBS,0.2608
-CHE,Longest dry spell,1,EOBS away,0.2581
-CHE,Longest dry spell,1,MERRA-2,0.6797
-CHE,Longest dry spell,1,JRA-3Q,0.788
-CHE,Longest dry spell,1,ERA5,0.9291
-CHE,Longest dry spell,1,Land,0.9061
-CHE,Longest dry spell,1,AgERA5,0.9085
-CHE,Longest dry spell,1,CHELSA,0.7189
-CHE,Longest dry spell,1,TerraClimate,
-CHE,Longest dry spell,1,WorldClim,
-DEC,Average temperature,1,EOBS,0.4651
-DEC,Average temperature,1,EOBS away,
-DEC,Average temperature,1,MERRA-2,1.243
-DEC,Average temperature,1,JRA-3Q,1.182
-DEC,Average temperature,1,ERA5,0.9104
-DEC,Average temperature,1,Land,0.7653
-DEC,Average temperature,1,AgERA5,0.6322
-DEC,Average temperature,1,CHELSA,0.3014
-DEC,Average temperature,1,TerraClimate,0.3967
-DEC,Average temperature,1,WorldClim,0.4278
+DEC,Mean temperature,1,EOBS,0.4651
+DEC,Mean temperature,1,EOBS away,
+DEC,Mean temperature,1,MERRA-2,1.243
+DEC,Mean temperature,1,JRA-3Q,1.182
+DEC,Mean temperature,1,ERA5,0.9104
+DEC,Mean temperature,1,Land,0.7653
+DEC,Mean temperature,1,AgERA5,0.6322
+DEC,Mean temperature,1,CHELSA,0.3014
+DEC,Mean temperature,1,TerraClimate,0.3967
+DEC,Mean temperature,1,WorldClim,0.4278
 DEC,Hottest day,1,EOBS,0.3207
 DEC,Hottest day,1,EOBS away,
 DEC,Hottest day,1,MERRA-2,0.8164
@@ -289,26 +289,36 @@ DEC,Coldest night,1,AgERA5,0.291
 DEC,Coldest night,1,CHELSA,0.3481
 DEC,Coldest night,1,TerraClimate,
 DEC,Coldest night,1,WorldClim,
-DEC,Frost days,1,EOBS,0.3313
-DEC,Frost days,1,EOBS away,
-DEC,Frost days,1,MERRA-2,1.329
-DEC,Frost days,1,JRA-3Q,1.216
-DEC,Frost days,1,ERA5,0.749
-DEC,Frost days,1,Land,0.6072
-DEC,Frost days,1,AgERA5,0.514
-DEC,Frost days,1,CHELSA,0.39
-DEC,Frost days,1,TerraClimate,
-DEC,Frost days,1,WorldClim,
-DEC,Hot-day limit,1,EOBS,0.3184
-DEC,Hot-day limit,1,EOBS away,
-DEC,Hot-day limit,1,MERRA-2,0.7413
-DEC,Hot-day limit,1,JRA-3Q,1.08
-DEC,Hot-day limit,1,ERA5,1.013
-DEC,Hot-day limit,1,Land,0.963
-DEC,Hot-day limit,1,AgERA5,0.8326
-DEC,Hot-day limit,1,CHELSA,0.8082
-DEC,Hot-day limit,1,TerraClimate,
-DEC,Hot-day limit,1,WorldClim,
+DEC,Annual precipitation,1,EOBS,0.3141
+DEC,Annual precipitation,1,EOBS away,
+DEC,Annual precipitation,1,MERRA-2,0.9466
+DEC,Annual precipitation,1,JRA-3Q,1.285
+DEC,Annual precipitation,1,ERA5,1.315
+DEC,Annual precipitation,1,Land,1.33
+DEC,Annual precipitation,1,AgERA5,1.365
+DEC,Annual precipitation,1,CHELSA,0.3523
+DEC,Annual precipitation,1,TerraClimate,0.3946
+DEC,Annual precipitation,1,WorldClim,0.4284
+DEC,Wettest day,1,EOBS,0.1879
+DEC,Wettest day,1,EOBS away,
+DEC,Wettest day,1,MERRA-2,0.8307
+DEC,Wettest day,1,JRA-3Q,0.8107
+DEC,Wettest day,1,ERA5,0.7545
+DEC,Wettest day,1,Land,0.7369
+DEC,Wettest day,1,AgERA5,0.7486
+DEC,Wettest day,1,CHELSA,0.7865
+DEC,Wettest day,1,TerraClimate,
+DEC,Wettest day,1,WorldClim,
+DEC,Longest dry spell,1,EOBS,0.153
+DEC,Longest dry spell,1,EOBS away,
+DEC,Longest dry spell,1,MERRA-2,0.3859
+DEC,Longest dry spell,1,JRA-3Q,0.4062
+DEC,Longest dry spell,1,ERA5,0.6178
+DEC,Longest dry spell,1,Land,0.6144
+DEC,Longest dry spell,1,AgERA5,0.632
+DEC,Longest dry spell,1,CHELSA,0.3779
+DEC,Longest dry spell,1,TerraClimate,
+DEC,Longest dry spell,1,WorldClim,
 DEC,Daily range (BIO2),2,EOBS,
 DEC,Daily range (BIO2),2,EOBS away,
 DEC,Daily range (BIO2),2,MERRA-2,
@@ -329,36 +339,6 @@ DEC,Seasonality (BIO4),2,AgERA5,
 DEC,Seasonality (BIO4),2,CHELSA,0.2661
 DEC,Seasonality (BIO4),2,TerraClimate,0.2513
 DEC,Seasonality (BIO4),2,WorldClim,0.1985
-DEC,Annual rain,1,EOBS,0.3141
-DEC,Annual rain,1,EOBS away,
-DEC,Annual rain,1,MERRA-2,0.9466
-DEC,Annual rain,1,JRA-3Q,1.285
-DEC,Annual rain,1,ERA5,1.315
-DEC,Annual rain,1,Land,1.33
-DEC,Annual rain,1,AgERA5,1.365
-DEC,Annual rain,1,CHELSA,0.3523
-DEC,Annual rain,1,TerraClimate,0.3946
-DEC,Annual rain,1,WorldClim,0.4284
-DEC,Wettest day,1,EOBS,0.1879
-DEC,Wettest day,1,EOBS away,
-DEC,Wettest day,1,MERRA-2,0.8307
-DEC,Wettest day,1,JRA-3Q,0.8107
-DEC,Wettest day,1,ERA5,0.7545
-DEC,Wettest day,1,Land,0.7369
-DEC,Wettest day,1,AgERA5,0.7486
-DEC,Wettest day,1,CHELSA,0.7865
-DEC,Wettest day,1,TerraClimate,
-DEC,Wettest day,1,WorldClim,
-DEC,Heavy-rain limit,1,EOBS,0.09428
-DEC,Heavy-rain limit,1,EOBS away,
-DEC,Heavy-rain limit,1,MERRA-2,0.3859
-DEC,Heavy-rain limit,1,JRA-3Q,0.255
-DEC,Heavy-rain limit,1,ERA5,0.3049
-DEC,Heavy-rain limit,1,Land,0.2962
-DEC,Heavy-rain limit,1,AgERA5,0.3017
-DEC,Heavy-rain limit,1,CHELSA,0.3494
-DEC,Heavy-rain limit,1,TerraClimate,
-DEC,Heavy-rain limit,1,WorldClim,
 DEC,Driest quarter (BIO17),2,EOBS,
 DEC,Driest quarter (BIO17),2,EOBS away,
 DEC,Driest quarter (BIO17),2,MERRA-2,
@@ -369,6 +349,36 @@ DEC,Driest quarter (BIO17),2,AgERA5,
 DEC,Driest quarter (BIO17),2,CHELSA,0.4526
 DEC,Driest quarter (BIO17),2,TerraClimate,0.5583
 DEC,Driest quarter (BIO17),2,WorldClim,0.4077
+DEC,Frost days,1,EOBS,0.3313
+DEC,Frost days,1,EOBS away,
+DEC,Frost days,1,MERRA-2,1.329
+DEC,Frost days,1,JRA-3Q,1.216
+DEC,Frost days,1,ERA5,0.749
+DEC,Frost days,1,Land,0.6072
+DEC,Frost days,1,AgERA5,0.514
+DEC,Frost days,1,CHELSA,0.39
+DEC,Frost days,1,TerraClimate,
+DEC,Frost days,1,WorldClim,
+DEC,Hot-day limit,1,EOBS,0.4005
+DEC,Hot-day limit,1,EOBS away,
+DEC,Hot-day limit,1,MERRA-2,0.9822
+DEC,Hot-day limit,1,JRA-3Q,1.466
+DEC,Hot-day limit,1,ERA5,1.357
+DEC,Hot-day limit,1,Land,1.31
+DEC,Hot-day limit,1,AgERA5,1.175
+DEC,Hot-day limit,1,CHELSA,1.117
+DEC,Hot-day limit,1,TerraClimate,
+DEC,Hot-day limit,1,WorldClim,
+DEC,Heavy-precipitation limit,1,EOBS,0.2121
+DEC,Heavy-precipitation limit,1,EOBS away,
+DEC,Heavy-precipitation limit,1,MERRA-2,0.9377
+DEC,Heavy-precipitation limit,1,JRA-3Q,0.5116
+DEC,Heavy-precipitation limit,1,ERA5,0.4512
+DEC,Heavy-precipitation limit,1,Land,0.4327
+DEC,Heavy-precipitation limit,1,AgERA5,0.4839
+DEC,Heavy-precipitation limit,1,CHELSA,0.6907
+DEC,Heavy-precipitation limit,1,TerraClimate,
+DEC,Heavy-precipitation limit,1,WorldClim,
 DEC,Wet days,17,EOBS,0.7523
 DEC,Wet days,17,EOBS away,
 DEC,Wet days,17,MERRA-2,1.961
@@ -379,26 +389,16 @@ DEC,Wet days,17,AgERA5,2.569
 DEC,Wet days,17,CHELSA,2.106
 DEC,Wet days,17,TerraClimate,
 DEC,Wet days,17,WorldClim,
-DEC,Longest dry spell,1,EOBS,0.153
-DEC,Longest dry spell,1,EOBS away,
-DEC,Longest dry spell,1,MERRA-2,0.3859
-DEC,Longest dry spell,1,JRA-3Q,0.4062
-DEC,Longest dry spell,1,ERA5,0.6178
-DEC,Longest dry spell,1,Land,0.6144
-DEC,Longest dry spell,1,AgERA5,0.632
-DEC,Longest dry spell,1,CHELSA,0.3779
-DEC,Longest dry spell,1,TerraClimate,
-DEC,Longest dry spell,1,WorldClim,
-FRM,Average temperature,1,EOBS,1.029
-FRM,Average temperature,1,EOBS away,1.277
-FRM,Average temperature,1,MERRA-2,2.02
-FRM,Average temperature,1,JRA-3Q,1.885
-FRM,Average temperature,1,ERA5,2.148
-FRM,Average temperature,1,Land,2.006
-FRM,Average temperature,1,AgERA5,1.61
-FRM,Average temperature,1,CHELSA,1.132
-FRM,Average temperature,1,TerraClimate,1.427
-FRM,Average temperature,1,WorldClim,0.8981
+FRM,Mean temperature,1,EOBS,1.029
+FRM,Mean temperature,1,EOBS away,1.277
+FRM,Mean temperature,1,MERRA-2,2.02
+FRM,Mean temperature,1,JRA-3Q,1.885
+FRM,Mean temperature,1,ERA5,2.148
+FRM,Mean temperature,1,Land,2.006
+FRM,Mean temperature,1,AgERA5,1.61
+FRM,Mean temperature,1,CHELSA,1.132
+FRM,Mean temperature,1,TerraClimate,1.427
+FRM,Mean temperature,1,WorldClim,0.8981
 FRM,Hottest day,1,EOBS,0.6323
 FRM,Hottest day,1,EOBS away,0.9173
 FRM,Hottest day,1,MERRA-2,1.121
@@ -419,26 +419,36 @@ FRM,Coldest night,1,AgERA5,1.11
 FRM,Coldest night,1,CHELSA,1.171
 FRM,Coldest night,1,TerraClimate,
 FRM,Coldest night,1,WorldClim,
-FRM,Frost days,1,EOBS,0.6269
-FRM,Frost days,1,EOBS away,0.8463
-FRM,Frost days,1,MERRA-2,1.467
-FRM,Frost days,1,JRA-3Q,1.577
-FRM,Frost days,1,ERA5,1.235
-FRM,Frost days,1,Land,1.21
-FRM,Frost days,1,AgERA5,1.181
-FRM,Frost days,1,CHELSA,1.223
-FRM,Frost days,1,TerraClimate,
-FRM,Frost days,1,WorldClim,
-FRM,Hot-day limit,1,EOBS,0.6133
-FRM,Hot-day limit,1,EOBS away,0.8911
-FRM,Hot-day limit,1,MERRA-2,0.9961
-FRM,Hot-day limit,1,JRA-3Q,1.26
-FRM,Hot-day limit,1,ERA5,1.617
-FRM,Hot-day limit,1,Land,1.473
-FRM,Hot-day limit,1,AgERA5,1.379
-FRM,Hot-day limit,1,CHELSA,1.172
-FRM,Hot-day limit,1,TerraClimate,
-FRM,Hot-day limit,1,WorldClim,
+FRM,Annual precipitation,1,EOBS,0.3273
+FRM,Annual precipitation,1,EOBS away,0.4643
+FRM,Annual precipitation,1,MERRA-2,0.757
+FRM,Annual precipitation,1,JRA-3Q,0.6087
+FRM,Annual precipitation,1,ERA5,0.5929
+FRM,Annual precipitation,1,Land,0.5773
+FRM,Annual precipitation,1,AgERA5,0.6452
+FRM,Annual precipitation,1,CHELSA,0.3399
+FRM,Annual precipitation,1,TerraClimate,0.3976
+FRM,Annual precipitation,1,WorldClim,0.6275
+FRM,Wettest day,1,EOBS,0.2902
+FRM,Wettest day,1,EOBS away,0.3721
+FRM,Wettest day,1,MERRA-2,1.244
+FRM,Wettest day,1,JRA-3Q,0.8392
+FRM,Wettest day,1,ERA5,0.7859
+FRM,Wettest day,1,Land,0.7659
+FRM,Wettest day,1,AgERA5,0.7651
+FRM,Wettest day,1,CHELSA,0.606
+FRM,Wettest day,1,TerraClimate,
+FRM,Wettest day,1,WorldClim,
+FRM,Longest dry spell,1,EOBS,0.1706
+FRM,Longest dry spell,1,EOBS away,0.2154
+FRM,Longest dry spell,1,MERRA-2,0.6084
+FRM,Longest dry spell,1,JRA-3Q,0.6175
+FRM,Longest dry spell,1,ERA5,0.8338
+FRM,Longest dry spell,1,Land,0.7842
+FRM,Longest dry spell,1,AgERA5,0.7797
+FRM,Longest dry spell,1,CHELSA,0.5341
+FRM,Longest dry spell,1,TerraClimate,
+FRM,Longest dry spell,1,WorldClim,
 FRM,Daily range (BIO2),2,EOBS,
 FRM,Daily range (BIO2),2,EOBS away,
 FRM,Daily range (BIO2),2,MERRA-2,
@@ -459,36 +469,6 @@ FRM,Seasonality (BIO4),2,AgERA5,
 FRM,Seasonality (BIO4),2,CHELSA,0.4673
 FRM,Seasonality (BIO4),2,TerraClimate,0.3778
 FRM,Seasonality (BIO4),2,WorldClim,0.3602
-FRM,Annual rain,1,EOBS,0.3273
-FRM,Annual rain,1,EOBS away,0.4643
-FRM,Annual rain,1,MERRA-2,0.757
-FRM,Annual rain,1,JRA-3Q,0.6087
-FRM,Annual rain,1,ERA5,0.5929
-FRM,Annual rain,1,Land,0.5773
-FRM,Annual rain,1,AgERA5,0.6452
-FRM,Annual rain,1,CHELSA,0.3399
-FRM,Annual rain,1,TerraClimate,0.3976
-FRM,Annual rain,1,WorldClim,0.6275
-FRM,Wettest day,1,EOBS,0.2902
-FRM,Wettest day,1,EOBS away,0.3721
-FRM,Wettest day,1,MERRA-2,1.244
-FRM,Wettest day,1,JRA-3Q,0.8392
-FRM,Wettest day,1,ERA5,0.7859
-FRM,Wettest day,1,Land,0.7659
-FRM,Wettest day,1,AgERA5,0.7651
-FRM,Wettest day,1,CHELSA,0.606
-FRM,Wettest day,1,TerraClimate,
-FRM,Wettest day,1,WorldClim,
-FRM,Heavy-rain limit,1,EOBS,0.1075
-FRM,Heavy-rain limit,1,EOBS away,0.1398
-FRM,Heavy-rain limit,1,MERRA-2,0.5117
-FRM,Heavy-rain limit,1,JRA-3Q,0.3512
-FRM,Heavy-rain limit,1,ERA5,0.3412
-FRM,Heavy-rain limit,1,Land,0.3326
-FRM,Heavy-rain limit,1,AgERA5,0.3312
-FRM,Heavy-rain limit,1,CHELSA,0.3131
-FRM,Heavy-rain limit,1,TerraClimate,
-FRM,Heavy-rain limit,1,WorldClim,
 FRM,Driest quarter (BIO17),2,EOBS,
 FRM,Driest quarter (BIO17),2,EOBS away,
 FRM,Driest quarter (BIO17),2,MERRA-2,
@@ -499,6 +479,36 @@ FRM,Driest quarter (BIO17),2,AgERA5,
 FRM,Driest quarter (BIO17),2,CHELSA,0.3341
 FRM,Driest quarter (BIO17),2,TerraClimate,0.3965
 FRM,Driest quarter (BIO17),2,WorldClim,0.5412
+FRM,Frost days,1,EOBS,0.6269
+FRM,Frost days,1,EOBS away,0.8463
+FRM,Frost days,1,MERRA-2,1.467
+FRM,Frost days,1,JRA-3Q,1.577
+FRM,Frost days,1,ERA5,1.235
+FRM,Frost days,1,Land,1.21
+FRM,Frost days,1,AgERA5,1.181
+FRM,Frost days,1,CHELSA,1.223
+FRM,Frost days,1,TerraClimate,
+FRM,Frost days,1,WorldClim,
+FRM,Hot-day limit,1,EOBS,0.7605
+FRM,Hot-day limit,1,EOBS away,1.046
+FRM,Hot-day limit,1,MERRA-2,1.291
+FRM,Hot-day limit,1,JRA-3Q,1.631
+FRM,Hot-day limit,1,ERA5,2.142
+FRM,Hot-day limit,1,Land,1.92
+FRM,Hot-day limit,1,AgERA5,1.826
+FRM,Hot-day limit,1,CHELSA,1.58
+FRM,Hot-day limit,1,TerraClimate,
+FRM,Hot-day limit,1,WorldClim,
+FRM,Heavy-precipitation limit,1,EOBS,0.2674
+FRM,Heavy-precipitation limit,1,EOBS away,0.3542
+FRM,Heavy-precipitation limit,1,MERRA-2,0.7801
+FRM,Heavy-precipitation limit,1,JRA-3Q,0.6004
+FRM,Heavy-precipitation limit,1,ERA5,0.4201
+FRM,Heavy-precipitation limit,1,Land,0.414
+FRM,Heavy-precipitation limit,1,AgERA5,0.4792
+FRM,Heavy-precipitation limit,1,CHELSA,0.3615
+FRM,Heavy-precipitation limit,1,TerraClimate,
+FRM,Heavy-precipitation limit,1,WorldClim,
 FRM,Wet days,17,EOBS,0.3654
 FRM,Wet days,17,EOBS away,
 FRM,Wet days,17,MERRA-2,2.091
@@ -509,13 +519,3 @@ FRM,Wet days,17,AgERA5,2.496
 FRM,Wet days,17,CHELSA,2.572
 FRM,Wet days,17,TerraClimate,
 FRM,Wet days,17,WorldClim,
-FRM,Longest dry spell,1,EOBS,0.1706
-FRM,Longest dry spell,1,EOBS away,0.2154
-FRM,Longest dry spell,1,MERRA-2,0.6084
-FRM,Longest dry spell,1,JRA-3Q,0.6175
-FRM,Longest dry spell,1,ERA5,0.8338
-FRM,Longest dry spell,1,Land,0.7842
-FRM,Longest dry spell,1,AgERA5,0.7797
-FRM,Longest dry spell,1,CHELSA,0.5341
-FRM,Longest dry spell,1,TerraClimate,
-FRM,Longest dry spell,1,WorldClim,

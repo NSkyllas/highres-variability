@@ -30,7 +30,7 @@ Product minus station at each station, then the median and the mean absolute val
 | SD across years | Ratio, product to station | Good within 0.8–1.25 |
 | Trend per decade | Product minus station, and sign agreement | Error × 3 decades ÷ station SD |
 | Change between half-periods | Product minus station, already in SD units | As it is |
-| Local limit | Product minus station | ÷ the station's SD of the annual metric it bounds (TXx for the hot-day limit, Rx1day for the heavy-rain limit) |
+| Local limit | Product minus station | ÷ the station's SD of the annual metric it bounds (TXx for the hot-day limit, Rx1day for the heavy-rain limit); since 30 December 2026, ÷ the limit's own SD between years (see changes after scoring) |
 
 Labels as in Session 17: small up to 0.5, moderate up to 1, large above 1. The simple alternative for the mean is the average of stations in other blocks of the region, as in Session 17. Trends from 30 years are uncertain at a single station, so trend scores are about whether products follow the stations, not about whether trends are real.
 
@@ -59,6 +59,8 @@ A failed prediction is shown as prominently as a confirmed one.
 - Real data for the two summary figures, and a gridding column for the cascade.
 
 ## Changes after scoring
+
+- **30 December 2026, while drawing Figure 2. Each limit scaled by its own SD between years.** After the precipitation limit became the 95th percentile of all April–September days (about 11 mm at the median station), the wettest day's SD (12–40 mm) no longer fitted it: a Swiss shortfall of 3 mm (16%) scored 0.2 and French errors 0.0. Each limit is now computed within each year at the station, and its error divided by the SD of those yearly values. CHELSA's scaled errors become 0.36–0.92 for the precipitation limit and 1.12–1.58 for the hot-day limit. A new choice after seeing results, agreed by the maintainer ([feedback log](feedback/highres_report_iteration2_v1.md), I18).
 
 - **After the feedback round, 30 December 2026. Interaction check.** The explaining verdicts stay as scored over the original measures and summaries (I3); the winter and height check of the precipitation bias is exploratory (I4); the labels small, moderate and large stay as a scale without verdicts, and the correlation gets no labels (I7). Limit maps are left out of version 2 (I5). [Feedback log](feedback/highres_report_iteration2_v1.md).
 

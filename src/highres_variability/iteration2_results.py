@@ -3,7 +3,6 @@
 Run from the repository root: python -m src.highres_variability.iteration2_results
 """
 import matplotlib
-import matplotlib.ticker
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -13,14 +12,16 @@ import pandas as pd
 from .iteration2_figures import CLAY, GREY, INK, OUT, SAND, SIZE, TEAL, style
 
 PLACE = {"NLD": "Netherlands", "CHE": "Switzerland", "DEC": "Germany", "FRM": "France"}
-MEASURE = {"temp": "Mean temperature", "rain": "Annual rain", "hot": "Hottest day", "cold": "Coldest night",
-           "rx1": "Wettest day", "frost": "Frost days", "dry": "Longest dry spell"}
+MEASURE = {"temp": "Mean temperature", "hot": "Hottest day", "cold": "Coldest night",
+           "rain": "Annual precipitation", "rx1": "Wettest day", "dry": "Longest dry spell"}  # the core of six
+WITH_FROST = MEASURE | {"frost": "Frost days (layer 3)"}
+TOP = 3  # linear error axes end here; larger values are drawn as arrows at the edge
 BIO = ["Annual mean temperature", "Mean daily range", "Isothermality", "Temperature seasonality",
        "Max. temperature of warmest month", "Min. temperature of coldest month", "Annual temperature range",
        "Mean temperature of wettest quarter", "Mean temperature of driest quarter", "Mean temperature of warmest quarter",
-       "Mean temperature of coldest quarter", "Annual rain", "Rain of wettest month", "Rain of driest month",
-       "Rain seasonality", "Rain of wettest quarter", "Rain of driest quarter", "Rain of warmest quarter",
-       "Rain of coldest quarter"]
+       "Mean temperature of coldest quarter", "Annual precipitation", "Precipitation of wettest month", "Precipitation of driest month",
+       "Precipitation seasonality", "Precipitation of wettest quarter", "Precipitation of driest quarter",
+       "Precipitation of warmest quarter", "Precipitation of coldest quarter"]
 NOTE = "Station SD: the standard deviation between years at the station. Error: mean over stations of |product − station| ÷ station SD."
 
 
@@ -49,37 +50,46 @@ def bands(ax):
         ax.axvline(x, color=GREY, lw=0.6, ls=(0, (3, 3)), zorder=0)
 
 
-def log_axis(ax):
-    ax.set_xscale("log")
-    ax.set_xlim(0.15, 8)
-    ax.set_xticks([0.25, 0.5, 1, 2, 4], ["0.25", "0.5", "1", "2", "4"])
-    ax.xaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
+def linear_axis(ax):
+    ax.set_xlim(0, TOP + 0.25)
+    ax.set_xticks([0, 0.5, 1, 2, 3], ["0", "0.5", "1", "2", "3"])
+
+
+def point(ax, x, y, **kw):
+    """A dot on a linear axis; beyond TOP an arrow at the edge with the value written beside it."""
+    if x <= TOP:
+        ax.scatter(x, y, **kw)
+        return x
+    colour = kw.get("edgecolor", kw.get("color", INK))
+    ax.scatter(TOP + 0.12, y, marker=">", s=24, color=colour, zorder=kw.get("zorder", 3), label=kw.get("label"))
+    ax.text(TOP + 0.05, y - 0.32, f"{x:.2f}", fontsize=5.5, color=colour, ha="right", va="center")
+    return TOP + 0.12
 
 
 def core():
     """Layer 1: error in the 30-year mean, CHELSA against ERA5."""
     s = read("core-scores").query("summary=='mean' and source in ['CHELSA','ERA5']").set_index(["region", "metric", "source"])
-    fig, axes = plt.subplots(1, 4, figsize=(7.2, 2.6), sharey=True, sharex=True)
+    fig, axes = plt.subplots(1, 4, figsize=(7.2, 2.5), sharey=True, sharex=True)
     names = list(MEASURE)
     for ax, c in zip(axes, PLACE):
         for i, m in enumerate(names):
             e, ch = s.loc[(c, m, "ERA5")], s.loc[(c, m, "CHELSA")]
-            ax.plot([e.mae, ch.mae], [i, i], color="#c9c9c9", lw=1, zorder=1)
-            ax.errorbar(ch.mae, i, xerr=[[ch.mae - ch.low], [ch.high - ch.mae]], fmt="none", ecolor=TEAL, lw=0.8, zorder=2)
-            ax.scatter(e.mae, i, s=22, facecolor="white", edgecolor=CLAY, lw=1.1, zorder=3, label="ERA5" if i == 0 else None)
+            ax.errorbar(ch.mae, i, xerr=[[ch.mae - ch.low], [min(ch.high, TOP) - ch.mae]], fmt="none", ecolor=TEAL, lw=0.8, zorder=2)
+            xe = point(ax, e.mae, i, s=22, facecolor="white", edgecolor=CLAY, lw=1.1, zorder=3, label="ERA5" if i == 0 else None)
+            ax.plot([xe, ch.mae], [i, i], color="#c9c9c9", lw=1, zorder=1)
             ax.scatter(ch.mae, i, s=22, color=TEAL, zorder=4, label="CHELSA (95% interval)" if i == 0 else None)
         bands(ax)
-        log_axis(ax)
+        linear_axis(ax)
         ax.set_title(f"{PLACE[c]} ({int(s.loc[(c, 'temp', 'CHELSA')].stations)} stations)", loc="left", fontsize=7.5, color=INK)
-        ax.set_xlabel("error ÷ station SD (log scale)")
+        ax.set_xlabel("error ÷ station SD")
         frame(ax)
     axes[0].set_yticks(range(len(names)), [MEASURE[m] for m in names])
     axes[0].set_ylim(len(names) - 0.5, -0.5)
     axes[0].legend(frameon=False, fontsize=6.5, loc="lower left", bbox_to_anchor=(0, 1.12), ncol=2)
     fig.subplots_adjust(left=0.15, right=0.99, top=0.74, bottom=0.25, wspace=0.08)
     finish(fig, "figure-r1-core", "CHELSA is closer to the stations than ERA5 in most cases, by far in Switzerland",
-           "Error in the 30-year mean, 1990–2019. Dashed lines: the limits of small (0.5) and moderate (1) errors. "
-           "Intervals from 2,000 resamples of 50 km station blocks.\n" + NOTE)
+           "Error in the 30-year mean, 1990–2019, for the six core measures. Dashed lines: the limits of small (0.5) and moderate (1) errors. "
+           "Intervals from 2,000 resamples of 50 km station blocks. Arrows: values beyond 3, written beside them.\n" + NOTE)
 
 
 def bioclim():
@@ -109,9 +119,10 @@ def bioclim():
 
 def rain():
     """Layer 3: too many wet days, too little on each."""
+    days = {"NLD": 130, "CHE": 125, "DEC": 112, "FRM": 70}
     s = read("weather-scores").query("source in ['CHELSA','ERA5'] and measure in ['wet_share','pr_wet_p50']").set_index(["region", "measure", "source"])
     fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.5), sharey=True)
-    for ax, (m, title) in zip(axes, [("wet_share", "Number of wet days (≥ 1 mm)"), ("pr_wet_p50", "Median rain on a wet day")]):
+    for ax, (m, title) in zip(axes, [("wet_share", "Number of wet days (≥ 1 mm)"), ("pr_wet_p50", "Median precipitation on a wet day")]):
         for i, c in enumerate(PLACE):
             for k, (p, colour) in enumerate([("ERA5", CLAY), ("CHELSA", TEAL)]):
                 r = s.loc[(c, m, p)]
@@ -128,40 +139,50 @@ def rain():
     axes[0].set_ylim(3.5, -0.5)
     axes[0].legend(frameon=False, fontsize=6.5, loc="upper right")
     fig.subplots_adjust(left=0.16, right=0.98, top=0.78, bottom=0.27, wspace=0.08)
-    finish(fig, "figure-r3-rain", "Products rain on too many days, with too little on each",
+    finish(fig, "figure-r3-rain", "Products have too many wet days, with too little on each",
            "Median of the station ratios, 1990–2019, with 95% intervals from 2,000 resamples of 50 km station blocks; "
-           "number of stations in brackets. The two errors offset each other in annual rain.")
+           "number of stations in brackets. The stations have about "
+           + ", ".join(f"{days[c]} ({PLACE[c]})" for c in PLACE)
+           + " wet days a year. The two errors offset each other in annual precipitation.")
 
 
 def owners():
-    """X-A: a fixed height correction gives most of CHELSA's gain."""
-    s = read("explaining-owners").query("summary=='mean' and metric in ['temp','hot','cold']").set_index(["region", "metric"])
-    fig, axes = plt.subplots(1, 3, figsize=(7.0, 2.3), sharey=True)
-    for ax, m in zip(axes, ["temp", "hot", "cold"]):
+    """X-A: for temperature a fixed height correction gives most of CHELSA's gain; for precipitation, its monthly totals."""
+    s = read("explaining-owners").query("summary=='mean'").set_index(["region", "metric"])
+    fig, axes = plt.subplots(2, 3, figsize=(7.0, 4.3), sharey=True)
+    panels = [(axes[0, k], m, "ERA5 moved to the station's height") for k, m in enumerate(["temp", "hot", "cold"])]
+    panels += [(axes[1, k], m, "ERA5 scaled to CHELSA's monthly totals") for k, m in enumerate(["rx1", "dry"])]
+    for ax, m, step in panels:
         for i, c in enumerate(PLACE):
             r = s.loc[(c, m)]
-            ax.plot([r.ERA5, r.CHELSA], [i, i], color="#c9c9c9", lw=1, zorder=1)
-            ax.scatter(r.ERA5, i, s=24, facecolor="white", edgecolor=CLAY, lw=1.1, zorder=2, label="ERA5" if i == 0 else None)
-            ax.scatter(r.step, i, s=40, marker="|", color=INK, lw=1.4, zorder=3, label="ERA5 moved to station height" if i == 0 else None)
+            xe = point(ax, r.ERA5, i, s=24, facecolor="white", edgecolor=CLAY, lw=1.1, zorder=2, label="ERA5" if i == 0 else None)
+            ax.plot([xe, r.CHELSA], [i, i], color="#c9c9c9", lw=1, zorder=1)
+            point(ax, r.step, i, s=40, marker="|", color=INK, lw=1.4, zorder=3, label=step if i == 0 else None)
             ax.scatter(r.CHELSA, i, s=24, color=TEAL, zorder=4, label="CHELSA" if i == 0 else None)
         bands(ax)
-        log_axis(ax)
+        linear_axis(ax)
         ax.set_title(MEASURE[m], loc="left", fontsize=8, fontweight="bold", color=INK)
-        ax.set_xlabel("error ÷ station SD (log scale)")
+        ax.set_xlabel("error ÷ station SD")
         frame(ax)
-    axes[0].set_yticks(range(4), list(PLACE.values()))
-    axes[0].set_ylim(3.5, -0.5)
-    axes[0].legend(frameon=False, fontsize=6.5, loc="lower left", bbox_to_anchor=(0, 1.13), ncol=3)
-    fig.subplots_adjust(left=0.12, right=0.98, top=0.7, bottom=0.33, wspace=0.08)
-    finish(fig, "figure-r4-height", "Moving ERA5 to the station's height gives most of CHELSA's gain",
-           "Error in the 30-year mean. The height step uses one lapse rate per month (Session 17). "
-           "Where the tick and CHELSA's dot coincide, CHELSA adds little beyond the height correction.\n" + NOTE)
+    axes[0, 0].legend(frameon=False, fontsize=6.5, loc="lower left", bbox_to_anchor=(0, 1.15), ncol=3)
+    axes[1, 0].legend(frameon=False, fontsize=6.5, loc="lower left", bbox_to_anchor=(0, 1.15), ncol=3)
+    axes[1, 2].axis("off")
+    axes[1, 2].text(0, 0.5, "Annual precipitation is not shown:\nscaled to CHELSA's monthly totals,\nERA5 equals CHELSA by construction.",
+                    fontsize=6.5, color=GREY, va="center", transform=axes[1, 2].transAxes)
+    for row in axes:
+        row[0].set_yticks(range(4), list(PLACE.values()))
+    axes[0, 0].set_ylim(3.5, -0.5)
+    fig.subplots_adjust(left=0.12, right=0.98, top=0.83, bottom=0.17, wspace=0.08, hspace=0.95)
+    finish(fig, "figure-r4-height", "Temperature: a height correction gives most of CHELSA's gain.\nPrecipitation: CHELSA's monthly totals do",
+           "Error in the 30-year mean. Top: the step moves ERA5 to the station's height with one lapse rate per month (Session 17). "
+           "Bottom: the step scales ERA5's daily precipitation to CHELSA's monthly totals. Where the tick and CHELSA's dot coincide, "
+           "CHELSA adds little beyond that step. Arrows: values beyond 3.\n" + NOTE)
 
 
 def knmi():
     """X-B: the KNMI maps against CHELSA at the Dutch stations."""
     s = read("explaining-grid-floor").set_index(["metric", "product"])
-    names = list(MEASURE)
+    names = list(WITH_FROST)
     fig, ax = plt.subplots(figsize=(5.4, 2.6))
     y = np.arange(len(names))
     for k, (p, colour, text) in enumerate([("map", INK, "KNMI 1 km map"), ("CHELSA", TEAL, "CHELSA")]):
@@ -170,7 +191,7 @@ def knmi():
         for yy, vv in zip(y, v):
             ax.text(vv + 0.02, yy + (k - 0.5) * 0.38, f"{vv:.2f}", va="center", fontsize=6, color=colour)
     bands(ax)
-    ax.set_yticks(y, [MEASURE[m] for m in names])
+    ax.set_yticks(y, [WITH_FROST[m] for m in names])
     ax.set_ylim(len(names) - 0.5, -0.6)
     ax.set_xlim(0, 1.4)
     ax.set_xlabel("error ÷ station SD")
