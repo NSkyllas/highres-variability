@@ -7,6 +7,10 @@ description: Rules and review for any report, guide or manuscript text the maint
 
 A first reading by the maintainer often finds dense paragraphs, thresholds without a reason, a method description that does not match the code, or questions written after the results. These steps catch such problems first. The `project` skill says where its files live when they differ from the names below.
 
+## Every choice has a reason
+
+Every methodological decision a text reports carries its justification where it is reported: the data, regions, period, products, stations, measures, thresholds, tests and exclusions. One sentence or a link to the decision is enough. Give the real reason: a source, our data, a constraint such as access or disk, or a judgement called so. When the reason was never recorded, say that and ask the maintainer rather than inventing one.
+
 ## Parameter register
 
 - Every threshold or choice that can change a result has a row in `docs/parameters.md`: name, value, what it does, where it is set in the code, its anchor, the range tested and what changed.
@@ -57,7 +61,7 @@ Checklist, answered with page numbers, each point marked content, error or style
 
 1. Does each paragraph hold one idea?
 2. Is every term and abbreviation explained before it is used?
-3. Does every threshold have a stated reason, or is it called a judgement?
+3. Does every methodological choice (data, regions, period, products, measures, thresholds, tests) have a stated reason, or is it called a judgement?
 4. Is each question traceable to text written before the results? Are checks added afterwards labelled so?
 5. Can each figure be understood from its title, labels and caption?
 6. Does each conclusion follow from the numbers shown? Is anything stated more strongly than they allow?
