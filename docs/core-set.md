@@ -38,12 +38,13 @@ Map the limit itself. A count of days above a limit taken from the same period a
 
 ## Summaries across years
 
-The same four for every annual metric.
+The same three for every annual metric (since 30 December 2026, [feedback point 3](feedback/highres_report_iteration2_v1.md)).
 
 1. Mean.
 2. Sample SD across years, in physical units. Precipitation CV only for annual totals.
-3. Linear trend per decade, with the detrended SD as a sensitivity check.
-4. Change relative to normal variation: the mean of 2005–2019 minus the mean of 1990–2004, divided by the SD across years. This matches the signal-to-noise of the nutrient-peak study and the scale of the Session 17 error labels.
+3. Change between halves: the mean of 2005–2019 minus the mean of 1990–2004, in physical units and divided by the SD across years. This matches the signal-to-noise of the nutrient-peak study and the time-of-emergence study, and the scale of the error labels.
+
+Sensitivity check, not a summary: the linear trend per decade, which the literature quotes, and the SD around it (detrended SD).
 
 ## Methods
 

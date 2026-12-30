@@ -210,3 +210,7 @@ After reading the iteration 2 report (version 1), the maintainer asked why the p
 ## 2026-12-30 · A strict core of six measures; exposure metrics in layer 3
 
 After reading the iteration 2 report, the maintainer asked what a strict core should be. Agreed: layer 1 keeps six annual measures, the typical value and both extremes of each variable (mean temperature, hottest day, coldest night; annual rain, wettest day, longest dry spell). Frost days and the hot-day and heavy-rain limits move to layer 3, which holds the exposure metrics, since they are points on the daily distributions. Frost days' CHELSA error followed the coldest night's in every region, so it added little to the core; its large Swiss error (1.65) stays visible in layer 3. Decided after seeing results; nothing is recalculated. [feedback point 2](feedback/highres_report_iteration2_v1.md).
+
+## 2026-12-30 · Change between halves; trend as a sensitivity check
+
+The trend per decade and the change between halves both measured change over 1990–2019 and gave the same picture: CHELSA's change is ERA5's (mean-temperature errors within 0.02 of ERA5's in every region). Agreed: the core keeps the change between halves, in physical units and ÷ SD (the maintainer's signal-to-noise); the trend per decade is reported as a sensitivity check. The message for change becomes that CHELSA's change is ERA5's. Decided after seeing results; nothing is recalculated. [feedback point 3](feedback/highres_report_iteration2_v1.md).
