@@ -64,6 +64,15 @@ Both kinds:
 
 - **One source.** The text is Markdown in the repo. A script in the repo builds the output from it; the output is never edited by hand.
 - **Figures from scripts.** A script draws every figure from the result tables and saves the numbers it plotted beside it as CSV. Change the script, not the picture.
+- **Names.** Every built file is named `<project>_<kind>_<scope>_v<N>_<YYYY-MM-DD>.<ext>`, in lower case: underscores between the parts, hyphens inside a part.
+  - `project`: the short name in the `project` skill, such as `highres`.
+  - `kind`: `report`, `guide`, `plan` or `manuscript`.
+  - `scope`: what it covers: `session17` or `iteration2` for a report, `main` or `si` for a manuscript.
+  - `v<N>`: the version the maintainer reads, counted per kind and scope; `<YYYY-MM-DD>` is the day it was built.
+  - A variant of the same version ends in a suffix: `_tracked` (changes shown), `_accepted` (changes accepted).
+  - Example: `highres_report_iteration2_v1_2026-12-30.pdf`, `geesewind_manuscript_si_v6_2026-12-27.docx`.
+  - A draft received from co-authors keeps its own name; our PDF of it takes their label in place of the version (`geesewind_manuscript_main_S1-1-NS_2026-12-19.pdf`).
+  - The source Markdown has a stable name without version or date. A new version changes the name in the build script, and the links to it.
 - **Versions.** Every version the maintainer reads is built anew and kept under its own name, with its own file in the feedback log (`science-review`). Built files stay out of Git when they are large and can be rebuilt.
 
 A report:
