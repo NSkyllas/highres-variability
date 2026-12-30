@@ -235,3 +235,8 @@ The maintainer asked why the mean absolute error and not RMSE, and why errors ar
 - **Mean of the absolute values over stations, not RMSE.** It is the error at a typical station, what a user of one cell meets. RMSE squares the errors, so a few valley or high stations would set the regional score, and it mixes the size of the errors with their spread (Willmott & Matsuura 2005). The signed median beside it shows the direction.
 
 Agreed additions: physical units beside every scaled error, because the scale mixes product quality with climate; for the mean, the error also against the spread of station averages across the region, because a high-resolution product promises to tell places apart; and the correlation of annual values, product with station, because whether a product gets the right years is what links a species to a year. No RMSE. Decided after seeing results; the two additions need calculation after the round. [feedback point 8](feedback/highres_report_iteration2_v1.md).
+
+## 2026-12-30 · The explaining analyses as their own section
+
+The decision of 29 December placed the explaining analyses inside layer 1; the report never did, and after point 2 they draw on all three layers. Agreed: they stay a separate section after the layers, "Why CHELSA's errors look as they do", with forward links from each layer's opening. Robustness (X-E) moves to the limits or a supplement. Placement in the manuscript is decided at its outline. [feedback point 19](feedback/highres_report_iteration2_v1.md).
+
