@@ -28,7 +28,7 @@ Round closed on 30 December 2026 by the maintainer: points 1–19 agreed. In ord
 
 ## Interaction check, after the round closed
 
-How the 19 agreed points affect each other and whether each still applies, checked on 30 December 2026 before any calculation. I8–I10 were added the same evening, and I11–I17 after a pass through every section and figure of the report against all 19 points. Agreed on 30 December 2026: the maintainer chose the recommended option in I1, I5 and I6, and the other adjustments stand.
+How the 19 agreed points affect each other and whether each still applies, checked on 30 December 2026 before any calculation. I8–I10 were added the same evening, and I11–I17 after a pass through every section and figure of the report against all 19 points. All adjustments agreed by the maintainer on 30 December 2026; the evaluation is complete. Agreed on 30 December 2026: the maintainer chose the recommended option in I1, I5 and I6, and the other adjustments stand.
 
 | # | Points | Interaction | Proposed adjustment |
 |---|---|---|---|

@@ -21,13 +21,10 @@ SOURCES = core.SOURCES[: core.DAILY - 2]  # height-corrected reanalyses differ o
 PCT = [1, 5, 50, 95, 99]
 MONTH = np.asarray(DATES.month)
 SEASONS = {"all": np.ones(len(DATES), bool), "winter": np.isin(MONTH, (12, 1, 2)), "summer": np.isin(MONTH, (6, 7, 8))}
-LINKS = {  # core metric: (variable, season, statistic) of the matched distribution measure
+LINKS = {  # core measure: (variable, season, statistic) of the matched distribution measure; only the six core measures (I2)
     "cold": ("tasmin", "winter", "p1"),
     "hot": ("tasmax", "summer", "p99"),
-    "frost": ("tasmin", "winter", "p5"),
-    "hot_limit": ("tasmax", "summer", "p95"),
     "rx1": ("pr", "wet", "p99"),
-    "heavy_limit": ("pr", "wet", "p95"),
     "dry": ("pr", "order", "wet_after_wet"),
 }
 
