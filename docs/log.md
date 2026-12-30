@@ -277,3 +277,6 @@ Layer 1 of iteration 2 calculated at stations (`core`): seven metrics, two limit
 - Found while writing: the R18 note "CHELSA's surplus smaller than ERA5's everywhere" holds for the year, not every season and band; corrected in the v1 log.
 - The reason for the period 1990–2019 was never recorded; asked of the maintainer.
 - ThinkPad: an upload-only key added (decisions, 31 December).
+- Reading of version 2 started. Point 1 agreed: no full SDM in this study; add the rank agreement of 30-year values across stations ("does CHELSA rank places correctly?") and a Discussion paragraph on why constant biases cancel in a fitted SDM; a virtual-species test in Switzerland stays an option after the manuscript outline ([log](feedback/highres_report_iteration2_v2.md)).
+- Library: twelve papers on how climate data change SDMs now in `~/library` (theme 07; Bazzato et al. 2025 in theme 03); seven still to download by hand ([roadmap](roadmap.md)). Publishers block scripted downloads from both the server and the ThinkPad. All papers are embedded except four files without usable text (NUCOM is a scan; Kosaka et al. 2024 has only 8 passages); OCR offered.
+- Open: PR #13 in the shared skills (checks queued at GitHub); the PDFs the maintainer downloaded are still untracked in the root of the ThinkPad's repo folder.
