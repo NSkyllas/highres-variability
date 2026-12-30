@@ -20,3 +20,5 @@ Feedback that changes a skill is collected here during a feedback round and appl
 
    > - **Motivate each kind of main product where it is introduced.** Before a new kind of dataset is used (a 30-year climatology, a monthly or daily series, a reanalysis, a grid built from stations), say how ecologists use it and why it is in this study. One or two sentences with a source.
 
+4. **Explain measures and products in one place** (feedback point 13, agreed; changes the wording of items 1 and 3 above). Items 1 and 3 are met by one short section near the start of a report, "How to read this report": one sentence per measure (formula where it helps, why it was chosen) and per kind of product (how ecologists use it, why it is in the study). Later sections use the names and refer back. When applying, merge items 1, 3 and 4 into one rule of that form.
+
