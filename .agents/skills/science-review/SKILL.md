@@ -82,6 +82,8 @@ While the maintainer is reading a version, answer questions and log actions. Do 
 
 A report and a manuscript (`science-story`, "Reports and manuscripts") get different rounds. Sort every point by what it is about, not by where it came from: the document sets only the default.
 
+**Push back when you honestly disagree.** During a feedback round the maintainer wants an honest opinion, not agreement. When a point or proposal seems wrong, weak or out of scope, say so, with the reason and the evidence, and offer the better option. Then follow the maintainer's decision and log it.
+
 ### Report round
 
 Feedback on a report goes to the methods and the results behind it, not to the writing style. From reading to the next version, in this order:
