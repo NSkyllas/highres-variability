@@ -206,3 +206,7 @@ The maintainer keeps the three layers and their variables, and adds analyses fro
 ## 2026-12-30 · Predictions only for the explanations
 
 After reading the iteration 2 report (version 1), the maintainer asked why the predictions matter, and agreed: predictions are kept only for the explaining analyses (X-A to X-D), where a claim about why CHELSA errs must be able to fail. Layers 1–3 describe errors, so they report estimates with intervals and no Held/Failed verdicts. Their predictions were written before scoring and stay in the protocols as a record. The count of predictions held is dropped. Decided after seeing results; it changes how results are judged and presented, not any calculation. [Feedback log](feedback/highres_report_iteration2_v1.md), point 1.
+
+## 2026-12-30 · A strict core of six measures; exposure metrics in layer 3
+
+After reading the iteration 2 report, the maintainer asked what a strict core should be. Agreed: layer 1 keeps six annual measures, the typical value and both extremes of each variable (mean temperature, hottest day, coldest night; annual rain, wettest day, longest dry spell). Frost days and the hot-day and heavy-rain limits move to layer 3, which holds the exposure metrics, since they are points on the daily distributions. Frost days' CHELSA error followed the coldest night's in every region, so it added little to the core; its large Swiss error (1.65) stays visible in layer 3. Decided after seeing results; nothing is recalculated. [feedback point 2](feedback/highres_report_iteration2_v1.md).

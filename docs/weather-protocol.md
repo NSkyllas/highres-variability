@@ -84,6 +84,8 @@ Figure 1b (added 29 December 2026, before any station-level look at it) puts Fig
 
 ## Changes after scoring
 
+- **30 December 2026. Layer 3 holds the exposure metrics.** Frost days and the hot-day and heavy-rain limits move here from layer 1, as points on the daily distributions ([feedback point 2](feedback/highres_report_iteration2_v1.md)). Their values come from the layer-1 calculation, unchanged. Predictions are no longer scored for this layer.
+
 - **Same faulty years as layer 1 (post hoc).** Temperature leaves out 2007 everywhere, and 2002 and 2016 in Switzerland, for the published CHELSA faults found in layer 1 ([core protocol](core-protocol.md)). Rain keeps all years.
 - **Two coding errors, fixed before any interpretation.** The chance of a wet day after a wet day was first scored as a ratio, which made W5 hold trivially; it is a difference as written above. W3 first combined regional medians of the two percentiles; it now uses the spread at each station.
 - **One link is a tautology of this protocol.** The heavy-rain limit is the 95th percentile of wet days, and its matched measure is the same quantity, so its correlation is 1.00 by construction and says nothing. It is reported but not interpreted.

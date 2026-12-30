@@ -10,7 +10,7 @@ The four CHELSA daily inputs: `tas`, `tasmin`, `tasmax` and `pr` (see [variables
 
 ## Annual metrics
 
-One value per pixel or station and calendar year.
+One value per pixel or station and calendar year. Six measures: the typical value and both extremes of temperature and of precipitation.
 
 | Question | Metric | Variable | Unit | Existing file |
 |---|---|---|---|---|
@@ -19,10 +19,13 @@ One value per pixel or station and calendar year.
 | Extreme | Hottest day (TXx) | `tasmax` | °C | `hot` |
 | Extreme | Coldest night (TNn) | `tasmin` | °C | `cold` |
 | Extreme | Wettest day (Rx1day) | `pr` | mm | `rx1` |
-| Exposure | Frost days, minimum below 0 °C | `tasmin` | days | `frost` |
-| Exposure | Longest dry spell, below 1 mm per day | `pr` | days | `dry` |
+| Extreme | Longest dry spell, below 1 mm per day | `pr` | days | `dry` |
 
-## Local limits
+## Exposure metrics, in layer 3
+
+Moved out of the core on 30 December 2026 ([feedback point 2](feedback/highres_report_iteration2_v1.md)): frost days (minimum below 0 °C, `frost`) and the two local limits below. They are points on the daily distributions, so they belong to layer 3, the daily weather beneath the core; they are calculated as before.
+
+### Local limits
 
 Where no physical limit exists, thresholds are relative to the local climate. One value per pixel or station over the period.
 
