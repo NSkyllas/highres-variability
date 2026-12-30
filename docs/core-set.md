@@ -46,6 +46,8 @@ The same three for every annual metric (since 30 December 2026, [feedback point 
 2. Sample SD across years, in physical units. Precipitation CV only for annual totals.
 3. Change between halves: the mean of 2005–2019 minus the mean of 1990–2004, in physical units and divided by the SD across years. This matches the signal-to-noise of the nutrient-peak study and the time-of-emergence study, and the scale of the error labels.
 
+Scored against stations, beside the three summaries (since 30 December 2026, [feedback point 8](feedback/highres_report_iteration2_v1.md)): the Pearson correlation of annual values, product with station, over the shared years. It asks whether a product puts the good and bad years in the right order, which the mean and the SD cannot show.
+
 Sensitivity check, not a summary: the linear trend per decade, which the literature quotes, and the SD around it (detrended SD).
 
 ## Methods
@@ -60,4 +62,4 @@ Sensitivity check, not a summary: the linear trend per decade, which the literat
 - Absolute values beside relative ones.
 - Regions and stations beside overall means.
 - Mean ± SD across years, with the number of valid years.
-- Validation against stations in physical units and as a fraction of the SD across years.
+- Validation against stations in physical units and as a fraction of the SD across years, always both. For the mean, also as a fraction of the spread of station averages across the region, the scale of differences between places.

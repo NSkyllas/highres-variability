@@ -1,0 +1,13 @@
+# Skill changes waiting for the end of the feedback round
+
+Feedback that changes a skill is collected here during a feedback round and applied in one shared-skills PR (NSkyllas/agent-baseline) when the maintainer closes the round. Feedback on a report goes to the report part of the skills (science-story, "Reports and manuscripts"); to the manuscript part only when the maintainer says so. Delete each entry once it is merged.
+
+## Round on the iteration 2 report, version 1
+
+1. **Explain a measure where it first appears** (feedback point 9). Into science-story, after "Make slides only when the maintainer asks for a presentation.", as the first item of a new list "Writing a report":
+
+   > Writing a report. The maintainer's feedback on reports that concerns how to write them collects here.
+   >
+   > - **Explain a measure where it first appears.** Assume a reader with little statistical background. Where a report first uses a statistical measure (an error, a ratio, a correlation, an interval, a test), say in plain words what it measures, give its formula when that helps, and say why it was chosen over the usual alternative. For example: "the mean absolute error, the average of |product − station| over stations, is the error at a typical station; RMSE would let a few stations set the score". Later mentions use the name only.
+
+   Drafted on branch `science-review-explain-measures` (PR #12, closed to be batched).

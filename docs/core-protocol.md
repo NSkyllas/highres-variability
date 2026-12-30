@@ -60,6 +60,8 @@ A failed prediction is shown as prominently as a confirmed one.
 
 ## Changes after scoring
 
+- **After reading the report, 30 December 2026. How the error is measured and what it adds.** The error stays product minus station ÷ the station's SD between years, summarised as the mean absolute value over stations beside the signed median; its reasons are now written down (decisions of 30 December). Three additions: physical units beside every scaled error; for the mean, the error also ÷ the SD of station averages across the region; and the Pearson correlation of annual values, product with station, as a scored summary (median over stations, same block intervals), as Session 17 had under "Years". No RMSE. Needs calculation after the round ([feedback point 8](feedback/highres_report_iteration2_v1.md)).
+
 - **After reading the report, 30 December 2026. Three summaries.** The change between halves is the measure of change; the trend per decade becomes a sensitivity check. Both measured the same change, and their errors moved together. Nothing is recalculated ([feedback point 3](feedback/highres_report_iteration2_v1.md)).
 
 - **After reading the report, 30 December 2026. A strict core of six measures.** Frost days, the hot-day limit and the heavy-rain limit move to layer 3 as exposure metrics, and the longest dry spell is counted as the dry extreme of precipitation. Frost days followed the coldest night in every region (CHELSA error 0.62/0.56, 1.65/1.36, 0.39/0.35, 1.22/1.17), so it added little to the core. Nothing is recalculated; the numbers stay in the report, under layer 3. Predictions are no longer scored for this layer ([feedback point 2](feedback/highres_report_iteration2_v1.md), decisions of 30 December).
