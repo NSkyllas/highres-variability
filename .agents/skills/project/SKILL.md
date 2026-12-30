@@ -33,6 +33,8 @@ Start with the `science-session` skill. It says when to load the other `science-
 - **Preferences.** Read `docs/research-practice.md` for choices specific to this project. Start from the author's thesis methods. Keep physical units, timing and variation between years explicit.
 - **2016.** From Session 16 on, leave it out in every region and product, because of a fault in CHELSA. The original results of Sessions 7–15 stand, but use `docs/without-2016.md` for Swiss temperature.
 - **Reports.** `science-review` applies from Session 17 onward, including the independent reader before handover.
+- **How a report is built.** The Markdown in `docs/` is the one source: figures go in it as images, each followed by an italic caption paragraph, inside the section whose result they show. GitHub and the PDF then show the same pages. A module prints it to A4 through `src/highres_variability/a4.py` (`from_markdown`, `write`); `iteration2_report.py` is the model. Result figures are drawn by their own module from the result tables (`iteration2_results.py`), never by hand.
+- **Printing on the VPS** needs Chrome: put a `chromium` link to the headless shell (`~/.t3/tools/chrome-headless-shell/linux64/*/chrome-headless-shell`) first on `PATH`.
 
 ## Setup
 
