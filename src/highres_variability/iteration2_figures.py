@@ -135,7 +135,7 @@ def figure1():
     for a in fig.axes:
         for side in ("top", "right"):
             a.spines[side].set_visible(False)
-    fig.suptitle(f"How the metrics are made: {name}, from daily values to yearly summaries", x=0.01, ha="left", fontsize=11, fontweight="bold", color=INK)
+    fig.suptitle(f"How the measures are made: {name}, from daily values to yearly summaries", x=0.01, ha="left", fontsize=11, fontweight="bold", color=INK)
     fig.text(0.01, 0.945, f"Station chosen by a rule fixed in advance: the Dutch station with the median CHELSA error in frost days ({err[i]:+.1f} days a year). "
              "ERA5 and CHELSA at the station's cell. 1990–2019 without 2007 (published CHELSA fault).\n"
              "A pooled distribution cannot show variation between years, so C and D count frost days year by year.", fontsize=6.5, color="#4a4a4a", va="top")
@@ -340,7 +340,7 @@ def figure2():
     fig.text(0.01, 0.958,
              "Iteration 2, layers 1–3, 1990–2019; temperature without years of known CHELSA faults (2007; 2002 and 2016 in Switzerland). Wet days from Session 17. "
              "Mean absolute error over stations ÷ each station's SD between years.\n"
-             "*E-OBS is gridded from stations, including 29 of our 29 Dutch and 47 of 48 German ones (faded: circular there). †E-OBS at stations more than 5 km from any E-OBS station "
+             "*E-OBS is gridded from stations, including all our Dutch and 47 of 48 German ones (faded: circular there). †E-OBS at stations more than 5 km from any E-OBS station "
              "(Switzerland and France): a fairer gridding error.\nMERRA-2 and JRA-3Q without height correction. Not shown: station uncertainty, the Dutch KNMI maps, year-to-year variation "
              "(right for temperature outside Switzerland, layer 1), and order of days (layer 3).", fontsize=6.3, color="#4a4a4a", va="top")
     fig.subplots_adjust(left=0.13, right=0.93, top=0.85, bottom=0.08, wspace=0.06, hspace=0.36)

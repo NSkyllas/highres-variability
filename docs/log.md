@@ -269,3 +269,11 @@ Layer 1 of iteration 2 calculated at stations (`core`): seven metrics, two limit
 - Shared skills changed in the maintainer's fork and merged into both science repos: reports and manuscripts built and named one way, every skill change shared, separate feedback rounds for reports and manuscripts, predictions only for explanations, push back in feedback rounds, every choice has a reason.
 - Reports renamed to `<project>_<kind>_<scope>_v<N>_<date>.pdf` in both repos.
 - Next: when the round closes, recalculate the local limits, then write version 2 of the report.
+
+## 31 December 2026 · Iteration 2 report, version 2
+
+- Version 2 written from `docs/iteration-2.md`: one opening section on how to read it (regions with reasons, products by time step with the product table, measures and statistics with formulas), interpretive openings for every section and explanation, the six-measure core with the correlation and the spread scale, layer 3 in two parts, the explanations with their verdicts and close calls, what changed, limits and discussion questions.
+- Independent reader: 23 pages; its points checked and applied, eight kept or left with reasons ([findings](feedback/iteration2-v2-reader.md)). Figure 2's note and Figure 1's title corrected; numbers unchanged.
+- Found while writing: the R18 note "CHELSA's surplus smaller than ERA5's everywhere" holds for the year, not every season and band; corrected in the v1 log.
+- The reason for the period 1990–2019 was never recorded; asked of the maintainer.
+- ThinkPad: an upload-only key added (decisions, 31 December).
