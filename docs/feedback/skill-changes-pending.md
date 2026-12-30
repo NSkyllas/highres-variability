@@ -22,3 +22,7 @@ Feedback that changes a skill is collected here during a feedback round and appl
 
 4. **Explain measures and products in one place** (feedback point 13, agreed; changes the wording of items 1 and 3 above). Items 1 and 3 are met by one short section near the start of a report, "How to read this report": one sentence per measure (formula where it helps, why it was chosen) and per kind of product (how ecologists use it, why it is in the study). Later sections use the names and refer back. When applying, merge items 1, 3 and 4 into one rule of that form.
 
+5. **Say what was measured: precipitation, not rain** (feedback point 17, agreed). Into the "Writing a report" list:
+
+   > - **Name what was measured.** Products and gauges give total precipitation, rain and snow together; call it precipitation, defined once, and use "rain" only where liquid water is meant. When a study needs rain alone, say where the snow split comes from.
+
