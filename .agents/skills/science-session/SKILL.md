@@ -39,8 +39,10 @@ For every test, write a protocol and commit it before any new score is calculate
 - the question, data, exclusions and minimum sample;
 - the measures, the simple alternatives to beat and the source of uncertainty;
 - the labels or thresholds that decide the outcome, each with its reason;
-- predictions with why they are expected and exactly when they hold;
+- for each claim that explains a result (why a product errs, what causes a pattern): a prediction, why it is expected and exactly when it holds;
 - which expected results are already partly known.
+
+Predictions are for explanations. A result that describes (how large an error is, how a product compares) is reported as an estimate with its uncertainty, without a Held or Failed verdict, and known results are context, not tests. Never sum predictions into a score: they differ in weight and are not independent.
 
 Afterwards, list every deviation in a section "Changes after scoring", with its reason. Never edit the original rule silently.
 
