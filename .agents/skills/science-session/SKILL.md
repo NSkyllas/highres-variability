@@ -9,6 +9,10 @@ Read the `science-philosophy` skill once at the start. Load the others only when
 
 The plan, its numbering and any extra steps are in the `project` skill. This skill holds what applies to every session.
 
+## Skills are shared
+
+Every change to how research is done goes to the shared skills in the baseline named in `.agents/settings.yml`, as a PR there, so that every science repo, present and future, gets it. This holds also when the change came up in one repo. The `project` skill holds only that repo's facts: its plan, paths, commands, data, machines and gotchas. When a rule seems to belong to one repo only, write it generally in the baseline anyway, or ask the maintainer.
+
 ## Messages in chat
 
 - Keep messages shorter than the report text.
