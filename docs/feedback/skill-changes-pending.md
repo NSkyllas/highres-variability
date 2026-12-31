@@ -54,3 +54,7 @@ Feedback that changes a skill is collected here during a feedback round and appl
 2. **Speculation is welcome in the discussion of a report** (maintainer, 2026-12-31, point 3). Into science-story, the "Writing a report" list (report part; manuscript only if the maintainer says so):
 
    > - **Let the discussion speculate.** A report's discussion may hold reasoned, untested paragraphs (what an error would do to a projection, a threshold or a model) when they help the maintainer think. Label them as reasoning, keep facts in them sourced, and never let them carry a verdict. Strictness belongs to results, not to every paragraph.
+
+   And into science-story's manuscript part (the maintainer asked for both, 2026-12-31):
+
+   > - **Let the Discussion speculate, briefly.** A manuscript's Discussion may hold reasoned, untested implications (what the errors would do to projections, thresholds or models) when they matter to readers. Frame them as implications ("would", "suggests"), ground each step in a cited source or in the study's own results, keep them shorter than in a report, and never state them in the Abstract or Conclusions as findings.
