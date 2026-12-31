@@ -155,6 +155,12 @@ This parallel structure is what holds an article together.
   found.
 - Show the ranking: the most important arguments come first and get the
   most space; minor points take a few sentences.
+- Let the Discussion speculate, briefly. Reasoned, untested implications
+  (what the errors would do to projections, thresholds or models) belong
+  here when they matter to readers. Frame them as implications ("would",
+  "suggests"), ground each step in a cited source or in the study's own
+  results, keep them shorter than in a report, and never state them in
+  the Abstract or Conclusions as findings.
 - Check the target journal: combined Results and Discussion, a separate
   Conclusion, subheadings in the Discussion.
 

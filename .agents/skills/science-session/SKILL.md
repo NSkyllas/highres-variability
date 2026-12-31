@@ -30,6 +30,7 @@ Agree one page with the maintainer before downloading or coding: the question, w
 - State the question in one sentence, and what answer would change a conclusion.
 - Say for each part whether it is a **test** (question and rule fixed beforehand) or **exploratory** (looking for patterns). Both are fine. Presenting one as the other is not.
 - Raise scope changes, large downloads and choices that need the maintainer now, not halfway.
+- Weigh every proposal, the maintainer's or your own, before working on it (`science-review`, "Weigh every proposal").
 - Explain in plain language each choice that could change a conclusion, with the options. Check that it is understood before asking for approval.
 
 ## 2. Fix the rules before scoring
