@@ -365,8 +365,8 @@ def figure_method():
     """How CHELSA is built, from data: temperature shifted, precipitation multiplied."""
     s = stations()
     i, g, x, wet = method_station(s)
-    names = pd.read_csv("results/1990-2019/stations.csv", dtype={"station": str}).drop_duplicates("station").set_index("station")["name"]
-    name = names.get(g.station[i], g.station[i]).title()
+    names = station_names()
+    name = names.get(g.station[i], g.station[i])
     month = (DATES.year == wet.year) & (DATES.month == wet.month)
     days = np.asarray(DATES.day[month])
     src = {"Station": 0, "CHELSA": 1, "ERA5": 2}

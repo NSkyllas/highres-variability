@@ -1,4 +1,4 @@
-"""Print docs/iteration-2.md, with its figures, to reports/highres_report_iteration2_v2_2026-12-31.pdf (A4).
+"""Print docs/iteration-2.md, with its figures, to reports/highres_report_iteration2_v3_2026-12-31.pdf (A4).
 
 Figures are the Markdown's own images; an italic paragraph right after an image is its caption.
 Run from the repository root: python -m src.highres_variability.iteration2_report
@@ -24,7 +24,7 @@ def main():
         body, n = FIGURE.subn(figure, body)
         if "<img" in FIGURE.sub("", body) and n == 0:
             raise SystemExit("An image in docs/iteration-2.md has no caption")
-        a4.write(body, "reports/highres_report_iteration2_v2_2026-12-31.pdf", "Iteration 2 · Results for discussion", folder)
+        a4.write(body, "reports/highres_report_iteration2_v3_2026-12-31.pdf", "Iteration 2 · Results for discussion", folder)
 
 
 if __name__ == "__main__":
