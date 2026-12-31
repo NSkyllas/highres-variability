@@ -51,6 +51,8 @@ Say which kind each explanation is:
 | **Contradicted** | A check disagrees |
 | **Not explained** | The known method or theory does not account for it |
 
+An explanation matched to a finding after the fact, including your own, is a hypothesis until tested: label it consistent but untested, never confirmed.
+
 Read how a dataset or model was made before explaining its errors, and cite the paper and code version.
 
 ## Wording
