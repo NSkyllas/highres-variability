@@ -50,3 +50,7 @@ Feedback that changes a skill is collected here during a feedback round and appl
    > **Search to test, not to confirm.** When reading sources about a proposal, look also for what speaks against it: which findings it does not explain, where the method differs, which version it really describes.
 
    d. Into science-analysis, "how strongly to state": the same standard for the agent's own interpretations. An explanation matched to a finding after the fact is a hypothesis until tested, and is labelled so.
+
+2. **Speculation is welcome in the discussion of a report** (maintainer, 2026-12-31, point 3). Into science-story, the "Writing a report" list (report part; manuscript only if the maintainer says so):
+
+   > - **Let the discussion speculate.** A report's discussion may hold reasoned, untested paragraphs (what an error would do to a projection, a threshold or a model) when they help the maintainer think. Label them as reasoning, keep facts in them sourced, and never let them carry a verdict. Strictness belongs to results, not to every paragraph.
