@@ -349,6 +349,70 @@ def figure2():
     pd.DataFrame(values).to_csv(OUT / "figure-2-cascade.csv", index=False, float_format="%.4g")
 
 
+# ---------------------------------------------------------------- Method figure (feedback on version 2, point 2)
+
+def method_station(s):
+    """The Swiss station with the largest height gap to ERA5's surface, and the month of its wettest day."""
+    g = s[s.country == "CHE"].reset_index(drop=True)
+    x = core.daily("CHE", s, core.faulty("CHE"))
+    complete = np.isfinite(x[:, :3, 3]).all(1).mean(1) >= 0.85  # three faulty years leave 90%
+    i = int(np.nanargmax(np.where(complete, g.gap.abs(), np.nan)))
+    day = int(np.nanargmax(x[i, 0, 3]))
+    return i, g, x[i], DATES[day]
+
+
+def figure_method():
+    """How CHELSA is built, from data: temperature shifted, precipitation multiplied."""
+    s = stations()
+    i, g, x, wet = method_station(s)
+    names = pd.read_csv("results/1990-2019/stations.csv", dtype={"station": str}).drop_duplicates("station").set_index("station")["name"]
+    name = names.get(g.station[i], g.station[i]).title()
+    month = (DATES.year == wet.year) & (DATES.month == wet.month)
+    days = np.asarray(DATES.day[month])
+    src = {"Station": 0, "CHELSA": 1, "ERA5": 2}
+    fig, axes = plt.subplots(2, 2, figsize=(7.2, 5.0), gridspec_kw={"width_ratios": [2.3, 1]})
+    a = axes[0, 0]
+    for n, k in src.items():
+        for v, ls in ((2, "-"), (1, "--")):
+            a.plot(days, x[k, v, month], ls, color=COLOUR[n], lw=1.3 if n != "Station" else 1.0, label=n if v == 2 else None)
+    shift = np.nanmean(x[1, 1:3, month] - x[2, 1:3, month])
+    a.set_ylabel("Daily maximum (solid) and minimum (dashed), °C")
+    a.set_title(f"A · Temperature: ERA5 shifted by the lapse rate × height difference (here {shift:+.1f} °C)", loc="left", fontsize=7.5, color=INK)
+    a.legend(frameon=False, fontsize=6.5, ncol=3, loc="upper left")
+    st = pd.read_csv(OUT / "uses-structure.csv")
+    b = axes[0, 1]
+    b.scatter(st.range_era5, st.range_chelsa, s=5, color=TEAL, alpha=0.6, lw=0)
+    lim = [st[["range_era5", "range_chelsa"]].min().min() - 0.3, st[["range_era5", "range_chelsa"]].max().max() + 0.3]
+    b.plot(lim, lim, color=GREY, lw=0.7)
+    b.scatter(st.range_era5, st.range_station, s=5, color=INK, alpha=0.35, lw=0)
+    b.set_xlabel("ERA5 mean daily range, °C")
+    b.set_ylabel("CHELSA (teal) and station (dark), °C")
+    b.set_title(f"Daily range, all {len(st)} stations", loc="left", fontsize=7.5, color=INK)
+    c = axes[1, 0]
+    w = 0.28
+    for j, (n, k) in enumerate(src.items()):
+        c.bar(days + (j - 1) * w, x[k, 3, month], w, color=COLOUR[n], label=n)
+    c.set_ylabel("Daily precipitation, mm")
+    c.set_xlabel(f"Day of {wet:%B %Y}")
+    c.set_title("B · Precipitation: ERA5's days multiplied by a factor (gauges, terrain, wind, clouds)", loc="left", fontsize=7.5, color=INK)
+    d = axes[1, 1]
+    e, ch = x[2, 3], x[1, 3]
+    ok = np.isfinite(e) & np.isfinite(ch)
+    d.scatter(np.maximum(e[ok], 0.01), np.maximum(ch[ok], 0.01), s=2, color=TEAL, alpha=0.25, lw=0)
+    d.plot([0.01, 200], [0.01, 200], color=GREY, lw=0.7)
+    d.set_xscale("log"), d.set_yscale("log")
+    d.set_xlabel("ERA5, mm per day")
+    d.set_ylabel("CHELSA, mm per day")
+    d.set_title("Every day 1990–2019, this station", loc="left", fontsize=7.5, color=INK)
+    for ax in axes.flat:
+        ax.spines[["top", "right"]].set_visible(False)
+    fig.suptitle(f"How CHELSA is built: {name} ({g.height[i]:.0f} m, {abs(g.gap[i]):.0f} m {'below' if g.gap[i] > 0 else 'above'} ERA5's surface)",
+                 x=0.01, ha="left", fontsize=10, fontweight="bold", color=INK)
+    fig.tight_layout(rect=(0, 0, 1, 0.96))
+    fig.savefig(OUT / "figure-method.png", dpi=170)
+    fig.savefig(OUT / "figure-method.pdf")
+
+
 if __name__ == "__main__":
     style()
     for name in sys.argv[1:] or ["figure1", "figure2"]:
