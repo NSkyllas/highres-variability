@@ -5,6 +5,7 @@ D what averages hide, E robustness. Writes results/iteration-2/explaining-*.csv.
 
 Run from the repository root: python -m src.highres_variability.explaining
 """
+import sys
 import warnings
 from contextlib import contextmanager
 
@@ -36,12 +37,17 @@ def quiet():
 
 # ---------------------------------------------------------------- data
 
-def with_step(x, c, s):
-    """Station, CHELSA, ERA5, the height and gauge step, E-OBS: site x 5 x input x day."""
+FIXED_RATE = 0.0065  # degC per m, the standard lapse rate: a height step not fitted to CHELSA (reader of version 3)
+
+
+def with_step(x, c, s, rate=None):
+    """Station, CHELSA, ERA5, the height and gauge step, E-OBS: site x 5 x input x day.
+    The step uses Session 17's monthly slopes (fitted to CHELSA), or a fixed rate in degC per m."""
     k = (s.country == c).to_numpy()
     e = x[:, 2]
     step = e.copy()
-    step[:, 1:3] += (gaps(s)[k][:, None] * slopes(s)[MONTH][None]).astype("f4")[:, None]
+    rise = slopes(s)[MONTH][None] if rate is None else np.full((1, len(MONTH)), rate)
+    step[:, 1:3] += (gaps(s)[k][:, None] * rise).astype("f4")[:, None]
     step[:, 0] = (step[:, 1] + step[:, 2]) / 2
     pc, pe = month_sums(x[:, 1, 3].astype(float)), month_sums(e[:, 3].astype(float))
     with np.errstate(invalid="ignore", divide="ignore"):
@@ -50,10 +56,10 @@ def with_step(x, c, s):
     return np.concatenate([x[:, :3], step[:, None], x[:, 5:6]], 1)
 
 
-def region_data(c, s):
+def region_data(c, s, rate=None):
     """Yearly metrics (site x 5 x 30) on the layer-1 basis, plus the daily arrays."""
-    x = with_step(core.daily(c, s), c, s)
-    xt = with_step(core.daily(c, s, core.faulty(c)), c, s)
+    x = with_step(core.daily(c, s), c, s, rate)
+    xt = with_step(core.daily(c, s, core.faulty(c)), c, s, rate)
     z, zt = core.yearly(x), core.yearly(xt)
     for m in TEMPERATURE + ("frost",):
         z[m] = zt[m]
@@ -417,7 +423,25 @@ def save(name, rows):
     pd.DataFrame(rows).to_csv(f"{OUT}/explaining-{name}.csv", index=False, float_format="%.4g")
 
 
+def fixed_step():
+    """X-A2 and X-A5 again with the height step at a fixed 6.5 degC per km (sensitivity; reader of version 3)."""
+    s = stations()
+    own, fp = [], []
+    for c in ALL:
+        g = s[s.country == c].reset_index(drop=True)
+        z, x, xt = region_data(c, s, FIXED_RATE)
+        sm = {m: core.summaries(v) for m, v in z.items()}
+        own += [r for r in owners(c, g, sm) if r["metric"] in TEMPERATURE + ("frost",)]
+        fp.append(fingerprints(c, g, x, xt, sm, s))
+        del x, xt
+        print(c, "done", flush=True)
+    save("step-fixed-owners", own)
+    save("step-fixed-fingerprints", fp)
+
+
 def main():
+    if sys.argv[1:] == ["fixed_step"]:
+        return fixed_step()
     s = stations()
     own, fp, near, loc, sync, signal, hid, rob = [], [], [], [], [], [], [], []
     for c in ALL:

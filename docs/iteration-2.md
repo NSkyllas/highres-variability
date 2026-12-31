@@ -350,7 +350,7 @@ Figure R4 shows both at one station, chosen by a rule fixed before drawing it: t
 
 | Finding | Step responsible | Status |
 |---|---|---|
-| CHELSA's gain in mean temperature and extremes in the mountains | Shift by height | Tested: X-A2, X-A4 |
+| CHELSA's gain in mean temperature and extremes in the mountains | Shift by height | Tested: X-A2 (79–104% with a standard 6.5 °C per km), X-A4 |
 | Years and change of temperature as ERA5's | Shift (nearly constant) | Tested: X-A3 |
 | Hottest day too cool, coldest night too warm in flat regions | ERA5's, passed on by the shift | Tested as ERA5's (X-A1); ERA5's cause not tested |
 | Daily range (BIO2, BIO3) as ERA5's | Same shift for maximum and minimum | By construction; confirmed in our data |
@@ -364,13 +364,13 @@ The formulas explain how CHELSA passes ERA5's errors on, not why ERA5 has them.
 
 #### Whose error, tested
 
-**How it was tested.** CHELSA's error is split into three parts. ERA5's error comes first. Then a middle step: for temperature, ERA5 moved to the station's height with one lapse rate per month (Session 17's, which were fitted to CHELSA, so the step reproduces part of CHELSA's gain by construction; X-A4 below does not depend on them); for precipitation, ERA5's daily values scaled to CHELSA's monthly totals. The rest is what CHELSA does beyond that step. A cell is "added by CHELSA" when CHELSA's error is larger than ERA5's and the interval of the difference excludes zero.
+**How it was tested.** CHELSA's error is split into three parts. ERA5's error comes first. Then a middle step: for temperature, ERA5 moved to the station's height with one lapse rate per month (Session 17's, which were fitted to CHELSA, so the step reproduces part of CHELSA's gain by construction; as a sensitivity check it was repeated with the standard 6.5 °C per km, which owes nothing to CHELSA); for precipitation, ERA5's daily values scaled to CHELSA's monthly totals. The rest is what CHELSA does beyond that step. A cell is "added by CHELSA" when CHELSA's error is larger than ERA5's and the interval of the difference excludes zero.
 
 ![Error in the 30-year mean of ERA5, of the middle step, and of CHELSA](../results/iteration-2/figure-r4-height.png)
 
 *Figure R5 · Error in the 30-year mean of ERA5, of the middle step and of CHELSA. Top: temperature, with ERA5 moved to the station's height. Bottom: precipitation, with ERA5 scaled to CHELSA's monthly totals. Annual precipitation is not shown, because scaled ERA5 equals CHELSA by construction. Linear axis; the arrow marks a value beyond 3.*
 
-- **Temperature.** The height step reaches 81–103% of CHELSA's gain over ERA5 in mean temperature, hottest day and coldest night, wherever CHELSA gains. CHELSA − ERA5 follows the height difference between ERA5's surface and the station almost exactly: 5.9, 5.0 and 5.8 °C per km in Switzerland, Germany and France, close to the standard 6.5 °C per km (R², the share of the variation explained, 0.97–0.99). CHELSA's daily lapse rates add no year-to-year variation beyond the fixed step, even where the height gap exceeds 500 m (X-A3, +0.004). Nor does CHELSA miss valley cold air as expected (X-A5): at Swiss stations 300 m or more below ERA5's surface, its coldest night is 3.5 °C too cold, like the height step, where ERA5 is 8.6 °C too cold.
+- **Temperature.** The height step reaches 81–103% of CHELSA's gain over ERA5 in mean temperature, hottest day and coldest night, wherever CHELSA gains. With the standard 6.5 °C per km instead of the fitted rates, it reaches 79–104%: the same picture, but German mean temperature falls just below the 80% of X-A2 (0.79), so that verdict depends on which step is used ([table](../results/iteration-2/explaining-step-fixed-owners.csv)). CHELSA − ERA5 follows the height difference between ERA5's surface and the station almost exactly: 5.9, 5.0 and 5.8 °C per km in Switzerland, Germany and France, close to the standard 6.5 °C per km (R², the share of the variation explained, 0.97–0.99). CHELSA's daily lapse rates add no year-to-year variation beyond the fixed step, even where the height gap exceeds 500 m (X-A3, +0.004). Nor does CHELSA miss valley cold air as expected (X-A5): at Swiss stations 300 m or more below ERA5's surface, its coldest night is 3.5 °C too cold, exactly as ERA5 moved down with 6.5 °C per km (−3.5 °C; −2.5 °C with the fitted rates), where ERA5 is 8.6 °C too cold.
 - **Precipitation.** Scaled ERA5 comes within 0.05 of CHELSA: wettest day 0.76, 0.89, 0.78 and 0.58 against CHELSA's 0.78, 0.92, 0.79 and 0.61; longest dry spell 0.35, 0.67, 0.33 and 0.49 against 0.38, 0.72, 0.38 and 0.53. The Swiss wettest day, where CHELSA is worse than ERA5, worsens already in the scaling step (0.75 → 0.89). CHELSA's monthly totals cannot be split further (terrain and wind effects against the gauge correction) without its intermediate fields.
 - **Wet days.** CHELSA's share of wet days is within 0.01–0.03 of ERA5's.
 - **Owners.** Of 112 region × measure × summary cells, 45 are not small; 43 of these are ERA5's, passed on or partly repaired. Two are added by CHELSA: the Swiss temperature trend (0.51 → 0.53) and the Swiss wettest day (0.75 → 0.92). On version 2's six core measures and three summaries (mean, SD, change between halves), 25 of 26 cells that are not small are ERA5's; the one added by CHELSA is the Swiss wettest day.
@@ -452,7 +452,7 @@ Judged on point estimates, as the protocol set before scoring. "Close" marks a r
 | # | Prediction | Result | Numbers | Close? |
 |---|---|---|---|---|
 | X-A1 | ≥ two thirds of errors that are not small are ERA5's | Held | 43 of 45 | |
-| X-A2 | Height step reaches ≥ 80% of CHELSA's gain in the three temperature measures | Held | 81–103% | Close (81%) |
+| X-A2 | Height step reaches ≥ 80% of CHELSA's gain in the three temperature measures | Held | 81–103%; 79–104% with 6.5 °C per km (Germany 0.79 would fail) | Close (81%) |
 | X-A3 | CHELSA's SD ratio for mean temperature ≥ 0.05 above the step's where the height gap exceeds 500 m | Failed | +0.004 | |
 | X-A4 | CHELSA − ERA5 against the height gap: slope 4–8 °C per km, R² ≥ 0.8 | Held | 5.0–5.9 °C per km; R² 0.97–0.99 | |
 | X-A5 | Coldest night too warm at stations ≥ 300 m below the ERA5 surface (valley cold air missed) | Failed | Swiss valley stations 3.5 °C too cold | |
@@ -551,7 +551,7 @@ From the second reading ([feedback log](feedback/highres_report_iteration2_v2.md
 - **BIO2 and BIO3:** explained by construction instead of "not tested".
 - **What the errors mean for users:** a new section of reasoning, with a worked +2 °C example and CHELSA's future layers set against its present-day error and against all CMIP6 models.
 - **Figures:** the method figure is R4; the former R4–R6 are now R5–R7.
-- **An independent reader's points** applied ([list](feedback/iteration2-v3-reader.md)).
+- **An independent reader's points** applied ([list](feedback/iteration2-v3-reader.md)). At the maintainer's request, X-A's height step was repeated with the standard 6.5 °C per km, because Session 17's rates were fitted to CHELSA: 79–104% instead of 81–103%; X-A2 stays as scored, with the dependence noted.
 
 **Unchanged:** every score of version 2.
 

@@ -116,4 +116,4 @@ With a limit taken from stations or physiology, CHELSA gives a third to a half t
 
 ### Version 3 (2026-12-31)
 
-Written with points 1–5 and J1–J12 applied, decisions as above (layer 1 ranking sentence qualified; +2 °C example and future tables in full). Independent reader: 26 points, applied or noted ([list](iteration2-v3-reader.md)); one left for the maintainer (rerun X-A's height step with a fixed 6.5 °C per km, since Session 17's lapse rates were fitted to CHELSA). [PDF](../../reports/highres_report_iteration2_v3_2026-12-31.pdf), 31 pages.
+Written with points 1–5 and J1–J12 applied, decisions as above (layer 1 ranking sentence qualified; +2 °C example and future tables in full). Independent reader: 26 points, applied or noted ([list](iteration2-v3-reader.md)); one left for the maintainer and then run at their request: X-A's height step with a fixed 6.5 °C per km gives 79–104% of CHELSA's gain (81–103% with the fitted rates); X-A2 would fail on German mean temperature (0.79) and stays as scored with the dependence stated. [PDF](../../reports/highres_report_iteration2_v3_2026-12-31.pdf), 31 pages.
