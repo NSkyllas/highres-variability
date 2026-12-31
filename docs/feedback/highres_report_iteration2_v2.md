@@ -30,3 +30,27 @@ All agreed points reread together, in pairs for interactions, and against every 
 | J10 | all | For discussion: question 1 (inherited or a cost of gridding?) is largely answered by point 2; points 3–5 raise new ones. | Refresh the list after the new section is written. |
 | J11 | all | New sources: Karger et al. 2021, 2023 (W5E5, chelsa-cmip6; in the library); Beck et al. 2020; Lange 2019/2021; Frieler et al. 2026; IPCC AR6 (ECS range); Buisson et al. 2010; Thuiller et al. 2019; Brun et al. 2022. | Each read before citing; missing ones looked up and, where possible, added to the library; reference check before handover. |
 | J12 | all | Version 3 housekeeping: title and status, "What changed since version 2" (points 1–5, J1–J12), file name `highres_report_iteration2_v3_<date>.pdf`. | As usual, then the independent reader. |
+
+**Decisions 2026-12-31:** J5 new section yes; J6 SSP3-7.0 for 2041–2070 with SSP5-8.5 as check; J3 fixed 30 °C limit dropped. The other adjustments as proposed. Work starts with J1.
+
+### J1 · Version check (2026-12-31)
+
+**Sources.** The V2.1 technical specification PDF was not found at its old address (404) and no other copy turned up; the check rests on the papers that describe V2.1 and on the data.
+
+- **Past (CHELSA V2.1 daily).** Brun et al. (2022, ESSD preprint, section 2.1.1) describe V2.1 as ERA5 with the lapse-rate temperature downscaling of Karger et al. (2017) and the orographic, GPCC-corrected precipitation of Karger et al. (2021); the CHELSA model page says that only precipitation is bias-corrected. This matches the formulas taken from Karger et al. 2021 (precipitation) and 2023 (CHELSA-W5E5, temperature).
+- **Future layers.** The S3 listing (`zhc-c.s3.cloud.switch.ch/chelsa02/chelsa/global/climatologies/` and `.../bioclim/`) holds 1981–2010 and 2011–2040, 2041–2070, 2071–2100; five ESMs (GFDL-ESM4, IPSL-CM6A-LR, MPI-ESM1-2-HR, MRI-ESM2-0, UKESM1-0-LL); SSP1-2.6, 3-7.0, 5-8.5; monthly tas, tasmax, tasmin, pr and more, file names `CHELSA_<esm>_r1i1p1f1_w5e5_<ssp>_<var>_<month>_<period>_V.2.1.tif`. Brun et al. (2022, lines 150–160): monthly climatologies from the ISIMIP3b ESM runs, one also for 1981–2010 per ESM, downscaled to 30″ by delta change (Hay et al. 2000); Karger et al. (2023, chelsa-cmip6): additive for temperature, multiplicative for precipitation, on the CHELSA 1981–2010 climatology. Point 4's premise holds.
+
+**Data checks** (all stations, 1990–2019, temperature without the faulty years; script to become a module in the calculation step):
+
+| | Netherlands | Switzerland | Germany | France |
+|---|---:|---:|---:|---:|
+| Mean daily range, station / CHELSA / ERA5 (°C) | 8.22 / 6.57 / 6.63 | 8.76 / 8.60 / 8.64 | 8.68 / 7.26 / 7.32 | 10.70 / 9.19 / 9.14 |
+| CHELSA − ERA5 mean daily range, median (range over stations) | −0.05 (−0.10 to +0.13) | −0.06 (−0.27 to +0.10) | −0.06 (−0.09 to +0.01) | +0.04 (−0.17 to +0.44) |
+| Correlation of daily ranges, CHELSA with ERA5, median | 0.995 | 0.997 | 0.996 | 0.996 |
+| Days ERA5 < 0.1 mm on which CHELSA has ≥ 1 mm | 0.01% | 0.01% | 0.01% | 0.01% |
+| Day-to-day spread of CHELSA ÷ ERA5 within a month (SD of the log, ERA5 ≥ 1 mm) | ×1.13 | ×1.15 | ×1.13 | ×1.16 |
+| Monthly mean CHELSA ÷ ERA5, 5th–95th percentile | 0.63–1.36 | 0.43–1.39 | 0.53–1.49 | 0.44–1.65 |
+
+- **Temperature: confirmed.** Maximum and minimum get the same shift (Switzerland +1.43 and +1.48 °C), so CHELSA's daily range is ERA5's within ±0.1 °C at most stations. BIO2's error is ERA5's by construction (J2).
+- **Precipitation: multiplicative, confirmed; "constant within a month", my wording in J1, was too strict.** A day ERA5 leaves dry is almost never wet in CHELSA (0.01%); 13–18% of such days get a trace below 1 mm, probably from interpolating between neighbouring ERA5 cells. Within a month the factor varies by about ±13–16% from day to day, as expected from the daily wind effect in Karger et al. (2021); the month-to-month and place-to-place factor (GPCC ratio, terrain, clouds, gauge catch) spans about 0.4 to 1.6. The point 2 box should say "a factor set mostly per month, nudged daily by the wind", not "constant".
+- **No stop needed.** Work continues with the calculations.
