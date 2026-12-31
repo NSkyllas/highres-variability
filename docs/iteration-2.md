@@ -22,7 +22,7 @@ Every product is compared with weather stations in four regions, 1990–2019. Ea
 
 | Region | Stations | Why it is in the study |
 |---|---:|---|
-| The Netherlands | 25–26 | A small, flat and therefore easy first test, with a dense, well-kept station network and official daily maps (KNMI) |
+| The Netherlands | 25–26 | A small, flat and therefore easy first test, with a dense, well-kept station network and official daily maps of the Royal Netherlands Meteorological Institute (KNMI) |
 | Switzerland | 82–86 | A dense Alpine network (21 stations per 10,000 km², against 8 in the Netherlands) and official grids, to test CHELSA where its main method, the height correction, matters most (Session 6) |
 | Central-eastern Germany | 45–48 | Added in Session 16 to test whether findings hold in other climates: a more continental climate with low mountains |
 | Mediterranean France | 138–152 | Added in Session 16 for the same reason: hot, dry summers, a coast and mountains |
@@ -93,7 +93,7 @@ where "product − station" is the difference in the 30-year mean, and SD is the
 
 **Physical units.** The scale depends on the climate as well as on the product: the same 1 °C error looks small where years vary a lot. So every scaled error is given beside the bias in °C, mm or days.
 
-**Error against the spread between places** (added after the first reading). A 1 km product promises to tell nearby places apart. For the mean, the error is therefore also divided by the spread of the stations' 30-year means across the region (their SD). Below 1, the product's error is smaller than the typical difference between places, so it can rank them; above 1, it cannot.
+**Error against the spread between places** (added after the first reading). A 1 km product promises to tell nearby places apart. For the mean, the error is therefore also divided by the spread of the stations' 30-year means across the region (their SD). Below 1, the product's error is smaller than the typical difference between places; above 1, it is larger, so the product gets the contrasts between places wrong in size. Whether it still puts the places in the right order is a separate question, answered by the order of places below: a bias shared by all stations raises this measure but leaves the order unchanged.
 
 **Order of places** (added after the second reading). The error against the spread between places mixes two things: a bias shared by every station, and errors that differ between places. Only the second changes which place a product puts warmer or wetter than another. The Spearman rank correlation isolates it: the stations' 30-year means and the product's are each replaced by their ranks (1 for the lowest), and the Pearson correlation of the ranks is taken,
 
@@ -119,9 +119,11 @@ then the median over stations. r = 1 means the product gets the good and bad yea
 
 **CHELSA gets the year-to-year rhythm of temperature right, but its long-term level is off for heat extremes everywhere and for most measures in the mountains and the south.**
 
-**What we found.** In the flat Netherlands and Germany, CHELSA's mean temperature is off by less than a third of a normal difference between years. A user would hardly notice. The hottest day is not: in every region, CHELSA's typical hottest day of the year is 1.6–2.3 °C cooler than the stations'. That is about one ordinary year-to-year swing, or more. For precipitation, CHELSA's annual totals are close except in Switzerland (9% too high), but its wettest day falls 9–23 mm short and its longest dry spell is 3–5 days too short, in every region.
+**What we found.** In the flat Netherlands and Germany, CHELSA's mean temperature is off by less than a third of a normal difference between years. A user would hardly notice. The hottest day is not: in every region, CHELSA's typical hottest day of the year is 1.6–2.3 °C cooler than the stations'. That is about one ordinary year-to-year swing, or more. For precipitation, CHELSA's annual totals are close except in Switzerland (+113 mm, 9% of the stations' mean), but its wettest day falls 9–23 mm short and its longest dry spell is 3–5 days too short, in every region.
 
-**What it means for an ecologist.** A study of heat stress built on CHELSA would underestimate exposure every summer, systematically and not at random. In Switzerland and France the mean itself is off by more than one year's swing. CHELSA still does much better than ERA5 there (1.57 against 5.71 in Switzerland), so its correction for height works, but it does not close the gap. In the Netherlands, where places differ little, even small errors are as large as the differences between places. Yet CHELSA keeps most of the order of Dutch places (rank correlation 0.78 for the hottest day, 0.64 for the wettest day, with wide intervals), because much of its error is a bias shared by all stations, which does not change the order. A Dutch study that compares places gets their order roughly right but their contrast wrong.
+**What it means for an ecologist.** A study of heat stress built on CHELSA would underestimate exposure every summer, systematically and not at random. In Switzerland and France the mean itself is off by more than one year's swing. CHELSA still does much better than ERA5 there (1.57 against 5.71 in Switzerland), so its correction for height works, but it does not close the gap. In the Netherlands, where places differ little, even small errors are as large as the differences between places.
+
+**Order of Dutch places.** CHELSA keeps roughly the order of Dutch temperatures (rank correlation 0.72–0.88, the same as ERA5's); for the wettest day the order is uncertain (0.64, interval 0.18–0.86). A bias shared by all stations raises the error against the spread between places but does not change the order, so the two measures can disagree ([order of places](#error-in-the-30-year-mean)).
 
 **Why.** [X-A](#x-a-whose-error-is-it) tests this: almost all of what remains comes from ERA5, CHELSA's starting point. For temperature, a simple height correction delivers almost all of CHELSA's gain; for precipitation, CHELSA's monthly totals do. One explanation for the remaining temperature error, that CHELSA misses cold air pooling in valleys, was tested and not supported (X-A5): at Swiss valley stations CHELSA's coldest night is too cold, not too warm. The explaining analyses are labelled X-A to X-D and described in their own section.
 
@@ -172,7 +174,7 @@ The Swiss median bias in mean temperature is modest (−0.6 °C) while the error
 
 The two scales disagree because the regions differ in how much places differ. Dutch stations differ little: their mean temperatures spread by 0.38 °C and their wettest days by 3 mm, against a year-to-year SD of 0.71 °C and 13 mm. Swiss stations differ a lot (3.6 °C between places against 0.64 °C between years). So a Swiss error that is large against the years is still small against the differences between places, and the reverse in the Netherlands.
 
-**Order of places.** Spearman rank correlation between the stations' 30-year means and CHELSA's, with its 95% interval for CHELSA; ERA5 in brackets ([table](../results/iteration-2/uses-ranks.csv)):
+**Order of places: CHELSA puts places in the stations' order for the means (0.85–0.95), less so for the coldest night, the Swiss dry spell and the Dutch extremes.** Spearman rank correlation between the stations' 30-year means and CHELSA's, with its 95% interval for CHELSA; ERA5 in brackets ([table](../results/iteration-2/uses-ranks.csv)):
 
 | Measure | Netherlands | Switzerland | Germany | France |
 |---|---:|---:|---:|---:|
@@ -183,7 +185,7 @@ The two scales disagree because the regions differ in how much places differ. Du
 | Wettest day | 0.64 [0.18–0.86] (0.12) | 0.84 [0.73–0.91] (0.73) | 0.87 [0.75–0.92] (0.59) | 0.85 [0.74–0.92] (0.78) |
 | Longest dry spell | 0.69 [0.39–0.84] (0.42) | 0.62 [0.35–0.79] (0.34) | 0.83 [0.70–0.90] (0.51) | 0.89 [0.82–0.94] (0.78) |
 
-CHELSA orders places well for mean temperature and annual precipitation (0.85–0.95) and less well for the coldest night everywhere and for the Dutch extremes (0.63–0.79). Its gain over ERA5 comes where its two corrections act: precipitation everywhere (gauges and terrain; Dutch annual precipitation 0.90 against 0.33) and temperature in Switzerland (height; 0.95 against 0.58). On flat Dutch land the two products order temperature identically.
+The rank correlation is 0.85–0.95 for mean temperature and annual precipitation, and 0.62–0.79 for the coldest night, the Swiss longest dry spell and the Dutch extremes. CHELSA's gain over ERA5 comes where its two corrections act: precipitation everywhere (gauges and terrain; Dutch annual precipitation 0.90 against 0.33), and temperature where the terrain varies, most in Switzerland (0.95 against 0.58), less in Germany and France (hottest day 0.94 against 0.82 and 0.77 against 0.64). On flat Dutch land the two products order temperature identically, and ERA5 is slightly ahead for the German coldest night (0.66 against 0.63).
 
 ### Variation between years
 
@@ -210,7 +212,7 @@ At the stations, mean temperature rose by 0.50–0.59 SD between 1990–2004 and
 
 **What it means for an ecologist.** A species distribution model that uses BIO2 or BIO3 would learn the wrong relation between a species and day-night contrast. The second finding matters for every bioclimatic variable: in the Netherlands, the SD between years of annual mean temperature is 1.85 times the spread of station averages across the country, and 2.91 times for annual precipitation. One unusual year moves a Dutch place further than the distance between places. A 30-year average there describes a climate no single year has. In Germany, Switzerland and France the reverse holds (0.18–0.51 for annual mean temperature): places differ more than years do.
 
-**Why.** CHELSA moves the daily maximum and the daily minimum by the same amount, the lapse rate times the height difference ([How CHELSA is built](#how-chelsa-is-built)), so its daily range is ERA5's by construction. Our data confirm it: CHELSA's mean daily range is within 0.2 °C of ERA5's at four in five stations, and the two correlate at 0.995–0.997 from day to day; in the Netherlands both have 6.6 °C against the stations' 8.2 °C. Why ERA5's days are too narrow is not tested here. This check was made after seeing the BIO2 result, so it carries no verdict.
+**Why.** CHELSA moves the daily maximum and the daily minimum by the same amount, the lapse rate times the height difference ([How CHELSA is built](#how-chelsa-is-built)), so its daily range is ERA5's by construction. Our data confirm it: CHELSA's mean daily range is within 0.1 °C of ERA5's at two in three stations and within 0.2 °C at four in five; in the Netherlands both have 6.6 °C against the stations' 8.2 °C. Why ERA5's days are too narrow is not tested here. This check was made after seeing the BIO2 result, so it carries no verdict.
 
 Tables: [scores](../results/iteration-2/bioclim-scores.csv), [averages and years](../results/iteration-2/bioclim-averages-vs-years.csv). Figure R2 shows every variable in every region.
 
@@ -277,7 +279,7 @@ CHELSA's hot-day limit is too low in every region, its heavy-precipitation limit
 | Heavy-precipitation limit | error | 0.64 (0.51) | 0.92 (0.81) | 0.69 (0.45) | 0.36 (0.42) |
 | | bias, mm | −1.4 (of 11.4) | −3.0 (of 19.8) | −1.8 (of 11.6) | −0.6 (of 11.7) |
 
-CHELSA's error in frost days is about the same as for the coldest night in every region (layer 1). For the heavy-precipitation limit, ERA5 is closer than CHELSA in three regions, possibly because ERA5 is wetter overall (annual precipitation 8–30% above the stations), which would lift its percentile; this was not tested.
+CHELSA's error in frost days is about the same as for the coldest night in every region (layer 1). For the heavy-precipitation limit, ERA5 is closer than CHELSA in three regions, possibly because ERA5 is wetter overall (annual precipitation 7–30% above the stations), which would lift its percentile; this was not tested.
 
 **How the limits depend on the percentile.** CHELSA's bias at other percentiles (sensitivity checks):
 
@@ -318,12 +320,12 @@ CHELSA V2.1's daily data start from ERA5 and change it in two ways, one per vari
 
 > T₁ₖₘ = T_ERA5 + Γ · (z₁ₖₘ − z_ERA5),  with Γ = (T₈₅₀ − T₉₅₀) ÷ (z₈₅₀ − z₉₅₀),
 
-where z is height and Γ the lapse rate, the fall of temperature with height, taken each hour from ERA5's air temperatures at the 850 and 950 hPa pressure levels (about 1.5 and 0.5 km up) and averaged over the day. The same shift is applied to the daily mean, maximum and minimum.
+where z is height and Γ the lapse rate, the change of temperature with height (negative when the air cools upward), taken each hour from ERA5's air temperatures at two pressure levels, 850 and 950 hPa (air pressure marks height: about 1.5 and 0.5 km above sea level), and averaged over the day. The same shift is applied to the daily mean, maximum and minimum. Where the ground lies above these levels, as in the high Alps, how Γ is taken is not described in the papers we read.
 
 - *What it can change:* the level of temperature, by height. That is where CHELSA gains over ERA5 in the mountains.
 - *What it cannot change:* which days and years are warm (the shift is almost the same every day), the daily range (maximum and minimum move together), and how far an extreme lies from the mean. A lapse rate measured 0.5–1.5 km up also cannot see cold air pooling near the ground.
 
-**Precipitation is multiplied.** ERA5's daily precipitation is multiplied by factors that keep each 0.25° cell's total:
+**Precipitation is multiplied.** ERA5's daily precipitation is multiplied by three factors: one that brings the cell's monthly total to the gauges, one that shares it out within the 0.25° cell without changing the total, and one that adds what gauges miss:
 
 > P₁ₖₘ = P_ERA5 × R_month × (w ÷ w̄) × U,
 
@@ -332,13 +334,17 @@ where z is height and Γ the lapse rate, the fall of temperature with height, ta
 - U adds precipitation that gauges miss (Beck et al. 2020, as used by Karger et al. 2021).
 
 - *What it can change:* monthly totals, and how precipitation is shared between places within a cell.
-- *What it cannot change:* whether a day is wet. Zero times any factor is zero, and drizzle stays drizzle, so CHELSA keeps ERA5's wet days and their order. Nor can it create a shower that ERA5's 31 km cell smoothed away: a factor of 0.7–1.3 scales a flattened peak but does not restore it.
+- *What it cannot change:* whether a day is wet. Zero times any factor is zero, so a day that is dry in ERA5 stays dry, and a drizzle day stays a light day; CHELSA keeps ERA5's wet days and their order. Nor can it create a shower that ERA5's 31 km cell smoothed away: a factor of 0.7–1.3 scales a flattened peak but does not restore it.
 
-In our data the shift is the same for maximum and minimum (Switzerland +1.43 and +1.48 °C on average), so CHELSA's daily range is ERA5's (correlation 0.995–0.997). A day that ERA5 leaves dry is wet (≥ 1 mm) in CHELSA on 0.01% of days. The factor varies by about ±13–16% from day to day within a month, as the daily wind weight should, and by about 0.4–1.6 between months and places. Figure R4 shows both at one station chosen by rule: the Swiss station with the largest height gap to ERA5's surface, in the month of its wettest day.
+**In our data, temperature is shifted as described.** The shift is the same for maximum and minimum (Switzerland +1.43 and +1.48 °C on average), so CHELSA's daily range is ERA5's: the two correlate at 0.995–0.997 from day to day.
+
+**Precipitation is multiplied as described.** A day that ERA5 leaves dry is wet (≥ 1 mm) in CHELSA on 0.01% of days. The factor varies by about ±13–16% from day to day within a month, as a daily wind weight should, and from about 0.4 to 1.6 between months and places.
+
+Figure R4 shows both at one station, chosen by a rule fixed before drawing it: the Swiss station with the largest height gap to ERA5's surface, in the month of its wettest day.
 
 ![How CHELSA is built, at Visp](../results/iteration-2/figure-method.png)
 
-*Figure R4 · How CHELSA is built, at Visp (639 m, 1,389 m below ERA5's surface), April 2009. A: daily maximum (solid) and minimum (dashed); CHELSA runs parallel to ERA5, 9.2 °C higher, and its daily range stays ERA5's, about half the station's. B: daily precipitation; CHELSA is ERA5 times about one half on every day (an inner-Alpine valley in the lee), and the station's 88 mm day becomes 40 mm. Right, top: mean daily range at all stations, CHELSA (teal) on the 1:1 line with ERA5, stations (dark) scattered above it. Right, bottom: every day 1990–2019 at Visp, CHELSA against ERA5 (log scales; values below 0.01 mm drawn at 0.01).*
+*Figure R4 · How CHELSA is built, at Visp (639 m, 1,389 m below ERA5's surface), April 2009. A: daily maximum (solid) and minimum (dashed); CHELSA runs parallel to ERA5, 9.2 °C higher, and its daily range stays ERA5's, about half the station's. B: daily precipitation; over the month CHELSA is ERA5 times 0.62, and on the wettest day ERA5's 69 mm becomes 40 mm, where the station had 88 mm. The gauge factor and the wind-and-terrain weight cannot be told apart without CHELSA's intermediate fields. C: mean daily range at every station with a full record; CHELSA lies on the 1:1 line with ERA5, the stations mostly above it. D: every day 1990–2019 at Visp, CHELSA against ERA5, log scales. CHELSA's values come in steps of 0.1 mm; its zeros are drawn at 0.01 mm, so the lowest band holds ERA5's lightest days that CHELSA left dry.*
 
 **Our findings, traced to the two steps.** "By construction" follows from the formulas; "tested" refers to the predictions below; "hypothesis" is untested.
 
@@ -352,19 +358,19 @@ In our data the shift is the same for maximum and minimum (Switzerland +1.43 and
 | Too many wet days, wet day after wet day | Multiplication keeps ERA5's days | By construction; tested: X-A6 |
 | Wettest day too small, its years too alike | Multiplication cannot restore ERA5's flattened showers | Tested: scaled ERA5 within 0.05 of CHELSA |
 | Wet bias larger in winter and at height | Gauge-catch factor U? | Hypothesis; check below inconclusive |
-| Swiss valley stations too cold, not too warm | Shift from ERA5's height, larger than the real cooling | Tested: X-A5 failed |
+| Swiss valley stations too cold, not too warm | ERA5's own cold error at these cells, which the height shift reduces but does not remove (ERA5 −8.6 °C, CHELSA −3.5 °C) | Tested: X-A5 failed |
 
 The formulas explain how CHELSA passes ERA5's errors on, not why ERA5 has them.
 
 #### Whose error, tested
 
-**How it was tested.** CHELSA's error is split into three parts. ERA5's error comes first. Then a middle step: for temperature, ERA5 moved to the station's height with one lapse rate per month (Session 17's, which were fitted to CHELSA); for precipitation, ERA5's daily values scaled to CHELSA's monthly totals. The rest is what CHELSA does beyond that step. A cell is "added by CHELSA" when CHELSA's error is larger than ERA5's and the interval of the difference excludes zero.
+**How it was tested.** CHELSA's error is split into three parts. ERA5's error comes first. Then a middle step: for temperature, ERA5 moved to the station's height with one lapse rate per month (Session 17's, which were fitted to CHELSA, so the step reproduces part of CHELSA's gain by construction; X-A4 below does not depend on them); for precipitation, ERA5's daily values scaled to CHELSA's monthly totals. The rest is what CHELSA does beyond that step. A cell is "added by CHELSA" when CHELSA's error is larger than ERA5's and the interval of the difference excludes zero.
 
 ![Error in the 30-year mean of ERA5, of the middle step, and of CHELSA](../results/iteration-2/figure-r4-height.png)
 
 *Figure R5 · Error in the 30-year mean of ERA5, of the middle step and of CHELSA. Top: temperature, with ERA5 moved to the station's height. Bottom: precipitation, with ERA5 scaled to CHELSA's monthly totals. Annual precipitation is not shown, because scaled ERA5 equals CHELSA by construction. Linear axis; the arrow marks a value beyond 3.*
 
-- **Temperature.** The height step reaches 81–103% of CHELSA's gain over ERA5 in mean temperature, hottest day and coldest night, wherever CHELSA gains. CHELSA − ERA5 follows the height difference between ERA5's surface and the station almost exactly: 5.9, 5.0 and 5.8 °C per km in Switzerland, Germany and France (R² 0.97–0.99). CHELSA's daily lapse rates add no year-to-year variation beyond the fixed step, even where the height gap exceeds 500 m (X-A3, +0.004). Nor does CHELSA miss valley cold air as expected (X-A5): at Swiss stations 300 m or more below ERA5's surface, its coldest night is 3.5 °C too cold, like the height step, where ERA5 is 8.6 °C too cold.
+- **Temperature.** The height step reaches 81–103% of CHELSA's gain over ERA5 in mean temperature, hottest day and coldest night, wherever CHELSA gains. CHELSA − ERA5 follows the height difference between ERA5's surface and the station almost exactly: 5.9, 5.0 and 5.8 °C per km in Switzerland, Germany and France, close to the standard 6.5 °C per km (R², the share of the variation explained, 0.97–0.99). CHELSA's daily lapse rates add no year-to-year variation beyond the fixed step, even where the height gap exceeds 500 m (X-A3, +0.004). Nor does CHELSA miss valley cold air as expected (X-A5): at Swiss stations 300 m or more below ERA5's surface, its coldest night is 3.5 °C too cold, like the height step, where ERA5 is 8.6 °C too cold.
 - **Precipitation.** Scaled ERA5 comes within 0.05 of CHELSA: wettest day 0.76, 0.89, 0.78 and 0.58 against CHELSA's 0.78, 0.92, 0.79 and 0.61; longest dry spell 0.35, 0.67, 0.33 and 0.49 against 0.38, 0.72, 0.38 and 0.53. The Swiss wettest day, where CHELSA is worse than ERA5, worsens already in the scaling step (0.75 → 0.89). CHELSA's monthly totals cannot be split further (terrain and wind effects against the gauge correction) without its intermediate fields.
 - **Wet days.** CHELSA's share of wet days is within 0.01–0.03 of ERA5's.
 - **Owners.** Of 112 region × measure × summary cells, 45 are not small; 43 of these are ERA5's, passed on or partly repaired. Two are added by CHELSA: the Swiss temperature trend (0.51 → 0.53) and the Swiss wettest day (0.75 → 0.92). On version 2's six core measures and three summaries (mean, SD, change between halves), 25 of 26 cells that are not small are ERA5's; the one added by CHELSA is the Swiss wettest day.
@@ -465,81 +471,87 @@ Judged on point estimates, as the protocol set before scoring. "Close" marks a r
 
 ## What the errors mean for users
 
-**A bias in the 30-year mean matters least; errors that differ between places, flattened extremes and errors against a fixed threshold matter most, and for precipitation CHELSA's present-day error is as large as the change projected for the coming decades.**
+**For a species distribution model fitted and projected with CHELSA, a bias shared by all places matters least. Errors that differ between places and flattened extremes matter in every use, and with a fixed threshold every error counts in full. For precipitation, CHELSA's present-day error is as large as the change projected for the coming decades.**
 
 This section is reasoning built on our results, not a test: no prediction was written for it, and projections of the future cannot be checked against stations. Where it goes beyond the data, it says so.
 
+**Terms.** A climate model of the Coupled Model Intercomparison Project, phase 6 (CMIP6), simulates the climate under an emission scenario; the scenarios used here, SSP1-2.6, SSP3-7.0 and SSP5-8.5, run from low to high emissions (the number is the extra radiative forcing by 2100, in W m⁻²). The models are Earth system models (ESMs). Their climate sensitivity is how much they warm for a doubling of CO₂. A model's future is turned into local data in one of two ways. **Delta change** adds the model's change between two 30-year periods to a present-day climatology, such as CHELSA's. **Bias adjustment** reshapes the model's daily values so that their distribution matches a reference product over a past period, and applies the same reshaping to the future; the Inter-Sectoral Impact Model Intercomparison Project (ISIMIP) does this with W5E5, a reference built on ERA5 and adjusted to observations.
+
 ### Which errors cancel and which do not
 
-How much an error matters depends on how the product is used. A bias that is the same at every place moves the species' climate and the map together, so a species distribution model (SDM) fitted and projected with CHELSA mostly cancels it. An error that differs between places does not cancel: it changes the contrast the model learns from. A threshold taken from elsewhere (a physiological limit, a heat limit from stations) meets the whole error. Reasoning from how CHELSA is built and from our results:
+**Whether an error matters depends on the use: a shared bias cancels only when the same product is used throughout.** A bias that is the same at every place moves the species' climate and the map together, so a species distribution model (SDM) fitted and projected with CHELSA mostly cancels it. An error that differs between places does not cancel: it changes the contrast the model learns from. A threshold taken from elsewhere (a physiological limit, a heat limit from stations) meets the whole error. Reasoning from how CHELSA is built and from our results:
 
-| Error | SDM fitted and projected with CHELSA | Fixed threshold (physiology, stations) | Future by delta change (CHELSA's future layers) | Future by bias adjustment to a reference (as in ISIMIP) | Study of observed change |
+| Error | SDM fitted and projected with CHELSA | Fixed threshold (physiology, stations) | Future by delta change (CHELSA's future layers) | Future by bias adjustment to a reference | Study of observed change |
 |---|---|---|---|---|---|
 | Bias shared by all places (hottest day 1.6–2.3 °C too cool) | Mostly cancels | Counts in full, and distorts the projected change (below) | Carried into the future unchanged | Copied into the future | Cancels if constant |
-| Error that differs between places ([order of places](#error-in-the-30-year-mean)) | Distorts the niche | Counts in full | Carried over | Copied | Distorts comparisons between sites |
-| Too little variation, flattened extremes (wettest day SD ratio 0.55–0.69) | Matters for extreme predictors | Counts in the tails | Kept: delta change shifts the mean only | Copied: the reference's distribution becomes the future's | Weaker signal |
+| Error that differs between places (contrast and [order of places](#error-in-the-30-year-mean)) | Distorts the niche | Counts in full | Carried over | Copied | Distorts comparisons between sites |
+| Too little variation, flattened extremes (wettest day SD ratio 0.55–0.69) | Matters for extreme predictors | Counts in the tails | Not in 30-year layers, which hold means only | Copied: the reference's distribution becomes the future's | Weaker signal |
 | Wrong daily sequence (wet days, persistence) | Not in 30-year layers | Counts of days wrong | Not in 30-year layers | Copied | Counts of days wrong |
 | Error in the observed change (CHELSA's change is ERA5's) | Not used | Not used | Not used: the change comes from the climate model | Not used | Counts in full |
 
 ### A worked example: 2 °C of warming
 
-With a fixed threshold, a bias in the present also distorts the projected change. To show it, every daily maximum 1990–2019 was raised by 2 °C, at the station and in CHELSA, and the days above a heat limit (the 95th percentile of April–September daily maxima) were counted before and after ([table](../results/iteration-2/uses-warming.csv)). Two common practices were compared: the station's limit applied to both series, as with a threshold from stations or physiology; and each series' own 95th percentile, as when a study takes the threshold from CHELSA itself. CHELSA's increase in hot days per year as a share of the station's, with its 95% interval:
+**Under 2 °C of warming, CHELSA gives a third to a half too few new hot days with a station-based limit, and 8–18% too many with its own limit.** To show how a bias in the present distorts a projected change, every daily maximum 1990–2019 was raised by 2 °C (a round value within the 1.6–4.2 °C projected below for 2041–2070; a judgement), at the station and in CHELSA, and the days above the report's hot-day limit (the 95th percentile of April–September daily maxima) were counted before and after ([table](../results/iteration-2/uses-warming.csv)). Two common practices were compared: the station's limit applied to both series, as with a threshold from stations or physiology; and each series' own 95th percentile, as when a study takes the threshold from CHELSA itself.
 
-| | Netherlands | Switzerland | Germany | France |
+| CHELSA's increase in hot days as a share of the station's (95% interval) | Netherlands | Switzerland | Germany | France |
 |---|---:|---:|---:|---:|
 | Station: hot days per year now → after +2 °C | 9.0 → 17.5 | 8.9 → 21.5 | 9.0 → 18.0 | 8.8 → 23.5 |
 | CHELSA, station's limit | 0.64 [0.58–0.69] | 0.69 [0.61–0.76] | 0.65 [0.61–0.69] | 0.53 [0.42–0.65] |
 | CHELSA, its own limit | 1.18 [1.09–1.31] | 1.11 [1.03–1.19] | 1.08 [1.05–1.10] | 1.17 [1.12–1.22] |
-| ERA5, station's limit | 0.63 | 0.50 | 0.77 | 0.47 |
 
-With the station's limit, CHELSA gives a third to a half too few new hot days: its days start further below the limit. With its own limit, it gives 8–18% too many: its narrower distribution crowds more days just below its own 95th percentile, and the shift pushes them over. The two practices err in opposite directions, and neither recovers the station's change. A uniform +2 °C is a simplification; real warming also changes the spread of days.
+With the station's limit, CHELSA's days start further below the limit, so fewer cross it. With its own limit, more cross than at the station. A likely reason, not tested: CHELSA's April–September maxima are slightly narrower than the stations' (the gap between their 85th and 95th percentiles is 0.1–0.2 °C smaller in every region), so more of its days lie just below its own limit and a shift pushes them over. Neither practice recovers the station's change. A uniform +2 °C is a simplification; real warming also changes the spread of days.
 
 ### CHELSA's future layers
 
-CHELSA's projections for 2011–2040, 2041–2070 and 2071–2100 are 30-year monthly means, not daily weather. For each of five climate models (Earth system models, ESMs) and three emission scenarios (SSP1-2.6, SSP3-7.0, SSP5-8.5), the model's change between 1981–2010 and the future period is calculated at the model's own resolution, interpolated to 1 km, and added to (temperature) or multiplied with (precipitation) CHELSA's 1981–2010 climatology (Brun et al. 2022; Karger et al. 2023b). This is the delta-change method. By construction, CHELSA's future is its present plus the model's change, so every error in CHELSA's present climate, as measured in layers 1 and 2, is in its future layers too. The change itself comes from the climate model; CHELSA adds nothing to it and removes nothing from it.
+**CHELSA's future layers carry its present-day errors unchanged; only the change comes from the climate model.** The layers for 2011–2040, 2041–2070 and 2071–2100 are 30-year monthly means, not daily weather. For each of five ESMs and three scenarios, the model's change between 1981–2010 and the future period is calculated at the model's own resolution, interpolated to 1 km, and added to (temperature) or multiplied with (precipitation) CHELSA's 1981–2010 climatology (Brun et al. 2022; Karger et al. 2023b). By this delta change, CHELSA's future is its present plus the model's change, so every error in CHELSA's present climate, as measured in layers 1 and 2, is in its future layers too.
 
-The five ESMs are the primary models of ISIMIP3b, chosen for structural independence, process representation, performance in the past and climate sensitivity: three with low sensitivity (GFDL-ESM4, MPI-ESM1-2-HR, MRI-ESM2-0) and two with high (IPSL-CM6A-LR, UKESM1-0-LL) (Lange 2021).
+The five ESMs are the primary models of ISIMIP's third round (ISIMIP3b), chosen for structural independence, process representation, performance in the past and climate sensitivity: three with low sensitivity (GFDL-ESM4, MPI-ESM1-2-HR, MRI-ESM2-0) and two with high (IPSL-CM6A-LR, UKESM1-0-LL) (Lange 2021).
 
 ### Present-day error against the future change
 
-Is CHELSA's error in today's climate small or large next to the change projected for the coming decades, and next to the disagreement between climate models about that change? The table sets CHELSA's error 1990–2019 at the stations against the change in its future layers at the same stations, 2041–2070 against 1981–2010, under SSP3-7.0 ([table](../results/iteration-2/uses-future.csv); SSP5-8.5 gives the same picture with larger changes). Change: median over stations for each ESM, lowest to highest ESM.
+**For mean temperature, CHELSA's present-day error is a small fraction of the projected warming; for precipitation it is as large as the projected change.** The table sets CHELSA's error 1990–2019 at the stations against the change in its future layers at the same stations, 2041–2070 against 1981–2010, under SSP3-7.0 ([table](../results/iteration-2/uses-future.csv)). The period is the middle of CHELSA's three and the scenario the middle of its three (a judgement); SSP5-8.5 in the table gives the same picture with larger changes. Summer precipitation is added because it is the season of the largest projected change. Errors here are unscaled, in °C or %: the median over stations (the typical bias) and the mean absolute value (the error at a typical station). Swiss mean temperature, 1.0 °C here, is the same error as 1.57 in layer 1, where it is divided by the SD between years.
 
-| | Netherlands | Switzerland | Germany | France |
+| CHELSA's error 1990–2019 and the change in its future layers, SSP3-7.0 | Netherlands | Switzerland | Germany | France |
 |---|---:|---:|---:|---:|
 | Mean temperature: CHELSA's error, median; mean absolute (°C) | +0.2; 0.2 | −0.6; 1.0 | −0.1; 0.2 | −0.4; 0.7 |
-| Change, five ESMs (°C) | 1.6 to 2.9 | 1.9 to 4.2 | 2.1 to 3.7 | 2.1 to 3.4 |
+| Change, five ESMs: median; lowest to highest (°C) | 2.1; 1.6 to 2.9 | 2.7; 1.9 to 4.2 | 2.5; 2.1 to 3.7 | 2.3; 2.1 to 3.4 |
 | Annual precipitation: CHELSA's error, median; mean absolute | +7%; 7% | +11%; 17% | +2%; 6% | +4%; 9% |
-| Change, five ESMs | −4% to +6% | −3% to +4% | −3% to +4% | −6% to +3% |
+| Change, five ESMs: median; lowest to highest | −1%; −4% to +6% | 0%; −3% to +4% | +1%; −3% to +4% | −1%; −6% to +3% |
 | Summer precipitation (June–August): CHELSA's error | +6%; 6% | +8%; 16% | +0%; 5% | +4%; 11% |
-| Change, five ESMs | −17% to 0% | −18% to +3% | −10% to −1% | −14% to −4% |
+| Change, five ESMs: median; lowest to highest | −7%; −17% to 0% | −8%; −18% to +3% | −4%; −10% to −1% | −12%; −14% to −4% |
 
-- **Temperature.** CHELSA's error in the mean is small next to the projected warming: 0.2–1.0 °C against 1.6–4.2 °C. Even in Switzerland its mean absolute error is half the smallest model's warming. For the mean, the choice of climate model matters far more than CHELSA's error. For the hottest day (1.6–2.3 °C too cool) the error is about as large as the projected warming of the mean; the 30-year layers do not hold the hottest day, so this was not compared directly.
-- **Precipitation.** CHELSA's error in annual precipitation (6–17% at a typical station) is as large as or larger than the whole projected change (−6% to +6%), and as wide as the disagreement between models. In summer, its error (5–16%) is about the size of the median projected decrease. For precipitation, the error in today's climate is not small next to the uncertainty about the future, and averaging over climate models does not remove it.
+For each ESM, the change is the median over stations; the table gives the median of the five and the lowest and highest.
 
-**Are five ESMs enough?** The IPCC AR6 Atlas gives the change for every CMIP6 model with the data, averaged over land in two reference regions: Western and Central Europe (WCE), which holds the Netherlands, Switzerland and Germany, and the Mediterranean (MED), which holds our French stations (Iturbide et al. 2020; [table](../results/iteration-2/uses-atlas.csv)). The five against all 28–30 models, SSP3-7.0, 2041–2070 against 1981–2010:
+- **Temperature.** CHELSA's typical bias in the mean (−0.6 to +0.2 °C) and its error at a typical station (0.2–1.0 °C) are small next to the projected warming (1.6–4.2 °C). Even in Switzerland its error at a typical station is half the smallest model's warming. For the mean, the choice of climate model matters more than CHELSA's error. For the hottest day, CHELSA's bias (1.6–2.3 °C too cool) is about as large as the projected warming of the mean; the 30-year layers do not hold the hottest day, so this was not compared directly.
+- **Precipitation.** CHELSA's typical bias in annual precipitation (+2% to +11%) is as large as or larger than the projected change (median of the five −1% to +1%; −6% to +6% over all five), and its error at a typical station (6–17%) is wider than the spread between models. In summer its error at a typical station (5–16%) is about the size of the projected decrease (median of the five −4% to −12%).
+- **When it matters.** Wherever CHELSA's present or future is set against something that does not share its bias: a threshold (a drought or water-balance limit), station data, or another product. In an SDM fitted and projected with CHELSA alone, the shared part of the bias cancels and only the part that differs between places remains.
+- **Stations against regions.** At the Dutch stations the five ESMs give 1.6–2.9 °C of warming, less than their land mean over Western and Central Europe (2.3–4.4 °C, below). A likely reason, not tested: a coastal point warms less than a continental land mean.
 
-| Region and variable | Five ESMs: lowest, median, highest | All models: 5th, median, 95th percentile |
+**Are five ESMs enough? Their median matches the full CMIP6 ensemble for temperature, but averaging them gives about 0.4 °C more warming, and for precipitation they cover only part of the ensemble's range.** The IPCC's Sixth Assessment Report (AR6) has an interactive atlas whose data give the change for every CMIP6 model with the variables, averaged over land in reference regions. Our stations fall in two: Western and Central Europe (WCE: the Netherlands, Switzerland and Germany) and the Mediterranean (MED: our French stations) (Iturbide et al. 2020; [table](../results/iteration-2/uses-atlas.csv)). SSP3-7.0, 2041–2070 against 1981–2010, the five against all 28–30 models:
+
+| Region and variable | Five ESMs: lowest, median, mean, highest | All models: lowest, median, highest |
 |---|---:|---:|
-| WCE, mean temperature (°C) | 2.3, 2.5, 4.4 | 2.0, 2.5, 4.0 |
-| WCE, annual precipitation | −1%, +1%, +4% | −4%, +3%, +8% |
-| WCE, summer precipitation | −21%, −5%, 0% | −22%, −7%, 0% |
-| MED, mean temperature (°C) | 2.0, 2.4, 3.7 | 1.9, 2.4, 3.5 |
-| MED, annual precipitation | −15%, −11%, −3% | −14%, −5%, −2% |
-| MED, summer precipitation | −36%, −21%, +4% | −33%, −13%, +4% |
+| WCE, mean temperature (°C) | 2.3, 2.5, 2.9, 4.4 | 1.9, 2.5, 4.4 |
+| WCE, annual precipitation | −1%, +1%, +1%, +4% | −7%, +3%, +11% |
+| WCE, summer precipitation | −21%, −5%, −8%, 0% | −32%, −7%, 0% |
+| MED, mean temperature (°C) | 2.0, 2.4, 2.5, 3.7 | 1.6, 2.4, 3.7 |
+| MED, annual precipitation | −15%, −11%, −9%, −3% | −15%, −5%, +1% |
+| MED, summer precipitation | −36%, −21%, −20%, +4% | −38%, −13%, +9% |
 
-For temperature, the five's median matches the full ensemble, but their range sits high: they include the warmest models and miss the coolest. For annual precipitation in Western and Central Europe their range is about half the ensemble's and misses the wetter models; in the Mediterranean they are drier than the ensemble (median −11% against −5% for the year, −21% against −13% in summer). So the five represent the middle of the warming but not the range of precipitation change, and they lean dry in the south. A user who averages CHELSA's five future layers gets a fair central warming and a drier-than-ensemble Mediterranean.
+For temperature, the median of the five equals the ensemble's (2.5 °C in WCE, 2.4 °C in MED), but their mean is higher (2.9 against 2.5 °C in WCE), because two of the five are high-sensitivity models; their lowest value lies above the ensemble's lowest in both regions. For annual precipitation in WCE the five span −1% to +4%, against −7% to +11% for all models. In MED they lie at the dry end: median −11% against −5%, and none wetter than −3%, where the ensemble reaches +1%. In summer the five miss the driest models in WCE (lowest −21% against −32%) and are drier than the ensemble's median in MED (−21% against −13%). A user who averages CHELSA's five future layers gets about 0.4 °C more warming than the median CMIP6 model in WCE and a drier Mediterranean.
 
-**Caveats.** Our errors are for 1990–2019; CHELSA's future layers rest on 1981–2010. The Atlas values are land means over large regions at 1°; CHELSA's are station points. One simulation per model. Daily extremes in the future would need daily model data, which CHELSA does not provide at 1 km; the bias-adjusted ISIMIP3b data at 0.5° could test whether bias adjustment copies a reference's flattened extremes into the future (an option after the manuscript outline).
+**Caveats.** Our errors are for 1990–2019; CHELSA's future layers rest on 1981–2010. The atlas values are land means over large regions at 1°; CHELSA's are station points. One simulation per model. Daily extremes in the future would need daily model data, which CHELSA does not provide at 1 km; ISIMIP's bias-adjusted daily data at 0.5° could test whether bias adjustment copies a reference's flattened extremes into the future (an option after the manuscript outline).
 
 ## What changed since version 2
 
-From the second reading ([feedback log](feedback/highres_report_iteration2_v2.md)), points 1–5 and the adjustments J1–J12 agreed after it. Version 2's own changes from version 1 are listed in [version 2](../reports/highres_report_iteration2_v2_2026-12-31.pdf).
+From the second reading ([feedback log](feedback/highres_report_iteration2_v2.md)), its five points and the adjustments agreed after it. Version 2's own changes from version 1 are listed in [version 2](../reports/highres_report_iteration2_v2_2026-12-31.pdf).
 
-- **How CHELSA is built** (point 2): the two steps with their formulas, a figure from data, and a table that traces each finding to a step. Checked first against the papers and CHELSA's files (J1); the structure checks on our data were made after seeing the results and carry no verdict.
-- **Order of places** (point 1): a new measure, the rank correlation of 30-year means across stations. It qualifies layer 1's statement on ranking Dutch places (J4).
-- **BIO2 and BIO3** (J2): explained by construction instead of "not tested".
-- **What the errors mean for users** (points 1, 3, 4, 5): a new section of reasoning, with a worked +2 °C example (station-based limit, J3) and CHELSA's future layers set against its present-day error and against all CMIP6 models (SSP3-7.0 with SSP5-8.5 as check, J6).
-- **Figures:** the method figure is R4; the former R4–R6 are now R5–R7 (J8).
+- **How CHELSA is built:** the two steps with their formulas, a figure from data, and a table that traces each finding to a step. Checked first against the papers and CHELSA's files; the structure checks on our data were made after seeing the results and carry no verdict.
+- **Order of places:** a new measure, the rank correlation of 30-year means across stations. It qualifies layer 1's statement on ranking Dutch places.
+- **BIO2 and BIO3:** explained by construction instead of "not tested".
+- **What the errors mean for users:** a new section of reasoning, with a worked +2 °C example and CHELSA's future layers set against its present-day error and against all CMIP6 models.
+- **Figures:** the method figure is R4; the former R4–R6 are now R5–R7.
+- **An independent reader's points** applied ([list](feedback/iteration2-v3-reader.md)).
 
 **Unchanged:** every score of version 2.
 

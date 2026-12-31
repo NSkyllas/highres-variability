@@ -113,3 +113,7 @@ With a limit taken from stations or physiology, CHELSA gives a third to a half t
 **Departures from the agreed plan:** none in method. The daily-factor wording of J1 was corrected (above). The station name in the figure needs fixing.
 
 **Decisions for the maintainer before the text:** (1) the qualified layer 1 sentence on ranking Dutch places (J4), as above; (2) whether the warming example and the future table go into the new section as shown, or in shorter form with tables linked.
+
+### Version 3 (2026-12-31)
+
+Written with points 1–5 and J1–J12 applied, decisions as above (layer 1 ranking sentence qualified; +2 °C example and future tables in full). Independent reader: 26 points, applied or noted ([list](iteration2-v3-reader.md)); one left for the maintainer (rerun X-A's height step with a fixed 6.5 °C per km, since Session 17's lapse rates were fitted to CHELSA). [PDF](../../reports/highres_report_iteration2_v3_2026-12-31.pdf), 31 pages.

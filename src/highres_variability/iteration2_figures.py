@@ -378,7 +378,7 @@ def figure_method():
     shift = np.nanmean(x[1, 1:3, month] - x[2, 1:3, month])
     a.set_ylabel("Daily maximum (solid) and minimum (dashed), °C")
     a.set_title(f"A · Temperature: ERA5 shifted by the lapse rate × height difference (here {shift:+.1f} °C)", loc="left", fontsize=7.5, color=INK)
-    a.legend(frameon=False, fontsize=6.5, ncol=3, loc="upper left")
+    fig.legend(*a.get_legend_handles_labels(), frameon=False, fontsize=7, ncol=3, loc="upper left", bbox_to_anchor=(0.005, 0.955))
     st = pd.read_csv(OUT / "uses-structure.csv")
     b = axes[0, 1]
     b.scatter(st.range_era5, st.range_chelsa, s=5, color=TEAL, alpha=0.6, lw=0)
@@ -387,14 +387,14 @@ def figure_method():
     b.scatter(st.range_era5, st.range_station, s=5, color=INK, alpha=0.35, lw=0)
     b.set_xlabel("ERA5 mean daily range, °C")
     b.set_ylabel("CHELSA (teal) and station (dark), °C")
-    b.set_title(f"Daily range, all {len(st)} stations", loc="left", fontsize=7.5, color=INK)
+    b.set_title(f"C · Mean daily range, {st.range_chelsa.notna().sum()} stations", loc="left", fontsize=7.5, color=INK)
     c = axes[1, 0]
     w = 0.28
     for j, (n, k) in enumerate(src.items()):
         c.bar(days + (j - 1) * w, x[k, 3, month], w, color=COLOUR[n], label=n)
     c.set_ylabel("Daily precipitation, mm")
     c.set_xlabel(f"Day of {wet:%B %Y}")
-    c.set_title("B · Precipitation: ERA5's days multiplied by a factor (gauges, terrain, wind, clouds)", loc="left", fontsize=7.5, color=INK)
+    c.set_title("B · Precipitation: ERA5's days multiplied by a factor (gauges, wind and terrain, clouds)", loc="left", fontsize=7.5, color=INK)
     d = axes[1, 1]
     e, ch = x[2, 3], x[1, 3]
     ok = np.isfinite(e) & np.isfinite(ch)
@@ -403,12 +403,12 @@ def figure_method():
     d.set_xscale("log"), d.set_yscale("log")
     d.set_xlabel("ERA5, mm per day")
     d.set_ylabel("CHELSA, mm per day")
-    d.set_title("Every day 1990–2019, this station", loc="left", fontsize=7.5, color=INK)
+    d.set_title(f"D · Every day 1990–2019, {name}", loc="left", fontsize=7.5, color=INK)
     for ax in axes.flat:
         ax.spines[["top", "right"]].set_visible(False)
     fig.suptitle(f"How CHELSA is built: {name} ({g.height[i]:.0f} m, {abs(g.gap[i]):.0f} m {'below' if g.gap[i] > 0 else 'above'} ERA5's surface)",
                  x=0.01, ha="left", fontsize=10, fontweight="bold", color=INK)
-    fig.tight_layout(rect=(0, 0, 1, 0.96))
+    fig.tight_layout(rect=(0, 0, 1, 0.92))
     fig.savefig(OUT / "figure-method.png", dpi=170)
     fig.savefig(OUT / "figure-method.pdf")
 
