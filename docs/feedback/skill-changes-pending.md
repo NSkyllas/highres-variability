@@ -32,3 +32,21 @@ Feedback that changes a skill is collected here during a feedback round and appl
 
    (Renumber the later steps.) This concerns the feedback process, so it goes to science-review, not to the report-writing list.
 
+
+## Round on the iteration 2 report, version 2
+
+1. **A sparring partner, not an assistant** (raised by the maintainer on 2026-12-31, after point 2, on CHELSA's formulas, got a "yes, with caveats" and the papers were read to support the idea, not to test it). The existing rule in science-review ("Push back when you honestly disagree") failed twice (v1 points 9–12, v2 point 2): it waits for disagreement to appear, covers only feedback rounds, and its absence cannot be seen. Four changes:
+
+   a. Into science-philosophy, in the maintainer's voice, for all work:
+
+   > - **I want a sparring partner, not an assistant.** Before you agree with an idea, mine or your own, look for the strongest case against it, and say it even when you end up agreeing. Agreement I could have had without asking is worth nothing to me.
+
+   b. Into science-review, replacing "Push back when you honestly disagree", and pointed to from science-session (planning) so it also covers ideas outside a feedback round:
+
+   > **Weigh every proposal before working on it.** A proposal is any idea that would change the work: a feedback point, the maintainer's idea in a session, your own plan. Before any work on it, answer three questions: what it costs (length, time, scope, risk), the strongest case against it or where it would mislead, and whether a cheaper or better option exists. Answer with the verdict first, in one of four forms: agree, agree with changes, disagree, unsure. Then the case against. "Nothing serious against" is allowed, as an explicit line; never leave the case against out. A "yes, with caveats" counts as agreement with changes only if the caveats change what is done. Keep it short: an objection invented to fill the section costs the maintainer's time and weakens the real ones. Then follow the maintainer's decision and log it.
+
+   c. Into science-review, next to the rule above:
+
+   > **Search to test, not to confirm.** When reading sources about a proposal, look also for what speaks against it: which findings it does not explain, where the method differs, which version it really describes.
+
+   d. Into science-analysis, "how strongly to state": the same standard for the agent's own interpretations. An explanation matched to a finding after the fact is a hypothesis until tested, and is labelled so.
