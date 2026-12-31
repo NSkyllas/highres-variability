@@ -82,11 +82,21 @@ Plan several rounds of slow reading and feedback. A text is final only when the 
 
 While the maintainer is reading a version, answer questions and log actions. Do not change that text or its analyses until they say so.
 
+## Weigh every proposal
+
+A proposal is any idea that would change the work: a feedback point, the maintainer's idea in a session, your own plan. Before any work on it, answer three questions: what it costs (length, time, scope, risk), the strongest case against it or where it would mislead, and whether a cheaper or better option exists. Answer with the verdict first, in one of four forms: agree, agree with changes, disagree, unsure. Then the case against. "Nothing serious against" is allowed, as an explicit line; never leave the case against out. A "yes, with caveats" counts as agreement with changes only if the caveats change what is done. Keep it short: an objection invented to fill the section costs the maintainer's time and weakens the real ones. Then follow the maintainer's decision and log it.
+
+**Search to test, not to confirm.** When reading sources about a proposal, look also for what speaks against it: which findings it does not explain, where the method differs, which version it really describes.
+
 ## Feedback round
 
 A report and a manuscript (`science-story`, "Reports and manuscripts") get different rounds. Sort every point by what it is about, not by where it came from: the document sets only the default.
 
-**Push back when you honestly disagree.** During a feedback round the maintainer wants an honest opinion, not agreement. When a point or proposal seems wrong, weak or out of scope, say so, with the reason and the evidence, and offer the better option. Then follow the maintainer's decision and log it.
+**Reconsider before applying.** Points are agreed one at a time while the maintainer reads, so each looked right on its own. Once the round closes, and before any change, read all of them again together. For each, ask whether it still applies as agreed: does it fit the data and the design, does another point change its meaning, its data or its result (a threshold on a measure another point redefines, a recount that would change a scored prediction, two sections that now say the same), and is it still worth its cost? Check the methods and the document alike: go through every section, figure, caption and table of the version read, against every agreed point, for what each would make stale, contradictory or duplicated. Write each issue in the feedback log with a proposed adjustment, report them, and let the maintainer decide before applying anything.
+
+**Skill changes wait for the end of the round.** Feedback that changes a skill is collected in `docs/feedback/skill-changes-pending.md` during the round and applied in one shared-skills change after it closes. Feedback on a report changes the report part of the skills; the manuscript part only when the maintainer says so.
+
+**Weigh each point** as "Weigh every proposal" says, before agreeing to it.
 
 ### Report round
 
@@ -94,21 +104,23 @@ Feedback on a report goes to the methods and the results behind it, not to the w
 
 1. **Log** the reading (above), and change nothing until the maintainer closes the round.
 2. **Sort** each point: a method change (data, definition, threshold, comparison, test), an interpretation, or clarity. Clarity alone does not justify a rewrite; the independent reader covers it.
-3. **Plan:** one recommendation per action, triaged by the readability gate. Act only after explicit approval.
-4. **Change the pipeline in dependency order** (upstream definitions first). Each method change gets a decision entry and a line in the protocol's changes after scoring, saying whether it fixes an error or is a new choice made after seeing results. When the data show that an agreed method does not work, stop and bring the choice back.
-5. **Recalculate** what the changes touch, and checkpoint before any text: what changed, the robustness ledger, any departure from the agreed plan, and the decisions only the maintainer can make.
-6. **Write the next version** with a short section on what changed since the last one and why. Polish only as far as the methods can be judged.
-7. **Independent reader**, points applied, then the next round.
+3. **Reconsider** all agreed points together (above), report the issues and get the maintainer's decisions.
+4. **Plan:** one recommendation per action, triaged by the readability gate. Act only after explicit approval.
+5. **Change the pipeline in dependency order** (upstream definitions first). Each method change gets a decision entry and a line in the protocol's changes after scoring, saying whether it fixes an error or is a new choice made after seeing results. When the data show that an agreed method does not work, stop and bring the choice back.
+6. **Recalculate** what the changes touch, and checkpoint before any text: what changed, the robustness ledger, any departure from the agreed plan, and the decisions only the maintainer can make.
+7. **Write the next version** with a short section on what changed since the last one and why. Polish only as far as the methods can be judged.
+8. **Independent reader**, points applied, then the next round.
 
 ### Manuscript round
 
 Feedback on a manuscript changes the manuscript itself, unless the maintainer asks for more. From reading to the next version:
 
 1. **Log** the reading, and change nothing until the maintainer closes the round.
-2. **Plan:** one recommendation per action, triaged by the readability gate. Act only after explicit approval.
-3. **Apply** the agreed points to the text, following `science-story` and its article course.
-4. **A point about the methods** goes back to the analysis only with the maintainer's agreement, and then follows the report round's steps 4–5 before the text changes.
-5. **Independent reader**, points applied, then the next round.
+2. **Reconsider** all agreed points together (above): whether each still applies to the text as agreed, and whether edits clash (a cut that removes what another point relies on, two points rewriting the same passage). Report the issues and get the maintainer's decisions.
+3. **Plan:** one recommendation per action, triaged by the readability gate. Act only after explicit approval.
+4. **Apply** the agreed points to the text, following `science-story` and its article course.
+5. **A point about the methods** goes back to the analysis only with the maintainer's agreement, and then follows the report round's steps 5–6 before the text changes.
+6. **Independent reader**, points applied, then the next round.
 
 ## What stays human
 

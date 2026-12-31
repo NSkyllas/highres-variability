@@ -56,6 +56,13 @@ They are two different things, built differently.
 - **A manuscript** comes later and is the final product, for a journal: the article and its supplement, written with `.agents/skills/science-story/references/article-course.md`. It follows the journal's format and author guidelines, usually a .docx for submission, with a PDF of each version for reading. Its figures and tables are numbered and placed as the journal asks, often after the text.
 - Make slides only when the maintainer asks for a presentation.
 
+Writing a report. The maintainer's feedback on how to write reports collects here.
+
+- **One opening section explains how to read it.** Before the results, one section says what the report covers and how to read it: the data and regions with their reasons, the products with how ecologists use each kind (a 30-year climatology, a monthly or daily series) and why it is in the study, and each statistical measure in one sentence for a reader with little statistical background, with its formula where that helps and why it was chosen over the usual alternative. Later sections use the names and refer back.
+- **Open each section with what the findings mean.** After a section title, before the first table, a paragraph that interprets: the finding in one sentence, what it means for someone using the data, which explanation the report tests (and where) and which is only a possibility, labelled so. More words, not more numbers: the numbers stay in the tables. One such paragraph per section and per analysis.
+- **Let the discussion speculate.** A report's discussion may hold reasoned, untested paragraphs (what an error would do to a projection, a threshold or a model) when they help the maintainer think. Label them as reasoning, keep facts in them sourced, and never let them carry a verdict. Strictness belongs to results, not to every paragraph.
+- **Name what was measured.** Say "precipitation" for what gauges and products record, rain and snow together, and "rain" only where liquid water is meant. When a study needs rain alone, say where the snow split comes from.
+
 ## How a document is built
 
 The same in every science repo. The `project` skill names only the paths and the build commands.
