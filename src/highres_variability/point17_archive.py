@@ -76,33 +76,39 @@ def chelsacerra():
             print("chelsacerra", y, len(days), round(time.monotonic() - t), flush=True)
 
 
-def cerra_month(year, month):
-    """CERRA 2 m temperature, 3-hourly analyses averaged to a daily mean at the stations' nearest grid points."""
+def cerra_year(year):
+    """CERRA 2 m temperature, 3-hourly analyses averaged to daily means at the stations' nearest grid points.
+
+    One CDS request per year (the queue wait dominates; CDS allows one queued request per dataset),
+    saved as one file per month. Only months not yet saved are requested.
+    """
     import cdsapi
     import eccodes as ec
 
-    out = CACHE / f"cerra-{year}-{month:02}.npy"
-    if out.exists():
+    months = [m for m in range(1, 13) if not (CACHE / f"cerra-{year}-{m:02}.npy").exists()]
+    if not months:
         return
-    grib = CACHE / f"cerra-{year}-{month:02}.grib"
-    days = pd.Timestamp(year, month, 1).days_in_month
+    grib = CACHE / f"cerra-{year}.grib"
     if not grib.exists():
         tmp = grib.with_suffix(".partial")
         cdsapi.Client(quiet=True).retrieve("reanalysis-cerra-single-levels", dict(
             variable=["2m_temperature"], level_type="surface_or_atmosphere", data_type="reanalysis",
-            product_type="analysis", year=[str(year)], month=[f"{month:02}"],
-            day=[f"{i:02}" for i in range(1, days + 1)], time=[f"{i:02}:00" for i in range(0, 24, 3)],
+            product_type="analysis", year=[str(year)], month=[f"{m:02}" for m in months],
+            day=[f"{i:02}" for i in range(1, 32)], time=[f"{i:02}:00" for i in range(0, 24, 3)],
             data_format="grib"), str(tmp))
         tmp.replace(grib)
-    samples, idx = [], None
+    dates = pd.date_range(f"{year}-01-01", f"{year}-12-31")
+    dates = dates[dates.month.isin(months)]
+    row = {int(d.strftime("%Y%m%d")): i for i, d in enumerate(dates)}
+    values = np.full((len(dates), 8, len(STATIONS)), np.nan, "f4")
+    idx = None
     with grib.open("rb") as f:
-        for i in range(8 * days):
-            g = ec.codes_grib_new_from_file(f)
+        while (g := ec.codes_grib_new_from_file(f)) is not None:
             try:
-                if not (ec.codes_get(g, "dataDate") == year * 10000 + month * 100 + 1 + i // 8
-                        and ec.codes_get(g, "dataTime") == 300 * (i % 8)
-                        and ec.codes_get(g, "shortName") == "2t" and ec.codes_get(g, "units") == "K"):
-                    raise ValueError(f"Unexpected message {i} in {grib.name}")
+                date, hour = ec.codes_get(g, "dataDate"), ec.codes_get(g, "dataTime")
+                if (date not in row or hour % 300 or ec.codes_get(g, "shortName") != "2t"
+                        or ec.codes_get(g, "units") != "K" or not np.isnan(values[row[date], hour // 300, 0])):
+                    raise ValueError(f"Unexpected or repeated message {date} {hour} in {grib.name}")
                 if idx is None:
                     lon = ec.codes_get_array(g, "longitudes")
                     lat = ec.codes_get_array(g, "latitudes")
@@ -111,23 +117,23 @@ def cerra_month(year, month):
                                     for x, y in zip(STATIONS.lon, STATIONS.lat)])
                     if max(np.hypot(lon[idx] - STATIONS.lon, lat[idx] - STATIONS.lat)) > 0.08:
                         raise ValueError("Station far from the nearest CERRA point")
-                    if month == 1 and not (CACHE / "cerra-points.csv").exists():
+                    if not (CACHE / "cerra-points.csv").exists():
                         pd.DataFrame({"lon": lon[idx], "lat": lat[idx]}).to_csv(CACHE / "cerra-points.csv", index=False)
-                samples.append(ec.codes_get_values(g)[idx] - 273.15)
+                values[row[date], hour // 300] = ec.codes_get_values(g)[idx] - 273.15
             finally:
                 ec.codes_release(g)
-        if ec.codes_grib_new_from_file(f) is not None:
-            raise ValueError(f"Extra messages in {grib.name}")
-    np.save(out, np.array(samples, "f4").reshape(days, 8, -1).mean(1))
+    if np.isnan(values).any():
+        raise ValueError(f"Missing messages in {grib.name}")
+    for m in months:
+        np.save(CACHE / f"cerra-{year}-{m:02}.npy", values[dates.month == m].mean(1))
     grib.unlink()  # the fields are not kept: only the station values are needed (v3 point 17)
 
 
 def cerra():
     CACHE.mkdir(parents=True, exist_ok=True)
-    jobs = [(y, m) for y in YEARS for m in range(1, 13)]
-    for y, m in jobs:  # one at a time: CDS rejects parallel queued requests for this dataset
-        cerra_month(y, m)
-        print("cerra", y, m, flush=True)
+    for y in YEARS:  # one at a time: CDS rejects parallel queued requests for this dataset
+        cerra_year(y)
+        print("cerra", y, flush=True)
 
 
 def dem():
