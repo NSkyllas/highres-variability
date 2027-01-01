@@ -125,9 +125,9 @@ def cerra_month(year, month):
 def cerra():
     CACHE.mkdir(parents=True, exist_ok=True)
     jobs = [(y, m) for y in YEARS for m in range(1, 13)]
-    with ThreadPoolExecutor(4) as pool:  # CDS queues requests; four at a time
-        for (y, m), _ in zip(jobs, pool.map(lambda j: cerra_month(*j), jobs)):
-            print("cerra", y, m, flush=True)
+    for y, m in jobs:  # one at a time: CDS rejects parallel queued requests for this dataset
+        cerra_month(y, m)
+        print("cerra", y, m, flush=True)
 
 
 def dem():
