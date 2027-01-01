@@ -36,6 +36,12 @@ Start with the `science-session` skill. It says when to load the other `science-
 - **Documents** are built as `science-story` says ("How a document is built"). Here: the source is `docs/<name>.md`, the PDF goes to `reports/`, named as `science-story` says with the project name `highres` (for example `highres_report_iteration2_v1_2026-12-30.pdf`), printed through `src/highres_variability/a4.py` (`from_markdown`, `write`) by a module per document, for example `python -m src.highres_variability.iteration2_report`; the result figures come from `iteration2_results.py`.
 - **Printing on the VPS** needs Chrome: put a `chromium` link to the headless shell (`~/.t3/tools/chrome-headless-shell/linux64/*/chrome-headless-shell`) first on `PATH`.
 
+## Data
+
+- **Master copy** on the Hetzner Storage Box: `hetzner:projects/highres-climate/data` (mounted at `/mnt/research/projects/highres-climate/data`; `~/data/highres` links there). Reading through the mount is too slow for analysis: loading two regions' daily data did not finish in 5 minutes (1 January 2027).
+- **Local copy only for an analysis** (maintainer, 1 January 2027). No standing copy. When a session runs an analysis, copy the folders it needs to `~/work/highres-data` with `rclone copy hetzner:projects/highres-climate/data/<folder> ~/work/highres-data/<folder>`, run with `HIGHRES_DATA=~/work/highres-data` (read by `download.py`'s `ROOT`), write new results back with `rclone copy --update ~/work/highres-data/<folder> hetzner:projects/highres-climate/data/<folder>`, check them there, then delete the local copy. Never `rclone sync`, which deletes. Documents, logs and reading need no local copy.
+- New raw datasets go under `hetzner:datasets/`, with a row in `/mnt/research/catalogue/README.md` and a `README.md` in the folder; station extracts and outputs go in the project folder. Datasets under `datasets/` are read-only.
+
 ## Setup
 
 The checks use Git, a POSIX shell, jq and Mike Farah’s yq. Notebook validation uses Python 3.
@@ -77,5 +83,5 @@ in the project skill. Document the analysis structure as it develops.
 
 The Claude skills directory is a symlink. Edit the original files.
 
-The laptop has 7 GB of RAM. Run every script that opens the large archives, quick checks included, under
+This server has 8 GB of RAM (about 7 GB usable). Run every script that opens the large archives, quick checks included, under
 `systemd-run --user --scope -p MemoryMax=1500M -p MemorySwapMax=0`. Without it, systemd-oomd can kill the whole agent session.
